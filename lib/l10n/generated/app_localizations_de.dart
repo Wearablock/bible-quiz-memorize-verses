@@ -291,6 +291,18 @@ class AppLocalizationsDe extends AppLocalizations {
   String get support => 'Support';
 
   @override
+  String get spacedReview => 'Wiederholung';
+
+  @override
+  String get spacedReviewDescription =>
+      'Fragen bereit für die verteilte Wiederholung';
+
+  @override
+  String questionsDueForReview(int count) {
+    return '$count Fragen zur Wiederholung';
+  }
+
+  @override
   String get premium => 'Premium';
 
   @override

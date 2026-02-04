@@ -118,6 +118,10 @@
   "privacyPolicy": "سياسة الخصوصية",
   "support": "الدعم",
 
+  "spacedReview": "مراجعة متباعدة",
+  "spacedReviewDescription": "أسئلة جاهزة للمراجعة المتباعدة",
+  "questionsDueForReview": "{count} أسئلة للمراجعة",
+
   "premium": "بريميوم",
   "removeAds": "إزالة الإعلانات",
   "premiumActivated": "تم تفعيل بريميوم",

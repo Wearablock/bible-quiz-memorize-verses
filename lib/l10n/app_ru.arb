@@ -118,6 +118,10 @@
   "privacyPolicy": "Политика конфиденциальности",
   "support": "Поддержка",
 
+  "spacedReview": "Интервальное повторение",
+  "spacedReviewDescription": "Вопросы, готовые к интервальному повторению",
+  "questionsDueForReview": "{count} вопросов для повторения",
+
   "premium": "Премиум",
   "removeAds": "Убрать рекламу",
   "premiumActivated": "Премиум активирован",

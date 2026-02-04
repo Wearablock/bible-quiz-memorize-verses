@@ -291,6 +291,17 @@ class AppLocalizationsAr extends AppLocalizations {
   String get support => 'الدعم';
 
   @override
+  String get spacedReview => 'مراجعة متباعدة';
+
+  @override
+  String get spacedReviewDescription => 'أسئلة جاهزة للمراجعة المتباعدة';
+
+  @override
+  String questionsDueForReview(int count) {
+    return '$count أسئلة للمراجعة';
+  }
+
+  @override
   String get premium => 'بريميوم';
 
   @override

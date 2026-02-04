@@ -124,6 +124,10 @@
   "privacyPolicy": "Datenschutzrichtlinie",
   "support": "Support",
 
+  "spacedReview": "Wiederholung",
+  "spacedReviewDescription": "Fragen bereit für die verteilte Wiederholung",
+  "questionsDueForReview": "{count} Fragen zur Wiederholung",
+
   "premium": "Premium",
   "removeAds": "Werbung entfernen",
   "premiumActivated": "Premium ist aktiviert",

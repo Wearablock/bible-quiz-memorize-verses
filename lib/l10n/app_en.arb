@@ -124,6 +124,15 @@
   "privacyPolicy": "Privacy Policy",
   "support": "Support",
 
+  "spacedReview": "Spaced Review",
+  "spacedReviewDescription": "Questions ready for spaced repetition review",
+  "questionsDueForReview": "{count} questions due for review",
+  "@questionsDueForReview": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+
   "premium": "Premium",
   "removeAds": "Remove Ads",
   "premiumActivated": "Premium is activated",

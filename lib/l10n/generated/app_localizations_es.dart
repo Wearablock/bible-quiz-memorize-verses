@@ -293,6 +293,18 @@ class AppLocalizationsEs extends AppLocalizations {
   String get support => 'Soporte';
 
   @override
+  String get spacedReview => 'Repaso espaciado';
+
+  @override
+  String get spacedReviewDescription =>
+      'Preguntas listas para repaso espaciado';
+
+  @override
+  String questionsDueForReview(int count) {
+    return '$count preguntas para repasar';
+  }
+
+  @override
   String get premium => 'Premium';
 
   @override

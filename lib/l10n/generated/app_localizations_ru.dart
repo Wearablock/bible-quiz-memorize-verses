@@ -291,6 +291,18 @@ class AppLocalizationsRu extends AppLocalizations {
   String get support => 'Поддержка';
 
   @override
+  String get spacedReview => 'Интервальное повторение';
+
+  @override
+  String get spacedReviewDescription =>
+      'Вопросы, готовые к интервальному повторению';
+
+  @override
+  String questionsDueForReview(int count) {
+    return '$count вопросов для повторения';
+  }
+
+  @override
   String get premium => 'Премиум';
 
   @override

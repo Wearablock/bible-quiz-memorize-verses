@@ -286,6 +286,17 @@ class AppLocalizationsKo extends AppLocalizations {
   String get support => '고객지원';
 
   @override
+  String get spacedReview => '간격 반복 복습';
+
+  @override
+  String get spacedReviewDescription => '간격 반복 복습이 필요한 문제';
+
+  @override
+  String questionsDueForReview(int count) {
+    return '복습 예정 $count문제';
+  }
+
+  @override
   String get premium => '프리미엄';
 
   @override

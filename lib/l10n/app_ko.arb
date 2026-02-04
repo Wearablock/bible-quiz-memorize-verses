@@ -124,6 +124,10 @@
   "privacyPolicy": "개인정보처리방침",
   "support": "고객지원",
 
+  "spacedReview": "간격 반복 복습",
+  "spacedReviewDescription": "간격 반복 복습이 필요한 문제",
+  "questionsDueForReview": "복습 예정 {count}문제",
+
   "premium": "프리미엄",
   "removeAds": "광고 제거",
   "premiumActivated": "프리미엄이 활성화되었습니다",

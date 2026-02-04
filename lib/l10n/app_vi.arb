@@ -118,6 +118,10 @@
   "privacyPolicy": "Chính sách bảo mật",
   "support": "Hỗ trợ",
 
+  "spacedReview": "Ôn tập giãn cách",
+  "spacedReviewDescription": "Câu hỏi sẵn sàng cho ôn tập giãn cách",
+  "questionsDueForReview": "{count} câu hỏi cần ôn tập",
+
   "premium": "Cao cấp",
   "removeAds": "Xóa quảng cáo",
   "premiumActivated": "Đã kích hoạt cao cấp",

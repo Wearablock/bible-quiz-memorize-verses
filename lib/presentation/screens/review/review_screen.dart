@@ -137,7 +137,7 @@ class ReviewScreen extends ConsumerWidget {
                 ),
                 const SizedBox(width: 8),
                 Text(
-                  'Spaced Review',
+                  l10n.spacedReview,
                   style: theme.textTheme.titleMedium?.copyWith(
                     fontWeight: FontWeight.bold,
                     color: theme.colorScheme.onPrimaryContainer,
@@ -165,7 +165,7 @@ class ReviewScreen extends ConsumerWidget {
             ),
             const SizedBox(height: 8),
             Text(
-              'Questions ready for spaced repetition review',
+              l10n.spacedReviewDescription,
               style: theme.textTheme.bodySmall?.copyWith(
                 color: theme.colorScheme.onPrimaryContainer.withValues(alpha: 0.7),
               ),

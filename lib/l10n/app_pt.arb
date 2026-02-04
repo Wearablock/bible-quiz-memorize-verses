@@ -118,6 +118,10 @@
   "privacyPolicy": "Política de privacidade",
   "support": "Suporte",
 
+  "spacedReview": "Revisão espaçada",
+  "spacedReviewDescription": "Perguntas prontas para revisão espaçada",
+  "questionsDueForReview": "{count} perguntas para revisar",
+
   "premium": "Premium",
   "removeAds": "Remover anúncios",
   "premiumActivated": "Premium ativado",

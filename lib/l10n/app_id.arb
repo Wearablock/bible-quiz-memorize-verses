@@ -118,6 +118,10 @@
   "privacyPolicy": "Kebijakan Privasi",
   "support": "Dukungan",
 
+  "spacedReview": "Ulasan Berjarak",
+  "spacedReviewDescription": "Pertanyaan siap untuk ulasan pengulangan berjarak",
+  "questionsDueForReview": "{count} pertanyaan untuk diulas",
+
   "premium": "Premium",
   "removeAds": "Hapus Iklan",
   "premiumActivated": "Premium telah diaktifkan",

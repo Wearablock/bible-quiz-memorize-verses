@@ -286,6 +286,17 @@ class AppLocalizationsZh extends AppLocalizations {
   String get support => '支持';
 
   @override
+  String get spacedReview => '间隔复习';
+
+  @override
+  String get spacedReviewDescription => '准备进行间隔重复复习的问题';
+
+  @override
+  String questionsDueForReview(int count) {
+    return '$count道题待复习';
+  }
+
+  @override
   String get premium => '高级版';
 
   @override
@@ -590,6 +601,17 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
 
   @override
   String get support => '支援';
+
+  @override
+  String get spacedReview => '間隔複習';
+
+  @override
+  String get spacedReviewDescription => '準備進行間隔重複複習的問題';
+
+  @override
+  String questionsDueForReview(int count) {
+    return '$count道題待複習';
+  }
 
   @override
   String get premium => '進階版';

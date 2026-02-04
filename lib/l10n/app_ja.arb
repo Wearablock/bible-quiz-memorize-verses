@@ -124,6 +124,10 @@
   "privacyPolicy": "プライバシーポリシー",
   "support": "サポート",
 
+  "spacedReview": "間隔反復復習",
+  "spacedReviewDescription": "間隔反復復習の準備ができている問題",
+  "questionsDueForReview": "復習予定の{count}問",
+
   "premium": "プレミアム",
   "removeAds": "広告を削除",
   "premiumActivated": "プレミアムが有効になりました",

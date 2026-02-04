@@ -657,6 +657,24 @@ abstract class AppLocalizations {
   /// **'Support'**
   String get support;
 
+  /// No description provided for @spacedReview.
+  ///
+  /// In en, this message translates to:
+  /// **'Spaced Review'**
+  String get spacedReview;
+
+  /// No description provided for @spacedReviewDescription.
+  ///
+  /// In en, this message translates to:
+  /// **'Questions ready for spaced repetition review'**
+  String get spacedReviewDescription;
+
+  /// No description provided for @questionsDueForReview.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} questions due for review'**
+  String questionsDueForReview(int count);
+
   /// No description provided for @premium.
   ///
   /// In en, this message translates to:

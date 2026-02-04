@@ -124,6 +124,10 @@
   "privacyPolicy": "Politique de confidentialité",
   "support": "Assistance",
 
+  "spacedReview": "Révision espacée",
+  "spacedReviewDescription": "Questions prêtes pour la révision espacée",
+  "questionsDueForReview": "{count} questions à réviser",
+
   "premium": "Premium",
   "removeAds": "Supprimer les publicités",
   "premiumActivated": "Premium est activé",

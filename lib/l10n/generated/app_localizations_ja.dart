@@ -286,6 +286,17 @@ class AppLocalizationsJa extends AppLocalizations {
   String get support => 'サポート';
 
   @override
+  String get spacedReview => '間隔反復復習';
+
+  @override
+  String get spacedReviewDescription => '間隔反復復習の準備ができている問題';
+
+  @override
+  String questionsDueForReview(int count) {
+    return '復習予定の$count問';
+  }
+
+  @override
   String get premium => 'プレミアム';
 
   @override

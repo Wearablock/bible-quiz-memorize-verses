@@ -288,6 +288,18 @@ class AppLocalizationsTh extends AppLocalizations {
   String get support => 'การสนับสนุน';
 
   @override
+  String get spacedReview => 'ทบทวนแบบเว้นช่วง';
+
+  @override
+  String get spacedReviewDescription =>
+      'คำถามที่พร้อมสำหรับการทบทวนแบบเว้นช่วง';
+
+  @override
+  String questionsDueForReview(int count) {
+    return '$count คำถามที่ต้องทบทวน';
+  }
+
+  @override
   String get premium => 'พรีเมียม';
 
   @override

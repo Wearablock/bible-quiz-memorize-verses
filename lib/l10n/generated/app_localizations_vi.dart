@@ -288,6 +288,17 @@ class AppLocalizationsVi extends AppLocalizations {
   String get support => 'Hỗ trợ';
 
   @override
+  String get spacedReview => 'Ôn tập giãn cách';
+
+  @override
+  String get spacedReviewDescription => 'Câu hỏi sẵn sàng cho ôn tập giãn cách';
+
+  @override
+  String questionsDueForReview(int count) {
+    return '$count câu hỏi cần ôn tập';
+  }
+
+  @override
   String get premium => 'Cao cấp';
 
   @override

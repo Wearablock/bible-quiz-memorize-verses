@@ -292,6 +292,18 @@ class AppLocalizationsIt extends AppLocalizations {
   String get support => 'Assistenza';
 
   @override
+  String get spacedReview => 'Ripasso intervallato';
+
+  @override
+  String get spacedReviewDescription =>
+      'Domande pronte per il ripasso intervallato';
+
+  @override
+  String questionsDueForReview(int count) {
+    return '$count domande da ripassare';
+  }
+
+  @override
   String get premium => 'Premium';
 
   @override

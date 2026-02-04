@@ -113,7 +113,6 @@ class SrsReviewCard extends ConsumerWidget {
   }
 
   String _getReviewDescription(AppLocalizations l10n, int count) {
-    // TODO: Add localization key for this
-    return '$count questions due for review';
+    return l10n.questionsDueForReview(count);
   }
 }

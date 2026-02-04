@@ -124,6 +124,10 @@
   "privacyPolicy": "隐私政策",
   "support": "支持",
 
+  "spacedReview": "间隔复习",
+  "spacedReviewDescription": "准备进行间隔重复复习的问题",
+  "questionsDueForReview": "{count}道题待复习",
+
   "premium": "高级版",
   "removeAds": "移除广告",
   "premiumActivated": "高级版已激活",

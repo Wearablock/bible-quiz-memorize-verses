@@ -118,6 +118,10 @@
   "privacyPolicy": "Informativa sulla privacy",
   "support": "Assistenza",
 
+  "spacedReview": "Ripasso intervallato",
+  "spacedReviewDescription": "Domande pronte per il ripasso intervallato",
+  "questionsDueForReview": "{count} domande da ripassare",
+
   "premium": "Premium",
   "removeAds": "Rimuovi pubblicità",
   "premiumActivated": "Premium attivato",

@@ -118,6 +118,10 @@
   "privacyPolicy": "นโยบายความเป็นส่วนตัว",
   "support": "การสนับสนุน",
 
+  "spacedReview": "ทบทวนแบบเว้นช่วง",
+  "spacedReviewDescription": "คำถามที่พร้อมสำหรับการทบทวนแบบเว้นช่วง",
+  "questionsDueForReview": "{count} คำถามที่ต้องทบทวน",
+
   "premium": "พรีเมียม",
   "removeAds": "ลบโฆษณา",
   "premiumActivated": "พรีเมียมเปิดใช้งานแล้ว",

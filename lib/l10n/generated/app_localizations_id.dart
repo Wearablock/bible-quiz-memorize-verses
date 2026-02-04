@@ -289,6 +289,18 @@ class AppLocalizationsId extends AppLocalizations {
   String get support => 'Dukungan';
 
   @override
+  String get spacedReview => 'Ulasan Berjarak';
+
+  @override
+  String get spacedReviewDescription =>
+      'Pertanyaan siap untuk ulasan pengulangan berjarak';
+
+  @override
+  String questionsDueForReview(int count) {
+    return '$count pertanyaan untuk diulas';
+  }
+
+  @override
   String get premium => 'Premium';
 
   @override
