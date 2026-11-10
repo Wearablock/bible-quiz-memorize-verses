@@ -50,7 +50,19 @@ class AppDatabase extends _$AppDatabase {
 LazyDatabase _openConnection() {
   return LazyDatabase(() async {
     final dbFolder = await getApplicationDocumentsDirectory();
-    final file = File(p.join(dbFolder.path, 'trivia_quiz.sqlite'));
+    final file = File(p.join(dbFolder.path, 'bible_quiz.sqlite'));
+    // Builds up to 1.0.2 stored data as 'trivia_quiz.sqlite' (name copied from
+    // the template app). Move it once so existing users keep their progress.
+    if (!await file.exists()) {
+      final legacy = File(p.join(dbFolder.path, 'trivia_quiz.sqlite'));
+      if (await legacy.exists()) {
+        await legacy.rename(file.path);
+        for (final suffix in ['-wal', '-shm', '-journal']) {
+          final side = File('${legacy.path}$suffix');
+          if (await side.exists()) await side.rename('${file.path}$suffix');
+        }
+      }
+    }
     return NativeDatabase.createInBackground(file);
   });
 }
