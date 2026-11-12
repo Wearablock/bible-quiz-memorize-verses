@@ -1,19 +1,20 @@
 {
   "q_strength_001": {
-    "question": "Fill in the blank: 'I can do all this through him who gives me _____.'",
-    "correct": "strength",
+    "question": "Fill in the blank: 'I can do all things through Christ who _____ me.'",
+    "correct": "strengthens",
     "wrong": [
-      "power",
-      "courage",
-      "hope"
+      "guides",
+      "saves",
+      "loves"
     ],
     "hint": "This is the ability to overcome challenges",
     "explanation": "Christ empowers us to face any situation with His strength.",
-    "full_verse": "I can do all this through him who gives me strength.",
-    "verse_ref": "Philippians 4:13"
+    "full_verse": "I can do all things through Christ who strengthens me.",
+    "verse_ref": "Philippians 4:13",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_strength_002": {
-    "question": "Fill in the blank: 'But those who hope in the LORD will renew their strength. They will soar on wings like _____; they will run and not grow weary, they will walk and not be faint.'",
+    "question": "Fill in the blank: 'but those who wait for the LORD will renew their strength. They will mount up with wings like _____. They will run, and not be weary. They will walk, and not faint.'",
     "correct": "eagles",
     "wrong": [
       "angels",
@@ -22,11 +23,12 @@
     ],
     "hint": "This is a powerful bird that soars high",
     "explanation": "Those who trust in God receive renewed strength to rise above difficulties.",
-    "full_verse": "But those who hope in the LORD will renew their strength. They will soar on wings like eagles; they will run and not grow weary, they will walk and not be faint.",
-    "verse_ref": "Isaiah 40:31"
+    "full_verse": "but those who wait for the LORD will renew their strength. They will mount up with wings like eagles. They will run, and not be weary. They will walk, and not faint.",
+    "verse_ref": "Isaiah 40:31",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_strength_003": {
-    "question": "Fill in the blank: 'God is our refuge and strength, an ever-present help in _____.'",
+    "question": "Fill in the blank: 'By the sons of Korah. According to Alamoth. God is our refuge and strength, a very present help in _____.'",
     "correct": "trouble",
     "wrong": [
       "need",
@@ -35,11 +37,12 @@
     ],
     "hint": "This word means difficulty or hardship",
     "explanation": "God is always available as our source of strength and help.",
-    "full_verse": "God is our refuge and strength, an ever-present help in trouble.",
-    "verse_ref": "Psalm 46:1"
+    "full_verse": "By the sons of Korah. According to Alamoth. God is our refuge and strength, a very present help in trouble.",
+    "verse_ref": "Psalm 46:1",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_strength_004": {
-    "question": "Fill in the blank: 'But he said to me, \"My grace is sufficient for you, for my power is made perfect in _____.\" Therefore I will boast all the more gladly about my weaknesses, so that Christ's power may rest on me.'",
+    "question": "Fill in the blank: 'He has said to me, “My grace is sufficient for you, for my power is made perfect in _____.” Most gladly therefore I will rather glory in my weaknesses, that the power of Christ may rest on me.'",
     "correct": "weakness",
     "wrong": [
       "humility",
@@ -48,11 +51,12 @@
     ],
     "hint": "This is the opposite of strength",
     "explanation": "God's power is most evident when we acknowledge our own limitations.",
-    "full_verse": "But he said to me, \"My grace is sufficient for you, for my power is made perfect in weakness.\" Therefore I will boast all the more gladly about my weaknesses, so that Christ's power may rest on me.",
-    "verse_ref": "2 Corinthians 12:9"
+    "full_verse": "He has said to me, “My grace is sufficient for you, for my power is made perfect in weakness.” Most gladly therefore I will rather glory in my weaknesses, that the power of Christ may rest on me.",
+    "verse_ref": "2 Corinthians 12:9",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_strength_005": {
-    "question": "Fill in the blank: 'Do not grieve, for the joy of the LORD is your _____.'",
+    "question": "Fill in the blank: 'Then he said to them, “Go your way. Eat the fat, drink the sweet, and send portions to him for whom nothing is prepared, for today is holy to our Lord. Don’t be grieved, for the joy of the LORD is your _____.”'",
     "correct": "strength",
     "wrong": [
       "hope",
@@ -61,11 +65,12 @@
     ],
     "hint": "This is what the joy of the LORD provides",
     "explanation": "Finding joy in the Lord gives us the strength to persevere.",
-    "full_verse": "Do not grieve, for the joy of the LORD is your strength.",
-    "verse_ref": "Nehemiah 8:10"
+    "full_verse": "Then he said to them, “Go your way. Eat the fat, drink the sweet, and send portions to him for whom nothing is prepared, for today is holy to our Lord. Don’t be grieved, for the joy of the LORD is your strength.”",
+    "verse_ref": "Nehemiah 8:10",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_strength_006": {
-    "question": "Fill in the blank: 'The LORD is my strength and my shield; my heart trusts in him, and he helps me. My heart leaps for joy, and with my _____ I praise him.'",
+    "question": "Fill in the blank: 'The LORD is my strength and my shield. My heart has trusted in him, and I am helped. Therefore my heart greatly rejoices. With my _____ I will thank him.'",
     "correct": "song",
     "wrong": [
       "voice",
@@ -74,11 +79,12 @@
     ],
     "hint": "This is a musical expression of praise",
     "explanation": "When God strengthens us, our response is joyful praise.",
-    "full_verse": "The LORD is my strength and my shield; my heart trusts in him, and he helps me. My heart leaps for joy, and with my song I praise him.",
-    "verse_ref": "Psalm 28:7"
+    "full_verse": "The LORD is my strength and my shield. My heart has trusted in him, and I am helped. Therefore my heart greatly rejoices. With my song I will thank him.",
+    "verse_ref": "Psalm 28:7",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_strength_007": {
-    "question": "Fill in the blank: 'So do not fear, for I am with you; do not be dismayed, for I am your God. I will strengthen you and help you; I will uphold you with my righteous right _____.'",
+    "question": "Fill in the blank: 'Don’t you be afraid, for I am with you. Don’t be dismayed, for I am your God. I will strengthen you. Yes, I will help you. Yes, I will uphold you with the right _____ of my righteousness.'",
     "correct": "hand",
     "wrong": [
       "arm",
@@ -87,37 +93,40 @@
     ],
     "hint": "This is a body part symbolizing power and support",
     "explanation": "God promises His presence, strength, and support to those who trust Him.",
-    "full_verse": "So do not fear, for I am with you; do not be dismayed, for I am your God. I will strengthen you and help you; I will uphold you with my righteous right hand.",
-    "verse_ref": "Isaiah 41:10"
+    "full_verse": "Don’t you be afraid, for I am with you. Don’t be dismayed, for I am your God. I will strengthen you. Yes, I will help you. Yes, I will uphold you with the right hand of my righteousness.",
+    "verse_ref": "Isaiah 41:10",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_strength_008": {
-    "question": "Fill in the blank: 'Finally, be strong in the Lord and in his mighty _____.'",
-    "correct": "power",
+    "question": "Fill in the blank: 'Finally, be strong in the Lord and in the strength of his _____.'",
+    "correct": "might",
     "wrong": [
-      "strength",
       "grace",
-      "love"
+      "love",
+      "name"
     ],
     "hint": "This is God's ability to act",
     "explanation": "Our strength comes from the Lord's unlimited power.",
-    "full_verse": "Finally, be strong in the Lord and in his mighty power.",
-    "verse_ref": "Ephesians 6:10"
+    "full_verse": "Finally, be strong in the Lord and in the strength of his might.",
+    "verse_ref": "Ephesians 6:10",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_strength_009": {
-    "question": "Fill in the blank: 'It is God who arms me with strength and keeps my way _____.'",
-    "correct": "secure",
+    "question": "Fill in the blank: 'the God who arms me with strength, and makes my way _____?'",
+    "correct": "perfect",
     "wrong": [
-      "safe",
       "straight",
+      "safe",
       "clear"
     ],
     "hint": "This means protected or stable",
     "explanation": "God provides strength and keeps us on a secure path.",
-    "full_verse": "It is God who arms me with strength and keeps my way secure.",
-    "verse_ref": "Psalm 18:32"
+    "full_verse": "the God who arms me with strength, and makes my way perfect?",
+    "verse_ref": "Psalm 18:32",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_strength_010": {
-    "question": "Fill in the blank: 'My flesh and my heart may fail, but God is the strength of my heart and my _____ forever.'",
+    "question": "Fill in the blank: 'My flesh and my heart fails, but God is the strength of my heart and my _____ forever.'",
     "correct": "portion",
     "wrong": [
       "hope",
@@ -126,11 +135,12 @@
     ],
     "hint": "This means one's share or allotment",
     "explanation": "Even when our bodies fail, God remains our eternal source of strength.",
-    "full_verse": "My flesh and my heart may fail, but God is the strength of my heart and my portion forever.",
-    "verse_ref": "Psalm 73:26"
+    "full_verse": "My flesh and my heart fails, but God is the strength of my heart and my portion forever.",
+    "verse_ref": "Psalm 73:26",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_strength_011": {
-    "question": "Fill in the blank: 'Be strong and courageous. Do not be afraid or terrified because of them, for the LORD your God goes with you; he will never leave you nor _____ you.'",
+    "question": "Fill in the blank: 'Be strong and courageous. Don’t be afraid or scared of them, for the LORD your God himself is who goes with you. He will not fail you nor _____ you.”'",
     "correct": "forsake",
     "wrong": [
       "abandon",
@@ -139,11 +149,12 @@
     ],
     "hint": "This means to leave behind or desert",
     "explanation": "God's constant presence gives us strength and courage.",
-    "full_verse": "Be strong and courageous. Do not be afraid or terrified because of them, for the LORD your God goes with you; he will never leave you nor forsake you.",
-    "verse_ref": "Deuteronomy 31:6"
+    "full_verse": "Be strong and courageous. Don’t be afraid or scared of them, for the LORD your God himself is who goes with you. He will not fail you nor forsake you.”",
+    "verse_ref": "Deuteronomy 31:6",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_strength_012": {
-    "question": "Fill in the blank: 'Have I not commanded you? Be strong and _____. Do not be afraid; do not be discouraged, for the LORD your God will be with you wherever you go.'",
+    "question": "Fill in the blank: 'Haven’t I commanded you? Be strong and _____. Don’t be afraid. Don’t be dismayed, for the LORD your God is with you wherever you go.”'",
     "correct": "courageous",
     "wrong": [
       "brave",
@@ -152,11 +163,12 @@
     ],
     "hint": "This means having bravery",
     "explanation": "God commands us to be strong because He is always with us.",
-    "full_verse": "Have I not commanded you? Be strong and courageous. Do not be afraid; do not be discouraged, for the LORD your God will be with you wherever you go.",
-    "verse_ref": "Joshua 1:9"
+    "full_verse": "Haven’t I commanded you? Be strong and courageous. Don’t be afraid. Don’t be dismayed, for the LORD your God is with you wherever you go.”",
+    "verse_ref": "Joshua 1:9",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_strength_013": {
-    "question": "Fill in the blank: 'Look to the LORD and his strength; seek his _____ always.'",
+    "question": "Fill in the blank: 'Seek the LORD and his strength. Seek his _____ forever more.'",
     "correct": "face",
     "wrong": [
       "presence",
@@ -165,11 +177,12 @@
     ],
     "hint": "This represents God's presence",
     "explanation": "We should continually seek God's strength and presence.",
-    "full_verse": "Look to the LORD and his strength; seek his face always.",
-    "verse_ref": "1 Chronicles 16:11"
+    "full_verse": "Seek the LORD and his strength. Seek his face forever more.",
+    "verse_ref": "1 Chronicles 16:11",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_strength_014": {
-    "question": "Fill in the blank: 'I love you, LORD, my strength. The LORD is my rock, my fortress and my deliverer; my God is my rock, in whom I take _____.'",
+    "question": "Fill in the blank: 'He said, I love you, LORD, my strength. The LORD is my rock, my fortress, and my deliverer; my God, my rock, in whom I take _____; my shield, and the horn of my salvation, my high tower.'",
     "correct": "refuge",
     "wrong": [
       "shelter",
@@ -178,11 +191,12 @@
     ],
     "hint": "This is a place of safety",
     "explanation": "God is our ultimate source of strength and protection.",
-    "full_verse": "I love you, LORD, my strength. The LORD is my rock, my fortress and my deliverer; my God is my rock, in whom I take refuge.",
-    "verse_ref": "Psalm 18:1-2"
+    "full_verse": "He said, I love you, LORD, my strength. The LORD is my rock, my fortress, and my deliverer; my God, my rock, in whom I take refuge; my shield, and the horn of my salvation, my high tower.",
+    "verse_ref": "Psalm 18:1-2",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_strength_015": {
-    "question": "Fill in the blank: 'The LORD is my light and my salvation—whom shall I fear? The LORD is the stronghold of my life—of whom shall I be _____?'",
+    "question": "Fill in the blank: 'The LORD is my light and my salvation. Whom shall I fear? The LORD is the strength of my life. Of whom shall I be _____?'",
     "correct": "afraid",
     "wrong": [
       "scared",
@@ -191,11 +205,12 @@
     ],
     "hint": "This is an emotion of fear",
     "explanation": "With God as our strength, we have no reason to fear.",
-    "full_verse": "The LORD is my light and my salvation—whom shall I fear? The LORD is the stronghold of my life—of whom shall I be afraid?",
-    "verse_ref": "Psalm 27:1"
+    "full_verse": "The LORD is my light and my salvation. Whom shall I fear? The LORD is the strength of my life. Of whom shall I be afraid?",
+    "verse_ref": "Psalm 27:1",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_strength_016": {
-    "question": "Fill in the blank: 'The LORD gives strength to his people; the LORD blesses his people with _____.'",
+    "question": "Fill in the blank: 'The LORD will give strength to his people. The LORD will bless his people with _____.'",
     "correct": "peace",
     "wrong": [
       "joy",
@@ -204,11 +219,12 @@
     ],
     "hint": "This is a state of calm and tranquility",
     "explanation": "God gives His people both strength and peace.",
-    "full_verse": "The LORD gives strength to his people; the LORD blesses his people with peace.",
-    "verse_ref": "Psalm 29:11"
+    "full_verse": "The LORD will give strength to his people. The LORD will bless his people with peace.",
+    "verse_ref": "Psalm 29:11",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_strength_017": {
-    "question": "Fill in the blank: 'Be strong and take heart, all you who _____ in the LORD.'",
+    "question": "Fill in the blank: 'Be strong, and let your heart take courage, all you who _____ in the LORD.'",
     "correct": "hope",
     "wrong": [
       "trust",
@@ -217,11 +233,12 @@
     ],
     "hint": "This is confident expectation",
     "explanation": "Those who hope in God will find strength and courage.",
-    "full_verse": "Be strong and take heart, all you who hope in the LORD.",
-    "verse_ref": "Psalm 31:24"
+    "full_verse": "Be strong, and let your heart take courage, all you who hope in the LORD.",
+    "verse_ref": "Psalm 31:24",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_strength_018": {
-    "question": "Fill in the blank: 'The salvation of the righteous comes from the LORD; he is their stronghold in time of _____.'",
+    "question": "Fill in the blank: 'But the salvation of the righteous is from the LORD. He is their stronghold in the time of _____.'",
     "correct": "trouble",
     "wrong": [
       "need",
@@ -230,11 +247,12 @@
     ],
     "hint": "This refers to difficult times",
     "explanation": "God is our fortress when difficulties arise.",
-    "full_verse": "The salvation of the righteous comes from the LORD; he is their stronghold in time of trouble.",
-    "verse_ref": "Psalm 37:39"
+    "full_verse": "But the salvation of the righteous is from the LORD. He is their stronghold in the time of trouble.",
+    "verse_ref": "Psalm 37:39",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_strength_019": {
-    "question": "Fill in the blank: 'But I will sing of your strength, in the morning I will sing of your love; for you are my fortress, my _____ in times of trouble.'",
+    "question": "Fill in the blank: 'But I will sing of your strength. Yes, I will sing aloud of your loving kindness in the morning. For you have been my high tower, a _____ in the day of my distress.'",
     "correct": "refuge",
     "wrong": [
       "shelter",
@@ -243,11 +261,12 @@
     ],
     "hint": "This is a place of protection",
     "explanation": "We praise God's strength because He is our refuge.",
-    "full_verse": "But I will sing of your strength, in the morning I will sing of your love; for you are my fortress, my refuge in times of trouble.",
-    "verse_ref": "Psalm 59:16"
+    "full_verse": "But I will sing of your strength. Yes, I will sing aloud of your loving kindness in the morning. For you have been my high tower, a refuge in the day of my distress.",
+    "verse_ref": "Psalm 59:16",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_strength_020": {
-    "question": "Fill in the blank: 'You, God, are awesome in your sanctuary; the God of Israel gives power and _____ to his people. Praise be to God!'",
+    "question": "Fill in the blank: 'You are awesome, God, in your sanctuaries. The God of Israel gives _____ and power to his people. Praise be to God!'",
     "correct": "strength",
     "wrong": [
       "might",
@@ -256,11 +275,12 @@
     ],
     "hint": "This is the ability to overcome challenges",
     "explanation": "God provides His people with power and strength.",
-    "full_verse": "You, God, are awesome in your sanctuary; the God of Israel gives power and strength to his people. Praise be to God!",
-    "verse_ref": "Psalm 68:35"
+    "full_verse": "You are awesome, God, in your sanctuaries. The God of Israel gives strength and power to his people. Praise be to God!",
+    "verse_ref": "Psalm 68:35",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_strength_021": {
-    "question": "Fill in the blank: 'Blessed are those whose strength is in you, whose hearts are set on _____.'",
+    "question": "Fill in the blank: 'Blessed are those whose strength is in you, who have set their hearts on a _____.'",
     "correct": "pilgrimage",
     "wrong": [
       "heaven",
@@ -269,11 +289,12 @@
     ],
     "hint": "This is a spiritual journey",
     "explanation": "Those who find their strength in God and pursue Him are blessed.",
-    "full_verse": "Blessed are those whose strength is in you, whose hearts are set on pilgrimage.",
-    "verse_ref": "Psalm 84:5"
+    "full_verse": "Blessed are those whose strength is in you, who have set their hearts on a pilgrimage.",
+    "verse_ref": "Psalm 84:5",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_strength_022": {
-    "question": "Fill in the blank: 'The LORD is my strength and my defense; he has become my _____.'",
+    "question": "Fill in the blank: 'The LORD is my strength and song. He has become my _____.'",
     "correct": "salvation",
     "wrong": [
       "shield",
@@ -282,37 +303,40 @@
     ],
     "hint": "This is deliverance from danger",
     "explanation": "God is our strength, defense, and source of salvation.",
-    "full_verse": "The LORD is my strength and my defense; he has become my salvation.",
-    "verse_ref": "Psalm 118:14"
+    "full_verse": "The LORD is my strength and song. He has become my salvation.",
+    "verse_ref": "Psalm 118:14",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_strength_023": {
-    "question": "Fill in the blank: 'When I called, you answered me; you greatly emboldened me.'",
-    "correct": "emboldened",
+    "question": "Fill in the blank: 'In the day that I called, you answered me. You _____ me with strength in my soul.'",
+    "correct": "encouraged",
     "wrong": [
-      "strengthened",
-      "encouraged",
-      "helped"
+      "comforted",
+      "filled",
+      "blessed"
     ],
     "hint": "This means to give courage",
     "explanation": "God answers our prayers and gives us bold strength.",
-    "full_verse": "When I called, you answered me; you greatly emboldened me.",
-    "verse_ref": "Psalm 138:3"
+    "full_verse": "In the day that I called, you answered me. You encouraged me with strength in my soul.",
+    "verse_ref": "Psalm 138:3",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_strength_024": {
-    "question": "Fill in the blank: 'Surely God is my salvation; I will trust and not be afraid. The LORD, the LORD himself, is my strength and my _____; he has become my salvation.'",
-    "correct": "defense",
+    "question": "Fill in the blank: 'Behold, God is my salvation. I will trust, and will not be afraid; for the LORD, the LORD, is my strength and _____; and he has become my salvation.”'",
+    "correct": "song",
     "wrong": [
       "shield",
       "refuge",
-      "song"
+      "light"
     ],
     "hint": "This is protection against attack",
     "explanation": "God is both our strength and our protection.",
-    "full_verse": "Surely God is my salvation; I will trust and not be afraid. The LORD, the LORD himself, is my strength and my defense; he has become my salvation.",
-    "verse_ref": "Isaiah 12:2"
+    "full_verse": "Behold, God is my salvation. I will trust, and will not be afraid; for the LORD, the LORD, is my strength and song; and he has become my salvation.”",
+    "verse_ref": "Isaiah 12:2",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_strength_025": {
-    "question": "Fill in the blank: 'He gives strength to the weary and increases the _____ of the weak.'",
+    "question": "Fill in the blank: 'He gives _____ to the weak. He increases the strength of him who has no might.'",
     "correct": "power",
     "wrong": [
       "strength",
@@ -321,11 +345,12 @@
     ],
     "hint": "This is the ability to act",
     "explanation": "God strengthens those who are tired and weak.",
-    "full_verse": "He gives strength to the weary and increases the power of the weak.",
-    "verse_ref": "Isaiah 40:29"
+    "full_verse": "He gives power to the weak. He increases the strength of him who has no might.",
+    "verse_ref": "Isaiah 40:29",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_strength_026": {
-    "question": "Fill in the blank: 'For I am the LORD your God who takes hold of your right hand and says to you, Do not fear; I will _____ you.'",
+    "question": "Fill in the blank: 'For I, the LORD your God, will hold your right hand, saying to you, ‘Don’t be afraid. I will _____ you.’'",
     "correct": "help",
     "wrong": [
       "save",
@@ -334,11 +359,12 @@
     ],
     "hint": "This means to assist or support",
     "explanation": "God personally holds our hand and promises to help us.",
-    "full_verse": "For I am the LORD your God who takes hold of your right hand and says to you, Do not fear; I will help you.",
-    "verse_ref": "Isaiah 41:13"
+    "full_verse": "For I, the LORD your God, will hold your right hand, saying to you, ‘Don’t be afraid. I will help you.’",
+    "verse_ref": "Isaiah 41:13",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_strength_027": {
-    "question": "Fill in the blank: 'LORD, my strength and my fortress, my refuge in time of distress, to you the nations will come from the ends of the _____.'",
+    "question": "Fill in the blank: 'LORD, my strength, my stronghold, and my refuge in the day of affliction, the nations will come to you from the ends of the _____, and will say, “Our fathers have inherited nothing but lies, vanity and things in which there is no profit.'",
     "correct": "earth",
     "wrong": [
       "world",
@@ -347,24 +373,26 @@
     ],
     "hint": "This is our planet",
     "explanation": "God is our strength and refuge, and all nations will come to Him.",
-    "full_verse": "LORD, my strength and my fortress, my refuge in time of distress, to you the nations will come from the ends of the earth.",
-    "verse_ref": "Jeremiah 16:19"
+    "full_verse": "LORD, my strength, my stronghold, and my refuge in the day of affliction, the nations will come to you from the ends of the earth, and will say, “Our fathers have inherited nothing but lies, vanity and things in which there is no profit.",
+    "verse_ref": "Jeremiah 16:19",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_strength_028": {
-    "question": "Fill in the blank: 'The Sovereign LORD is my strength; he makes my feet like the feet of a deer, he enables me to tread on the _____.'",
-    "correct": "heights",
+    "question": "Fill in the blank: 'GOD, the Lord, is my strength. He makes my feet like deer’s feet, and enables me to go in _____ places. For the music director, on my stringed instruments.'",
+    "correct": "high",
     "wrong": [
-      "mountains",
-      "hills",
-      "rocks"
+      "holy",
+      "green",
+      "quiet"
     ],
     "hint": "This refers to high places",
     "explanation": "God gives us strength to overcome obstacles and reach new heights.",
-    "full_verse": "The Sovereign LORD is my strength; he makes my feet like the feet of a deer, he enables me to tread on the heights.",
-    "verse_ref": "Habakkuk 3:19"
+    "full_verse": "GOD, the Lord, is my strength. He makes my feet like deer’s feet, and enables me to go in high places. For the music director, on my stringed instruments.",
+    "verse_ref": "Habakkuk 3:19",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_strength_029": {
-    "question": "Fill in the blank: '\"Not by might nor by power, but by my _____, \" says the LORD Almighty.'",
+    "question": "Fill in the blank: 'Then he answered and spoke to me, saying, “This is the LORD’s word to Zerubbabel, saying, ‘Not by might, nor by power, but by my _____,’ says the LORD of Armies.'",
     "correct": "Spirit",
     "wrong": [
       "word",
@@ -373,8 +401,9 @@
     ],
     "hint": "This is the third person of the Trinity",
     "explanation": "True strength comes not from human effort but from God's Spirit.",
-    "full_verse": "\"Not by might nor by power, but by my Spirit,\" says the LORD Almighty.",
-    "verse_ref": "Zechariah 4:6"
+    "full_verse": "Then he answered and spoke to me, saying, “This is the LORD’s word to Zerubbabel, saying, ‘Not by might, nor by power, but by my Spirit,’ says the LORD of Armies.",
+    "verse_ref": "Zechariah 4:6",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_strength_030": {
     "question": "Fill in the blank: 'No, in all these things we are more than _____ through him who loved us.'",
@@ -387,10 +416,11 @@
     "hint": "These are people who overcome and triumph",
     "explanation": "Through Christ's love, we have overwhelming victory.",
     "full_verse": "No, in all these things we are more than conquerors through him who loved us.",
-    "verse_ref": "Romans 8:37"
+    "verse_ref": "Romans 8:37",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_strength_031": {
-    "question": "Fill in the blank: 'For the foolishness of God is wiser than human wisdom, and the _____ of God is stronger than human strength.'",
+    "question": "Fill in the blank: 'because the foolishness of God is wiser than men, and the _____ of God is stronger than men.'",
     "correct": "weakness",
     "wrong": [
       "power",
@@ -399,11 +429,12 @@
     ],
     "hint": "This is the opposite of strength",
     "explanation": "Even God's 'weakness' surpasses all human strength.",
-    "full_verse": "For the foolishness of God is wiser than human wisdom, and the weakness of God is stronger than human strength.",
-    "verse_ref": "1 Corinthians 1:25"
+    "full_verse": "because the foolishness of God is wiser than men, and the weakness of God is stronger than men.",
+    "verse_ref": "1 Corinthians 1:25",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_strength_032": {
-    "question": "Fill in the blank: 'No temptation has overtaken you except what is common to mankind. And God is faithful; he will not let you be tempted beyond what you can bear. But when you are tempted, he will also provide a way out so that you can _____ it.'",
+    "question": "Fill in the blank: 'No temptation has taken you except what is common to man. God is faithful, who will not allow you to be tempted above what you are able, but will with the temptation also make the way of escape, that you may be able to _____ it.'",
     "correct": "endure",
     "wrong": [
       "overcome",
@@ -412,11 +443,12 @@
     ],
     "hint": "This means to persist through difficulty",
     "explanation": "God gives us the strength to endure any temptation.",
-    "full_verse": "No temptation has overtaken you except what is common to mankind. And God is faithful; he will not let you be tempted beyond what you can bear. But when you are tempted, he will also provide a way out so that you can endure it.",
-    "verse_ref": "1 Corinthians 10:13"
+    "full_verse": "No temptation has taken you except what is common to man. God is faithful, who will not allow you to be tempted above what you are able, but will with the temptation also make the way of escape, that you may be able to endure it.",
+    "verse_ref": "1 Corinthians 10:13",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_strength_033": {
-    "question": "Fill in the blank: 'Be on your guard; stand firm in the faith; be courageous; be _____.'",
+    "question": "Fill in the blank: 'Watch! Stand firm in the faith! Be courageous! Be _____!'",
     "correct": "strong",
     "wrong": [
       "brave",
@@ -425,11 +457,12 @@
     ],
     "hint": "This is the ability to overcome challenges",
     "explanation": "We are called to be alert, faithful, courageous, and strong.",
-    "full_verse": "Be on your guard; stand firm in the faith; be courageous; be strong.",
-    "verse_ref": "1 Corinthians 16:13"
+    "full_verse": "Watch! Stand firm in the faith! Be courageous! Be strong!",
+    "verse_ref": "1 Corinthians 16:13",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_strength_034": {
-    "question": "Fill in the blank: 'That is why, for Christ's sake, I delight in weaknesses, in insults, in hardships, in persecutions, in difficulties. For when I am weak, then I am _____.'",
+    "question": "Fill in the blank: 'Therefore I take pleasure in weaknesses, in injuries, in necessities, in persecutions, and in distresses, for Christ’s sake. For when I am weak, then am I _____.'",
     "correct": "strong",
     "wrong": [
       "brave",
@@ -438,25 +471,27 @@
     ],
     "hint": "This is the opposite of weak",
     "explanation": "God's power is made perfect in our weakness.",
-    "full_verse": "That is why, for Christ's sake, I delight in weaknesses, in insults, in hardships, in persecutions, in difficulties. For when I am weak, then I am strong.",
-    "verse_ref": "2 Corinthians 12:10"
+    "full_verse": "Therefore I take pleasure in weaknesses, in injuries, in necessities, in persecutions, and in distresses, for Christ’s sake. For when I am weak, then am I strong.",
+    "verse_ref": "2 Corinthians 12:10",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_strength_035": {
-    "question": "Fill in the blank: 'I pray that out of his glorious riches he may strengthen you with power through his Spirit in your inner _____.'",
-    "correct": "being",
+    "question": "Fill in the blank: 'that he would grant you, according to the riches of his glory, that you may be strengthened with power through his Spirit in the _____ person,'",
+    "correct": "inner",
     "wrong": [
-      "self",
-      "soul",
-      "heart"
+      "whole",
+      "new",
+      "pure"
     ],
     "hint": "This is the core of who you are",
     "explanation": "God strengthens us spiritually from within.",
-    "full_verse": "I pray that out of his glorious riches he may strengthen you with power through his Spirit in your inner being.",
-    "verse_ref": "Ephesians 3:16"
+    "full_verse": "that he would grant you, according to the riches of his glory, that you may be strengthened with power through his Spirit in the inner person,",
+    "verse_ref": "Ephesians 3:16",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_strength_036": {
-    "question": "Fill in the blank: 'Being strengthened with all power according to his glorious might so that you may have great endurance and _____.'",
-    "correct": "patience",
+    "question": "Fill in the blank: 'strengthened with all power, according to the might of his glory, for all _____ and perseverance with joy,'",
+    "correct": "endurance",
     "wrong": [
       "faith",
       "hope",
@@ -464,12 +499,13 @@
     ],
     "hint": "This is the ability to wait calmly",
     "explanation": "God's power enables us to endure with patience.",
-    "full_verse": "Being strengthened with all power according to his glorious might so that you may have great endurance and patience.",
-    "verse_ref": "Colossians 1:11"
+    "full_verse": "strengthened with all power, according to the might of his glory, for all endurance and perseverance with joy,",
+    "verse_ref": "Colossians 1:11",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_strength_037": {
-    "question": "Fill in the blank: 'For the Spirit God gave us does not make us timid, but gives us power, love and _____.'",
-    "correct": "self-discipline",
+    "question": "Fill in the blank: 'For God didn’t give us a spirit of fear, but of power, love, and _____.'",
+    "correct": "self-control",
     "wrong": [
       "wisdom",
       "courage",
@@ -477,11 +513,12 @@
     ],
     "hint": "This is self-control",
     "explanation": "God's Spirit empowers us with power, love, and self-discipline.",
-    "full_verse": "For the Spirit God gave us does not make us timid, but gives us power, love and self-discipline.",
-    "verse_ref": "2 Timothy 1:7"
+    "full_verse": "For God didn’t give us a spirit of fear, but of power, love, and self-control.",
+    "verse_ref": "2 Timothy 1:7",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_strength_038": {
-    "question": "Fill in the blank: 'You then, my son, be strong in the _____ that is in Christ Jesus.'",
+    "question": "Fill in the blank: 'You therefore, my child, be strengthened in the _____ that is in Christ Jesus.'",
     "correct": "grace",
     "wrong": [
       "faith",
@@ -490,11 +527,12 @@
     ],
     "hint": "This is unmerited favor from God",
     "explanation": "Our strength comes from the grace found in Christ.",
-    "full_verse": "You then, my son, be strong in the grace that is in Christ Jesus.",
-    "verse_ref": "2 Timothy 2:1"
+    "full_verse": "You therefore, my child, be strengthened in the grace that is in Christ Jesus.",
+    "verse_ref": "2 Timothy 2:1",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_strength_039": {
-    "question": "Fill in the blank: 'But the Lord stood at my side and gave me strength, so that through me the message might be fully proclaimed and all the _____ might hear it.'",
+    "question": "Fill in the blank: 'But the Lord stood by me and strengthened me, that through me the message might be fully proclaimed, and that all the _____ might hear. So I was delivered out of the mouth of the lion.'",
     "correct": "Gentiles",
     "wrong": [
       "nations",
@@ -503,11 +541,12 @@
     ],
     "hint": "This refers to non-Jewish people",
     "explanation": "God strengthens us to fulfill His purposes.",
-    "full_verse": "But the Lord stood at my side and gave me strength, so that through me the message might be fully proclaimed and all the Gentiles might hear it.",
-    "verse_ref": "2 Timothy 4:17"
+    "full_verse": "But the Lord stood by me and strengthened me, that through me the message might be fully proclaimed, and that all the Gentiles might hear. So I was delivered out of the mouth of the lion.",
+    "verse_ref": "2 Timothy 4:17",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_strength_040": {
-    "question": "Fill in the blank: 'Quenched the fury of the flames, and escaped the edge of the sword; whose weakness was turned to strength; and who became powerful in battle and routed foreign _____.'",
+    "question": "Fill in the blank: 'quenched the power of fire, escaped the edge of the sword, from weakness were made strong, grew mighty in war, and caused foreign _____ to flee.'",
     "correct": "armies",
     "wrong": [
       "enemies",
@@ -516,24 +555,26 @@
     ],
     "hint": "These are military forces",
     "explanation": "Faith can turn weakness into strength for victory.",
-    "full_verse": "Quenched the fury of the flames, and escaped the edge of the sword; whose weakness was turned to strength; and who became powerful in battle and routed foreign armies.",
-    "verse_ref": "Hebrews 11:34"
+    "full_verse": "quenched the power of fire, escaped the edge of the sword, from weakness were made strong, grew mighty in war, and caused foreign armies to flee.",
+    "verse_ref": "Hebrews 11:34",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_strength_041": {
-    "question": "Fill in the blank: 'And the God of all grace, who called you to his eternal glory in Christ, after you have suffered a little while, will himself restore you and make you strong, firm and _____.'",
-    "correct": "steadfast",
+    "question": "Fill in the blank: 'But may the God of all grace, who called you to his eternal glory by Christ Jesus, after you have suffered a little while, perfect, establish, strengthen, and _____ you.'",
+    "correct": "settle",
     "wrong": [
-      "stable",
-      "secure",
-      "faithful"
+      "bless",
+      "keep",
+      "guide"
     ],
     "hint": "This means firmly established",
     "explanation": "God will strengthen and establish us after we endure trials.",
-    "full_verse": "And the God of all grace, who called you to his eternal glory in Christ, after you have suffered a little while, will himself restore you and make you strong, firm and steadfast.",
-    "verse_ref": "1 Peter 5:10"
+    "full_verse": "But may the God of all grace, who called you to his eternal glory by Christ Jesus, after you have suffered a little while, perfect, establish, strengthen, and settle you.",
+    "verse_ref": "1 Peter 5:10",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_strength_042": {
-    "question": "Fill in the blank: 'You, dear children, are from God and have overcome them, because the one who is in you is greater than the one who is in the _____.'",
+    "question": "Fill in the blank: 'You are of God, little children, and have overcome them, because greater is he who is in you than he who is in the _____.'",
     "correct": "world",
     "wrong": [
       "darkness",
@@ -542,37 +583,40 @@
     ],
     "hint": "This is the place where evil operates",
     "explanation": "God within us is greater than any force in the world.",
-    "full_verse": "You, dear children, are from God and have overcome them, because the one who is in you is greater than the one who is in the world.",
-    "verse_ref": "1 John 4:4"
+    "full_verse": "You are of God, little children, and have overcome them, because greater is he who is in you than he who is in the world.",
+    "verse_ref": "1 John 4:4",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_strength_043": {
-    "question": "Fill in the blank: 'The LORD is my strength and my _____; he has become my salvation. He is my God, and I will praise him, my father's God, and I will exalt him.'",
-    "correct": "defense",
+    "question": "Fill in the blank: 'The LORD is my strength and _____. He has become my salvation. This is my God, and I will praise him; my father’s God, and I will exalt him.'",
+    "correct": "song",
     "wrong": [
       "shield",
-      "song",
-      "refuge"
+      "refuge",
+      "light"
     ],
     "hint": "This is protection against attack",
     "explanation": "God is our strength, protection, and salvation.",
-    "full_verse": "The LORD is my strength and my defense; he has become my salvation. He is my God, and I will praise him, my father's God, and I will exalt him.",
-    "verse_ref": "Exodus 15:2"
+    "full_verse": "The LORD is my strength and song. He has become my salvation. This is my God, and I will praise him; my father’s God, and I will exalt him.",
+    "verse_ref": "Exodus 15:2",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_strength_044": {
-    "question": "Fill in the blank: 'It is God who arms me with strength and keeps my path _____.'",
-    "correct": "secure",
+    "question": "Fill in the blank: 'God is my strong fortress. He makes my way _____.'",
+    "correct": "perfect",
     "wrong": [
-      "safe",
       "straight",
+      "safe",
       "clear"
     ],
     "hint": "This means protected or stable",
     "explanation": "God provides strength and guides us securely.",
-    "full_verse": "It is God who arms me with strength and keeps my path secure.",
-    "verse_ref": "2 Samuel 22:33"
+    "full_verse": "God is my strong fortress. He makes my way perfect.",
+    "verse_ref": "2 Samuel 22:33",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_strength_045": {
-    "question": "Fill in the blank: 'Through the praise of children and infants you have established a stronghold against your enemies, to silence the foe and the _____.'",
+    "question": "Fill in the blank: 'From the lips of babes and infants you have established strength, because of your adversaries, that you might silence the enemy and the _____.'",
     "correct": "avenger",
     "wrong": [
       "enemy",
@@ -581,12 +625,13 @@
     ],
     "hint": "This is one who seeks revenge",
     "explanation": "God's strength is displayed even through the praise of children.",
-    "full_verse": "Through the praise of children and infants you have established a stronghold against your enemies, to silence the foe and the avenger.",
-    "verse_ref": "Psalm 8:2"
+    "full_verse": "From the lips of babes and infants you have established strength, because of your adversaries, that you might silence the enemy and the avenger.",
+    "verse_ref": "Psalm 8:2",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_strength_046": {
-    "question": "Fill in the blank: 'May these words of my mouth and this meditation of my heart be pleasing in your sight, LORD, my Rock and my _____.'",
-    "correct": "Redeemer",
+    "question": "Fill in the blank: 'Let the words of my mouth and the meditation of my heart be acceptable in your sight, LORD, my rock, and my _____.'",
+    "correct": "redeemer",
     "wrong": [
       "Savior",
       "Strength",
@@ -594,11 +639,12 @@
     ],
     "hint": "This is one who rescues by paying a price",
     "explanation": "God is our strength (Rock) and our Redeemer.",
-    "full_verse": "May these words of my mouth and this meditation of my heart be pleasing in your sight, LORD, my Rock and my Redeemer.",
-    "verse_ref": "Psalm 19:14"
+    "full_verse": "Let the words of my mouth and the meditation of my heart be acceptable in your sight, LORD, my rock, and my redeemer.",
+    "verse_ref": "Psalm 19:14",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_strength_047": {
-    "question": "Fill in the blank: 'My hand will sustain him; surely my _____ will strengthen him.'",
+    "question": "Fill in the blank: 'with whom my hand shall be established. My _____ will also strengthen him.'",
     "correct": "arm",
     "wrong": [
       "hand",
@@ -607,24 +653,26 @@
     ],
     "hint": "This body part symbolizes strength",
     "explanation": "God's arm represents His power to strengthen and sustain.",
-    "full_verse": "My hand will sustain him; surely my arm will strengthen him.",
-    "verse_ref": "Psalm 89:21"
+    "full_verse": "with whom my hand shall be established. My arm will also strengthen him.",
+    "verse_ref": "Psalm 89:21",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_strength_048": {
-    "question": "Fill in the blank: 'Look to the LORD and his strength; seek his face _____.'",
-    "correct": "always",
+    "question": "Fill in the blank: 'Seek the LORD and his strength. Seek his _____ forever more.'",
+    "correct": "face",
     "wrong": [
-      "continually",
-      "daily",
-      "forever"
+      "word",
+      "will",
+      "way"
     ],
     "hint": "This means at all times",
     "explanation": "We should constantly seek God's strength and presence.",
-    "full_verse": "Look to the LORD and his strength; seek his face always.",
-    "verse_ref": "Psalm 105:4"
+    "full_verse": "Seek the LORD and his strength. Seek his face forever more.",
+    "verse_ref": "Psalm 105:4",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_strength_049": {
-    "question": "Fill in the blank: 'Praise be to the LORD my Rock, who trains my hands for war, my fingers for _____.'",
+    "question": "Fill in the blank: 'Blessed be the LORD, my rock, who trains my hands to war, and my fingers to _____—'",
     "correct": "battle",
     "wrong": [
       "war",
@@ -633,11 +681,12 @@
     ],
     "hint": "This is a military conflict",
     "explanation": "God equips and strengthens us for spiritual battles.",
-    "full_verse": "Praise be to the LORD my Rock, who trains my hands for war, my fingers for battle.",
-    "verse_ref": "Psalm 144:1"
+    "full_verse": "Blessed be the LORD, my rock, who trains my hands to war, and my fingers to battle—",
+    "verse_ref": "Psalm 144:1",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_strength_050": {
-    "question": "Fill in the blank: 'The wise prevail through great power, and those who have knowledge muster their _____.'",
+    "question": "Fill in the blank: 'A wise man has great power. A knowledgeable man increases _____,'",
     "correct": "strength",
     "wrong": [
       "might",
@@ -646,7 +695,8 @@
     ],
     "hint": "This is the ability to overcome challenges",
     "explanation": "Wisdom and knowledge enhance our strength.",
-    "full_verse": "The wise prevail through great power, and those who have knowledge muster their strength.",
-    "verse_ref": "Proverbs 24:5"
+    "full_verse": "A wise man has great power. A knowledgeable man increases strength,",
+    "verse_ref": "Proverbs 24:5",
+    "text_source": "World English Bible (WEB) · public domain"
   }
 }

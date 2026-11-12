@@ -1,19 +1,20 @@
 {
   "q_wisdom_001": {
-    "question": "Fill in the blank: 'If any of you lacks wisdom, you should ask God, who gives generously to all without finding _____, and it will be given to you.'",
-    "correct": "fault",
+    "question": "Fill in the blank: 'But if any of you lacks wisdom, let him ask of God, who gives to all liberally and without _____, and it will be given to him.'",
+    "correct": "reproach",
     "wrong": [
-      "blame",
-      "error",
-      "guilt"
+      "delay",
+      "limit",
+      "price"
     ],
     "hint": "This means criticizing or condemning",
     "explanation": "God generously gives wisdom to anyone who asks without reproach.",
-    "full_verse": "If any of you lacks wisdom, you should ask God, who gives generously to all without finding fault, and it will be given to you.",
-    "verse_ref": "James 1:5"
+    "full_verse": "But if any of you lacks wisdom, let him ask of God, who gives to all liberally and without reproach, and it will be given to him.",
+    "verse_ref": "James 1:5",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_wisdom_002": {
-    "question": "Fill in the blank: 'The fear of the LORD is the beginning of _____; fools despise wisdom and instruction.'",
+    "question": "Fill in the blank: 'The fear of the LORD is the beginning of _____, but the foolish despise wisdom and instruction.'",
     "correct": "knowledge",
     "wrong": [
       "wisdom",
@@ -22,11 +23,12 @@
     ],
     "hint": "This is what fools despise along with instruction",
     "explanation": "Reverence for God is the foundation of all true knowledge.",
-    "full_verse": "The fear of the LORD is the beginning of knowledge, but fools despise wisdom and instruction.",
-    "verse_ref": "Proverbs 1:7"
+    "full_verse": "The fear of the LORD is the beginning of knowledge, but the foolish despise wisdom and instruction.",
+    "verse_ref": "Proverbs 1:7",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_wisdom_003": {
-    "question": "Fill in the blank: 'Trust in the LORD with all your heart and lean not on your own _____; in all your ways submit to him, and he will make your paths straight.'",
+    "question": "Fill in the blank: 'Trust in the LORD with all your heart, and don’t lean on your own _____. In all your ways acknowledge him, and he will make your paths straight.'",
     "correct": "understanding",
     "wrong": [
       "wisdom",
@@ -35,11 +37,12 @@
     ],
     "hint": "This refers to human intellect and reasoning",
     "explanation": "We should trust God completely rather than relying on our limited understanding.",
-    "full_verse": "Trust in the LORD with all your heart and lean not on your own understanding; in all your ways submit to him, and he will make your paths straight.",
-    "verse_ref": "Proverbs 3:5-6"
+    "full_verse": "Trust in the LORD with all your heart, and don’t lean on your own understanding. In all your ways acknowledge him, and he will make your paths straight.",
+    "verse_ref": "Proverbs 3:5-6",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_wisdom_004": {
-    "question": "Fill in the blank: 'The fear of the LORD is the beginning of wisdom, and knowledge of the Holy One is _____.'",
+    "question": "Fill in the blank: 'The fear of the LORD is the beginning of wisdom. The knowledge of the Holy One is _____.'",
     "correct": "understanding",
     "wrong": [
       "wisdom",
@@ -48,24 +51,26 @@
     ],
     "hint": "This is the ability to comprehend deeply",
     "explanation": "True wisdom begins with reverence for God, and knowing Him brings understanding.",
-    "full_verse": "The fear of the LORD is the beginning of wisdom, and knowledge of the Holy One is understanding.",
-    "verse_ref": "Proverbs 9:10"
+    "full_verse": "The fear of the LORD is the beginning of wisdom. The knowledge of the Holy One is understanding.",
+    "verse_ref": "Proverbs 9:10",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_wisdom_005": {
-    "question": "Fill in the blank: 'Let the message of Christ dwell among you richly as you teach and admonish one another with all wisdom through psalms, hymns, and songs from the Spirit, singing to God with _____ in your hearts.'",
-    "correct": "gratitude",
+    "question": "Fill in the blank: 'Let the word of Christ dwell in you richly; in all wisdom teaching and admonishing one another with psalms, hymns, and spiritual songs, singing with _____ in your heart to the Lord.'",
+    "correct": "grace",
     "wrong": [
       "joy",
-      "praise",
-      "love"
+      "peace",
+      "truth"
     ],
     "hint": "This is thankfulness",
     "explanation": "Christ's word should fill us with wisdom and thankful worship.",
-    "full_verse": "Let the message of Christ dwell among you richly as you teach and admonish one another with all wisdom through psalms, hymns, and songs from the Spirit, singing to God with gratitude in your hearts.",
-    "verse_ref": "Colossians 3:16"
+    "full_verse": "Let the word of Christ dwell in you richly; in all wisdom teaching and admonishing one another with psalms, hymns, and spiritual songs, singing with grace in your heart to the Lord.",
+    "verse_ref": "Colossians 3:16",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_wisdom_006": {
-    "question": "Fill in the blank: 'For the LORD gives wisdom; from his mouth come knowledge and _____.'",
+    "question": "Fill in the blank: 'For the LORD gives wisdom. Out of his mouth comes knowledge and _____.'",
     "correct": "understanding",
     "wrong": [
       "truth",
@@ -74,11 +79,12 @@
     ],
     "hint": "This is the ability to comprehend",
     "explanation": "True wisdom, knowledge, and understanding all come from God.",
-    "full_verse": "For the LORD gives wisdom; from his mouth come knowledge and understanding.",
-    "verse_ref": "Proverbs 2:6"
+    "full_verse": "For the LORD gives wisdom. Out of his mouth comes knowledge and understanding.",
+    "verse_ref": "Proverbs 2:6",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_wisdom_007": {
-    "question": "Fill in the blank: 'The beginning of wisdom is this: Get _____. Though it cost all you have, get understanding.'",
+    "question": "Fill in the blank: 'Wisdom is supreme. Get _____. Yes, though it costs all your possessions, get understanding.'",
     "correct": "wisdom",
     "wrong": [
       "knowledge",
@@ -87,11 +93,12 @@
     ],
     "hint": "This is what the verse says to obtain",
     "explanation": "Wisdom is so valuable that it's worth pursuing at any cost.",
-    "full_verse": "The beginning of wisdom is this: Get wisdom. Though it cost all you have, get understanding.",
-    "verse_ref": "Proverbs 4:7"
+    "full_verse": "Wisdom is supreme. Get wisdom. Yes, though it costs all your possessions, get understanding.",
+    "verse_ref": "Proverbs 4:7",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_wisdom_008": {
-    "question": "Fill in the blank: 'Wisdom is a shelter as money is a shelter, but the advantage of knowledge is this: Wisdom preserves those who have _____.'",
+    "question": "Fill in the blank: 'For wisdom is a defense, even as money is a defense; but the excellency of knowledge is that wisdom preserves the life of him who has _____.'",
     "correct": "it",
     "wrong": [
       "wisdom",
@@ -100,11 +107,12 @@
     ],
     "hint": "This pronoun refers back to wisdom",
     "explanation": "Wisdom protects and preserves those who possess it.",
-    "full_verse": "Wisdom is a shelter as money is a shelter, but the advantage of knowledge is this: Wisdom preserves those who have it.",
-    "verse_ref": "Ecclesiastes 7:12"
+    "full_verse": "For wisdom is a defense, even as money is a defense; but the excellency of knowledge is that wisdom preserves the life of him who has it.",
+    "verse_ref": "Ecclesiastes 7:12",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_wisdom_009": {
-    "question": "Fill in the blank: 'The fear of the LORD is the beginning of wisdom; all who follow his precepts have good _____. To him belongs eternal praise.'",
+    "question": "Fill in the blank: 'The fear of the LORD is the beginning of wisdom. All those who do his work have a good _____. His praise endures forever!'",
     "correct": "understanding",
     "wrong": [
       "wisdom",
@@ -113,24 +121,26 @@
     ],
     "hint": "This is the ability to comprehend",
     "explanation": "Obeying God's commands leads to true understanding.",
-    "full_verse": "The fear of the LORD is the beginning of wisdom; all who follow his precepts have good understanding. To him belongs eternal praise.",
-    "verse_ref": "Psalm 111:10"
+    "full_verse": "The fear of the LORD is the beginning of wisdom. All those who do his work have a good understanding. His praise endures forever!",
+    "verse_ref": "Psalm 111:10",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_wisdom_010": {
-    "question": "Fill in the blank: 'But the wisdom that comes from heaven is first of all pure; then peace-loving, considerate, submissive, full of mercy and good fruit, impartial and _____.'",
-    "correct": "sincere",
+    "question": "Fill in the blank: 'But the wisdom that is from above is first pure, then peaceful, gentle, reasonable, full of mercy and good fruits, without partiality, and without _____.'",
+    "correct": "hypocrisy",
     "wrong": [
-      "honest",
-      "truthful",
-      "genuine"
+      "pride",
+      "anger",
+      "fear"
     ],
     "hint": "This means without hypocrisy",
     "explanation": "Heavenly wisdom has many characteristics including purity and sincerity.",
-    "full_verse": "But the wisdom that comes from heaven is first of all pure; then peace-loving, considerate, submissive, full of mercy and good fruit, impartial and sincere.",
-    "verse_ref": "James 3:17"
+    "full_verse": "But the wisdom that is from above is first pure, then peaceful, gentle, reasonable, full of mercy and good fruits, without partiality, and without hypocrisy.",
+    "verse_ref": "James 3:17",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_wisdom_011": {
-    "question": "Fill in the blank: 'Blessed are those who find wisdom, those who gain _____.'",
+    "question": "Fill in the blank: 'Happy is the man who finds wisdom, the man who gets _____.'",
     "correct": "understanding",
     "wrong": [
       "knowledge",
@@ -139,11 +149,12 @@
     ],
     "hint": "This is the ability to comprehend",
     "explanation": "Finding wisdom and understanding brings blessing.",
-    "full_verse": "Blessed are those who find wisdom, those who gain understanding.",
-    "verse_ref": "Proverbs 3:13"
+    "full_verse": "Happy is the man who finds wisdom, the man who gets understanding.",
+    "verse_ref": "Proverbs 3:13",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_wisdom_012": {
-    "question": "Fill in the blank: 'My son, do not let wisdom and understanding out of your sight, preserve sound judgment and _____.'",
+    "question": "Fill in the blank: 'My son, let them not depart from your eyes. Keep sound wisdom and _____,'",
     "correct": "discretion",
     "wrong": [
       "wisdom",
@@ -152,37 +163,40 @@
     ],
     "hint": "This is careful judgment in speech and action",
     "explanation": "We should hold onto wisdom and good judgment.",
-    "full_verse": "My son, do not let wisdom and understanding out of your sight, preserve sound judgment and discretion.",
-    "verse_ref": "Proverbs 3:21"
+    "full_verse": "My son, let them not depart from your eyes. Keep sound wisdom and discretion,",
+    "verse_ref": "Proverbs 3:21",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_wisdom_013": {
-    "question": "Fill in the blank: 'Get wisdom, get understanding; do not forget my words or turn away from _____.'",
-    "correct": "them",
+    "question": "Fill in the blank: 'Get wisdom. Get _____. Don’t forget, and don’t deviate from the words of my mouth.'",
+    "correct": "understanding",
     "wrong": [
-      "me",
-      "it",
-      "wisdom"
+      "riches",
+      "honor",
+      "peace"
     ],
     "hint": "This pronoun refers to the speaker's words",
     "explanation": "We should pursue wisdom and not abandon its teachings.",
-    "full_verse": "Get wisdom, get understanding; do not forget my words or turn away from them.",
-    "verse_ref": "Proverbs 4:5"
+    "full_verse": "Get wisdom. Get understanding. Don’t forget, and don’t deviate from the words of my mouth.",
+    "verse_ref": "Proverbs 4:5",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_wisdom_014": {
-    "question": "Fill in the blank: 'For wisdom is more precious than rubies, and nothing you desire can compare with _____.'",
-    "correct": "her",
+    "question": "Fill in the blank: 'For wisdom is better than _____. All the things that may be desired can’t be compared to it.'",
+    "correct": "rubies",
     "wrong": [
-      "it",
-      "wisdom",
-      "them"
+      "gold",
+      "silver",
+      "pearls"
     ],
     "hint": "Wisdom is personified as a female",
     "explanation": "Wisdom is more valuable than any earthly treasure.",
-    "full_verse": "For wisdom is more precious than rubies, and nothing you desire can compare with her.",
-    "verse_ref": "Proverbs 8:11"
+    "full_verse": "For wisdom is better than rubies. All the things that may be desired can’t be compared to it.",
+    "verse_ref": "Proverbs 8:11",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_wisdom_015": {
-    "question": "Fill in the blank: 'A fool finds pleasure in wicked schemes, but a person of understanding delights in _____.'",
+    "question": "Fill in the blank: 'It is a fool’s pleasure to do wickedness, but _____ is a man of understanding’s pleasure.'",
     "correct": "wisdom",
     "wrong": [
       "knowledge",
@@ -191,11 +205,12 @@
     ],
     "hint": "This is what the wise person delights in",
     "explanation": "Those with understanding find joy in wisdom, not wickedness.",
-    "full_verse": "A fool finds pleasure in wicked schemes, but a person of understanding delights in wisdom.",
-    "verse_ref": "Proverbs 10:23"
+    "full_verse": "It is a fool’s pleasure to do wickedness, but wisdom is a man of understanding’s pleasure.",
+    "verse_ref": "Proverbs 10:23",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_wisdom_016": {
-    "question": "Fill in the blank: 'When pride comes, then comes disgrace, but with humility comes _____.'",
+    "question": "Fill in the blank: 'When pride comes, then comes shame, but with humility comes _____.'",
     "correct": "wisdom",
     "wrong": [
       "honor",
@@ -204,24 +219,26 @@
     ],
     "hint": "This is what comes with humility",
     "explanation": "Pride leads to shame, while humility leads to wisdom.",
-    "full_verse": "When pride comes, then comes disgrace, but with humility comes wisdom.",
-    "verse_ref": "Proverbs 11:2"
+    "full_verse": "When pride comes, then comes shame, but with humility comes wisdom.",
+    "verse_ref": "Proverbs 11:2",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_wisdom_017": {
-    "question": "Fill in the blank: 'The way of fools seems right to them, but the wise listen to _____.'",
-    "correct": "advice",
+    "question": "Fill in the blank: 'The way of a fool is right in his own eyes, but he who is wise listens to _____.'",
+    "correct": "counsel",
     "wrong": [
-      "counsel",
       "wisdom",
+      "reason",
       "others"
     ],
     "hint": "This is guidance from others",
     "explanation": "Fools trust their own judgment; the wise seek counsel.",
-    "full_verse": "The way of fools seems right to them, but the wise listen to advice.",
-    "verse_ref": "Proverbs 12:15"
+    "full_verse": "The way of a fool is right in his own eyes, but he who is wise listens to counsel.",
+    "verse_ref": "Proverbs 12:15",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_wisdom_018": {
-    "question": "Fill in the blank: 'Where there is strife, there is pride, but wisdom is found in those who take _____.'",
+    "question": "Fill in the blank: 'Pride only breeds quarrels, but wisdom is with people who take _____.'",
     "correct": "advice",
     "wrong": [
       "counsel",
@@ -230,11 +247,12 @@
     ],
     "hint": "This is guidance or recommendations",
     "explanation": "Pride causes conflict, but the wise accept counsel.",
-    "full_verse": "Where there is strife, there is pride, but wisdom is found in those who take advice.",
-    "verse_ref": "Proverbs 13:10"
+    "full_verse": "Pride only breeds quarrels, but wisdom is with people who take advice.",
+    "verse_ref": "Proverbs 13:10",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_wisdom_019": {
-    "question": "Fill in the blank: 'The wise woman builds her house, but with her own hands the foolish one tears hers _____.'",
+    "question": "Fill in the blank: 'Every wise woman builds her house, but the foolish one tears it _____ with her own hands.'",
     "correct": "down",
     "wrong": [
       "apart",
@@ -243,11 +261,12 @@
     ],
     "hint": "This is the direction of destruction",
     "explanation": "Wisdom builds up while foolishness destroys.",
-    "full_verse": "The wise woman builds her house, but with her own hands the foolish one tears hers down.",
-    "verse_ref": "Proverbs 14:1"
+    "full_verse": "Every wise woman builds her house, but the foolish one tears it down with her own hands.",
+    "verse_ref": "Proverbs 14:1",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_wisdom_020": {
-    "question": "Fill in the blank: 'Wisdom's instruction is to fear the LORD, and humility comes before _____.'",
+    "question": "Fill in the blank: 'The fear of the LORD teaches wisdom. Before _____ is humility.'",
     "correct": "honor",
     "wrong": [
       "glory",
@@ -256,11 +275,12 @@
     ],
     "hint": "This is respect or high regard",
     "explanation": "Fearing God and being humble leads to honor.",
-    "full_verse": "Wisdom's instruction is to fear the LORD, and humility comes before honor.",
-    "verse_ref": "Proverbs 15:33"
+    "full_verse": "The fear of the LORD teaches wisdom. Before honor is humility.",
+    "verse_ref": "Proverbs 15:33",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_wisdom_021": {
-    "question": "Fill in the blank: 'How much better to get wisdom than gold, to get insight rather than _____!'",
+    "question": "Fill in the blank: 'How much better it is to get wisdom than gold! Yes, to get understanding is to be chosen rather than _____.'",
     "correct": "silver",
     "wrong": [
       "gold",
@@ -269,50 +289,54 @@
     ],
     "hint": "This is a precious metal",
     "explanation": "Wisdom and insight are more valuable than precious metals.",
-    "full_verse": "How much better to get wisdom than gold, to get insight rather than silver!",
-    "verse_ref": "Proverbs 16:16"
+    "full_verse": "How much better it is to get wisdom than gold! Yes, to get understanding is to be chosen rather than silver.",
+    "verse_ref": "Proverbs 16:16",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_wisdom_022": {
-    "question": "Fill in the blank: 'Even fools are thought wise if they keep silent, and discerning if they hold their _____.'",
-    "correct": "tongues",
+    "question": "Fill in the blank: 'Even a fool, when he keeps _____, is counted wise. When he shuts his lips, he is thought to be discerning.'",
+    "correct": "silent",
     "wrong": [
-      "peace",
-      "words",
-      "speech"
+      "still",
+      "humble",
+      "alone"
     ],
     "hint": "This is part of the mouth used for speaking",
     "explanation": "Silence can be a mark of wisdom.",
-    "full_verse": "Even fools are thought wise if they keep silent, and discerning if they hold their tongues.",
-    "verse_ref": "Proverbs 17:28"
+    "full_verse": "Even a fool, when he keeps silent, is counted wise. When he shuts his lips, he is thought to be discerning.",
+    "verse_ref": "Proverbs 17:28",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_wisdom_023": {
-    "question": "Fill in the blank: 'The heart of the discerning acquires knowledge, for the ears of the wise seek it _____.'",
-    "correct": "out",
+    "question": "Fill in the blank: 'The heart of the discerning gets _____. The ear of the wise seeks knowledge.'",
+    "correct": "knowledge",
     "wrong": [
-      "eagerly",
-      "always",
-      "daily"
+      "wealth",
+      "honor",
+      "praise"
     ],
     "hint": "This small word completes 'seek it ___'",
     "explanation": "Wise people actively pursue knowledge.",
-    "full_verse": "The heart of the discerning acquires knowledge, for the ears of the wise seek it out.",
-    "verse_ref": "Proverbs 18:15"
+    "full_verse": "The heart of the discerning gets knowledge. The ear of the wise seeks knowledge.",
+    "verse_ref": "Proverbs 18:15",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_wisdom_024": {
-    "question": "Fill in the blank: 'The one who gets wisdom loves life; the one who cherishes understanding will soon _____.'",
-    "correct": "prosper",
+    "question": "Fill in the blank: 'He who gets wisdom loves his own soul. He who keeps understanding shall find _____.'",
+    "correct": "good",
     "wrong": [
-      "thrive",
-      "succeed",
-      "flourish"
+      "peace",
+      "rest",
+      "joy"
     ],
     "hint": "This means to do well",
     "explanation": "Loving wisdom leads to a prosperous life.",
-    "full_verse": "The one who gets wisdom loves life; the one who cherishes understanding will soon prosper.",
-    "verse_ref": "Proverbs 19:8"
+    "full_verse": "He who gets wisdom loves his own soul. He who keeps understanding shall find good.",
+    "verse_ref": "Proverbs 19:8",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_wisdom_025": {
-    "question": "Fill in the blank: 'By wisdom a house is built, and through understanding it is _____.'",
+    "question": "Fill in the blank: 'Through wisdom a house is built; by understanding it is _____;'",
     "correct": "established",
     "wrong": [
       "founded",
@@ -321,11 +345,12 @@
     ],
     "hint": "This means to be made firm or stable",
     "explanation": "Wisdom builds and understanding establishes.",
-    "full_verse": "By wisdom a house is built, and through understanding it is established.",
-    "verse_ref": "Proverbs 24:3"
+    "full_verse": "Through wisdom a house is built; by understanding it is established;",
+    "verse_ref": "Proverbs 24:3",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_wisdom_026": {
-    "question": "Fill in the blank: 'I saw that wisdom is better than folly, just as light is better than _____.'",
+    "question": "Fill in the blank: 'Then I saw that wisdom excels folly, as far as light excels _____.'",
     "correct": "darkness",
     "wrong": [
       "night",
@@ -334,11 +359,12 @@
     ],
     "hint": "This is the opposite of light",
     "explanation": "Wisdom illuminates like light compared to the darkness of folly.",
-    "full_verse": "I saw that wisdom is better than folly, just as light is better than darkness.",
-    "verse_ref": "Ecclesiastes 2:13"
+    "full_verse": "Then I saw that wisdom excels folly, as far as light excels darkness.",
+    "verse_ref": "Ecclesiastes 2:13",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_wisdom_027": {
-    "question": "Fill in the blank: 'Wisdom makes one wise person more powerful than ten _____ in a city.'",
+    "question": "Fill in the blank: 'Wisdom is a strength to the wise man more than ten _____ who are in a city.'",
     "correct": "rulers",
     "wrong": [
       "leaders",
@@ -347,37 +373,40 @@
     ],
     "hint": "These are people in authority",
     "explanation": "Wisdom gives greater power than many authorities combined.",
-    "full_verse": "Wisdom makes one wise person more powerful than ten rulers in a city.",
-    "verse_ref": "Ecclesiastes 7:19"
+    "full_verse": "Wisdom is a strength to the wise man more than ten rulers who are in a city.",
+    "verse_ref": "Ecclesiastes 7:19",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_wisdom_028": {
-    "question": "Fill in the blank: 'Who is like the wise? Who knows the explanation of things? A person's wisdom brightens their face and changes its hard _____.'",
-    "correct": "appearance",
+    "question": "Fill in the blank: 'Who is like the wise man? And who knows the interpretation of a thing? A man’s wisdom makes his face _____, and the hardness of his face is changed.'",
+    "correct": "shine",
     "wrong": [
-      "look",
-      "expression",
-      "features"
+      "glad",
+      "bright",
+      "young"
     ],
     "hint": "This is how one looks",
     "explanation": "Wisdom brings a pleasant, softened countenance.",
-    "full_verse": "Who is like the wise? Who knows the explanation of things? A person's wisdom brightens their face and changes its hard appearance.",
-    "verse_ref": "Ecclesiastes 8:1"
+    "full_verse": "Who is like the wise man? And who knows the interpretation of a thing? A man’s wisdom makes his face shine, and the hardness of his face is changed.",
+    "verse_ref": "Ecclesiastes 8:1",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_wisdom_029": {
-    "question": "Fill in the blank: 'So I said, \"Wisdom is better than strength.\" But the poor man's wisdom is despised, and his words are no longer _____.'",
-    "correct": "heeded",
+    "question": "Fill in the blank: 'Then I said, “Wisdom is better than strength.” Nevertheless the poor man’s wisdom is _____, and his words are not heard.'",
+    "correct": "despised",
     "wrong": [
-      "heard",
-      "followed",
+      "praised",
+      "honored",
       "remembered"
     ],
     "hint": "This means to pay attention to",
     "explanation": "Though wisdom surpasses strength, the world often ignores the wise poor.",
-    "full_verse": "So I said, \"Wisdom is better than strength.\" But the poor man's wisdom is despised, and his words are no longer heeded.",
-    "verse_ref": "Ecclesiastes 9:16"
+    "full_verse": "Then I said, “Wisdom is better than strength.” Nevertheless the poor man’s wisdom is despised, and his words are not heard.",
+    "verse_ref": "Ecclesiastes 9:16",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_wisdom_030": {
-    "question": "Fill in the blank: 'If the ax is dull and its edge unsharpened, more strength is needed, but skill will bring _____.'",
+    "question": "Fill in the blank: 'If the ax is blunt, and one doesn’t sharpen the edge, then he must use more strength; but skill brings _____.'",
     "correct": "success",
     "wrong": [
       "victory",
@@ -386,11 +415,12 @@
     ],
     "hint": "This is achieving what you set out to do",
     "explanation": "Wisdom and skill are more effective than brute force.",
-    "full_verse": "If the ax is dull and its edge unsharpened, more strength is needed, but skill will bring success.",
-    "verse_ref": "Ecclesiastes 10:10"
+    "full_verse": "If the ax is blunt, and one doesn’t sharpen the edge, then he must use more strength; but skill brings success.",
+    "verse_ref": "Ecclesiastes 10:10",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_wisdom_031": {
-    "question": "Fill in the blank: 'Is not wisdom found among the aged? Does not long life bring _____?'",
+    "question": "Fill in the blank: 'With aged men is wisdom, in length of days _____.'",
     "correct": "understanding",
     "wrong": [
       "wisdom",
@@ -399,11 +429,12 @@
     ],
     "hint": "This is the ability to comprehend",
     "explanation": "Age and experience often bring wisdom and understanding.",
-    "full_verse": "Is not wisdom found among the aged? Does not long life bring understanding?",
-    "verse_ref": "Job 12:12"
+    "full_verse": "With aged men is wisdom, in length of days understanding.",
+    "verse_ref": "Job 12:12",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_wisdom_032": {
-    "question": "Fill in the blank: 'And he said to the human race, \"The fear of the Lord—that is wisdom, and to shun _____ is understanding.\"'",
+    "question": "Fill in the blank: 'To man he said, ‘Behold, the fear of the Lord, that is wisdom. To depart from _____ is understanding.’”'",
     "correct": "evil",
     "wrong": [
       "sin",
@@ -412,11 +443,12 @@
     ],
     "hint": "This is the opposite of good",
     "explanation": "True wisdom fears God and avoids evil.",
-    "full_verse": "And he said to the human race, \"The fear of the Lord—that is wisdom, and to shun evil is understanding.\"",
-    "verse_ref": "Job 28:28"
+    "full_verse": "To man he said, ‘Behold, the fear of the Lord, that is wisdom. To depart from evil is understanding.’”",
+    "verse_ref": "Job 28:28",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_wisdom_033": {
-    "question": "Fill in the blank: 'The law of the LORD is perfect, refreshing the soul. The statutes of the LORD are trustworthy, making wise the _____.'",
+    "question": "Fill in the blank: 'The LORD’s law is perfect, restoring the soul. The LORD’s covenant is sure, making wise the _____.'",
     "correct": "simple",
     "wrong": [
       "humble",
@@ -425,24 +457,26 @@
     ],
     "hint": "This describes someone inexperienced or naive",
     "explanation": "God's Word brings wisdom even to the inexperienced.",
-    "full_verse": "The law of the LORD is perfect, refreshing the soul. The statutes of the LORD are trustworthy, making wise the simple.",
-    "verse_ref": "Psalm 19:7"
+    "full_verse": "The LORD’s law is perfect, restoring the soul. The LORD’s covenant is sure, making wise the simple.",
+    "verse_ref": "Psalm 19:7",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_wisdom_034": {
-    "question": "Fill in the blank: 'The mouths of the righteous utter wisdom, and their tongues speak what is _____.'",
-    "correct": "just",
+    "question": "Fill in the blank: 'The mouth of the righteous talks of wisdom. His tongue speaks _____.'",
+    "correct": "justice",
     "wrong": [
-      "true",
-      "right",
-      "good"
+      "mercy",
+      "truth",
+      "peace"
     ],
     "hint": "This means fair and righteous",
     "explanation": "Righteous people speak wisdom and justice.",
-    "full_verse": "The mouths of the righteous utter wisdom, and their tongues speak what is just.",
-    "verse_ref": "Psalm 37:30"
+    "full_verse": "The mouth of the righteous talks of wisdom. His tongue speaks justice.",
+    "verse_ref": "Psalm 37:30",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_wisdom_035": {
-    "question": "Fill in the blank: 'Teach us to number our days, that we may gain a heart of _____.'",
+    "question": "Fill in the blank: 'So teach us to count our days, that we may gain a heart of _____.'",
     "correct": "wisdom",
     "wrong": [
       "understanding",
@@ -451,11 +485,12 @@
     ],
     "hint": "This is what we gain by understanding life's brevity",
     "explanation": "Recognizing life's brevity helps us live wisely.",
-    "full_verse": "Teach us to number our days, that we may gain a heart of wisdom.",
-    "verse_ref": "Psalm 90:12"
+    "full_verse": "So teach us to count our days, that we may gain a heart of wisdom.",
+    "verse_ref": "Psalm 90:12",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_wisdom_036": {
-    "question": "Fill in the blank: 'Your commands are always with me and make me wiser than my _____.'",
+    "question": "Fill in the blank: 'Your commandments make me wiser than my _____, for your commandments are always with me.'",
     "correct": "enemies",
     "wrong": [
       "teachers",
@@ -464,11 +499,12 @@
     ],
     "hint": "These are those who oppose you",
     "explanation": "God's Word gives wisdom that surpasses our opponents.",
-    "full_verse": "Your commands are always with me and make me wiser than my enemies.",
-    "verse_ref": "Psalm 119:98"
+    "full_verse": "Your commandments make me wiser than my enemies, for your commandments are always with me.",
+    "verse_ref": "Psalm 119:98",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_wisdom_037": {
-    "question": "Fill in the blank: 'The Spirit of the LORD will rest on him—the Spirit of wisdom and of understanding, the Spirit of counsel and of might, the Spirit of the knowledge and fear of the _____.'",
+    "question": "Fill in the blank: 'The LORD’s Spirit will rest on him: the spirit of wisdom and understanding, the spirit of counsel and might, the spirit of knowledge and of the fear of the _____.'",
     "correct": "LORD",
     "wrong": [
       "God",
@@ -477,24 +513,26 @@
     ],
     "hint": "This is the covenant name of God",
     "explanation": "The Messiah would be filled with the Spirit of wisdom.",
-    "full_verse": "The Spirit of the LORD will rest on him—the Spirit of wisdom and of understanding, the Spirit of counsel and of might, the Spirit of the knowledge and fear of the LORD.",
-    "verse_ref": "Isaiah 11:2"
+    "full_verse": "The LORD’s Spirit will rest on him: the spirit of wisdom and understanding, the spirit of counsel and might, the spirit of knowledge and of the fear of the LORD.",
+    "verse_ref": "Isaiah 11:2",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_wisdom_038": {
-    "question": "Fill in the blank: 'He changes times and seasons; he deposes kings and raises up others. He gives wisdom to the wise and knowledge to the _____.'",
-    "correct": "discerning",
+    "question": "Fill in the blank: 'He changes the times and the seasons. He removes kings and sets up kings. He gives wisdom to the wise, and knowledge to those who have _____.'",
+    "correct": "understanding",
     "wrong": [
-      "humble",
-      "faithful",
-      "righteous"
+      "faith",
+      "wealth",
+      "courage"
     ],
     "hint": "These are people with good judgment",
     "explanation": "God is the source of all wisdom and knowledge.",
-    "full_verse": "He changes times and seasons; he deposes kings and raises up others. He gives wisdom to the wise and knowledge to the discerning.",
-    "verse_ref": "Daniel 2:21"
+    "full_verse": "He changes the times and the seasons. He removes kings and sets up kings. He gives wisdom to the wise, and knowledge to those who have understanding.",
+    "verse_ref": "Daniel 2:21",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_wisdom_039": {
-    "question": "Fill in the blank: 'Therefore everyone who hears these words of mine and puts them into practice is like a wise man who built his house on the _____.'",
+    "question": "Fill in the blank: '“Everyone therefore who hears these words of mine and does them, I will liken him to a wise man who built his house on the _____.'",
     "correct": "rock",
     "wrong": [
       "stone",
@@ -503,11 +541,12 @@
     ],
     "hint": "This is a solid foundation",
     "explanation": "Wise people build their lives on Jesus' teachings.",
-    "full_verse": "Therefore everyone who hears these words of mine and puts them into practice is like a wise man who built his house on the rock.",
-    "verse_ref": "Matthew 7:24"
+    "full_verse": "“Everyone therefore who hears these words of mine and does them, I will liken him to a wise man who built his house on the rock.",
+    "verse_ref": "Matthew 7:24",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_wisdom_040": {
-    "question": "Fill in the blank: 'Oh, the depth of the riches of the wisdom and knowledge of God! How unsearchable his judgments, and his paths beyond _____!'",
+    "question": "Fill in the blank: 'Oh the depth of the riches both of the wisdom and the knowledge of God! How unsearchable are his judgments, and his ways past _____!'",
     "correct": "tracing out",
     "wrong": [
       "understanding",
@@ -516,24 +555,26 @@
     ],
     "hint": "This means following or tracking",
     "explanation": "God's wisdom is infinitely deep and beyond human comprehension.",
-    "full_verse": "Oh, the depth of the riches of the wisdom and knowledge of God! How unsearchable his judgments, and his paths beyond tracing out!",
-    "verse_ref": "Romans 11:33"
+    "full_verse": "Oh the depth of the riches both of the wisdom and the knowledge of God! How unsearchable are his judgments, and his ways past tracing out!",
+    "verse_ref": "Romans 11:33",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_wisdom_041": {
-    "question": "Fill in the blank: 'For the foolishness of God is wiser than human wisdom, and the weakness of God is stronger than human _____.'",
-    "correct": "strength",
+    "question": "Fill in the blank: 'because the foolishness of God is wiser than men, and the weakness of God is _____ than men.'",
+    "correct": "stronger",
     "wrong": [
-      "power",
-      "might",
-      "force"
+      "greater",
+      "higher",
+      "better"
     ],
     "hint": "This is the ability to overcome",
     "explanation": "Even God's 'weakness' surpasses all human strength.",
-    "full_verse": "For the foolishness of God is wiser than human wisdom, and the weakness of God is stronger than human strength.",
-    "verse_ref": "1 Corinthians 1:25"
+    "full_verse": "because the foolishness of God is wiser than men, and the weakness of God is stronger than men.",
+    "verse_ref": "1 Corinthians 1:25",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_wisdom_042": {
-    "question": "Fill in the blank: 'It is because of him that you are in Christ Jesus, who has become for us wisdom from God—that is, our righteousness, holiness and _____.'",
+    "question": "Fill in the blank: 'Because of him, you are in Christ Jesus, who was made to us wisdom from God, and righteousness and sanctification, and _____,'",
     "correct": "redemption",
     "wrong": [
       "salvation",
@@ -542,11 +583,12 @@
     ],
     "hint": "This is being bought back or rescued",
     "explanation": "Christ embodies wisdom and provides our righteousness and redemption.",
-    "full_verse": "It is because of him that you are in Christ Jesus, who has become for us wisdom from God—that is, our righteousness, holiness and redemption.",
-    "verse_ref": "1 Corinthians 1:30"
+    "full_verse": "Because of him, you are in Christ Jesus, who was made to us wisdom from God, and righteousness and sanctification, and redemption,",
+    "verse_ref": "1 Corinthians 1:30",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_wisdom_043": {
-    "question": "Fill in the blank: 'We do, however, speak a message of wisdom among the mature, but not the wisdom of this age or of the _____ of this age, who are coming to nothing.'",
+    "question": "Fill in the blank: 'We speak wisdom, however, among those who are full grown, yet a wisdom not of this world nor of the _____ of this world who are coming to nothing.'",
     "correct": "rulers",
     "wrong": [
       "leaders",
@@ -555,11 +597,12 @@
     ],
     "hint": "These are people in authority",
     "explanation": "God's wisdom differs from the wisdom of worldly authorities.",
-    "full_verse": "We do, however, speak a message of wisdom among the mature, but not the wisdom of this age or of the rulers of this age, who are coming to nothing.",
-    "verse_ref": "1 Corinthians 2:6"
+    "full_verse": "We speak wisdom, however, among those who are full grown, yet a wisdom not of this world nor of the rulers of this world who are coming to nothing.",
+    "verse_ref": "1 Corinthians 2:6",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_wisdom_044": {
-    "question": "Fill in the blank: 'For the wisdom of this world is foolishness in God's sight. As it is written: \"He catches the wise in their _____.\"'",
+    "question": "Fill in the blank: 'For the wisdom of this world is foolishness with God. For it is written, “He has taken the wise in their _____.”'",
     "correct": "craftiness",
     "wrong": [
       "schemes",
@@ -568,11 +611,12 @@
     ],
     "hint": "This is cunning or deceptive cleverness",
     "explanation": "Worldly wisdom is foolishness compared to God's wisdom.",
-    "full_verse": "For the wisdom of this world is foolishness in God's sight. As it is written: \"He catches the wise in their craftiness.\"",
-    "verse_ref": "1 Corinthians 3:19"
+    "full_verse": "For the wisdom of this world is foolishness with God. For it is written, “He has taken the wise in their craftiness.”",
+    "verse_ref": "1 Corinthians 3:19",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_wisdom_045": {
-    "question": "Fill in the blank: 'I keep asking that the God of our Lord Jesus Christ, the glorious Father, may give you the Spirit of wisdom and _____, so that you may know him better.'",
+    "question": "Fill in the blank: 'that the God of our Lord Jesus Christ, the Father of glory, may give to you a spirit of wisdom and _____ in the knowledge of him,'",
     "correct": "revelation",
     "wrong": [
       "understanding",
@@ -581,11 +625,12 @@
     ],
     "hint": "This is divine disclosure of truth",
     "explanation": "We need God's Spirit to give us wisdom and reveal truth.",
-    "full_verse": "I keep asking that the God of our Lord Jesus Christ, the glorious Father, may give you the Spirit of wisdom and revelation, so that you may know him better.",
-    "verse_ref": "Ephesians 1:17"
+    "full_verse": "that the God of our Lord Jesus Christ, the Father of glory, may give to you a spirit of wisdom and revelation in the knowledge of him,",
+    "verse_ref": "Ephesians 1:17",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_wisdom_046": {
-    "question": "Fill in the blank: 'Be very careful, then, how you live—not as unwise but as _____.'",
+    "question": "Fill in the blank: 'Therefore watch carefully how you walk, not as unwise, but as _____,'",
     "correct": "wise",
     "wrong": [
       "smart",
@@ -594,24 +639,26 @@
     ],
     "hint": "This is the opposite of unwise",
     "explanation": "We should live carefully and wisely.",
-    "full_verse": "Be very careful, then, how you live—not as unwise but as wise.",
-    "verse_ref": "Ephesians 5:15"
+    "full_verse": "Therefore watch carefully how you walk, not as unwise, but as wise,",
+    "verse_ref": "Ephesians 5:15",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_wisdom_047": {
-    "question": "Fill in the blank: 'For this reason, since the day we heard about you, we have not stopped praying for you. We continually ask God to fill you with the knowledge of his will through all the wisdom and understanding that the _____ gives.'",
-    "correct": "Spirit",
+    "question": "Fill in the blank: 'For this cause, we also, since the day we heard this, don’t cease praying and making requests for you, that you may be filled with the knowledge of his _____ in all spiritual wisdom and understanding,'",
+    "correct": "will",
     "wrong": [
-      "Lord",
-      "Word",
-      "Father"
+      "word",
+      "way",
+      "love"
     ],
     "hint": "This is the third person of the Trinity",
     "explanation": "The Holy Spirit gives wisdom and understanding of God's will.",
-    "full_verse": "For this reason, since the day we heard about you, we have not stopped praying for you. We continually ask God to fill you with the knowledge of his will through all the wisdom and understanding that the Spirit gives.",
-    "verse_ref": "Colossians 1:9"
+    "full_verse": "For this cause, we also, since the day we heard this, don’t cease praying and making requests for you, that you may be filled with the knowledge of his will in all spiritual wisdom and understanding,",
+    "verse_ref": "Colossians 1:9",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_wisdom_048": {
-    "question": "Fill in the blank: 'In whom are hidden all the treasures of wisdom and _____.'",
+    "question": "Fill in the blank: 'in whom all the treasures of wisdom and _____ are hidden.'",
     "correct": "knowledge",
     "wrong": [
       "understanding",
@@ -620,11 +667,12 @@
     ],
     "hint": "This is information and understanding",
     "explanation": "All wisdom and knowledge are found in Christ.",
-    "full_verse": "In whom are hidden all the treasures of wisdom and knowledge.",
-    "verse_ref": "Colossians 2:3"
+    "full_verse": "in whom all the treasures of wisdom and knowledge are hidden.",
+    "verse_ref": "Colossians 2:3",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_wisdom_049": {
-    "question": "Fill in the blank: 'Who is wise and understanding among you? Let them show it by their good life, by deeds done in the humility that comes from _____.'",
+    "question": "Fill in the blank: 'Who is wise and understanding among you? Let him show by his good conduct that his deeds are done in gentleness of _____.'",
     "correct": "wisdom",
     "wrong": [
       "God",
@@ -633,11 +681,12 @@
     ],
     "hint": "This is what produces humility",
     "explanation": "True wisdom is demonstrated through humble, good deeds.",
-    "full_verse": "Who is wise and understanding among you? Let them show it by their good life, by deeds done in the humility that comes from wisdom.",
-    "verse_ref": "James 3:13"
+    "full_verse": "Who is wise and understanding among you? Let him show by his good conduct that his deeds are done in gentleness of wisdom.",
+    "verse_ref": "James 3:13",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_wisdom_050": {
-    "question": "Fill in the blank: 'Bear in mind that our Lord's patience means salvation, just as our dear brother Paul also wrote you with the _____ that God gave him.'",
+    "question": "Fill in the blank: 'Regard the patience of our Lord as salvation; even as our beloved brother Paul also, according to the _____ given to him, wrote to you,'",
     "correct": "wisdom",
     "wrong": [
       "knowledge",
@@ -646,7 +695,8 @@
     ],
     "hint": "This is what God gave Paul for writing",
     "explanation": "Paul wrote Scripture with God-given wisdom.",
-    "full_verse": "Bear in mind that our Lord's patience means salvation, just as our dear brother Paul also wrote you with the wisdom that God gave him.",
-    "verse_ref": "2 Peter 3:15"
+    "full_verse": "Regard the patience of our Lord as salvation; even as our beloved brother Paul also, according to the wisdom given to him, wrote to you,",
+    "verse_ref": "2 Peter 3:15",
+    "text_source": "World English Bible (WEB) · public domain"
   }
 }

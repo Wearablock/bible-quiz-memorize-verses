@@ -60,3 +60,4 @@ ios/ExportOptions.plist
 
 # Store automation (CI/CD secrets, API keys)
 /store-automation/
+tools/pd-texts/

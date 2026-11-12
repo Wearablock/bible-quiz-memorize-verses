@@ -1,452 +1,702 @@
 {
   "q_jesus_001": {
-    "question": "Fülle die Lücke aus: 'Denn also hat Gott die Welt geliebt, dass er seinen eingeborenen Sohn gab, auf dass alle, die an ihn glauben, nicht verloren werden, sondern das ewige _____ haben.'",
+    "question": "Fülle die Lücke aus: 'Also hat Gott die Welt geliebt, daß er seinen eingeborenen Sohn gab, auf daß alle, die an ihn glauben, nicht verloren werden, sondern das ewige _____ haben.'",
     "correct": "Leben",
-    "wrong": ["Freude", "Frieden", "Hoffnung"],
+    "wrong": [
+      "Freude",
+      "Frieden",
+      "Hoffnung"
+    ],
     "hint": "Das Geschenk des Glaubens an Jesus",
     "explanation": "Dieser berühmte Vers fasst das Evangelium zusammen – Gottes Liebe führte ihn dazu, seinen Sohn für das ewige Leben zu geben.",
-    "full_verse": "Denn also hat Gott die Welt geliebt, dass er seinen eingeborenen Sohn gab, auf dass alle, die an ihn glauben, nicht verloren werden, sondern das ewige Leben haben.",
-    "verse_ref": "Johannes 3:16"
+    "full_verse": "Also hat Gott die Welt geliebt, daß er seinen eingeborenen Sohn gab, auf daß alle, die an ihn glauben, nicht verloren werden, sondern das ewige Leben haben.",
+    "verse_ref": "Johannes 3:16",
+    "text_source": "Lutherbibel 1912 · gemeinfrei"
   },
   "q_jesus_002": {
     "question": "Fülle die Lücke aus: 'Jesus spricht zu ihm: Ich bin der Weg und die Wahrheit und das Leben; niemand kommt zum Vater denn durch _____.'",
     "correct": "mich",
-    "wrong": ["Glauben", "Gnade", "Gebet"],
+    "wrong": [
+      "Glauben",
+      "Gnade",
+      "Gebet"
+    ],
     "hint": "Jesus ist der einzige Weg",
     "explanation": "Jesus erklärt sich selbst als den einzigen Weg zu Gott dem Vater.",
     "full_verse": "Jesus spricht zu ihm: Ich bin der Weg und die Wahrheit und das Leben; niemand kommt zum Vater denn durch mich.",
-    "verse_ref": "Johannes 14:6"
+    "verse_ref": "Johannes 14:6",
+    "text_source": "Lutherbibel 1912 · gemeinfrei"
   },
   "q_jesus_003": {
-    "question": "Fülle die Lücke aus: 'Jesus spricht zu ihr: Ich bin die Auferstehung und das Leben. Wer an mich glaubt, der wird leben, ob er gleich _____.'",
+    "question": "Fülle die Lücke aus: 'Jesus spricht zu ihr: Ich bin die Auferstehung und das Leben. Wer an mich glaubt, der wird leben, ob er gleich _____;'",
     "correct": "stürbe",
-    "wrong": ["fällt", "versagt", "sündigt"],
+    "wrong": [
+      "fällt",
+      "versagt",
+      "sündigt"
+    ],
     "hint": "Der physische Tod kann Gläubige nicht aufhalten",
     "explanation": "Jesus erklärt, dass er die Quelle des Auferstehungslebens für alle Gläubigen ist.",
-    "full_verse": "Jesus spricht zu ihr: Ich bin die Auferstehung und das Leben. Wer an mich glaubt, der wird leben, ob er gleich stürbe.",
-    "verse_ref": "Johannes 11:25"
+    "full_verse": "Jesus spricht zu ihr: Ich bin die Auferstehung und das Leben. Wer an mich glaubt, der wird leben, ob er gleich stürbe;",
+    "verse_ref": "Johannes 11:25",
+    "text_source": "Lutherbibel 1912 · gemeinfrei"
   },
   "q_jesus_004": {
-    "question": "Fülle die Lücke aus: 'Kommt her zu mir, alle, die ihr mühselig und beladen seid; ich will euch _____.'",
+    "question": "Fülle die Lücke aus: 'Kommet her zu mir alle, die ihr mühselig und beladen seid; ich will euch _____.'",
     "correct": "erquicken",
-    "wrong": ["Frieden", "Hoffnung", "Kraft"],
+    "wrong": [
+      "Frieden",
+      "Hoffnung",
+      "Kraft"
+    ],
     "hint": "Erleichterung von Erschöpfung",
     "explanation": "Jesus lädt alle, die müde und überlastet sind, ein, bei ihm Ruhe zu finden.",
-    "full_verse": "Kommt her zu mir, alle, die ihr mühselig und beladen seid; ich will euch erquicken.",
-    "verse_ref": "Matthäus 11:28"
+    "full_verse": "Kommet her zu mir alle, die ihr mühselig und beladen seid; ich will euch erquicken.",
+    "verse_ref": "Matthäus 11:28",
+    "text_source": "Lutherbibel 1912 · gemeinfrei"
   },
   "q_jesus_005": {
-    "question": "Fülle die Lücke aus: 'Da redete Jesus abermals zu ihnen und sprach: Ich bin das Licht der Welt. Wer mir nachfolgt, der wird nicht wandeln in der _____.'",
+    "question": "Fülle die Lücke aus: 'wer mir nachfolgt, der wird nicht wandeln in der _____, sondern wir das Licht des Lebens haben.'",
     "correct": "Finsternis",
-    "wrong": ["Furcht", "Sünde", "Schande"],
+    "wrong": [
+      "Furcht",
+      "Sünde",
+      "Schande"
+    ],
     "hint": "Das Gegenteil von Licht",
     "explanation": "Jesus erklärt sich selbst als das Licht, das Gläubige aus der geistlichen Finsternis führt.",
-    "full_verse": "Da redete Jesus abermals zu ihnen und sprach: Ich bin das Licht der Welt. Wer mir nachfolgt, der wird nicht wandeln in der Finsternis, sondern wird das Licht des Lebens haben.",
-    "verse_ref": "Johannes 8:12"
+    "full_verse": "Da redete Jesus abermals zu ihnen und sprach: Ich bin das Licht der Welt; wer mir nachfolgt, der wird nicht wandeln in der Finsternis, sondern wir das Licht des Lebens haben.",
+    "verse_ref": "Johannes 8:12",
+    "text_source": "Lutherbibel 1912 · gemeinfrei"
   },
   "q_jesus_006": {
-    "question": "Fülle die Lücke aus: 'Ich bin der gute Hirte. Der gute Hirte lässt sein _____ für die Schafe.'",
+    "question": "Fülle die Lücke aus: 'Ich bin gekommen, daß sie das _____ und volle Genüge haben sollen.'",
     "correct": "Leben",
-    "wrong": ["Stab", "Stecken", "Herz"],
+    "wrong": [
+      "Stab",
+      "Stecken",
+      "Herz"
+    ],
     "hint": "Das höchste Opfer",
     "explanation": "Jesus beschreibt sich selbst als den Hirten, der sein Leben für seine Schafe opfert.",
-    "full_verse": "Ich bin der gute Hirte. Der gute Hirte lässt sein Leben für die Schafe.",
-    "verse_ref": "Johannes 10:11"
+    "full_verse": "Ich bin gekommen, daß sie das Leben und volle Genüge haben sollen.",
+    "verse_ref": "Johannes 10:11",
+    "text_source": "Lutherbibel 1912 · gemeinfrei"
   },
   "q_jesus_007": {
-    "question": "Fülle die Lücke aus: 'Ich bin der Weinstock, ihr seid die Reben. Wer in mir bleibt und ich in ihm, der bringt viel _____.'",
+    "question": "Fülle die Lücke aus: 'Wer in mir bleibt und ich in ihm, der bringt viele _____, denn ohne mich könnt ihr nichts tun.'",
     "correct": "Frucht",
-    "wrong": ["Freude", "Liebe", "Hoffnung"],
+    "wrong": [
+      "Freude",
+      "Liebe",
+      "Hoffnung"
+    ],
     "hint": "Was an Reben wächst",
     "explanation": "Jesus verwendet die Weinstock-Metapher, um über das Bleiben in ihm für geistliche Fruchtbarkeit zu lehren.",
-    "full_verse": "Ich bin der Weinstock, ihr seid die Reben. Wer in mir bleibt und ich in ihm, der bringt viel Frucht; denn ohne mich könnt ihr nichts tun.",
-    "verse_ref": "Johannes 15:5"
+    "full_verse": "Ich bin der Weinstock, ihr seid die Reben. Wer in mir bleibt und ich in ihm, der bringt viele Frucht, denn ohne mich könnt ihr nichts tun.",
+    "verse_ref": "Johannes 15:5",
+    "text_source": "Lutherbibel 1912 · gemeinfrei"
   },
   "q_jesus_008": {
-    "question": "Fülle die Lücke aus: 'Und lehret sie halten alles, was ich euch befohlen habe. Und siehe, ich bin bei euch alle Tage bis an der _____ Ende.'",
+    "question": "Fülle die Lücke aus: 'und lehret sie halten alles, was ich euch befohlen habe. Und siehe, ich bin bei euch alle Tage bis an der _____ Ende.'",
     "correct": "Welt",
-    "wrong": ["Zeit", "Ewigkeit", "Tage"],
+    "wrong": [
+      "Zeit",
+      "Ewigkeit",
+      "Tage"
+    ],
     "hint": "Bis zum Ende dieser Ära",
     "explanation": "Jesus verspricht seine fortwährende Gegenwart bei seinen Jüngern bis zum Ende der Welt.",
-    "full_verse": "Und lehret sie halten alles, was ich euch befohlen habe. Und siehe, ich bin bei euch alle Tage bis an der Welt Ende.",
-    "verse_ref": "Matthäus 28:20"
+    "full_verse": "und lehret sie halten alles, was ich euch befohlen habe. Und siehe, ich bin bei euch alle Tage bis an der Welt Ende.",
+    "verse_ref": "Matthäus 28:20",
+    "text_source": "Lutherbibel 1912 · gemeinfrei"
   },
   "q_jesus_009": {
-    "question": "Fülle die Lücke aus: 'Und das Wort ward Fleisch und wohnte unter uns, und wir sahen seine Herrlichkeit, eine Herrlichkeit als des eingeborenen Sohnes vom _____.'",
+    "question": "Fülle die Lücke aus: 'Und das Wort ward Fleisch und wohnte unter uns, und wir sahen seine Herrlichkeit, eine Herrlichkeit als des eingeborenen Sohnes vom _____, voller Gnade und Wahrheit.'",
     "correct": "Vater",
-    "wrong": ["Himmel", "Gott", "oben"],
+    "wrong": [
+      "Himmel",
+      "Gott",
+      "oben"
+    ],
     "hint": "Jesus kam von ihm",
     "explanation": "Johannes erklärt, dass Jesus, das Wort, Mensch wurde und die Herrlichkeit des Vaters offenbarte.",
     "full_verse": "Und das Wort ward Fleisch und wohnte unter uns, und wir sahen seine Herrlichkeit, eine Herrlichkeit als des eingeborenen Sohnes vom Vater, voller Gnade und Wahrheit.",
-    "verse_ref": "Johannes 1:14"
+    "verse_ref": "Johannes 1:14",
+    "text_source": "Lutherbibel 1912 · gemeinfrei"
   },
   "q_jesus_010": {
     "question": "Fülle die Lücke aus: 'Ich und der Vater sind _____.'",
     "correct": "eins",
-    "wrong": ["vereint", "zusammen", "gleich"],
+    "wrong": [
+      "vereint",
+      "zusammen",
+      "gleich"
+    ],
     "hint": "Die Einheit von Jesus und dem Vater",
     "explanation": "Jesus erklärt seine Einheit mit Gott dem Vater und bestätigt damit seine Gottheit.",
     "full_verse": "Ich und der Vater sind eins.",
-    "verse_ref": "Johannes 10:30"
+    "verse_ref": "Johannes 10:30",
+    "text_source": "Lutherbibel 1912 · gemeinfrei"
   },
   "q_jesus_011": {
-    "question": "Fülle die Lücke aus: 'Simon Petrus antwortete und sprach: Du bist Christus, des lebendigen Gottes _____!'",
+    "question": "Fülle die Lücke aus: 'Da antwortete Simon Petrus und sprach: Du bist Christus, des lebendigen Gottes _____!'",
     "correct": "Sohn",
-    "wrong": ["Herr", "Vater", "König"],
+    "wrong": [
+      "Herr",
+      "Vater",
+      "König"
+    ],
     "hint": "Petrus bekennt Jesu göttliche Identität",
     "explanation": "Das Bekenntnis des Petrus erkennt Jesus sowohl als Christus als auch als Sohn Gottes an.",
-    "full_verse": "Simon Petrus antwortete und sprach: Du bist Christus, des lebendigen Gottes Sohn!",
-    "verse_ref": "Matthäus 16:16"
+    "full_verse": "Da antwortete Simon Petrus und sprach: Du bist Christus, des lebendigen Gottes Sohn!",
+    "verse_ref": "Matthäus 16:16",
+    "text_source": "Lutherbibel 1912 · gemeinfrei"
   },
   "q_jesus_012": {
-    "question": "Fülle die Lücke aus: 'Er ist das Ebenbild des unsichtbaren Gottes, der Erstgeborene vor aller _____.'",
-    "correct": "Schöpfung",
-    "wrong": ["Dinge", "Wesen", "Geschöpfe"],
+    "question": "Fülle die Lücke aus: 'welcher ist das _____ des unsichtbaren Gottes, der Erstgeborene vor allen Kreaturen.'",
+    "correct": "Ebenbild",
+    "wrong": [
+      "Wort",
+      "Licht",
+      "Kind"
+    ],
     "hint": "Alles, was geschaffen wurde",
     "explanation": "Paulus erklärt, dass Jesus die sichtbare Darstellung des unsichtbaren Gottes ist.",
-    "full_verse": "Er ist das Ebenbild des unsichtbaren Gottes, der Erstgeborene vor aller Schöpfung.",
-    "verse_ref": "Kolosser 1:15"
+    "full_verse": "welcher ist das Ebenbild des unsichtbaren Gottes, der Erstgeborene vor allen Kreaturen.",
+    "verse_ref": "Kolosser 1:15",
+    "text_source": "Lutherbibel 1912 · gemeinfrei"
   },
   "q_jesus_013": {
-    "question": "Fülle die Lücke aus: 'Er, der in göttlicher Gestalt war, hielt es nicht für einen Raub, Gott gleich zu sein, sondern entäußerte sich selbst und nahm Knechtsgestalt an, ward den Menschen _____.'",
+    "question": "Fülle die Lücke aus: 'welcher, ob er wohl in göttlicher Gestalt war, hielt er's nicht für einen Raub, Gott gleich sein, sondern entäußerte sich selbst und nahm Knechtsgestalt an, ward _____ wie ein andrer Mensch und an Gebärden als ein Mensch erfunden;'",
     "correct": "gleich",
-    "wrong": ["ähnlich", "vergleichbar", "entsprechend"],
+    "wrong": [
+      "ähnlich",
+      "vergleichbar",
+      "entsprechend"
+    ],
     "hint": "Jesus erniedrigte sich zu dieser Rolle",
     "explanation": "Paulus beschreibt Jesu Demut, göttliche Herrlichkeit zu verlassen, um ein Knecht zu werden.",
-    "full_verse": "Er, der in göttlicher Gestalt war, hielt es nicht für einen Raub, Gott gleich zu sein, sondern entäußerte sich selbst und nahm Knechtsgestalt an, ward den Menschen gleich.",
-    "verse_ref": "Philipper 2:6-7"
+    "full_verse": "welcher, ob er wohl in göttlicher Gestalt war, hielt er's nicht für einen Raub, Gott gleich sein, sondern entäußerte sich selbst und nahm Knechtsgestalt an, ward gleich wie ein andrer Mensch und an Gebärden als ein Mensch erfunden;",
+    "verse_ref": "Philipper 2:6-7",
+    "text_source": "Lutherbibel 1912 · gemeinfrei"
   },
   "q_jesus_014": {
-    "question": "Fülle die Lücke aus: 'Er ist der Abglanz seiner Herrlichkeit und das Ebenbild seines Wesens und trägt alle Dinge mit seinem kräftigen _____.'",
+    "question": "Fülle die Lücke aus: 'welcher, sintemal er ist der Glanz seiner Herrlichkeit und das Ebenbild seines Wesens und trägt alle Dinge mit seinem kräftigen _____ und hat gemacht die Reinigung unsrer Sünden durch sich selbst, hat er sich gesetzt zu der Rechten der Majestät in der Höhe'",
     "correct": "Wort",
-    "wrong": ["Hand", "Willen", "Macht"],
+    "wrong": [
+      "Hand",
+      "Willen",
+      "Macht"
+    ],
     "hint": "Wie Jesus alle Dinge zusammenhält",
     "explanation": "Der Schreiber des Hebräerbriefs beschreibt Jesus als die vollkommene Offenbarung Gottes.",
-    "full_verse": "Er ist der Abglanz seiner Herrlichkeit und das Ebenbild seines Wesens und trägt alle Dinge mit seinem kräftigen Wort.",
-    "verse_ref": "Hebräer 1:3"
+    "full_verse": "welcher, sintemal er ist der Glanz seiner Herrlichkeit und das Ebenbild seines Wesens und trägt alle Dinge mit seinem kräftigen Wort und hat gemacht die Reinigung unsrer Sünden durch sich selbst, hat er sich gesetzt zu der Rechten der Majestät in der Höhe",
+    "verse_ref": "Hebräer 1:3",
+    "text_source": "Lutherbibel 1912 · gemeinfrei"
   },
   "q_jesus_015": {
-    "question": "Fülle die Lücke aus: 'Denn in ihm wohnt die ganze Fülle der _____ leibhaftig.'",
+    "question": "Fülle die Lücke aus: 'Denn in ihm wohnt die ganze Fülle der _____ leibhaftig,'",
     "correct": "Gottheit",
-    "wrong": ["Gottes", "Geistes", "Vaters"],
+    "wrong": [
+      "Gottes",
+      "Geistes",
+      "Vaters"
+    ],
     "hint": "Die vollständige göttliche Natur",
     "explanation": "Paulus erklärt, dass die vollständige Natur Gottes in Christi physischem Körper wohnt.",
-    "full_verse": "Denn in ihm wohnt die ganze Fülle der Gottheit leibhaftig.",
-    "verse_ref": "Kolosser 2:9"
+    "full_verse": "Denn in ihm wohnt die ganze Fülle der Gottheit leibhaftig,",
+    "verse_ref": "Kolosser 2:9",
+    "text_source": "Lutherbibel 1912 · gemeinfrei"
   },
   "q_jesus_016": {
     "question": "Fülle die Lücke aus: 'Im Anfang war das Wort, und das Wort war bei Gott, und Gott war das _____.'",
     "correct": "Wort",
-    "wrong": ["göttlich", "heilig", "ewig"],
+    "wrong": [
+      "göttlich",
+      "heilig",
+      "ewig"
+    ],
     "hint": "Die Identität des Wortes",
     "explanation": "Johannes erklärt, dass Jesus, das Wort, sowohl bei Gott war als auch von Anfang an Gott war.",
     "full_verse": "Im Anfang war das Wort, und das Wort war bei Gott, und Gott war das Wort.",
-    "verse_ref": "Johannes 1:1"
+    "verse_ref": "Johannes 1:1",
+    "text_source": "Lutherbibel 1912 · gemeinfrei"
   },
   "q_jesus_017": {
     "question": "Fülle die Lücke aus: 'Jesus aber sprach zu ihnen: Ich bin das Brot des Lebens. Wer zu mir kommt, den wird nicht hungern; und wer an mich glaubt, den wird nimmermehr _____.'",
     "correct": "dürsten",
-    "wrong": ["mangeln", "fehlen", "entbehren"],
+    "wrong": [
+      "mangeln",
+      "fehlen",
+      "entbehren"
+    ],
     "hint": "Das Gegenteil von hungern",
     "explanation": "Jesus erklärt sich selbst als das geistliche Brot, das allen Hunger und Durst stillt.",
     "full_verse": "Jesus aber sprach zu ihnen: Ich bin das Brot des Lebens. Wer zu mir kommt, den wird nicht hungern; und wer an mich glaubt, den wird nimmermehr dürsten.",
-    "verse_ref": "Johannes 6:35"
+    "verse_ref": "Johannes 6:35",
+    "text_source": "Lutherbibel 1912 · gemeinfrei"
   },
   "q_jesus_018": {
-    "question": "Fülle die Lücke aus: 'Ich bin die Tür; so jemand durch mich eingeht, der wird selig werden und wird ein- und ausgehen und _____ finden.'",
+    "question": "Fülle die Lücke aus: 'Ich bin die Tür; so jemand durch mich eingeht, der wird selig werden und wird ein und aus gehen und _____ finden.'",
     "correct": "Weide",
-    "wrong": ["Ruhe", "Frieden", "Leben"],
+    "wrong": [
+      "Ruhe",
+      "Frieden",
+      "Leben"
+    ],
     "hint": "Was Schafe auf dem Feld finden",
     "explanation": "Jesus beschreibt sich selbst als die Tür, durch die Menschen Erlösung und Versorgung finden.",
-    "full_verse": "Ich bin die Tür; so jemand durch mich eingeht, der wird selig werden und wird ein- und ausgehen und Weide finden.",
-    "verse_ref": "Johannes 10:9"
+    "full_verse": "Ich bin die Tür; so jemand durch mich eingeht, der wird selig werden und wird ein und aus gehen und Weide finden.",
+    "verse_ref": "Johannes 10:9",
+    "text_source": "Lutherbibel 1912 · gemeinfrei"
   },
   "q_jesus_019": {
-    "question": "Fülle die Lücke aus: 'Spricht Jesus zu ihm: So lange bin ich bei euch, und du kennst mich nicht, Philippus? Wer mich sieht, der sieht den _____.'",
+    "question": "Fülle die Lücke aus: 'So lange bin ich bei euch, und du kennst mich nicht, Philippus? Wer mich sieht, der sieht den Vater; wie sprichst du denn: Zeige uns den _____?'",
     "correct": "Vater",
-    "wrong": ["Gott", "Wahrheit", "Licht"],
+    "wrong": [
+      "Gott",
+      "Wahrheit",
+      "Licht"
+    ],
     "hint": "Jesus offenbart diese Person",
     "explanation": "Jesus sagt Philippus, dass ihn zu sehen gleichbedeutend ist mit dem Sehen Gottes des Vaters.",
-    "full_verse": "Spricht Jesus zu ihm: So lange bin ich bei euch, und du kennst mich nicht, Philippus? Wer mich sieht, der sieht den Vater. Wie sprichst du denn: Zeige uns den Vater?",
-    "verse_ref": "Johannes 14:9"
+    "full_verse": "Jesus spricht zu ihm: So lange bin ich bei euch, und du kennst mich nicht, Philippus? Wer mich sieht, der sieht den Vater; wie sprichst du denn: Zeige uns den Vater?",
+    "verse_ref": "Johannes 14:9",
+    "text_source": "Lutherbibel 1912 · gemeinfrei"
   },
   "q_jesus_020": {
-    "question": "Fülle die Lücke aus: 'Denn des Menschen Sohn ist gekommen, zu suchen und selig zu machen, das _____ war.'",
+    "question": "Fülle die Lücke aus: 'Denn des Menschen Sohn ist gekommen, zu suchen und selig zu machen, das _____ ist.'",
     "correct": "verloren",
-    "wrong": ["Welt", "Sünder", "gebrochen"],
+    "wrong": [
+      "Welt",
+      "Sünder",
+      "gebrochen"
+    ],
     "hint": "Diejenigen, die in die Irre gegangen sind",
     "explanation": "Jesus fasst seine Mission zusammen: die Verlorenen zu suchen und zu retten.",
-    "full_verse": "Denn des Menschen Sohn ist gekommen, zu suchen und selig zu machen, das verloren war.",
-    "verse_ref": "Lukas 19:10"
+    "full_verse": "Denn des Menschen Sohn ist gekommen, zu suchen und selig zu machen, das verloren ist.",
+    "verse_ref": "Lukas 19:10",
+    "text_source": "Lutherbibel 1912 · gemeinfrei"
   },
   "q_jesus_021": {
     "question": "Fülle die Lücke aus: 'Und sie wird einen Sohn gebären, des Namen sollst du Jesus heißen; denn er wird sein Volk selig machen von ihren _____.'",
     "correct": "Sünden",
-    "wrong": ["Feinden", "Sorgen", "Ängsten"],
+    "wrong": [
+      "Feinden",
+      "Sorgen",
+      "Ängsten"
+    ],
     "hint": "Wovon Jesus uns rettet",
     "explanation": "Der Engel erklärt, dass Jesu Name seine Mission widerspiegelt, von Sünden zu retten.",
     "full_verse": "Und sie wird einen Sohn gebären, des Namen sollst du Jesus heißen; denn er wird sein Volk selig machen von ihren Sünden.",
-    "verse_ref": "Matthäus 1:21"
+    "verse_ref": "Matthäus 1:21",
+    "text_source": "Lutherbibel 1912 · gemeinfrei"
   },
   "q_jesus_022": {
-    "question": "Fülle die Lücke aus: 'Denn euch ist heute der Heiland geboren, welcher ist Christus, der _____, in der Stadt Davids.'",
-    "correct": "Herr",
-    "wrong": ["König", "Messias", "Sohn"],
+    "question": "Fülle die Lücke aus: 'denn euch ist heute der Heiland geboren, welcher ist Christus, der _____, in der Stadt Davids.'",
+    "correct": "HERR",
+    "wrong": [
+      "König",
+      "Messias",
+      "Sohn"
+    ],
     "hint": "Ein Titel der Autorität",
     "explanation": "Der Engel verkündet Jesu Geburt mit drei Titeln: Heiland, Christus und Herr.",
-    "full_verse": "Denn euch ist heute der Heiland geboren, welcher ist Christus, der Herr, in der Stadt Davids.",
-    "verse_ref": "Lukas 2:11"
+    "full_verse": "denn euch ist heute der Heiland geboren, welcher ist Christus, der HERR, in der Stadt Davids.",
+    "verse_ref": "Lukas 2:11",
+    "text_source": "Lutherbibel 1912 · gemeinfrei"
   },
   "q_jesus_023": {
-    "question": "Fülle die Lücke aus: 'Diese aber sind geschrieben, dass ihr glaubet, Jesus sei Christus, der Sohn Gottes, und dass ihr durch den Glauben das _____ habet in seinem Namen.'",
+    "question": "Fülle die Lücke aus: 'Diese aber sind geschrieben, daß ihr glaubet, Jesus sei Christus, der Sohn Gottes, und daß ihr durch den Glauben das _____ habet in seinem Namen.'",
     "correct": "Leben",
-    "wrong": ["Hoffnung", "Glaube", "Freude"],
+    "wrong": [
+      "Hoffnung",
+      "Glaube",
+      "Freude"
+    ],
     "hint": "Der Zweck des Johannesevangeliums",
     "explanation": "Johannes nennt seinen Zweck: dass die Leser an Jesus glauben und Leben haben.",
-    "full_verse": "Diese aber sind geschrieben, dass ihr glaubet, Jesus sei Christus, der Sohn Gottes, und dass ihr durch den Glauben das Leben habet in seinem Namen.",
-    "verse_ref": "Johannes 20:31"
+    "full_verse": "Diese aber sind geschrieben, daß ihr glaubet, Jesus sei Christus, der Sohn Gottes, und daß ihr durch den Glauben das Leben habet in seinem Namen.",
+    "verse_ref": "Johannes 20:31",
+    "text_source": "Lutherbibel 1912 · gemeinfrei"
   },
   "q_jesus_024": {
-    "question": "Fülle die Lücke aus: 'Und ist in keinem andern das Heil, ist auch kein andrer Name unter dem Himmel den Menschen gegeben, darin wir sollen _____ werden.'",
+    "question": "Fülle die Lücke aus: 'Und ist in keinem andern-Heil, ist auch kein andrer Name unter dem Himmel den Menschen gegeben, darin wir sollen _____ werden.'",
     "correct": "selig",
-    "wrong": ["geheilt", "gesegnet", "vergeben"],
+    "wrong": [
+      "geheilt",
+      "gesegnet",
+      "vergeben"
+    ],
     "hint": "Was Jesu Name bietet",
     "explanation": "Petrus erklärt, dass die Rettung ausschließlich durch Jesu Namen erfolgt.",
-    "full_verse": "Und ist in keinem andern das Heil, ist auch kein andrer Name unter dem Himmel den Menschen gegeben, darin wir sollen selig werden.",
-    "verse_ref": "Apostelgeschichte 4:12"
+    "full_verse": "Und ist in keinem andern-Heil, ist auch kein andrer Name unter dem Himmel den Menschen gegeben, darin wir sollen selig werden.",
+    "verse_ref": "Apostelgeschichte 4:12",
+    "text_source": "Lutherbibel 1912 · gemeinfrei"
   },
   "q_jesus_025": {
-    "question": "Fülle die Lücke aus: 'Darum preiset Gott seine Liebe gegen uns, dass Christus für uns gestorben ist, da wir noch _____ waren.'",
+    "question": "Fülle die Lücke aus: 'Darum preiset Gott seine Liebe gegen uns, daß Christus für uns gestorben ist, da wir noch _____ waren.'",
     "correct": "Sünder",
-    "wrong": ["verloren", "schwach", "gottlos"],
+    "wrong": [
+      "verloren",
+      "schwach",
+      "gottlos"
+    ],
     "hint": "Christi höchstes Opfer",
     "explanation": "Paulus betont, dass Christus für uns starb, als wir noch in unseren Sünden waren.",
-    "full_verse": "Darum preiset Gott seine Liebe gegen uns, dass Christus für uns gestorben ist, da wir noch Sünder waren.",
-    "verse_ref": "Römer 5:8"
+    "full_verse": "Darum preiset Gott seine Liebe gegen uns, daß Christus für uns gestorben ist, da wir noch Sünder waren.",
+    "verse_ref": "Römer 5:8",
+    "text_source": "Lutherbibel 1912 · gemeinfrei"
   },
   "q_jesus_026": {
-    "question": "Fülle die Lücke aus: 'Denn es ist ein Gott und ein Mittler zwischen Gott und den Menschen, nämlich der Mensch Christus _____.'",
+    "question": "Fülle die Lücke aus: 'Denn es ist ein Gott und ein Mittler zwischen Gott und den Menschen, nämlich der Mensch Christus _____,'",
     "correct": "Jesus",
-    "wrong": ["Herr", "Heiland", "Messias"],
+    "wrong": [
+      "Herr",
+      "Heiland",
+      "Messias"
+    ],
     "hint": "Der Name des Mittlers",
     "explanation": "Paulus erklärt, dass Jesus der einzige Mittler zwischen Gott und den Menschen ist.",
-    "full_verse": "Denn es ist ein Gott und ein Mittler zwischen Gott und den Menschen, nämlich der Mensch Christus Jesus.",
-    "verse_ref": "1. Timotheus 2:5"
+    "full_verse": "Denn es ist ein Gott und ein Mittler zwischen Gott und den Menschen, nämlich der Mensch Christus Jesus,",
+    "verse_ref": "1. Timotheus 2:5",
+    "text_source": "Lutherbibel 1912 · gemeinfrei"
   },
   "q_jesus_027": {
-    "question": "Fülle die Lücke aus: 'Denn wir haben nicht einen Hohenpriester, der nicht könnte mitleiden mit unsern Schwachheiten, sondern der versucht ist allenthalben gleichwie wir, doch ohne _____.'",
+    "question": "Fülle die Lücke aus: 'Denn wir haben nicht einen Hohenpriester, der nicht könnte Mitleiden haben mit unsern Schwachheiten, sondern der versucht ist allenthalben gleichwie wir, doch ohne _____.'",
     "correct": "Sünde",
-    "wrong": ["Schuld", "Fehler", "Mangel"],
+    "wrong": [
+      "Schuld",
+      "Fehler",
+      "Mangel"
+    ],
     "hint": "Jesus blieb ohne dies",
     "explanation": "Der Schreiber des Hebräerbriefs erklärt, dass Jesus versucht wurde, aber sündlos blieb.",
-    "full_verse": "Denn wir haben nicht einen Hohenpriester, der nicht könnte mitleiden mit unsern Schwachheiten, sondern der versucht ist allenthalben gleichwie wir, doch ohne Sünde.",
-    "verse_ref": "Hebräer 4:15"
+    "full_verse": "Denn wir haben nicht einen Hohenpriester, der nicht könnte Mitleiden haben mit unsern Schwachheiten, sondern der versucht ist allenthalben gleichwie wir, doch ohne Sünde.",
+    "verse_ref": "Hebräer 4:15",
+    "text_source": "Lutherbibel 1912 · gemeinfrei"
   },
   "q_jesus_028": {
-    "question": "Fülle die Lücke aus: 'Und aufsehen auf Jesus, den Anfänger und Vollender des Glaubens; welcher, da er wohl hätte mögen Freude haben, erduldete das Kreuz und achtete der Schande nicht und hat sich gesetzt zur Rechten auf den _____ Gottes.'",
-    "correct": "Thron",
-    "wrong": ["Herrlichkeit", "Gegenwart", "Majestät"],
+    "question": "Fülle die Lücke aus: 'und aufsehen auf Jesum, den Anfänger und Vollender des Glaubens; welcher, da er wohl hätte mögen Freude haben, erduldete das _____ und achtete der Schande nicht und hat sich gesetzt zur Rechten auf den Stuhl Gottes.'",
+    "correct": "Kreuz",
+    "wrong": [
+      "Joch",
+      "Leid",
+      "Los"
+    ],
     "hint": "Wo Jesus jetzt sitzt",
     "explanation": "Jesus erduldete das Kreuz und sitzt jetzt zur Rechten Gottes in Herrlichkeit.",
-    "full_verse": "Und aufsehen auf Jesus, den Anfänger und Vollender des Glaubens; welcher, da er wohl hätte mögen Freude haben, erduldete das Kreuz und achtete der Schande nicht und hat sich gesetzt zur Rechten auf den Thron Gottes.",
-    "verse_ref": "Hebräer 12:2"
+    "full_verse": "und aufsehen auf Jesum, den Anfänger und Vollender des Glaubens; welcher, da er wohl hätte mögen Freude haben, erduldete das Kreuz und achtete der Schande nicht und hat sich gesetzt zur Rechten auf den Stuhl Gottes.",
+    "verse_ref": "Hebräer 12:2",
+    "text_source": "Lutherbibel 1912 · gemeinfrei"
   },
   "q_jesus_029": {
-    "question": "Fülle die Lücke aus: 'Ich bin das A und das O, spricht Gott der Herr, der da ist und der da war und der da kommt, der _____.'",
+    "question": "Fülle die Lücke aus: 'Ich bin das A und das O, der Anfang und das Ende, spricht Gott der HERR, der da ist und der da war und der da kommt, der _____.'",
     "correct": "Allmächtige",
-    "wrong": ["Ewige", "Heilige", "Unendliche"],
+    "wrong": [
+      "Ewige",
+      "Heilige",
+      "Unendliche"
+    ],
     "hint": "Ein Titel, der Gottes Macht betont",
     "explanation": "Gott erklärt sich selbst als Anfang und Ende, der Allmächtige.",
-    "full_verse": "Ich bin das A und das O, spricht Gott der Herr, der da ist und der da war und der da kommt, der Allmächtige.",
-    "verse_ref": "Offenbarung 1:8"
+    "full_verse": "Ich bin das A und das O, der Anfang und das Ende, spricht Gott der HERR, der da ist und der da war und der da kommt, der Allmächtige.",
+    "verse_ref": "Offenbarung 1:8",
+    "text_source": "Lutherbibel 1912 · gemeinfrei"
   },
   "q_jesus_030": {
-    "question": "Fülle die Lücke aus: 'Ich bin das A und das O, der Erste und der Letzte, der Anfang und das _____.'",
+    "question": "Fülle die Lücke aus: 'Ich bin das A und das O, der Anfang und das _____, der Erste und der Letzte.'",
     "correct": "Ende",
-    "wrong": ["Schluss", "Finale", "Abschluss"],
+    "wrong": [
+      "Schluss",
+      "Finale",
+      "Abschluss"
+    ],
     "hint": "Das Gegenteil von Anfang",
     "explanation": "Jesus verwendet drei parallele Ausdrücke, um seine ewige Natur zu erklären.",
-    "full_verse": "Ich bin das A und das O, der Erste und der Letzte, der Anfang und das Ende.",
-    "verse_ref": "Offenbarung 22:13"
+    "full_verse": "Ich bin das A und das O, der Anfang und das Ende, der Erste und der Letzte.",
+    "verse_ref": "Offenbarung 22:13",
+    "text_source": "Lutherbibel 1912 · gemeinfrei"
   },
   "q_jesus_031": {
     "question": "Fülle die Lücke aus: 'Jesus sprach zu ihnen: Wahrlich, wahrlich ich sage euch: Ehe denn Abraham ward, bin _____.'",
     "correct": "ich",
-    "wrong": ["war", "existiert", "lebte"],
+    "wrong": [
+      "war",
+      "existiert",
+      "lebte"
+    ],
     "hint": "Jesus verwendet Gottes Bundesnamen",
     "explanation": "Jesus erklärt seine ewige Existenz mit dem göttlichen Namen 'ICH BIN'.",
     "full_verse": "Jesus sprach zu ihnen: Wahrlich, wahrlich ich sage euch: Ehe denn Abraham ward, bin ich.",
-    "verse_ref": "Johannes 8:58"
+    "verse_ref": "Johannes 8:58",
+    "text_source": "Lutherbibel 1912 · gemeinfrei"
   },
   "q_jesus_032": {
     "question": "Fülle die Lücke aus: 'Und Jesus trat zu ihnen, redete mit ihnen und sprach: Mir ist gegeben alle Gewalt im Himmel und auf _____.'",
     "correct": "Erden",
-    "wrong": ["Welt", "allem", "überall"],
+    "wrong": [
+      "Welt",
+      "allem",
+      "überall"
+    ],
     "hint": "Jesus spricht von sich selbst",
     "explanation": "Der auferstandene Jesus erklärt, dass ihm alle Gewalt im Himmel und auf Erden gegeben ist.",
     "full_verse": "Und Jesus trat zu ihnen, redete mit ihnen und sprach: Mir ist gegeben alle Gewalt im Himmel und auf Erden.",
-    "verse_ref": "Matthäus 28:18"
+    "verse_ref": "Matthäus 28:18",
+    "text_source": "Lutherbibel 1912 · gemeinfrei"
   },
   "q_jesus_033": {
-    "question": "Fülle die Lücke aus: 'Das ist aber das ewige Leben, dass sie dich, der du allein wahrer Gott bist, und den du gesandt hast, Jesus Christus, _____.'",
+    "question": "Fülle die Lücke aus: 'Das ist aber das ewige Leben, daß sie dich, der du allein wahrer Gott bist, und den du gesandt hast, Jesum Christum, _____.'",
     "correct": "erkennen",
-    "wrong": ["glauben", "lieben", "ehren"],
+    "wrong": [
+      "glauben",
+      "lieben",
+      "ehren"
+    ],
     "hint": "Die Handlung des Vaters gegenüber Jesus",
     "explanation": "Jesus definiert ewiges Leben als das Erkennen Gottes und dessen, den er gesandt hat – Jesus Christus.",
-    "full_verse": "Das ist aber das ewige Leben, dass sie dich, der du allein wahrer Gott bist, und den du gesandt hast, Jesus Christus, erkennen.",
-    "verse_ref": "Johannes 17:3"
+    "full_verse": "Das ist aber das ewige Leben, daß sie dich, der du allein wahrer Gott bist, und den du gesandt hast, Jesum Christum, erkennen.",
+    "verse_ref": "Johannes 17:3",
+    "text_source": "Lutherbibel 1912 · gemeinfrei"
   },
   "q_jesus_034": {
-    "question": "Fülle die Lücke aus: 'Denn ich habe euch zuvörderst gegeben, was ich empfangen habe: dass Christus gestorben sei für unsre Sünden nach der Schrift, und dass er begraben sei, und dass er auferstanden sei am _____ Tage.'",
+    "question": "Fülle die Lücke aus: 'Denn ich habe euch zuvörderst gegeben, was ich empfangen habe: daß Christus gestorben sei für unsre Sünden nach der Schrift, und daß er begraben sei, und daß er auferstanden sei am _____ Tage nach der Schrift,'",
     "correct": "dritten",
-    "wrong": ["ersten", "zweiten", "nächsten"],
+    "wrong": [
+      "ersten",
+      "zweiten",
+      "nächsten"
+    ],
     "hint": "Der Tag der Auferstehung",
     "explanation": "Paulus fasst das Evangelium zusammen: Christus starb, wurde begraben und stand am dritten Tag auf.",
-    "full_verse": "Denn ich habe euch zuvörderst gegeben, was ich empfangen habe: dass Christus gestorben sei für unsre Sünden nach der Schrift, und dass er begraben sei, und dass er auferstanden sei am dritten Tage nach der Schrift.",
-    "verse_ref": "1. Korinther 15:3-4"
+    "full_verse": "Denn ich habe euch zuvörderst gegeben, was ich empfangen habe: daß Christus gestorben sei für unsre Sünden nach der Schrift, und daß er begraben sei, und daß er auferstanden sei am dritten Tage nach der Schrift,",
+    "verse_ref": "1. Korinther 15:3-4",
+    "text_source": "Lutherbibel 1912 · gemeinfrei"
   },
   "q_jesus_035": {
-    "question": "Fülle die Lücke aus: 'Denn er hat den, der von keiner Sünde wusste, für uns zur Sünde gemacht, auf dass wir würden in ihm die Gerechtigkeit, die vor _____ gilt.'",
+    "question": "Fülle die Lücke aus: 'Denn er hat den, der von keiner Sünde wußte, für uns zur Sünde gemacht, auf daß wir würden in ihm die Gerechtigkeit, die vor _____ gilt.'",
     "correct": "Gott",
-    "wrong": ["Christus", "Himmel", "ihm"],
+    "wrong": [
+      "Christus",
+      "Himmel",
+      "ihm"
+    ],
     "hint": "Wessen Gerechtigkeit wir empfangen",
     "explanation": "Paulus erklärt den großen Tausch: Christus nahm unsere Sünde, damit wir Gottes Gerechtigkeit empfangen können.",
-    "full_verse": "Denn er hat den, der von keiner Sünde wusste, für uns zur Sünde gemacht, auf dass wir würden in ihm die Gerechtigkeit, die vor Gott gilt.",
-    "verse_ref": "2. Korinther 5:21"
+    "full_verse": "Denn er hat den, der von keiner Sünde wußte, für uns zur Sünde gemacht, auf daß wir würden in ihm die Gerechtigkeit, die vor Gott gilt.",
+    "verse_ref": "2. Korinther 5:21",
+    "text_source": "Lutherbibel 1912 · gemeinfrei"
   },
   "q_jesus_036": {
-    "question": "Fülle die Lücke aus: 'Da aber die Zeit erfüllet ward, sandte Gott seinen Sohn, geboren von einem Weibe und unter das Gesetz getan, auf dass er die, so unter dem Gesetz waren, erlöste, dass wir die _____ empfingen.'",
+    "question": "Fülle die Lücke aus: 'Da aber die Zeit erfüllet ward, sandte Gott seinen Sohn, geboren von einem Weibe und unter das Gesetz getan, auf daß er die, so unter dem Gesetz waren, erlöste, daß wir die _____ empfingen.'",
     "correct": "Kindschaft",
-    "wrong": ["Herrlichkeit", "Himmel", "Gnade"],
+    "wrong": [
+      "Herrlichkeit",
+      "Himmel",
+      "Gnade"
+    ],
     "hint": "Gottes Kinder werden",
     "explanation": "Paulus erklärt, dass Jesus kam, um uns zu erlösen und uns die Adoption als Gottes Kinder zu gewähren.",
-    "full_verse": "Da aber die Zeit erfüllet ward, sandte Gott seinen Sohn, geboren von einem Weibe und unter das Gesetz getan, auf dass er die, so unter dem Gesetz waren, erlöste, dass wir die Kindschaft empfingen.",
-    "verse_ref": "Galater 4:4-5"
+    "full_verse": "Da aber die Zeit erfüllet ward, sandte Gott seinen Sohn, geboren von einem Weibe und unter das Gesetz getan, auf daß er die, so unter dem Gesetz waren, erlöste, daß wir die Kindschaft empfingen.",
+    "verse_ref": "Galater 4:4-5",
+    "text_source": "Lutherbibel 1912 · gemeinfrei"
   },
   "q_jesus_037": {
-    "question": "Fülle die Lücke aus: 'Welche er gewirkt hat in Christo, da er ihn von den Toten auferweckt hat und gesetzt zu seiner Rechten im Himmel über alle Fürstentümer, Gewalt, Macht, _____ und alles, was genannt mag werden.'",
+    "question": "Fülle die Lücke aus: 'welche er gewirkt hat in Christo, da er ihn von den Toten auferweckt hat und gesetzt zu seiner Rechten im Himmel über alle Fürstentümer, Gewalt, Macht, _____ und alles, was genannt mag werden, nicht allein auf dieser Welt, sondern auch in der zukünftigen;'",
     "correct": "Herrschaft",
-    "wrong": ["Ehre", "Kraft", "Thron"],
+    "wrong": [
+      "Ehre",
+      "Kraft",
+      "Thron"
+    ],
     "hint": "Eine Art von Autorität",
     "explanation": "Paulus beschreibt Christi Erhöhung über alle Mächte und Autoritäten.",
-    "full_verse": "Welche er gewirkt hat in Christo, da er ihn von den Toten auferweckt hat und gesetzt zu seiner Rechten im Himmel über alle Fürstentümer, Gewalt, Macht, Herrschaft und alles, was genannt mag werden.",
-    "verse_ref": "Epheser 1:20-21"
+    "full_verse": "welche er gewirkt hat in Christo, da er ihn von den Toten auferweckt hat und gesetzt zu seiner Rechten im Himmel über alle Fürstentümer, Gewalt, Macht, Herrschaft und alles, was genannt mag werden, nicht allein auf dieser Welt, sondern auch in der zukünftigen;",
+    "verse_ref": "Epheser 1:20-21",
+    "text_source": "Lutherbibel 1912 · gemeinfrei"
   },
   "q_jesus_038": {
-    "question": "Fülle die Lücke aus: 'Darum hat ihn auch Gott erhöht und hat ihm einen Namen gegeben, der über alle Namen ist, dass in dem Namen Jesu sich beugen sollen aller derer _____.'",
-    "correct": "Knie",
-    "wrong": ["Häupter", "Herzen", "Seelen"],
+    "question": "Fülle die Lücke aus: 'Darum hat ihn auch Gott erhöht und hat ihm einen Namen gegeben, der über alle Namen ist, daß in dem Namen Jesu sich beugen aller derer _____, die im Himmel und auf Erden und unter der Erde sind, und alle Zungen bekennen sollen, daß Jesus Christus der HERR sei, zur Ehre Gottes, des Vaters.'",
+    "correct": "Kniee",
+    "wrong": [
+      "Herzen",
+      "Häupter",
+      "Hände"
+    ],
     "hint": "Körperteil, das sich in Anbetung beugt",
     "explanation": "Paulus erklärt, dass Gott Jesus erhöhte und ihm den höchsten Namen gab.",
-    "full_verse": "Darum hat ihn auch Gott erhöht und hat ihm einen Namen gegeben, der über alle Namen ist, dass in dem Namen Jesu sich beugen sollen aller derer Knie, die im Himmel und auf Erden und unter der Erde sind.",
-    "verse_ref": "Philipper 2:9-11"
+    "full_verse": "Darum hat ihn auch Gott erhöht und hat ihm einen Namen gegeben, der über alle Namen ist, daß in dem Namen Jesu sich beugen aller derer Kniee, die im Himmel und auf Erden und unter der Erde sind, und alle Zungen bekennen sollen, daß Jesus Christus der HERR sei, zur Ehre Gottes, des Vaters.",
+    "verse_ref": "Philipper 2:9-11",
+    "text_source": "Lutherbibel 1912 · gemeinfrei"
   },
   "q_jesus_039": {
-    "question": "Fülle die Lücke aus: 'Denn in ihm ist alles geschaffen, was im Himmel und auf Erden ist, das Sichtbare und Unsichtbare, es seien Throne oder Herrschaften oder Fürstentümer oder Obrigkeiten; es ist alles durch ihn und zu _____ geschaffen.'",
+    "question": "Fülle die Lücke aus: 'Denn durch ihn ist alles geschaffen, was im Himmel und auf Erden ist, das Sichtbare und das Unsichtbare, es seien Throne oder Herrschaften oder Fürstentümer oder Obrigkeiten; es ist alles durch ihn und zu _____ geschaffen. Und er ist vor allem, und es besteht alles in ihm.'",
     "correct": "ihm",
-    "wrong": ["Gott", "uns", "Ehre"],
+    "wrong": [
+      "Gott",
+      "uns",
+      "Ehre"
+    ],
     "hint": "Alle Schöpfung ist für Christus",
     "explanation": "Paulus erklärt, dass alle Dinge durch Christus und für Christus geschaffen wurden.",
-    "full_verse": "Denn in ihm ist alles geschaffen, was im Himmel und auf Erden ist, das Sichtbare und Unsichtbare, es seien Throne oder Herrschaften oder Fürstentümer oder Obrigkeiten; es ist alles durch ihn und zu ihm geschaffen.",
-    "verse_ref": "Kolosser 1:16-17"
+    "full_verse": "Denn durch ihn ist alles geschaffen, was im Himmel und auf Erden ist, das Sichtbare und das Unsichtbare, es seien Throne oder Herrschaften oder Fürstentümer oder Obrigkeiten; es ist alles durch ihn und zu ihm geschaffen. Und er ist vor allem, und es besteht alles in ihm.",
+    "verse_ref": "Kolosser 1:16-17",
+    "text_source": "Lutherbibel 1912 · gemeinfrei"
   },
   "q_jesus_040": {
-    "question": "Fülle die Lücke aus: 'Welcher unsre Sünden selbst hinaufgetragen hat an seinem Leibe auf das Holz, auf dass wir, der Sünde abgestorben, der Gerechtigkeit leben; durch welches _____ ihr seid heil geworden.'",
+    "question": "Fülle die Lücke aus: 'welcher unsre Sünden selbst hinaufgetragen hat an seinem Leibe auf das Holz, auf daß wir, der Sünde abgestorben, der Gerechtigkeit leben; durch welches _____ ihr seid heil geworden.'",
     "correct": "Wunden",
-    "wrong": ["Blut", "Tod", "Striemen"],
+    "wrong": [
+      "Blut",
+      "Tod",
+      "Striemen"
+    ],
     "hint": "Körperliche Verletzungen",
     "explanation": "Petrus beschreibt, wie Christi Opfer am Kreuz uns Heilung bringt.",
-    "full_verse": "Welcher unsre Sünden selbst hinaufgetragen hat an seinem Leibe auf das Holz, auf dass wir, der Sünde abgestorben, der Gerechtigkeit leben; durch welches Wunden ihr seid heil geworden.",
-    "verse_ref": "1. Petrus 2:24"
+    "full_verse": "welcher unsre Sünden selbst hinaufgetragen hat an seinem Leibe auf das Holz, auf daß wir, der Sünde abgestorben, der Gerechtigkeit leben; durch welches Wunden ihr seid heil geworden.",
+    "verse_ref": "1. Petrus 2:24",
+    "text_source": "Lutherbibel 1912 · gemeinfrei"
   },
   "q_jesus_041": {
-    "question": "Fülle die Lücke aus: 'Meine Kindlein, solches schreibe ich euch, auf dass ihr nicht sündiget. Und ob jemand sündigt, so haben wir einen Fürsprecher bei dem Vater, Jesus Christus, der _____ ist.'",
+    "question": "Fülle die Lücke aus: 'Meine Kindlein, solches schreibe ich euch, auf daß ihr nicht sündiget. Und ob jemand sündigt, so haben wir einen Fürsprecher bei dem Vater, Jesum Christum, der _____ ist.'",
     "correct": "gerecht",
-    "wrong": ["heilig", "treu", "lebendig"],
+    "wrong": [
+      "heilig",
+      "treu",
+      "lebendig"
+    ],
     "hint": "Jesu moralischer Charakter",
     "explanation": "Johannes versichert den Gläubigen, dass Jesus für uns eintritt, wenn wir sündigen.",
-    "full_verse": "Meine Kindlein, solches schreibe ich euch, auf dass ihr nicht sündiget. Und ob jemand sündigt, so haben wir einen Fürsprecher bei dem Vater, Jesus Christus, der gerecht ist.",
-    "verse_ref": "1. Johannes 2:1"
+    "full_verse": "Meine Kindlein, solches schreibe ich euch, auf daß ihr nicht sündiget. Und ob jemand sündigt, so haben wir einen Fürsprecher bei dem Vater, Jesum Christum, der gerecht ist.",
+    "verse_ref": "1. Johannes 2:1",
+    "text_source": "Lutherbibel 1912 · gemeinfrei"
   },
   "q_jesus_042": {
-    "question": "Fülle die Lücke aus: 'Denn uns ist ein Kind geboren, ein Sohn ist uns gegeben, und die Herrschaft ist auf seiner Schulter; er heißt Wunderbar, Rat, Kraft, Held, Ewig-Vater, Friede-_____.'",
-    "correct": "Fürst",
-    "wrong": ["König", "Herr", "Gott"],
+    "question": "Fülle die Lücke aus: 'Denn uns ist ein Kind geboren, ein Sohn ist uns gegeben, und die Herrschaft ist auf seiner Schulter; er heißt Wunderbar, Rat, _____, Ewig-Vater Friedefürst;'",
+    "correct": "Held",
+    "wrong": [
+      "Hirte",
+      "König",
+      "Richter"
+    ],
     "hint": "Das Gegenteil von Krieg",
     "explanation": "Jesaja prophezeit über den Messias mit vier herrlichen Titeln.",
-    "full_verse": "Denn uns ist ein Kind geboren, ein Sohn ist uns gegeben, und die Herrschaft ist auf seiner Schulter; er heißt Wunderbar, Rat, Kraft, Held, Ewig-Vater, Friede-Fürst.",
-    "verse_ref": "Jesaja 9:5"
+    "full_verse": "Denn uns ist ein Kind geboren, ein Sohn ist uns gegeben, und die Herrschaft ist auf seiner Schulter; er heißt Wunderbar, Rat, Held, Ewig-Vater Friedefürst;",
+    "verse_ref": "Jesaja 9:5",
+    "text_source": "Lutherbibel 1912 · gemeinfrei"
   },
   "q_jesus_043": {
-    "question": "Fülle die Lücke aus: 'Aber er ist um unsrer Missetat willen verwundet und um unsrer Sünde willen zerschlagen. Die Strafe liegt auf ihm, auf dass wir Frieden hätten, und durch seine _____ sind wir geheilt.'",
+    "question": "Fülle die Lücke aus: 'Aber er ist um unsrer Missetat willen verwundet und um unsrer Sünde willen zerschlagen. Die Strafe liegt auf ihm, auf daß wir Frieden hätten, und durch seine _____ sind wir geheilt.'",
     "correct": "Wunden",
-    "wrong": ["Blut", "Tod", "Striemen"],
+    "wrong": [
+      "Blut",
+      "Tod",
+      "Striemen"
+    ],
     "hint": "Körperliche Verletzungen",
     "explanation": "Jesaja prophezeit über den leidenden Knecht, der durch seine Wunden Heilung bringt.",
-    "full_verse": "Aber er ist um unsrer Missetat willen verwundet und um unsrer Sünde willen zerschlagen. Die Strafe liegt auf ihm, auf dass wir Frieden hätten, und durch seine Wunden sind wir geheilt.",
-    "verse_ref": "Jesaja 53:5"
+    "full_verse": "Aber er ist um unsrer Missetat willen verwundet und um unsrer Sünde willen zerschlagen. Die Strafe liegt auf ihm, auf daß wir Frieden hätten, und durch seine Wunden sind wir geheilt.",
+    "verse_ref": "Jesaja 53:5",
+    "text_source": "Lutherbibel 1912 · gemeinfrei"
   },
   "q_jesus_044": {
-    "question": "Fülle die Lücke aus: 'Und du, Bethlehem Efrata, die du klein bist unter den Tausenden in Juda, aus dir soll mir kommen, der in Israel Herr sei, welches Ausgang von Anfang und von _____ her gewesen ist.'",
+    "question": "Fülle die Lücke aus: 'Und du Bethlehem Ephrata, die du klein bist unter den Städten in Juda, aus dir soll mir kommen, der in Israel HERR sei, welches Ausgang von Anfang und von _____ her gewesen ist.'",
     "correct": "Ewigkeit",
-    "wrong": ["Tagen", "Zeiten", "Jahren"],
+    "wrong": [
+      "Tagen",
+      "Zeiten",
+      "Jahren"
+    ],
     "hint": "Von langer Zeit her",
     "explanation": "Micha prophezeit, dass der Messias aus Bethlehem kommen würde mit ewigem Ursprung.",
-    "full_verse": "Und du, Bethlehem Efrata, die du klein bist unter den Tausenden in Juda, aus dir soll mir kommen, der in Israel Herr sei, welches Ausgang von Anfang und von Ewigkeit her gewesen ist.",
-    "verse_ref": "Micha 5:1"
+    "full_verse": "Und du Bethlehem Ephrata, die du klein bist unter den Städten in Juda, aus dir soll mir kommen, der in Israel HERR sei, welches Ausgang von Anfang und von Ewigkeit her gewesen ist.",
+    "verse_ref": "Micha 5:1",
+    "text_source": "Lutherbibel 1912 · gemeinfrei"
   },
   "q_jesus_045": {
-    "question": "Fülle die Lücke aus: 'Von der Zeit an fing Jesus an zu predigen und zu sagen: Tut Buße, das _____ ist nahe herbeigekommen!'",
+    "question": "Fülle die Lücke aus: 'Von der Zeit an fing Jesus an, zu predigen und zu sagen: Tut Buße, das _____ ist nahe herbeigekommen!'",
     "correct": "Himmelreich",
-    "wrong": ["Reich Gottes", "Herrlichkeit", "Frieden"],
+    "wrong": [
+      "Reich Gottes",
+      "Herrlichkeit",
+      "Frieden"
+    ],
     "hint": "Wo Gott wohnt",
     "explanation": "Jesus beginnt seinen Dienst mit dem Aufruf zur Buße, da Gottes Reich nahe ist.",
-    "full_verse": "Von der Zeit an fing Jesus an zu predigen und zu sagen: Tut Buße, das Himmelreich ist nahe herbeigekommen!",
-    "verse_ref": "Matthäus 4:17"
+    "full_verse": "Von der Zeit an fing Jesus an, zu predigen und zu sagen: Tut Buße, das Himmelreich ist nahe herbeigekommen!",
+    "verse_ref": "Matthäus 4:17",
+    "text_source": "Lutherbibel 1912 · gemeinfrei"
   },
   "q_jesus_046": {
-    "question": "Fülle die Lücke aus: 'Denn auch des Menschen Sohn ist nicht gekommen, dass er sich dienen lasse, sondern dass er diene und gebe sein Leben zur Erlösung für _____.'",
+    "question": "Fülle die Lücke aus: 'Denn auch des Menschen Sohn ist nicht gekommen, daß er sich dienen lasse, sondern daß er diene und gebe sein Leben zur Bezahlung für _____.'",
     "correct": "viele",
-    "wrong": ["alle", "uns", "Sünder"],
+    "wrong": [
+      "alle",
+      "uns",
+      "Sünder"
+    ],
     "hint": "Eine große Anzahl von Menschen",
     "explanation": "Jesus beschreibt seine Mission als Dienen und sein Leben als Lösegeld zu geben.",
-    "full_verse": "Denn auch des Menschen Sohn ist nicht gekommen, dass er sich dienen lasse, sondern dass er diene und gebe sein Leben zur Erlösung für viele.",
-    "verse_ref": "Markus 10:45"
+    "full_verse": "Denn auch des Menschen Sohn ist nicht gekommen, daß er sich dienen lasse, sondern daß er diene und gebe sein Leben zur Bezahlung für viele.",
+    "verse_ref": "Markus 10:45",
+    "text_source": "Lutherbibel 1912 · gemeinfrei"
   },
   "q_jesus_047": {
-    "question": "Fülle die Lücke aus: 'Und sprach zu ihnen: Also ist's geschrieben, und also musste Christus leiden und auferstehen von den Toten am dritten Tage und predigen lassen in seinem Namen Buße und Vergebung der Sünden unter allen _____.'",
+    "question": "Fülle die Lücke aus: 'und er sprach zu ihnen: Also ist's geschrieben, und also mußte Christus leiden und auferstehen von den Toten am dritten Tage und predigen lassen in seinem Namen Buße und Vergebung der Sünden unter allen _____ und anheben zu Jerusalem.'",
     "correct": "Völkern",
-    "wrong": ["Menschen", "Leuten", "Ländern"],
+    "wrong": [
+      "Menschen",
+      "Leuten",
+      "Ländern"
+    ],
     "hint": "Alle ethnischen Gruppen",
     "explanation": "Der auferstandene Jesus erklärt, dass das Evangelium allen Völkern gepredigt werden würde.",
-    "full_verse": "Und sprach zu ihnen: Also ist's geschrieben, und also musste Christus leiden und auferstehen von den Toten am dritten Tage und predigen lassen in seinem Namen Buße und Vergebung der Sünden unter allen Völkern und anheben zu Jerusalem.",
-    "verse_ref": "Lukas 24:46-47"
+    "full_verse": "und er sprach zu ihnen: Also ist's geschrieben, und also mußte Christus leiden und auferstehen von den Toten am dritten Tage und predigen lassen in seinem Namen Buße und Vergebung der Sünden unter allen Völkern und anheben zu Jerusalem.",
+    "verse_ref": "Lukas 24:46-47",
+    "text_source": "Lutherbibel 1912 · gemeinfrei"
   },
   "q_jesus_048": {
-    "question": "Fülle die Lücke aus: 'Wahrlich, wahrlich ich sage euch: Wer mein Wort hört und glaubt dem, der mich gesandt hat, der hat das ewige Leben und kommt nicht in das Gericht, sondern er ist vom Tode zum _____ hindurchgedrungen.'",
+    "question": "Fülle die Lücke aus: 'Wahrlich, wahrlich, ich sage euch: Wer mein Wort hört und glaubt dem, der mich gesandt hat, der hat das ewige Leben und kommt nicht in das Gericht, sondern er ist vom Tode zum _____ hindurchgedrungen.'",
     "correct": "Leben",
-    "wrong": ["Herrlichkeit", "Himmel", "Frieden"],
+    "wrong": [
+      "Herrlichkeit",
+      "Himmel",
+      "Frieden"
+    ],
     "hint": "Das Gegenteil von Tod",
     "explanation": "Jesus verspricht ewiges Leben denen, die glauben, vom Tod zum Leben übergehend.",
-    "full_verse": "Wahrlich, wahrlich ich sage euch: Wer mein Wort hört und glaubt dem, der mich gesandt hat, der hat das ewige Leben und kommt nicht in das Gericht, sondern er ist vom Tode zum Leben hindurchgedrungen.",
-    "verse_ref": "Johannes 5:24"
+    "full_verse": "Wahrlich, wahrlich, ich sage euch: Wer mein Wort hört und glaubt dem, der mich gesandt hat, der hat das ewige Leben und kommt nicht in das Gericht, sondern er ist vom Tode zum Leben hindurchgedrungen.",
+    "verse_ref": "Johannes 5:24",
+    "text_source": "Lutherbibel 1912 · gemeinfrei"
   },
   "q_jesus_049": {
-    "question": "Fülle die Lücke aus: 'Euer Herz erschrecke nicht! Glaubet an Gott und glaubet an mich! In meines Vaters Hause sind viele Wohnungen. Wenn es nicht so wäre, so wollte ich zu euch sagen: Ich gehe hin, euch die _____ zu bereiten.'",
+    "question": "Fülle die Lücke aus: 'Und er sprach zu seinen Jüngern: Euer Herz erschrecke nicht! Glaubet an Gott und glaubet an mich! In meines Vaters Hause sind viele Wohnungen. Wenn es nicht so wäre, so wollte ich zu euch sagen: Ich gehe hin euch die _____ zu bereiten. Und wenn ich hingehe euch die Stätte zu bereiten, so will ich wiederkommen und euch zu mir nehmen, auf daß ihr seid, wo ich bin.'",
     "correct": "Stätte",
-    "wrong": ["Wohnung", "Heim", "Haus"],
+    "wrong": [
+      "Wohnung",
+      "Heim",
+      "Haus"
+    ],
     "hint": "Ein für uns vorbereiteter Ort",
     "explanation": "Jesus tröstet seine Jünger mit der Verheißung, einen Ort für sie vorzubereiten.",
-    "full_verse": "Euer Herz erschrecke nicht! Glaubet an Gott und glaubet an mich! In meines Vaters Hause sind viele Wohnungen. Wenn es nicht so wäre, so wollte ich zu euch sagen: Ich gehe hin, euch die Stätte zu bereiten.",
-    "verse_ref": "Johannes 14:1-3"
+    "full_verse": "Und er sprach zu seinen Jüngern: Euer Herz erschrecke nicht! Glaubet an Gott und glaubet an mich! In meines Vaters Hause sind viele Wohnungen. Wenn es nicht so wäre, so wollte ich zu euch sagen: Ich gehe hin euch die Stätte zu bereiten. Und wenn ich hingehe euch die Stätte zu bereiten, so will ich wiederkommen und euch zu mir nehmen, auf daß ihr seid, wo ich bin.",
+    "verse_ref": "Johannes 14:1-3",
+    "text_source": "Lutherbibel 1912 · gemeinfrei"
   },
   "q_jesus_050": {
     "question": "Fülle die Lücke aus: 'Siehe, ich stehe vor der Tür und klopfe an. So jemand meine Stimme hören wird und die Tür auftun, zu dem werde ich eingehen und das Abendmahl mit ihm halten und er mit _____.'",
     "correct": "mir",
-    "wrong": ["uns", "ihnen", "Gott"],
+    "wrong": [
+      "uns",
+      "ihnen",
+      "Gott"
+    ],
     "hint": "Jesus bietet Gemeinschaft an",
     "explanation": "Jesus bietet enge Gemeinschaft jedem an, der ihm die Tür öffnet.",
     "full_verse": "Siehe, ich stehe vor der Tür und klopfe an. So jemand meine Stimme hören wird und die Tür auftun, zu dem werde ich eingehen und das Abendmahl mit ihm halten und er mit mir.",
-    "verse_ref": "Offenbarung 3:20"
+    "verse_ref": "Offenbarung 3:20",
+    "text_source": "Lutherbibel 1912 · gemeinfrei"
   }
 }

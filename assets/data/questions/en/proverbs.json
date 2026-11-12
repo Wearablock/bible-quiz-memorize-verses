@@ -1,6 +1,6 @@
 {
   "q_proverbs_001": {
-    "question": "Fill in the blank: 'Trust in the LORD with all your heart and lean not on your own _____; in all your ways submit to him, and he will make your paths straight.'",
+    "question": "Fill in the blank: 'Trust in the LORD with all your heart, and don’t lean on your own _____. In all your ways acknowledge him, and he will make your paths straight.'",
     "correct": "understanding",
     "wrong": [
       "wisdom",
@@ -9,11 +9,12 @@
     ],
     "hint": "This word relates to human intellect and reasoning",
     "explanation": "We are called to trust God completely rather than relying on our own limited human understanding.",
-    "full_verse": "Trust in the LORD with all your heart and lean not on your own understanding; in all your ways submit to him, and he will make your paths straight.",
-    "verse_ref": "Proverbs 3:5-6"
+    "full_verse": "Trust in the LORD with all your heart, and don’t lean on your own understanding. In all your ways acknowledge him, and he will make your paths straight.",
+    "verse_ref": "Proverbs 3:5-6",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_proverbs_002": {
-    "question": "Fill in the blank: 'The fear of the LORD is the beginning of _____; fools despise wisdom and instruction.'",
+    "question": "Fill in the blank: 'The fear of the LORD is the beginning of _____, but the foolish despise wisdom and instruction.'",
     "correct": "knowledge",
     "wrong": [
       "wisdom",
@@ -22,24 +23,26 @@
     ],
     "hint": "This is what fools despise along with instruction",
     "explanation": "Reverence for God is the foundation of all true knowledge.",
-    "full_verse": "The fear of the LORD is the beginning of knowledge, but fools despise wisdom and instruction.",
-    "verse_ref": "Proverbs 1:7"
+    "full_verse": "The fear of the LORD is the beginning of knowledge, but the foolish despise wisdom and instruction.",
+    "verse_ref": "Proverbs 1:7",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_proverbs_003": {
-    "question": "Fill in the blank: 'Start _____ in the way they should go, and even when they are old they will not turn from it.'",
-    "correct": "children",
+    "question": "Fill in the blank: 'Train up a _____ in the way he should go, and when he is old he will not depart from it.'",
+    "correct": "child",
     "wrong": [
+      "son",
       "youth",
-      "disciples",
-      "believers"
+      "servant"
     ],
     "hint": "This refers to young ones being raised",
     "explanation": "Early spiritual training has lasting effects throughout a person's life.",
-    "full_verse": "Start children in the way they should go, and even when they are old they will not turn from it.",
-    "verse_ref": "Proverbs 22:6"
+    "full_verse": "Train up a child in the way he should go, and when he is old he will not depart from it.",
+    "verse_ref": "Proverbs 22:6",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_proverbs_004": {
-    "question": "Fill in the blank: 'Commit to the LORD whatever you do, and he will establish your _____.'",
+    "question": "Fill in the blank: 'Commit your deeds to the LORD, and your _____ shall succeed.'",
     "correct": "plans",
     "wrong": [
       "ways",
@@ -48,24 +51,26 @@
     ],
     "hint": "This word refers to your intentions for the future",
     "explanation": "When we dedicate our work to God, He guides and establishes our intentions.",
-    "full_verse": "Commit to the LORD whatever you do, and he will establish your plans.",
-    "verse_ref": "Proverbs 16:3"
+    "full_verse": "Commit your deeds to the LORD, and your plans shall succeed.",
+    "verse_ref": "Proverbs 16:3",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_proverbs_005": {
-    "question": "Fill in the blank: 'Let love and _____ never leave you; bind them around your neck, write them on the tablet of your heart.'",
-    "correct": "faithfulness",
+    "question": "Fill in the blank: 'Don’t let _____ and truth forsake you. Bind them around your neck. Write them on the tablet of your heart.'",
+    "correct": "kindness",
     "wrong": [
-      "truth",
+      "wisdom",
       "mercy",
-      "kindness"
+      "peace"
     ],
     "hint": "This virtue relates to being loyal and reliable",
     "explanation": "Love and faithfulness should be constant companions, shaping our character.",
-    "full_verse": "Let love and faithfulness never leave you; bind them around your neck, write them on the tablet of your heart.",
-    "verse_ref": "Proverbs 3:3"
+    "full_verse": "Don’t let kindness and truth forsake you. Bind them around your neck. Write them on the tablet of your heart.",
+    "verse_ref": "Proverbs 3:3",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_proverbs_006": {
-    "question": "Fill in the blank: 'Above all else, guard your _____, for everything you do flows from it.'",
+    "question": "Fill in the blank: 'Keep your _____ with all diligence, for out of it is the wellspring of life.'",
     "correct": "heart",
     "wrong": [
       "mind",
@@ -74,11 +79,12 @@
     ],
     "hint": "This is the center of your being and emotions",
     "explanation": "The heart is the wellspring of life, affecting all our thoughts, words, and actions.",
-    "full_verse": "Above all else, guard your heart, for everything you do flows from it.",
-    "verse_ref": "Proverbs 4:23"
+    "full_verse": "Keep your heart with all diligence, for out of it is the wellspring of life.",
+    "verse_ref": "Proverbs 4:23",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_proverbs_007": {
-    "question": "Fill in the blank: 'The name of the LORD is a fortified _____; the righteous run to it and are safe.'",
+    "question": "Fill in the blank: 'The LORD’s name is a strong _____: the righteous run to him, and are safe.'",
     "correct": "tower",
     "wrong": [
       "city",
@@ -87,24 +93,26 @@
     ],
     "hint": "This is a tall structure used for defense",
     "explanation": "God's name represents His character and power, providing protection for those who trust Him.",
-    "full_verse": "The name of the LORD is a fortified tower; the righteous run to it and are safe.",
-    "verse_ref": "Proverbs 18:10"
+    "full_verse": "The LORD’s name is a strong tower: the righteous run to him, and are safe.",
+    "verse_ref": "Proverbs 18:10",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_proverbs_008": {
-    "question": "Fill in the blank: 'As iron sharpens iron, so one person sharpens _____.'",
-    "correct": "another",
+    "question": "Fill in the blank: '_____ sharpens iron; so a man sharpens his friend’s countenance.'",
+    "correct": "Iron",
     "wrong": [
-      "himself",
-      "others",
-      "friends"
+      "Steel",
+      "Stone",
+      "Fire"
     ],
     "hint": "This refers to a single other individual",
     "explanation": "Healthy relationships help us grow and improve through mutual encouragement and challenge.",
-    "full_verse": "As iron sharpens iron, so one person sharpens another.",
-    "verse_ref": "Proverbs 27:17"
+    "full_verse": "Iron sharpens iron; so a man sharpens his friend’s countenance.",
+    "verse_ref": "Proverbs 27:17",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_proverbs_009": {
-    "question": "Fill in the blank: 'Charm is deceptive, and beauty is fleeting; but a woman who fears the LORD is to be _____.'",
+    "question": "Fill in the blank: 'Charm is deceitful, and beauty is vain; but a woman who fears the LORD, she shall be _____.'",
     "correct": "praised",
     "wrong": [
       "honored",
@@ -113,37 +121,40 @@
     ],
     "hint": "This means to be commended or celebrated",
     "explanation": "True worth is found in reverence for God, not outward appearance.",
-    "full_verse": "Charm is deceptive, and beauty is fleeting; but a woman who fears the LORD is to be praised.",
-    "verse_ref": "Proverbs 31:30"
+    "full_verse": "Charm is deceitful, and beauty is vain; but a woman who fears the LORD, she shall be praised.",
+    "verse_ref": "Proverbs 31:30",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_proverbs_010": {
-    "question": "Fill in the blank: 'A generous person will _____; whoever refreshes others will be refreshed.'",
-    "correct": "prosper",
+    "question": "Fill in the blank: 'The liberal soul shall be made fat. He who waters shall be _____ also himself.'",
+    "correct": "watered",
     "wrong": [
-      "thrive",
-      "succeed",
-      "flourish"
+      "blessed",
+      "rewarded",
+      "filled"
     ],
     "hint": "This means to do well or succeed",
     "explanation": "Generosity brings blessings back to the giver.",
-    "full_verse": "A generous person will prosper; whoever refreshes others will be refreshed.",
-    "verse_ref": "Proverbs 11:25"
+    "full_verse": "The liberal soul shall be made fat. He who waters shall be watered also himself.",
+    "verse_ref": "Proverbs 11:25",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_proverbs_011": {
-    "question": "Fill in the blank: 'Honor the LORD with your wealth, with the _____ of all your crops.'",
-    "correct": "firstfruits",
+    "question": "Fill in the blank: 'Honor the LORD with your _____, with the first fruits of all your increase;'",
+    "correct": "substance",
     "wrong": [
-      "best",
-      "tithe",
-      "harvest"
+      "heart",
+      "time",
+      "strength"
     ],
     "hint": "This refers to the first portion of your harvest",
     "explanation": "Giving God the first and best of our income shows trust and gratitude.",
-    "full_verse": "Honor the LORD with your wealth, with the firstfruits of all your crops.",
-    "verse_ref": "Proverbs 3:9"
+    "full_verse": "Honor the LORD with your substance, with the first fruits of all your increase;",
+    "verse_ref": "Proverbs 3:9",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_proverbs_012": {
-    "question": "Fill in the blank: 'Hatred stirs up conflict, but love covers over all _____.'",
+    "question": "Fill in the blank: 'Hatred stirs up strife, but love covers all _____.'",
     "correct": "wrongs",
     "wrong": [
       "sins",
@@ -152,37 +163,40 @@
     ],
     "hint": "This refers to mistakes or offenses",
     "explanation": "Love chooses to forgive rather than hold grudges.",
-    "full_verse": "Hatred stirs up conflict, but love covers over all wrongs.",
-    "verse_ref": "Proverbs 10:12"
+    "full_verse": "Hatred stirs up strife, but love covers all wrongs.",
+    "verse_ref": "Proverbs 10:12",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_proverbs_013": {
-    "question": "Fill in the blank: 'When pride comes, then comes _____; but with humility comes wisdom.'",
-    "correct": "disgrace",
+    "question": "Fill in the blank: 'When pride comes, then comes _____, but with humility comes wisdom.'",
+    "correct": "shame",
     "wrong": [
-      "shame",
-      "downfall",
-      "destruction"
+      "sorrow",
+      "ruin",
+      "loss"
     ],
     "hint": "This is the opposite of honor",
     "explanation": "Pride leads to shame, while humility leads to wisdom.",
-    "full_verse": "When pride comes, then comes disgrace, but with humility comes wisdom.",
-    "verse_ref": "Proverbs 11:2"
+    "full_verse": "When pride comes, then comes shame, but with humility comes wisdom.",
+    "verse_ref": "Proverbs 11:2",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_proverbs_014": {
-    "question": "Fill in the blank: 'Anxiety weighs down the heart, but a kind word cheers it _____.'",
-    "correct": "up",
+    "question": "Fill in the blank: 'Anxiety in a man’s heart weighs it down, but a kind word makes it _____.'",
+    "correct": "glad",
     "wrong": [
-      "along",
-      "greatly",
-      "always"
+      "strong",
+      "light",
+      "whole"
     ],
     "hint": "This small word indicates the direction of lifting",
     "explanation": "Encouraging words have the power to lift spirits weighed down by worry.",
-    "full_verse": "Anxiety weighs down the heart, but a kind word cheers it up.",
-    "verse_ref": "Proverbs 12:25"
+    "full_verse": "Anxiety in a man’s heart weighs it down, but a kind word makes it glad.",
+    "verse_ref": "Proverbs 12:25",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_proverbs_015": {
-    "question": "Fill in the blank: 'Hope deferred makes the heart sick, but a longing fulfilled is a tree of _____.'",
+    "question": "Fill in the blank: 'Hope deferred makes the heart sick, but when longing is fulfilled, it is a tree of _____.'",
     "correct": "life",
     "wrong": [
       "joy",
@@ -191,11 +205,12 @@
     ],
     "hint": "This is what the tree provides",
     "explanation": "Delayed hopes can be discouraging, but fulfilled desires bring vitality and joy.",
-    "full_verse": "Hope deferred makes the heart sick, but a longing fulfilled is a tree of life.",
-    "verse_ref": "Proverbs 13:12"
+    "full_verse": "Hope deferred makes the heart sick, but when longing is fulfilled, it is a tree of life.",
+    "verse_ref": "Proverbs 13:12",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_proverbs_016": {
-    "question": "Fill in the blank: 'There is a way that appears to be right, but in the end it leads to _____.'",
+    "question": "Fill in the blank: 'There is a way which seems right to a man, but in the end it leads to _____.'",
     "correct": "death",
     "wrong": [
       "ruin",
@@ -204,8 +219,9 @@
     ],
     "hint": "This is the ultimate consequence",
     "explanation": "Human judgment can be deceived; what seems right may lead to destruction.",
-    "full_verse": "There is a way that appears to be right, but in the end it leads to death.",
-    "verse_ref": "Proverbs 14:12"
+    "full_verse": "There is a way which seems right to a man, but in the end it leads to death.",
+    "verse_ref": "Proverbs 14:12",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_proverbs_017": {
     "question": "Fill in the blank: 'A gentle answer turns away wrath, but a harsh word stirs up _____.'",
@@ -218,10 +234,11 @@
     "hint": "This emotion is provoked by harsh words",
     "explanation": "How we respond can either defuse or escalate conflict.",
     "full_verse": "A gentle answer turns away wrath, but a harsh word stirs up anger.",
-    "verse_ref": "Proverbs 15:1"
+    "verse_ref": "Proverbs 15:1",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_proverbs_018": {
-    "question": "Fill in the blank: 'In their hearts humans plan their course, but the LORD establishes their _____.'",
+    "question": "Fill in the blank: 'A man’s heart plans his course, but the LORD directs his _____.'",
     "correct": "steps",
     "wrong": [
       "paths",
@@ -230,11 +247,12 @@
     ],
     "hint": "This refers to individual movements forward",
     "explanation": "We can make plans, but God ultimately directs our path.",
-    "full_verse": "In their hearts humans plan their course, but the LORD establishes their steps.",
-    "verse_ref": "Proverbs 16:9"
+    "full_verse": "A man’s heart plans his course, but the LORD directs his steps.",
+    "verse_ref": "Proverbs 16:9",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_proverbs_019": {
-    "question": "Fill in the blank: 'A friend loves at all times, and a brother is born for a time of _____.'",
+    "question": "Fill in the blank: 'A friend loves at all times; and a brother is born for _____.'",
     "correct": "adversity",
     "wrong": [
       "trouble",
@@ -243,11 +261,12 @@
     ],
     "hint": "This word means difficult circumstances",
     "explanation": "True friends and family are there during difficult times.",
-    "full_verse": "A friend loves at all times, and a brother is born for a time of adversity.",
-    "verse_ref": "Proverbs 17:17"
+    "full_verse": "A friend loves at all times; and a brother is born for adversity.",
+    "verse_ref": "Proverbs 17:17",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_proverbs_020": {
-    "question": "Fill in the blank: 'One who has unreliable friends soon comes to ruin, but there is a friend who sticks closer than a _____.'",
+    "question": "Fill in the blank: 'A man of many companions may be ruined, but there is a friend who sticks closer than a _____.'",
     "correct": "brother",
     "wrong": [
       "father",
@@ -256,24 +275,26 @@
     ],
     "hint": "This is a male family member",
     "explanation": "True friendship can be even closer than family bonds.",
-    "full_verse": "One who has unreliable friends soon comes to ruin, but there is a friend who sticks closer than a brother.",
-    "verse_ref": "Proverbs 18:24"
+    "full_verse": "A man of many companions may be ruined, but there is a friend who sticks closer than a brother.",
+    "verse_ref": "Proverbs 18:24",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_proverbs_021": {
-    "question": "Fill in the blank: 'Many are the plans in a person's heart, but it is the LORD's _____ that prevails.'",
-    "correct": "purpose",
+    "question": "Fill in the blank: 'There are many plans in a man’s heart, but the LORD’s _____ will prevail.'",
+    "correct": "counsel",
     "wrong": [
-      "will",
-      "plan",
+      "word",
+      "hand",
       "way"
     ],
     "hint": "This refers to God's intention or design",
     "explanation": "Human plans are many, but God's sovereign purpose will ultimately be accomplished.",
-    "full_verse": "Many are the plans in a person's heart, but it is the LORD's purpose that prevails.",
-    "verse_ref": "Proverbs 19:21"
+    "full_verse": "There are many plans in a man’s heart, but the LORD’s counsel will prevail.",
+    "verse_ref": "Proverbs 19:21",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_proverbs_022": {
-    "question": "Fill in the blank: 'The righteous lead blameless lives; blessed are their _____ after them.'",
+    "question": "Fill in the blank: 'A righteous man walks in integrity. Blessed are his _____ after him.'",
     "correct": "children",
     "wrong": [
       "families",
@@ -282,24 +303,26 @@
     ],
     "hint": "These are the sons and daughters",
     "explanation": "A righteous life leaves a positive legacy for future generations.",
-    "full_verse": "The righteous lead blameless lives; blessed are their children after them.",
-    "verse_ref": "Proverbs 20:7"
+    "full_verse": "A righteous man walks in integrity. Blessed are his children after him.",
+    "verse_ref": "Proverbs 20:7",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_proverbs_023": {
-    "question": "Fill in the blank: 'Whoever pursues righteousness and love finds life, _____, and honor.'",
-    "correct": "prosperity",
+    "question": "Fill in the blank: 'He who follows after righteousness and kindness finds _____, righteousness, and honor.'",
+    "correct": "life",
     "wrong": [
       "peace",
-      "joy",
-      "blessing"
+      "wealth",
+      "rest"
     ],
     "hint": "This word means success and flourishing",
     "explanation": "Pursuing righteousness and love leads to a full and blessed life.",
-    "full_verse": "Whoever pursues righteousness and love finds life, prosperity, and honor.",
-    "verse_ref": "Proverbs 21:21"
+    "full_verse": "He who follows after righteousness and kindness finds life, righteousness, and honor.",
+    "verse_ref": "Proverbs 21:21",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_proverbs_024": {
-    "question": "Fill in the blank: 'A good name is more desirable than great _____; to be esteemed is better than silver or gold.'",
+    "question": "Fill in the blank: 'A good name is more desirable than great _____, and loving favor is better than silver and gold.'",
     "correct": "riches",
     "wrong": [
       "wealth",
@@ -308,11 +331,12 @@
     ],
     "hint": "This word refers to abundant wealth",
     "explanation": "Character and reputation are more valuable than material wealth.",
-    "full_verse": "A good name is more desirable than great riches; to be esteemed is better than silver or gold.",
-    "verse_ref": "Proverbs 22:1"
+    "full_verse": "A good name is more desirable than great riches, and loving favor is better than silver and gold.",
+    "verse_ref": "Proverbs 22:1",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_proverbs_025": {
-    "question": "Fill in the blank: 'Apply your heart to instruction and your ears to words of _____.'",
+    "question": "Fill in the blank: 'Apply your heart to instruction, and your ears to the words of _____.'",
     "correct": "knowledge",
     "wrong": [
       "wisdom",
@@ -321,11 +345,12 @@
     ],
     "hint": "This is what instruction aims to impart",
     "explanation": "We should eagerly receive both instruction and knowledge.",
-    "full_verse": "Apply your heart to instruction and your ears to words of knowledge.",
-    "verse_ref": "Proverbs 23:12"
+    "full_verse": "Apply your heart to instruction, and your ears to the words of knowledge.",
+    "verse_ref": "Proverbs 23:12",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_proverbs_026": {
-    "question": "Fill in the blank: 'For though the righteous fall seven times, they rise _____; but the wicked stumble when calamity strikes.'",
+    "question": "Fill in the blank: 'for a righteous man falls seven times and rises up _____, but the wicked are overthrown by calamity.'",
     "correct": "again",
     "wrong": [
       "up",
@@ -334,11 +359,12 @@
     ],
     "hint": "This word indicates repetition after falling",
     "explanation": "The righteous demonstrate resilience, getting back up after failures.",
-    "full_verse": "For though the righteous fall seven times, they rise again, but the wicked stumble when calamity strikes.",
-    "verse_ref": "Proverbs 24:16"
+    "full_verse": "for a righteous man falls seven times and rises up again, but the wicked are overthrown by calamity.",
+    "verse_ref": "Proverbs 24:16",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_proverbs_027": {
-    "question": "Fill in the blank: 'A word aptly spoken is like apples of gold in settings of _____.'",
+    "question": "Fill in the blank: 'A word fitly spoken is like apples of gold in settings of _____.'",
     "correct": "silver",
     "wrong": [
       "gold",
@@ -347,11 +373,12 @@
     ],
     "hint": "This precious metal provides the setting",
     "explanation": "Well-timed, appropriate words are beautiful and valuable.",
-    "full_verse": "A word aptly spoken is like apples of gold in settings of silver.",
-    "verse_ref": "Proverbs 25:11"
+    "full_verse": "A word fitly spoken is like apples of gold in settings of silver.",
+    "verse_ref": "Proverbs 25:11",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_proverbs_028": {
-    "question": "Fill in the blank: 'Without wood a fire goes out; without a _____ a quarrel dies down.'",
+    "question": "Fill in the blank: 'For lack of wood a fire goes out. Without _____, a quarrel dies down.'",
     "correct": "gossip",
     "wrong": [
       "rumor",
@@ -360,11 +387,12 @@
     ],
     "hint": "This refers to someone who spreads rumors",
     "explanation": "Conflict is sustained by those who spread negative talk about others.",
-    "full_verse": "Without wood a fire goes out; without a gossip a quarrel dies down.",
-    "verse_ref": "Proverbs 26:20"
+    "full_verse": "For lack of wood a fire goes out. Without gossip, a quarrel dies down.",
+    "verse_ref": "Proverbs 26:20",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_proverbs_029": {
-    "question": "Fill in the blank: 'Do not boast about _____; for you do not know what a day may bring.'",
+    "question": "Fill in the blank: 'Don’t boast about _____; for you don’t know what a day may bring.'",
     "correct": "tomorrow",
     "wrong": [
       "yourself",
@@ -373,11 +401,12 @@
     ],
     "hint": "This refers to the next day",
     "explanation": "We should not presume upon the future, as it is uncertain.",
-    "full_verse": "Do not boast about tomorrow, for you do not know what a day may bring.",
-    "verse_ref": "Proverbs 27:1"
+    "full_verse": "Don’t boast about tomorrow; for you don’t know what a day may bring.",
+    "verse_ref": "Proverbs 27:1",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_proverbs_030": {
-    "question": "Fill in the blank: 'Whoever conceals their sins does not prosper, but the one who confesses and renounces them finds _____.'",
+    "question": "Fill in the blank: 'He who conceals his sins doesn’t prosper, but whoever confesses and renounces them finds _____.'",
     "correct": "mercy",
     "wrong": [
       "grace",
@@ -386,11 +415,12 @@
     ],
     "hint": "This is compassionate treatment",
     "explanation": "Confession and repentance lead to God's mercy.",
-    "full_verse": "Whoever conceals their sins does not prosper, but the one who confesses and renounces them finds mercy.",
-    "verse_ref": "Proverbs 28:13"
+    "full_verse": "He who conceals his sins doesn’t prosper, but whoever confesses and renounces them finds mercy.",
+    "verse_ref": "Proverbs 28:13",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_proverbs_031": {
-    "question": "Fill in the blank: 'Fear of man will prove to be a _____; but whoever trusts in the LORD is kept safe.'",
+    "question": "Fill in the blank: 'The fear of man proves to be a _____, but whoever puts his trust in the LORD is kept safe.'",
     "correct": "snare",
     "wrong": [
       "trap",
@@ -399,11 +429,12 @@
     ],
     "hint": "This is something that catches and traps",
     "explanation": "Being controlled by what others think can trap us, but trusting God brings security.",
-    "full_verse": "Fear of man will prove to be a snare, but whoever trusts in the LORD is kept safe.",
-    "verse_ref": "Proverbs 29:25"
+    "full_verse": "The fear of man proves to be a snare, but whoever puts his trust in the LORD is kept safe.",
+    "verse_ref": "Proverbs 29:25",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_proverbs_032": {
-    "question": "Fill in the blank: 'Every word of God is _____; he is a shield to those who take refuge in him.'",
+    "question": "Fill in the blank: '“Every word of God is _____. He is a shield to those who take refuge in him.'",
     "correct": "flawless",
     "wrong": [
       "pure",
@@ -412,11 +443,12 @@
     ],
     "hint": "This means without any defects",
     "explanation": "God's Word is completely reliable and trustworthy.",
-    "full_verse": "Every word of God is flawless; he is a shield to those who take refuge in him.",
-    "verse_ref": "Proverbs 30:5"
+    "full_verse": "“Every word of God is flawless. He is a shield to those who take refuge in him.",
+    "verse_ref": "Proverbs 30:5",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_proverbs_033": {
-    "question": "Fill in the blank: 'For the LORD gives wisdom; from his mouth come knowledge and _____.'",
+    "question": "Fill in the blank: 'For the LORD gives wisdom. Out of his mouth comes knowledge and _____.'",
     "correct": "understanding",
     "wrong": [
       "truth",
@@ -425,24 +457,26 @@
     ],
     "hint": "This is the ability to comprehend",
     "explanation": "True wisdom, knowledge, and understanding all come from God.",
-    "full_verse": "For the LORD gives wisdom; from his mouth come knowledge and understanding.",
-    "verse_ref": "Proverbs 2:6"
+    "full_verse": "For the LORD gives wisdom. Out of his mouth comes knowledge and understanding.",
+    "verse_ref": "Proverbs 2:6",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_proverbs_034": {
-    "question": "Fill in the blank: 'My son, do not despise the LORD's discipline, and do not resent his _____.'",
-    "correct": "rebuke",
+    "question": "Fill in the blank: 'My son, don’t despise the LORD’s _____, neither be weary of his correction;'",
+    "correct": "discipline",
     "wrong": [
-      "correction",
-      "punishment",
-      "guidance"
+      "word",
+      "law",
+      "way"
     ],
     "hint": "This is a sharp expression of disapproval",
     "explanation": "God disciplines those He loves, and we should accept His correction.",
-    "full_verse": "My son, do not despise the LORD's discipline, and do not resent his rebuke, because the LORD disciplines those he loves, as a father the son he delights in.",
-    "verse_ref": "Proverbs 3:11-12"
+    "full_verse": "My son, don’t despise the LORD’s discipline, neither be weary of his correction; for whom the LORD loves, he corrects, even as a father reproves the son in whom he delights.",
+    "verse_ref": "Proverbs 3:11-12",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_proverbs_035": {
-    "question": "Fill in the blank: 'The beginning of wisdom is this: Get _____. Though it cost all you have, get understanding.'",
+    "question": "Fill in the blank: 'Wisdom is supreme. Get _____. Yes, though it costs all your possessions, get understanding.'",
     "correct": "wisdom",
     "wrong": [
       "knowledge",
@@ -451,24 +485,26 @@
     ],
     "hint": "This is what the verse says to obtain",
     "explanation": "Wisdom is so valuable that it's worth pursuing at any cost.",
-    "full_verse": "The beginning of wisdom is this: Get wisdom. Though it cost all you have, get understanding.",
-    "verse_ref": "Proverbs 4:7"
+    "full_verse": "Wisdom is supreme. Get wisdom. Yes, though it costs all your possessions, get understanding.",
+    "verse_ref": "Proverbs 4:7",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_proverbs_036": {
-    "question": "Fill in the blank: 'There are six things the LORD hates, seven that are detestable to him: haughty eyes, a lying tongue, hands that shed innocent blood, a heart that devises wicked schemes, feet that are quick to rush into _____, a false witness who pours out lies, and a person who stirs up conflict in the community.'",
-    "correct": "evil",
+    "question": "Fill in the blank: 'There are six things which the LORD hates; yes, seven which are an _____ to him: arrogant eyes, a lying tongue, hands that shed innocent blood, a heart that devises wicked schemes, feet that are swift in running to mischief, a false witness who utters lies, and he who sows discord among brothers.'",
+    "correct": "abomination",
     "wrong": [
-      "sin",
-      "trouble",
-      "mischief"
+      "delight",
+      "sorrow",
+      "mystery"
     ],
     "hint": "This is the opposite of good",
     "explanation": "God hates various forms of wickedness, including those eager to do wrong.",
-    "full_verse": "There are six things the LORD hates, seven that are detestable to him: haughty eyes, a lying tongue, hands that shed innocent blood, a heart that devises wicked schemes, feet that are quick to rush into evil, a false witness who pours out lies and a person who stirs up conflict in the community.",
-    "verse_ref": "Proverbs 6:16-19"
+    "full_verse": "There are six things which the LORD hates; yes, seven which are an abomination to him: arrogant eyes, a lying tongue, hands that shed innocent blood, a heart that devises wicked schemes, feet that are swift in running to mischief, a false witness who utters lies, and he who sows discord among brothers.",
+    "verse_ref": "Proverbs 6:16-19",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_proverbs_037": {
-    "question": "Fill in the blank: 'The fear of the LORD is the beginning of wisdom, and knowledge of the Holy One is _____.'",
+    "question": "Fill in the blank: 'The fear of the LORD is the beginning of wisdom. The knowledge of the Holy One is _____.'",
     "correct": "understanding",
     "wrong": [
       "wisdom",
@@ -477,50 +513,54 @@
     ],
     "hint": "This is the ability to comprehend deeply",
     "explanation": "True wisdom begins with reverence for God, and knowing Him brings understanding.",
-    "full_verse": "The fear of the LORD is the beginning of wisdom, and knowledge of the Holy One is understanding.",
-    "verse_ref": "Proverbs 9:10"
+    "full_verse": "The fear of the LORD is the beginning of wisdom. The knowledge of the Holy One is understanding.",
+    "verse_ref": "Proverbs 9:10",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_proverbs_038": {
-    "question": "Fill in the blank: 'The blessing of the LORD brings wealth, without painful _____ for it.'",
-    "correct": "toil",
+    "question": "Fill in the blank: 'The LORD’s blessing brings wealth, and he adds no _____ to it.'",
+    "correct": "trouble",
     "wrong": [
+      "sorrow",
       "labor",
-      "work",
-      "effort"
+      "burden"
     ],
     "hint": "This is hard, exhausting work",
     "explanation": "God's blessing brings prosperity without the burden of anxious striving.",
-    "full_verse": "The blessing of the LORD brings wealth, without painful toil for it.",
-    "verse_ref": "Proverbs 10:22"
+    "full_verse": "The LORD’s blessing brings wealth, and he adds no trouble to it.",
+    "verse_ref": "Proverbs 10:22",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_proverbs_039": {
-    "question": "Fill in the blank: 'For lack of guidance a nation falls, but victory is won through many _____.'",
-    "correct": "advisers",
+    "question": "Fill in the blank: 'Where there is no wise guidance, the nation falls, but in the multitude of _____ there is victory.'",
+    "correct": "counselors",
     "wrong": [
-      "counselors",
+      "soldiers",
       "leaders",
       "elders"
     ],
     "hint": "These are people who give advice",
     "explanation": "Wise counsel from many sources leads to success.",
-    "full_verse": "For lack of guidance a nation falls, but victory is won through many advisers.",
-    "verse_ref": "Proverbs 11:14"
+    "full_verse": "Where there is no wise guidance, the nation falls, but in the multitude of counselors there is victory.",
+    "verse_ref": "Proverbs 11:14",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_proverbs_040": {
-    "question": "Fill in the blank: 'The way of fools seems right to them, but the wise listen to _____.'",
-    "correct": "advice",
+    "question": "Fill in the blank: 'The way of a fool is right in his own eyes, but he who is wise listens to _____.'",
+    "correct": "counsel",
     "wrong": [
-      "counsel",
       "wisdom",
+      "reason",
       "others"
     ],
     "hint": "This is guidance or recommendations from others",
     "explanation": "Fools trust their own judgment; the wise seek and heed counsel.",
-    "full_verse": "The way of fools seems right to them, but the wise listen to advice.",
-    "verse_ref": "Proverbs 12:15"
+    "full_verse": "The way of a fool is right in his own eyes, but he who is wise listens to counsel.",
+    "verse_ref": "Proverbs 12:15",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_proverbs_041": {
-    "question": "Fill in the blank: 'Whoever is patient has great understanding, but one who is quick-tempered displays _____.'",
+    "question": "Fill in the blank: 'He who is slow to anger has great understanding, but he who has a quick temper displays _____.'",
     "correct": "folly",
     "wrong": [
       "anger",
@@ -529,11 +569,12 @@
     ],
     "hint": "This is the opposite of wisdom",
     "explanation": "Patience reflects wisdom, while a quick temper shows foolishness.",
-    "full_verse": "Whoever is patient has great understanding, but one who is quick-tempered displays folly.",
-    "verse_ref": "Proverbs 14:29"
+    "full_verse": "He who is slow to anger has great understanding, but he who has a quick temper displays folly.",
+    "verse_ref": "Proverbs 14:29",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_proverbs_042": {
-    "question": "Fill in the blank: 'Plans fail for lack of _____; but with many advisers they succeed.'",
+    "question": "Fill in the blank: 'Where there is no _____, plans fail; but in a multitude of counselors they are established.'",
     "correct": "counsel",
     "wrong": [
       "advice",
@@ -542,11 +583,12 @@
     ],
     "hint": "This is advice or guidance",
     "explanation": "Seeking wise counsel helps ensure success in our plans.",
-    "full_verse": "Plans fail for lack of counsel, but with many advisers they succeed.",
-    "verse_ref": "Proverbs 15:22"
+    "full_verse": "Where there is no counsel, plans fail; but in a multitude of counselors they are established.",
+    "verse_ref": "Proverbs 15:22",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_proverbs_043": {
-    "question": "Fill in the blank: 'Pride goes before destruction, a haughty spirit before a _____.'",
+    "question": "Fill in the blank: 'Pride goes before destruction, and an arrogant spirit before a _____.'",
     "correct": "fall",
     "wrong": [
       "crash",
@@ -555,11 +597,12 @@
     ],
     "hint": "This is a sudden drop or collapse",
     "explanation": "Pride leads to destruction and downfall.",
-    "full_verse": "Pride goes before destruction, a haughty spirit before a fall.",
-    "verse_ref": "Proverbs 16:18"
+    "full_verse": "Pride goes before destruction, and an arrogant spirit before a fall.",
+    "verse_ref": "Proverbs 16:18",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_proverbs_044": {
-    "question": "Fill in the blank: 'A cheerful heart is good _____; but a crushed spirit dries up the bones.'",
+    "question": "Fill in the blank: 'A cheerful heart makes good _____, but a crushed spirit dries up the bones.'",
     "correct": "medicine",
     "wrong": [
       "healing",
@@ -568,11 +611,12 @@
     ],
     "hint": "This is something that heals",
     "explanation": "Joy and cheerfulness have a healing effect on our whole being.",
-    "full_verse": "A cheerful heart is good medicine, but a crushed spirit dries up the bones.",
-    "verse_ref": "Proverbs 17:22"
+    "full_verse": "A cheerful heart makes good medicine, but a crushed spirit dries up the bones.",
+    "verse_ref": "Proverbs 17:22",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_proverbs_045": {
-    "question": "Fill in the blank: 'Whoever is kind to the poor lends to the _____; and he will reward them for what they have done.'",
+    "question": "Fill in the blank: 'He who has pity on the poor lends to the _____; he will reward him.'",
     "correct": "LORD",
     "wrong": [
       "God",
@@ -581,24 +625,26 @@
     ],
     "hint": "This is the covenant name of God",
     "explanation": "Helping the poor is like lending to God, who promises to repay.",
-    "full_verse": "Whoever is kind to the poor lends to the LORD, and he will reward them for what they have done.",
-    "verse_ref": "Proverbs 19:17"
+    "full_verse": "He who has pity on the poor lends to the LORD; he will reward him.",
+    "verse_ref": "Proverbs 19:17",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_proverbs_046": {
-    "question": "Fill in the blank: 'Do not say, \"I'll pay you back for this wrong!\" Wait for the LORD, and he will _____ you.'",
-    "correct": "avenge",
+    "question": "Fill in the blank: 'Don’t say, “I will pay back evil.” Wait for the LORD, and he will _____ you.'",
+    "correct": "save",
     "wrong": [
-      "help",
-      "save",
-      "deliver"
+      "bless",
+      "reward",
+      "guide"
     ],
     "hint": "This means to take revenge on someone's behalf",
     "explanation": "Rather than seeking revenge, we should trust God to bring justice.",
-    "full_verse": "Do not say, \"I'll pay you back for this wrong!\" Wait for the LORD, and he will avenge you.",
-    "verse_ref": "Proverbs 20:22"
+    "full_verse": "Don’t say, “I will pay back evil.” Wait for the LORD, and he will save you.",
+    "verse_ref": "Proverbs 20:22",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_proverbs_047": {
-    "question": "Fill in the blank: 'To do what is right and just is more acceptable to the LORD than _____.'",
+    "question": "Fill in the blank: 'To do righteousness and justice is more acceptable to the LORD than _____.'",
     "correct": "sacrifice",
     "wrong": [
       "offerings",
@@ -607,11 +653,12 @@
     ],
     "hint": "This is a religious offering",
     "explanation": "God values righteous living over religious rituals.",
-    "full_verse": "To do what is right and just is more acceptable to the LORD than sacrifice.",
-    "verse_ref": "Proverbs 21:3"
+    "full_verse": "To do righteousness and justice is more acceptable to the LORD than sacrifice.",
+    "verse_ref": "Proverbs 21:3",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_proverbs_048": {
-    "question": "Fill in the blank: 'Humility is the fear of the LORD; its wages are riches and _____ and life.'",
+    "question": "Fill in the blank: 'The result of humility and the fear of the LORD is wealth, _____, and life.'",
     "correct": "honor",
     "wrong": [
       "glory",
@@ -620,11 +667,12 @@
     ],
     "hint": "This is high respect or esteem",
     "explanation": "Humility and reverence for God lead to rich rewards including honor and life.",
-    "full_verse": "Humility is the fear of the LORD; its wages are riches and honor and life.",
-    "verse_ref": "Proverbs 22:4"
+    "full_verse": "The result of humility and the fear of the LORD is wealth, honor, and life.",
+    "verse_ref": "Proverbs 22:4",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_proverbs_049": {
-    "question": "Fill in the blank: 'A wife of noble character who can find? She is worth far more than _____.'",
+    "question": "Fill in the blank: 'Who can find a worthy woman? For her value is far above _____.'",
     "correct": "rubies",
     "wrong": [
       "gold",
@@ -633,11 +681,12 @@
     ],
     "hint": "These are precious red gemstones",
     "explanation": "A virtuous wife is more valuable than precious gems.",
-    "full_verse": "A wife of noble character who can find? She is worth far more than rubies.",
-    "verse_ref": "Proverbs 31:10"
+    "full_verse": "Who can find a worthy woman? For her value is far above rubies.",
+    "verse_ref": "Proverbs 31:10",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_proverbs_050": {
-    "question": "Fill in the blank: 'Do not be wise in your own eyes; fear the LORD and shun _____.'",
+    "question": "Fill in the blank: 'Don’t be wise in your own eyes. Fear the LORD, and depart from _____.'",
     "correct": "evil",
     "wrong": [
       "sin",
@@ -646,7 +695,8 @@
     ],
     "hint": "This is what we should avoid",
     "explanation": "True wisdom involves fearing God and turning away from evil.",
-    "full_verse": "Do not be wise in your own eyes; fear the LORD and shun evil.",
-    "verse_ref": "Proverbs 3:7"
+    "full_verse": "Don’t be wise in your own eyes. Fear the LORD, and depart from evil.",
+    "verse_ref": "Proverbs 3:7",
+    "text_source": "World English Bible (WEB) · public domain"
   }
 }

@@ -1,0 +1,1367 @@
+[
+ {
+  "id": "q_comfort_018",
+  "file": "comfort.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Psalm 147:3",
+  "correct": "Wunden",
+  "wrong": [
+   "Herzen",
+   "Schmerzen",
+   "Leiden"
+  ],
+  "hint": "Gott sorgt für Heilung emotionaler Verletzungen",
+  "old": "Er heilt, die zerbrochenen Herzens sind, und verbindet ihre Wunden.",
+  "new": "Er heilt, die zerbrochnes Herzens sind, und verbindet ihre Schmerzen."
+ },
+ {
+  "id": "q_comfort_023",
+  "file": "comfort.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Jesaja 61:1",
+  "correct": "Botschaft",
+  "wrong": [
+   "Nachricht",
+   "Hoffnung",
+   "Worte"
+  ],
+  "hint": "Gute Nachricht kommt zu den Bedürftigen",
+  "old": "Der Geist Gottes des HERRN ist auf mir, weil der HERR mich gesalbt hat. Er hat mich gesandt, den Elenden gute Botschaft zu bringen, die zerbrochenen Herzen zu verbinden, zu verkündigen den Gefangenen die Freiheit.",
+  "new": "Der Geist des Herrn HERRN ist über mir, darum daß mich der HERR gesalbt hat. Er hat mich gesandt, den Elenden zu predigen, die zerbrochenen Herzen zu verbinden, zu verkündigen den Gefangenen die Freiheit, den Gebundenen, daß ihnen geöffnet werde,"
+ },
+ {
+  "id": "q_comfort_027",
+  "file": "comfort.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Zefanja 3:17",
+  "correct": "Held",
+  "wrong": [
+   "Krieger",
+   "Beschützer",
+   "Retter"
+  ],
+  "hint": "Gott als Kämpfer bringt Rettung",
+  "old": "Denn der HERR, dein Gott, ist bei dir, ein starker Held, der hilft. Er wird sich über dich freuen und dir freundlich sein, er wird dir vergeben in seiner Liebe und wird über dich jauchzen mit Freuden.",
+  "new": "denn der HERR, dein Gott, ist bei dir, ein starker Heiland; er wird sich über dich freuen und dir freundlich sein und vergeben und wird über dir mit Schall fröhlich sein."
+ },
+ {
+  "id": "q_comfort_030",
+  "file": "comfort.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Johannes 14:16",
+  "correct": "Ewigkeit",
+  "wrong": [
+   "Wahrheit",
+   "Liebe",
+   "Kraft"
+  ],
+  "hint": "Die Gegenwart des Helfers hat kein Ende",
+  "old": "Und ich will den Vater bitten und er wird euch einen andern Tröster geben, dass er bei euch sei in Ewigkeit.",
+  "new": "Und ich will den Vater bitten, und er soll euch einen andern Tröster geben, daß er bei euch bleibe ewiglich:"
+ },
+ {
+  "id": "q_comfort_035",
+  "file": "comfort.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "2. Korinther 1:5",
+  "correct": "Christus",
+  "wrong": [
+   "Gott",
+   "Glauben",
+   "Hoffnung"
+  ],
+  "hint": "Leiden und Trost sind verbunden",
+  "old": "Denn wie die Leiden Christi reichlich über uns kommen, so werden wir auch reichlich getröstet durch Christus.",
+  "new": "Denn gleichwie wir des Leidens Christi viel haben, also werden wir auch reichlich getröstet durch Christum."
+ },
+ {
+  "id": "q_comfort_039",
+  "file": "comfort.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Hebräer 13:5",
+  "correct": "weichen",
+  "wrong": [
+   "gehen",
+   "fliehen",
+   "trennen"
+  ],
+  "hint": "Gott verspricht, uns nie zu verlassen",
+  "old": "Seid nicht geldgierig, und lasst euch genügen an dem, was da ist. Denn er hat gesagt: Ich will dich nicht verlassen und nicht von dir weichen.",
+  "new": "Der Wandel sei ohne Geiz; und laßt euch genügen an dem, was da ist. Denn er hat gesagt: “Ich will dich nicht verlassen noch versäumen”;"
+ },
+ {
+  "id": "q_comfort_041",
+  "file": "comfort.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Offenbarung 7:17",
+  "correct": "Wassers",
+  "wrong": [
+   "Lebens",
+   "Lichts",
+   "Heils"
+  ],
+  "hint": "Das Lamm bietet Erfrischung",
+  "old": "Denn das Lamm mitten auf dem Thron wird sie weiden und leiten zu den Quellen des lebendigen Wassers, und Gott wird abwischen alle Tränen von ihren Augen.",
+  "new": "denn das Lamm mitten im Stuhl wird sie weiden und leiten zu den lebendigen Wasserbrunnen, und Gott wird abwischen alle Tränen von ihren Augen."
+ },
+ {
+  "id": "q_faith_002",
+  "file": "faith.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Römer 10:17",
+  "correct": "Christi",
+  "wrong": [
+   "Gottes",
+   "des Heils",
+   "der Wahrheit"
+  ],
+  "hint": "Glaube kommt durch das Hören über diese Person",
+  "old": "So kommt der Glaube aus der Predigt, das Predigen aber durch das Wort Christi.",
+  "new": "So kommt der Glaube aus der Predigt, das Predigen aber aus dem Wort Gottes."
+ },
+ {
+  "id": "q_faith_006",
+  "file": "faith.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Matthäus 17:20",
+  "correct": "Senf",
+  "wrong": [
+   "Weizen",
+   "Korn",
+   "Samen"
+  ],
+  "hint": "Dies ist das kleinste der Samenkörner",
+  "old": "Denn wahrlich, ich sage euch: Wenn ihr Glauben habt wie ein Senfkorn, so könnt ihr sagen zu diesem Berge: Heb dich dorthin!, so wird er sich heben; und euch wird nichts unmöglich sein.",
+  "new": "Jesus aber antwortete und sprach zu ihnen: Um eures Unglaubens willen. Denn wahrlich ich sage euch: So ihr Glauben habt wie ein Senfkorn, so mögt ihr sagen zu diesem Berge: Hebe dich von hinnen dorthin! so wird er sich heben; und euch wird nichts unmöglich sein."
+ },
+ {
+  "id": "q_faith_013",
+  "file": "faith.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Hebräer 10:38",
+  "correct": "zurückweicht",
+  "wrong": [
+   "weggeht",
+   "niedersinkt",
+   "abweicht"
+  ],
+  "hint": "Sich zurückziehen oder weichen",
+  "old": "Mein Gerechter aber wird aus Glauben leben. Wenn er aber zurückweicht, hat meine Seele kein Gefallen an ihm.",
+  "new": "Der Gerechte aber wird des Glaubens leben, Wer aber weichen wird, an dem wird meine Seele keinen Gefallen haben.”"
+ },
+ {
+  "id": "q_faith_018",
+  "file": "faith.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Galater 3:11",
+  "correct": "Glauben",
+  "wrong": [
+   "Gnade",
+   "Werken",
+   "Liebe"
+  ],
+  "hint": "Gerechtigkeit kommt dadurch",
+  "old": "Nun ist aber offenbar, dass durchs Gesetz niemand gerecht wird vor Gott; denn der Gerechte wird aus Glauben leben.",
+  "new": "Daß aber durchs Gesetz niemand gerecht wird vor Gott, ist offenbar; denn “der Gerechte wird seines Glaubens leben.”"
+ },
+ {
+  "id": "q_faith_026",
+  "file": "faith.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Philipper 3:9",
+  "correct": "Christus",
+  "wrong": [
+   "Gott",
+   "Jesus",
+   "den Herrn"
+  ],
+  "hint": "Paulus' Glaube ist an diese Person",
+  "old": "Und in ihm gefunden werde, dass ich nicht habe meine Gerechtigkeit, die aus dem Gesetz kommt, sondern die durch den Glauben an Christus kommt, nämlich die Gerechtigkeit, die von Gott kommt durch den Glauben.",
+  "new": "und in ihm erfunden werde, daß ich nicht habe meine Gerechtigkeit, die aus dem Gesetz, sondern die durch den Glauben an Christum kommt, nämlich die Gerechtigkeit, die von Gott dem Glauben zugerechnet wird,"
+ },
+ {
+  "id": "q_faith_031",
+  "file": "faith.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Hebräer 11:8",
+  "correct": "hinkommen",
+  "wrong": [
+   "ankommen",
+   "bleiben",
+   "wohnen"
+  ],
+  "hint": "Abrahams Reaktion auf Gottes Ruf",
+  "old": "Durch den Glauben wurde Abraham gehorsam, als er berufen wurde, in ein Land zu ziehen, das er erben sollte; und er zog aus und wusste nicht, wo er hinkommen würde.",
+  "new": "Durch den Glauben ward gehorsam Abraham, da er berufen ward, auszugehen in das Land, das er ererben sollte; und ging aus und wußte nicht wo er hinkäme."
+ },
+ {
+  "id": "q_faith_033",
+  "file": "faith.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Hebräer 11:17",
+  "correct": "Sohn",
+  "wrong": [
+   "Kind",
+   "Erben",
+   "Geliebten"
+  ],
+  "hint": "Abraham war bereit, diese Person zu opfern",
+  "old": "Durch den Glauben opferte Abraham den Isaak, als er versucht wurde, und gab den einzigen Sohn dahin, als er schon die Verheißungen empfangen hatte.",
+  "new": "Durch den Glauben opferte Abraham den Isaak, da er versucht ward, und gab dahin den Eingeborenen, da er schon die Verheißungen empfangen hatte,"
+ },
+ {
+  "id": "q_faith_034",
+  "file": "faith.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Hebräer 11:24-25",
+  "correct": "Pharao",
+  "wrong": [
+   "Königs",
+   "Ägypten",
+   "Ramses"
+  ],
+  "hint": "Der Herrscher von Ägypten",
+  "old": "Durch den Glauben weigerte sich Mose, als er groß geworden war, ein Sohn der Tochter des Pharao zu heißen, und wollte viel lieber mit dem Volk Gottes Ungemach leiden.",
+  "new": "Durch den Glauben wollte Mose, da er groß ward, nicht mehr ein Sohn heißen der Tochter Pharaos, und erwählte viel lieber, mit dem Volk Gottes Ungemach zu leiden, denn die zeitliche Ergötzung der Sünde zu haben,"
+ },
+ {
+  "id": "q_faith_035",
+  "file": "faith.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Hebräer 11:29",
+  "correct": "ertranken",
+  "wrong": [
+   "starben",
+   "kamen um",
+   "gingen unter"
+  ],
+  "hint": "Die Ägypter kamen im Wasser um",
+  "old": "Durch den Glauben gingen sie durchs Rote Meer wie über trockenes Land; das versuchten die Ägypter auch und ertranken.",
+  "new": "Durch den Glauben gingen sie durchs Rote Meer wie durch trockenes Land; was die Ägypter auch versuchten, und ersoffen."
+ },
+ {
+  "id": "q_faith_046",
+  "file": "faith.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Römer 10:9",
+  "correct": "gerettet",
+  "wrong": [
+   "gesegnet",
+   "vergeben",
+   "geheilt"
+  ],
+  "hint": "Bekenntnis und Glaube führen dazu",
+  "old": "Denn wenn du mit deinem Munde bekennst, dass Jesus der Herr ist, und glaubst in deinem Herzen, dass ihn Gott von den Toten auferweckt hat, so wirst du gerettet.",
+  "new": "Denn so du mit deinem Munde bekennst Jesum, daß er der HERR sei, und glaubst in deinem Herzen, daß ihn Gott von den Toten auferweckt hat, so wirst du selig."
+ },
+ {
+  "id": "q_forgiveness_002",
+  "file": "forgiveness.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Epheser 4:32",
+  "correct": "Christus",
+  "wrong": [
+   "Liebe",
+   "Gnade",
+   "Barmherzigkeit"
+  ],
+  "hint": "Gottes Handeln an uns ist das Vorbild",
+  "old": "Seid aber untereinander freundlich und herzlich und vergebt einer dem andern, wie auch Gott euch vergeben hat in Christus.",
+  "new": "Seid aber untereinander freundlich, herzlich und vergebet einer dem andern, gleichwie Gott euch auch vergeben hat in Christo."
+ },
+ {
+  "id": "q_forgiveness_003",
+  "file": "forgiveness.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Kolosser 3:13",
+  "correct": "Herr",
+  "wrong": [
+   "Vater",
+   "Christus",
+   "Gott"
+  ],
+  "hint": "Unsere Vergebung sollte seine widerspiegeln",
+  "old": "Ertrage einer den andern und vergebt euch untereinander, wenn jemand Klage hat gegen den andern; wie der Herr euch vergeben hat, so vergebt auch ihr!",
+  "new": "und vertrage einer den andern und vergebet euch untereinander, so jemand Klage hat wider den andern; gleichwie Christus euch vergeben hat, also auch ihr."
+ },
+ {
+  "id": "q_forgiveness_005",
+  "file": "forgiveness.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Markus 11:25",
+  "correct": "Verfehlungen",
+  "wrong": [
+   "Sünden",
+   "Schulden",
+   "Fehler"
+  ],
+  "hint": "Was wir vor dem Gebet tun müssen",
+  "old": "Und wenn ihr steht und betet, so vergebt, wenn ihr etwas gegen jemanden habt, damit auch euer Vater im Himmel euch vergebe eure Verfehlungen.",
+  "new": "Und wenn ihr stehet und betet, so vergebet, wo ihr etwas wider jemand habt, auf daß auch euer Vater im Himmel euch vergebe eure Fehler."
+ },
+ {
+  "id": "q_forgiveness_006",
+  "file": "forgiveness.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Apostelgeschichte 3:19",
+  "correct": "Erquickung",
+  "wrong": [
+   "Segnung",
+   "Heilung",
+   "Freude"
+  ],
+  "hint": "Vergebung bringt geistliche Erneuerung",
+  "old": "So tut nun Buße und bekehrt euch, dass eure Sünden getilgt werden, damit die Zeit der Erquickung komme von dem Angesicht des Herrn.",
+  "new": "So tut nun Buße und bekehrt euch, daß eure Sünden vertilgt werden;"
+ },
+ {
+  "id": "q_forgiveness_009",
+  "file": "forgiveness.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Micha 7:18",
+  "correct": "Erbteil",
+  "wrong": [
+   "Volk",
+   "Kindern",
+   "Erwählten"
+  ],
+  "hint": "Der treue Teil von Gottes Volk",
+  "old": "Wo ist solch ein Gott, wie du bist, der die Sünde vergibt und erlässt die Schuld denen, die übrig geblieben sind von seinem Erbteil; der an seinem Zorn nicht ewig festhält, denn er hat Gefallen an Gnade!",
+  "new": "Wo ist solch ein Gott, wie du bist, der die Sünde vergibt und erläßt die Missetat den übrigen seines Erbteils, der seinen Zorn nicht ewiglich behält! denn er ist barmherzig."
+ },
+ {
+  "id": "q_forgiveness_012",
+  "file": "forgiveness.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Lukas 17:3-4",
+  "correct": "bereut",
+  "wrong": [
+   "bittet",
+   "einsieht",
+   "ändert"
+  ],
+  "hint": "Eine Abkehr von der Sünde",
+  "old": "Habt acht auf euch selbst! Wenn dein Bruder sündigt, so weise ihn zurecht; und wenn er es bereut, so vergib ihm. Und wenn er siebenmal am Tag an dir sündigen würde und siebenmal wieder zu dir käme und spräche: Es reut mich!, so sollst du ihm vergeben.",
+  "new": "Hütet euch! So dein Bruder an dir sündigt, so strafe ihn; und so es ihn reut, vergib ihm. Und wenn er siebenmal des Tages an dir sündigen würde und siebenmal des Tages wiederkäme zu dir und spräche: Es reut mich! so sollst du ihm vergeben."
+ },
+ {
+  "id": "q_forgiveness_023",
+  "file": "forgiveness.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Psalm 32:5",
+  "correct": "Schuld",
+  "wrong": [
+   "Last",
+   "Bürde",
+   "Flecken"
+  ],
+  "hint": "Die moralische Verantwortung für Sünde",
+  "old": "Darum bekannte ich dir meine Sünde, und meine Schuld verbarg ich nicht. Ich sprach: Ich will dem HERRN meine Übertretungen bekennen. Da vergabst du mir die Schuld meiner Sünde.",
+  "new": "Darum bekannte ich dir meine Sünde und verhehlte meine Missetat nicht. Ich sprach: Ich will dem HERRN meine Übertretungen bekennen. Da vergabst du mir die Missetat meiner Sünde. (Sela.)"
+ },
+ {
+  "id": "q_forgiveness_029",
+  "file": "forgiveness.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Jesaja 43:25",
+  "correct": "mehr",
+  "wrong": [
+   "länger",
+   "wieder",
+   "weiter"
+  ],
+  "hint": "Gott wählt zu vergessen",
+  "old": "Ich, ich tilge deine Übertretungen um meinetwillen und gedenke deiner Sünden nicht mehr.",
+  "new": "Ich, ich tilge deine Übertretungen um meinetwillen und gedenke deiner Sünden nicht."
+ },
+ {
+  "id": "q_forgiveness_033",
+  "file": "forgiveness.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Matthäus 6:15",
+  "correct": "Verfehlungen",
+  "wrong": [
+   "Schulden",
+   "Fehler",
+   "Sünden"
+  ],
+  "hint": "Was wir vergeben brauchen",
+  "old": "Wenn ihr aber den Menschen nicht vergebt, so wird euch euer Vater eure Verfehlungen auch nicht vergeben.",
+  "new": "Wo ihr aber den Menschen ihre Fehler nicht vergebet, so wird euch euer Vater eure Fehler auch nicht vergeben."
+ },
+ {
+  "id": "q_forgiveness_039",
+  "file": "forgiveness.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Lukas 7:47",
+  "correct": "Liebe",
+  "wrong": [
+   "Glauben",
+   "Tränen",
+   "Hingabe"
+  ],
+  "hint": "Ihre Emotion zeigte empfangene Vergebung",
+  "old": "Deshalb sage ich dir: Ihre vielen Sünden sind vergeben, denn sie hat viel Liebe gezeigt; wem aber wenig vergeben wird, der liebt wenig.",
+  "new": "Derhalben sage ich dir: Ihr sind viele Sünden vergeben, denn sie hat viel geliebt; welchem aber wenig vergeben wird, der liebt wenig."
+ },
+ {
+  "id": "q_forgiveness_048",
+  "file": "forgiveness.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "1. Johannes 2:12",
+  "correct": "Namens",
+  "wrong": [
+   "Blutes",
+   "Todes",
+   "Liebe"
+  ],
+  "hint": "Vergebung kommt dadurch",
+  "old": "Ich schreibe euch, liebe Kinder; denn die Sünden sind euch vergeben um seines Namens willen.",
+  "new": "Liebe Kindlein, ich schreibe euch; denn die Sünden sind euch vergeben durch seinen Namen."
+ },
+ {
+  "id": "q_hope_002",
+  "file": "hope.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Jeremia 29:11",
+  "correct": "Hoffnung",
+  "wrong": [
+   "Segen",
+   "Frieden",
+   "Leben"
+  ],
+  "hint": "Positive Erwartung für die Zukunft",
+  "old": "Denn ich weiß wohl, was ich für Gedanken über euch habe, spricht der HERR: Gedanken des Friedens und nicht des Leides, dass ich euch gebe Zukunft und Hoffnung.",
+  "new": "Denn ich weiß wohl, was ich für Gedanken über euch habe, spricht der HERR: Gedanken des Friedens und nicht des Leidens, daß ich euch gebe das Ende, des ihr wartet."
+ },
+ {
+  "id": "q_hope_010",
+  "file": "hope.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Römer 5:5",
+  "correct": "Herzen",
+  "wrong": [
+   "Seelen",
+   "Leben",
+   "Gedanken"
+  ],
+  "hint": "Das Zentrum unseres Wesens",
+  "old": "Hoffnung aber lässt nicht zuschanden werden; denn die Liebe Gottes ist ausgegossen in unsre Herzen durch den Heiligen Geist, der uns gegeben ist.",
+  "new": "Hoffnung aber läßt nicht zu Schanden werden. Denn die Liebe Gottes ist ausgegossen in unser Herz durch den heiligen Geist, welcher uns gegeben ist."
+ },
+ {
+  "id": "q_hope_012",
+  "file": "hope.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Titus 2:13",
+  "correct": "Christus",
+  "wrong": [
+   "Herr",
+   "König",
+   "Messias"
+  ],
+  "hint": "Jesu Titel",
+  "old": "Und warten auf die selige Hoffnung und Erscheinung der Herrlichkeit des großen Gottes und unseres Heilands Jesus Christus.",
+  "new": "und warten auf die selige Hoffnung und Erscheinung der Herrlichkeit des großen Gottes und unsers Heilandes, Jesu Christi,"
+ },
+ {
+  "id": "q_hope_022",
+  "file": "hope.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Micha 7:7",
+  "correct": "erhören",
+  "wrong": [
+   "helfen",
+   "retten",
+   "bewahren"
+  ],
+  "hint": "Gott antwortet auf Gebet",
+  "old": "Ich aber will auf den HERRN schauen und harren auf den Gott meines Heils; mein Gott wird mich erhören.",
+  "new": "Ich aber will auf den HERRN schauen und des Gottes meines Heils warten; mein Gott wird mich hören."
+ },
+ {
+  "id": "q_hope_023",
+  "file": "hope.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Sacharja 9:12",
+  "correct": "zweifach",
+  "wrong": [
+   "reichlich",
+   "vielfach",
+   "alles"
+  ],
+  "hint": "Doppelt",
+  "old": "Kehrt zurück zur Festung, ihr Gefangenen, die ihr Hoffnung habt! Denn auch heute verkündige ich: Ich will dir zweifach vergelten.",
+  "new": "So kehrt euch nun zu der Festung, ihr, die ihr auf Hoffnung gefangen liegt; denn auch heute verkündige ich, daß ich dir Zwiefältiges vergelten will."
+ },
+ {
+  "id": "q_hope_029",
+  "file": "hope.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Epheser 1:18",
+  "correct": "berufen",
+  "wrong": [
+   "erwählt",
+   "gerettet",
+   "gesegnet"
+  ],
+  "hint": "Gottes Einladung",
+  "old": "Und er gebe euch erleuchtete Augen des Herzens, damit ihr erkennt, zu welcher Hoffnung ihr von ihm berufen seid, wie reich die Herrlichkeit seines Erbes für die Heiligen ist.",
+  "new": "und erleuchtete Augen eures Verständnisses, daß ihr erkennen möget, welche da sei die Hoffnung eurer Berufung, und welcher sei der Reichtum seines herrlichen Erbes bei seinen Heiligen,"
+ },
+ {
+  "id": "q_hope_040",
+  "file": "hope.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Hebräer 3:6",
+  "correct": "festhalten",
+  "wrong": [
+   "bewahren",
+   "behalten",
+   "tragen"
+  ],
+  "hint": "Nicht loslassen",
+  "old": "Christus aber war treu als Sohn über Gottes Haus. Sein Haus sind wir, wenn wir das Vertrauen und den Ruhm der Hoffnung festhalten.",
+  "new": "Christus aber als ein Sohn über sein Haus; des Haus sind wir, so wir anders das Vertrauen und den Ruhm der Hoffnung bis ans Ende fest behalten."
+ },
+ {
+  "id": "q_hope_041",
+  "file": "hope.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Hebräer 6:18",
+  "correct": "Anker",
+  "wrong": [
+   "Schild",
+   "Zuflucht",
+   "Festung"
+  ],
+  "hint": "Etwas, das ein Schiff stabil hält",
+  "old": "So haben wir die vorliegende Hoffnung ergriffen als einen sicheren und beständigen Anker unsrer Seele.",
+  "new": "auf daß wir durch zwei Stücke, die nicht wanken (denn es ist unmöglich, daß Gott lüge), einen starken Trost hätten, die wir Zuflucht haben und halten an der angebotenen Hoffnung,"
+ },
+ {
+  "id": "q_jesus_012",
+  "file": "jesus.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Kolosser 1:15",
+  "correct": "Schöpfung",
+  "wrong": [
+   "Dinge",
+   "Wesen",
+   "Geschöpfe"
+  ],
+  "hint": "Alles, was geschaffen wurde",
+  "old": "Er ist das Ebenbild des unsichtbaren Gottes, der Erstgeborene vor aller Schöpfung.",
+  "new": "welcher ist das Ebenbild des unsichtbaren Gottes, der Erstgeborene vor allen Kreaturen."
+ },
+ {
+  "id": "q_jesus_028",
+  "file": "jesus.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Hebräer 12:2",
+  "correct": "Thron",
+  "wrong": [
+   "Herrlichkeit",
+   "Gegenwart",
+   "Majestät"
+  ],
+  "hint": "Wo Jesus jetzt sitzt",
+  "old": "Und aufsehen auf Jesus, den Anfänger und Vollender des Glaubens; welcher, da er wohl hätte mögen Freude haben, erduldete das Kreuz und achtete der Schande nicht und hat sich gesetzt zur Rechten auf den Thron Gottes.",
+  "new": "und aufsehen auf Jesum, den Anfänger und Vollender des Glaubens; welcher, da er wohl hätte mögen Freude haben, erduldete das Kreuz und achtete der Schande nicht und hat sich gesetzt zur Rechten auf den Stuhl Gottes."
+ },
+ {
+  "id": "q_jesus_038",
+  "file": "jesus.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Philipper 2:9-11",
+  "correct": "Knie",
+  "wrong": [
+   "Häupter",
+   "Herzen",
+   "Seelen"
+  ],
+  "hint": "Körperteil, das sich in Anbetung beugt",
+  "old": "Darum hat ihn auch Gott erhöht und hat ihm einen Namen gegeben, der über alle Namen ist, dass in dem Namen Jesu sich beugen sollen aller derer Knie, die im Himmel und auf Erden und unter der Erde sind.",
+  "new": "Darum hat ihn auch Gott erhöht und hat ihm einen Namen gegeben, der über alle Namen ist, daß in dem Namen Jesu sich beugen aller derer Kniee, die im Himmel und auf Erden und unter der Erde sind, und alle Zungen bekennen sollen, daß Jesus Christus der HERR sei, zur Ehre Gottes, des Vaters."
+ },
+ {
+  "id": "q_jesus_042",
+  "file": "jesus.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Jesaja 9:5",
+  "correct": "Fürst",
+  "wrong": [
+   "König",
+   "Herr",
+   "Gott"
+  ],
+  "hint": "Das Gegenteil von Krieg",
+  "old": "Denn uns ist ein Kind geboren, ein Sohn ist uns gegeben, und die Herrschaft ist auf seiner Schulter; er heißt Wunderbar, Rat, Kraft, Held, Ewig-Vater, Friede-Fürst.",
+  "new": "Denn uns ist ein Kind geboren, ein Sohn ist uns gegeben, und die Herrschaft ist auf seiner Schulter; er heißt Wunderbar, Rat, Held, Ewig-Vater Friedefürst;"
+ },
+ {
+  "id": "q_love_012",
+  "file": "love.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Römer 13:8",
+  "correct": "einander",
+  "wrong": [
+   "Nächsten",
+   "Brüder",
+   "Freunde"
+  ],
+  "hint": "Diese Schuld kann nie vollständig bezahlt werden",
+  "old": "Seid niemand nichts schuldig, denn dass ihr euch untereinander liebet; denn wer den andern liebet, der hat das Gesetz erfüllet.",
+  "new": "Seid niemand nichts schuldig, als daß ihr euch untereinander liebt; denn wer den andern liebt, der hat das Gesetz erfüllt."
+ },
+ {
+  "id": "q_love_026",
+  "file": "love.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Johannes 15:12",
+  "correct": "geliebt",
+  "wrong": [
+   "gelehrt",
+   "gesegnet",
+   "erwählt"
+  ],
+  "hint": "Jesus hat das Beispiel gegeben, dem wir folgen sollen",
+  "old": "Das ist mein Gebot, dass ihr euch untereinander liebet, gleichwie ich euch geliebt habe.",
+  "new": "Das ist mein Gebot, daß ihr euch untereinander liebet, gleichwie ich euch liebe."
+ },
+ {
+  "id": "q_love_033",
+  "file": "love.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "1. Thessalonicher 3:12",
+  "correct": "völlige",
+  "wrong": [
+   "große",
+   "reichliche",
+   "tiefe"
+  ],
+  "hint": "Die Liebe sollte reichlich überfließen",
+  "old": "Euch aber mache der Herr, dass ihr zunehmet und völlige Liebe habt untereinander und gegen jedermann, gleichwie wir gegen euch.",
+  "new": "Euch aber vermehre der HERR und lasse die Liebe völlig werden untereinander und gegen jedermann (wie denn auch wir sind gegen euch),"
+ },
+ {
+  "id": "q_love_038",
+  "file": "love.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Johannes 13:35",
+  "correct": "einander",
+  "wrong": [
+   "Nächsten",
+   "Brüdern",
+   "Freunden"
+  ],
+  "hint": "Gegenseitige Liebe kennzeichnet Christi Nachfolger",
+  "old": "Dabei wird jedermann erkennen, dass ihr meine Jünger seid, so ihr Liebe untereinander habt.",
+  "new": "Dabei wird jedermann erkennen, daß ihr meine Jünger seid, so ihr Liebe untereinander habt."
+ },
+ {
+  "id": "q_love_046",
+  "file": "love.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "1. Korinther 13:5",
+  "correct": "Schaden",
+  "wrong": [
+   "Sünden",
+   "Fehlern",
+   "Schulden"
+  ],
+  "hint": "Die Liebe trägt nichts nach",
+  "old": "Sie stellet sich nicht ungebärdig, sie suchet nicht das Ihre, sie lässet sich nicht erbittern, sie trachtet nicht nach Schaden.",
+  "new": "sie stellet sich nicht ungebärdig, sie suchet nicht das Ihre, sie läßt sich nicht erbittern, sie rechnet das Böse nicht zu,"
+ },
+ {
+  "id": "q_prayer_002",
+  "file": "prayer.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "1. Thessalonicher 5:17",
+  "correct": "Unterlass",
+  "wrong": [
+   "Aufhören",
+   "Ende",
+   "Pause"
+  ],
+  "hint": "Kontinuierliches Gebet",
+  "old": "Betet ohne Unterlass.",
+  "new": "betet ohne Unterlaß,"
+ },
+ {
+  "id": "q_prayer_007",
+  "file": "prayer.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "1. Johannes 5:14",
+  "correct": "höret",
+  "wrong": [
+   "antwortet",
+   "hilft",
+   "segnet"
+  ],
+  "hint": "Gott schenkt unseren Gebeten Aufmerksamkeit",
+  "old": "Und das ist die Freudigkeit, die wir haben zu ihm, dass, so wir etwas bitten nach seinem Willen, so höret er uns.",
+  "new": "Und das ist die Freudigkeit, die wir haben zu ihm, daß, so wir etwas bitten nach seinem Willen, so hört er uns."
+ },
+ {
+  "id": "q_prayer_016",
+  "file": "prayer.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Lukas 18:1",
+  "correct": "nachlassen",
+  "wrong": [
+   "aufgeben",
+   "müde werden",
+   "zweifeln"
+  ],
+  "hint": "Nicht aufhören",
+  "old": "Er sagte ihnen aber ein Gleichnis davon, dass man allezeit beten und nicht nachlassen solle.",
+  "new": "Er sagte ihnen aber ein Gleichnis davon, daß man allezeit beten und nicht laß werden solle,"
+ },
+ {
+  "id": "q_prayer_031",
+  "file": "prayer.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Psalm 86:6",
+  "correct": "Flehen",
+  "wrong": [
+   "Hilfe",
+   "Gnade",
+   "Ruf"
+  ],
+  "hint": "Um Gottes Erbarmen bitten",
+  "old": "Herr, erhöre mein Gebet und merke auf mein Flehen!",
+  "new": "Vernimm, HERR, mein Gebet und merke auf die Stimme meines Flehens."
+ },
+ {
+  "id": "q_prayer_033",
+  "file": "prayer.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Psalm 141:2",
+  "correct": "opfer",
+  "wrong": [
+   "gabe",
+   "gottesdienst",
+   "lob"
+  ],
+  "hint": "Ein alttestamentliches Ritual",
+  "old": "Mein Gebet müsse vor dir taugen wie ein Räuchopfer, mein Händeaufheben wie ein Abendopfer.",
+  "new": "Mein Gebet müsse vor dir Taugen wie ein Räuchopfer, mein Händeaufheben wie ein Abendopfer."
+ },
+ {
+  "id": "q_proverbs_007",
+  "file": "proverbs.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Sprüche 18:10",
+  "correct": "Schloss",
+  "wrong": [
+   "Stadt",
+   "Festung",
+   "Zuflucht"
+  ],
+  "hint": "Dies ist ein befestigtes Bauwerk zur Verteidigung",
+  "old": "Der Name des Herrn ist ein festes Schloss; der Gerechte läuft dahin und wird beschirmt.",
+  "new": "Der Name des HERRN ist ein festes Schloß; der Gerechte läuft dahin und wird beschirmt."
+ },
+ {
+  "id": "q_proverbs_013",
+  "file": "proverbs.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Sprüche 11:2",
+  "correct": "Schande",
+  "wrong": [
+   "Schmach",
+   "Untergang",
+   "Zerstörung"
+  ],
+  "hint": "Das ist das Gegenteil von Ehre",
+  "old": "Wo Hochmut ist, da ist auch Schande; aber Weisheit ist bei den Demütigen.",
+  "new": "Wo Stolz ist, da ist auch Schmach; aber Weisheit ist bei den Demütigen."
+ },
+ {
+  "id": "q_proverbs_014",
+  "file": "proverbs.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Sprüche 12:25",
+  "correct": "es",
+  "wrong": [
+   "sehr",
+   "immer",
+   "ihn"
+  ],
+  "hint": "Dieses kleine Wort bezieht sich auf das Herz",
+  "old": "Sorge im Herzen kränkt; aber ein freundliches Wort erfreut es.",
+  "new": "Sorge im Herzen kränkt, aber ein freundliches Wort erfreut."
+ },
+ {
+  "id": "q_proverbs_025",
+  "file": "proverbs.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Sprüche 23:12",
+  "correct": "Erkenntnis",
+  "wrong": [
+   "Weisheit",
+   "Wahrheit",
+   "Einsicht"
+  ],
+  "hint": "Das ist es, was Unterweisung vermitteln soll",
+  "old": "Neige dein Herz zu meiner Lehre und deine Ohren zu den Worten meiner Erkenntnis.",
+  "new": "Gib dein Herz zur Zucht und deine Ohren zu vernünftiger Rede."
+ },
+ {
+  "id": "q_proverbs_035",
+  "file": "proverbs.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Sprüche 4:7",
+  "correct": "weise",
+  "wrong": [
+   "klug",
+   "einsichtig",
+   "verständig"
+  ],
+  "hint": "Das ist, was der Vers sagt, dass man erlangen soll",
+  "old": "Der Weisheit Anfang ist: Werde weise! und mit allem deinem Gut erwirb Verstand.",
+  "new": "Denn der Weisheit Anfang ist, wenn man sie gerne hört und die Klugheit lieber hat als alle Güter."
+ },
+ {
+  "id": "q_proverbs_036",
+  "file": "proverbs.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Sprüche 6:16-19",
+  "correct": "laufen",
+  "wrong": [
+   "tun",
+   "planen",
+   "verursachen"
+  ],
+  "hint": "Das ist das Gegenteil von Gutem",
+  "old": "Diese sechs Stücke hasset der Herr, und am siebenten hat er einen Greuel: stolze Augen, falsche Zunge, Hände, die unschuldig Blut vergießen, Herz, das arge Ränke schmiedet, Füße, die behende sind, Böses zu laufen, falscher Zeuge, der frech Lügen redet, und wer Hader zwischen Brüdern anrichtet.",
+  "new": "Diese sechs Stücke haßt der HERR, und am siebenten hat er einen Greuel: hohe Augen, falsche Zunge, Hände, die unschuldig Blut vergießen, Herz, das mit böser Tücke umgeht, Füße, die behend sind, Schaden zu tun, falscher Zeuge, der frech Lügen redet und wer Hader zwischen Brüdern anrichtet."
+ },
+ {
+  "id": "q_psalms_010",
+  "file": "psalms.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Psalm 34:9",
+  "correct": "trauet",
+  "wrong": [
+   "hofft",
+   "baut",
+   "vertraut"
+  ],
+  "hint": "Dies bedeutet, Vertrauen zu haben",
+  "old": "Schmecket und sehet, wie freundlich der HERR ist. Wohl dem, der auf ihn trauet!",
+  "new": "Schmecket und sehet, wie freundlich der HERR ist. Wohl dem, der auf ihn traut!"
+ },
+ {
+  "id": "q_psalms_027",
+  "file": "psalms.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Psalm 16:11",
+  "correct": "Wonne",
+  "wrong": [
+   "Segen",
+   "Glück",
+   "Friede"
+  ],
+  "hint": "Dies bedeutet große Freude oder Seligkeit",
+  "old": "Du tust mir kund den Weg zum Leben: Vor dir ist Freude die Fülle und Wonne zu deiner Rechten ewiglich.",
+  "new": "Du tust mir kund den Weg zum Leben; vor dir ist Freude die Fülle und liebliches Wesen zu deiner Rechten ewiglich."
+ },
+ {
+  "id": "q_psalms_029",
+  "file": "psalms.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Psalm 24:1",
+  "correct": "wohnen",
+  "wrong": [
+   "leben",
+   "sind",
+   "wandeln"
+  ],
+  "hint": "Dies bedeutet, an einem Ort zu leben",
+  "old": "Die Erde ist des HERRN und was darinnen ist, der Erdkreis und die darauf wohnen.",
+  "new": "Die Erde ist des HERRN und was darinnen ist, der Erdboden und was darauf wohnt."
+ },
+ {
+  "id": "q_psalms_032",
+  "file": "psalms.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Psalm 40:2-3",
+  "correct": "Schmutz",
+  "wrong": [
+   "Dreck",
+   "Morast",
+   "Lehm"
+  ],
+  "hint": "Dies ist tiefer, nasser Schlamm",
+  "old": "Ich harrte des HERRN, und er neigte sich zu mir und hörte mein Schreien. Er zog mich aus der grausigen Grube, aus lauter Schmutz und Schlamm.",
+  "new": "Ich harrte des HERRN; und er neigte sich zu mir und hörte mein Schreien und zog mich aus der grausamen Grube und aus dem Schlamm und stellte meine Füße auf einen Fels, daß ich gewiß treten kann;"
+ },
+ {
+  "id": "q_psalms_047",
+  "file": "psalms.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Psalm 147:3",
+  "correct": "Wunden",
+  "wrong": [
+   "Herzen",
+   "Schmerzen",
+   "Leiden"
+  ],
+  "hint": "Diese sind Verletzungen, die Heilung brauchen",
+  "old": "Er heilt, die zerbrochenen Herzens sind, und verbindet ihre Wunden.",
+  "new": "Er heilt, die zerbrochnes Herzens sind, und verbindet ihre Schmerzen."
+ },
+ {
+  "id": "q_salvation_020",
+  "file": "salvation.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Römer 8:1",
+  "correct": "Verdammnis",
+  "wrong": [
+   "Strafe",
+   "Schuld",
+   "Gericht"
+  ],
+  "hint": "Dies bedeutet eine Erklärung der Schuld",
+  "old": "So gibt es nun keine Verdammnis für die, die in Christus Jesus sind.",
+  "new": "So ist nun nichts Verdammliches an denen, die in Christo Jesu sind, die nicht nach dem Fleisch wandeln, sondern nach dem Geist."
+ },
+ {
+  "id": "q_strength_009",
+  "file": "strength.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Psalm 18:33",
+  "correct": "richtig",
+  "wrong": [
+   "sicher",
+   "gerade",
+   "gut"
+  ],
+  "hint": "Dies bedeutet korrekt oder einwandfrei",
+  "old": "Gott rüstet mich mit Kraft und macht meine Wege richtig.",
+  "new": "Gott rüstet mich mit Kraft und macht meine Wege ohne Tadel."
+ },
+ {
+  "id": "q_strength_012",
+  "file": "strength.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Josua 1:9",
+  "correct": "unverzagt",
+  "wrong": [
+   "mutig",
+   "treu",
+   "kühn"
+  ],
+  "hint": "Dies bedeutet, Tapferkeit zu haben",
+  "old": "Habe ich dir nicht geboten: Sei getrost und unverzagt? Lass dir nicht grauen und entsetze dich nicht; denn der HERR, dein Gott, ist mit dir in allem, was du tun wirst.",
+  "new": "Siehe, ich habe dir geboten, daß du getrost und freudig seist. Laß dir nicht grauen und entsetze dich nicht; denn der HERR, dein Gott, ist mit dir in allem, was du tun wirst."
+ },
+ {
+  "id": "q_strength_013",
+  "file": "strength.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "1. Chronik 16:11",
+  "correct": "Antlitz",
+  "wrong": [
+   "Gegenwart",
+   "Herrlichkeit",
+   "Hilfe"
+  ],
+  "hint": "Dies repräsentiert Gottes Gegenwart",
+  "old": "Fragt nach dem HERRN und nach seiner Macht, suchet sein Antlitz allezeit!",
+  "new": "Fraget nach dem HERRN und nach seiner Macht; suchet sein Angesicht allezeit!"
+ },
+ {
+  "id": "q_strength_027",
+  "file": "strength.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Jeremia 16:19",
+  "correct": "Erde",
+  "wrong": [
+   "Welt",
+   "Länder",
+   "Meere"
+  ],
+  "hint": "Dies ist unser Planet",
+  "old": "HERR, du bist meine Stärke und Kraft und meine Zuflucht in der Not! Die Heiden werden zu dir kommen von den Enden der Erde.",
+  "new": "HERR, du bist meine Stärke und Kraft und meine Zuflucht in der Not. Die Heiden werden zu mir kommen von der Welt Enden und sagen: Unsre Väter haben falsche und nichtige Götter gehabt, die nichts nützen können."
+ },
+ {
+  "id": "q_strength_036",
+  "file": "strength.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Kolosser 1:11",
+  "correct": "Langmut",
+  "wrong": [
+   "Glaube",
+   "Hoffnung",
+   "Friede"
+  ],
+  "hint": "Dies ist die Fähigkeit, ruhig zu warten",
+  "old": "Und gestärkt werdet mit aller Kraft durch seine herrliche Macht zu aller Geduld und Langmut.",
+  "new": "und wachset in der Erkenntnis Gottes und gestärkt werdet mit aller Kraft nach seiner herrlichen Macht zu aller Geduld und Langmütigkeit mit Freuden,"
+ },
+ {
+  "id": "q_strength_037",
+  "file": "strength.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "2. Timotheus 1:7",
+  "correct": "Besonnenheit",
+  "wrong": [
+   "Weisheit",
+   "Mut",
+   "Glaube"
+  ],
+  "hint": "Dies ist Selbstbeherrschung",
+  "old": "Denn Gott hat uns nicht gegeben den Geist der Furcht, sondern der Kraft und der Liebe und der Besonnenheit.",
+  "new": "Denn Gott hat uns nicht gegeben den Geist der Furcht, sondern der Kraft und der Liebe und der Zucht."
+ },
+ {
+  "id": "q_strength_048",
+  "file": "strength.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Psalm 105:4",
+  "correct": "allezeit",
+  "wrong": [
+   "immer",
+   "täglich",
+   "beständig"
+  ],
+  "hint": "Dies bedeutet zu allen Zeiten",
+  "old": "Fragt nach dem HERRN und nach seiner Macht, sucht sein Antlitz allezeit!",
+  "new": "Fraget nach dem HERRN und nach seiner Macht, suchet sein Antlitz allewege!"
+ },
+ {
+  "id": "q_strength_049",
+  "file": "strength.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Psalm 144:1",
+  "correct": "Krieg",
+  "wrong": [
+   "Kampf",
+   "Schlacht",
+   "Streit"
+  ],
+  "hint": "Dies ist ein militärischer Konflikt",
+  "old": "Gelobt sei der HERR, mein Fels, der meine Hände lehrt streiten, meine Fäuste, Krieg zu führen.",
+  "new": "Gelobet sei der HERR, mein Hort, der meine Hände lehrt streiten und meine Fäuste kriegen,"
+ },
+ {
+  "id": "q_strength_050",
+  "file": "strength.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Sprüche 24:5",
+  "correct": "Kraft",
+  "wrong": [
+   "Macht",
+   "Stärke",
+   "Mut"
+  ],
+  "hint": "Dies ist die Fähigkeit, Herausforderungen zu überwinden",
+  "old": "Ein Weiser ist stark, und ein Verständiger hat große Kraft.",
+  "new": "Ein weiser Mann ist stark, und ein vernünftiger Mann ist mächtig von Kräften."
+ },
+ {
+  "id": "q_wisdom_001",
+  "file": "wisdom.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Jakobus 1:5",
+  "correct": "rügt",
+  "wrong": [
+   "tadelt",
+   "schilt",
+   "richtet"
+  ],
+  "hint": "Dies bedeutet, zu kritisieren oder zu verurteilen",
+  "old": "Wenn es aber jemandem unter euch an Weisheit mangelt, der bitte Gott, der da gern gibt jedermann und rügt niemand, so wird sie ihm gegeben werden.",
+  "new": "So aber jemand unter euch Weisheit mangelt, der bitte Gott, der da gibt einfältig jedermann und rücket's niemand auf, so wird sie ihm gegeben werden."
+ },
+ {
+  "id": "q_wisdom_002",
+  "file": "wisdom.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Sprüche 1:7",
+  "correct": "Toren",
+  "wrong": [
+   "Gottlosen",
+   "Sünder",
+   "Bösen"
+  ],
+  "hint": "Dies sind Menschen ohne Verstand",
+  "old": "Die Furcht des HERRN ist der Anfang der Erkenntnis. Die Toren verachten Weisheit und Zucht.",
+  "new": "Des HERRN Furcht ist Anfang der Erkenntnis. Die Ruchlosen verachten Weisheit und Zucht."
+ },
+ {
+  "id": "q_wisdom_005",
+  "file": "wisdom.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Kolosser 3:16",
+  "correct": "dankbar",
+  "wrong": [
+   "freudig",
+   "lobend",
+   "liebend"
+  ],
+  "hint": "Dies ist Dankbarkeit",
+  "old": "Lasst das Wort Christi reichlich unter euch wohnen; lehrt und ermahnt einander in aller Weisheit mit Psalmen, Lobgesängen und geistlichen Liedern und singt dem Herrn dankbar in euren Herzen.",
+  "new": "Lasset das Wort Christi unter euch reichlich wohnen in aller Weisheit; lehret und vermahnet euch selbst mit Psalmen und Lobgesängen und geistlichen lieblichen Liedern und singt dem HERRN in eurem Herzen."
+ },
+ {
+  "id": "q_wisdom_009",
+  "file": "wisdom.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Psalm 111:10",
+  "correct": "tun",
+  "wrong": [
+   "leben",
+   "handeln",
+   "streben"
+  ],
+  "hint": "Dies bedeutet, etwas auszuführen",
+  "old": "Die Furcht des HERRN ist der Weisheit Anfang. Klug sind alle, die danach tun. Sein Lob bleibt ewiglich.",
+  "new": "Die Furcht des HERRN ist der Weisheit Anfang. Das ist eine feine Klugheit, wer darnach tut, des Lob bleibt ewiglich."
+ },
+ {
+  "id": "q_wisdom_012",
+  "file": "wisdom.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Sprüche 3:21",
+  "correct": "Besonnenheit",
+  "wrong": [
+   "Weisheit",
+   "Vorsicht",
+   "Klugheit"
+  ],
+  "hint": "Dies ist vorsichtiges Urteil in Rede und Handeln",
+  "old": "Mein Sohn, lass sie nicht aus den Augen weichen; halte fest an Vernunft und Besonnenheit.",
+  "new": "Mein Kind, laß sie nicht von deinen Augen weichen, so wirst du glückselig und klug werden."
+ },
+ {
+  "id": "q_wisdom_014",
+  "file": "wisdom.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Sprüche 8:11",
+  "correct": "vergleichen",
+  "wrong": [
+   "gleichen",
+   "messen",
+   "schätzen"
+  ],
+  "hint": "Dies bedeutet, etwas gleichzusetzen",
+  "old": "Denn Weisheit ist besser als Perlen, und alles, was man wünschen kann, ist ihr nicht zu vergleichen.",
+  "new": "Denn Weisheit ist besser als Perlen; und alles, was man wünschen mag, kann ihr nicht gleichen."
+ },
+ {
+  "id": "q_wisdom_015",
+  "file": "wisdom.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Sprüche 10:23",
+  "correct": "Lust",
+  "wrong": [
+   "Freude",
+   "Wonne",
+   "Glück"
+  ],
+  "hint": "Dies ist, was der Weise empfindet",
+  "old": "Es ist dem Toren eine Lust, Schandtat zu üben, aber Weisheit zu üben ist des verständigen Mannes Lust.",
+  "new": "Ein Narr treibt Mutwillen und hat dazu noch seinen Spott; aber der Mann ist weise, der aufmerkt."
+ },
+ {
+  "id": "q_wisdom_018",
+  "file": "wisdom.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Sprüche 13:10",
+  "correct": "weise",
+  "wrong": [
+   "klug",
+   "verständig",
+   "vernünftig"
+  ],
+  "hint": "Dies ist, was jene sind, die Rat annehmen",
+  "old": "Unter den Hochmütigen ist immer Zank; die aber sich raten lassen, sind weise.",
+  "new": "Unter den Stolzen ist immer Hader; aber Weisheit ist bei denen, die sich raten lassen."
+ },
+ {
+  "id": "q_wisdom_019",
+  "file": "wisdom.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Sprüche 14:1",
+  "correct": "Händen",
+  "wrong": [
+   "Taten",
+   "Worten",
+   "Werken"
+  ],
+  "hint": "Dies sind Körperteile zum Arbeiten",
+  "old": "Durch weise Frauen wird das Haus gebaut; eine Närrin aber reißt's nieder mit ihren Händen.",
+  "new": "Durch weise Weiber wird das Haus erbaut; eine Närrin aber zerbricht's mit ihrem Tun."
+ },
+ {
+  "id": "q_wisdom_020",
+  "file": "wisdom.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Sprüche 15:33",
+  "correct": "demütig",
+  "wrong": [
+   "weise",
+   "fromm",
+   "gerecht"
+  ],
+  "hint": "Dies bedeutet ohne Stolz",
+  "old": "Die Furcht des HERRN ist Zucht zur Weisheit, und ehe man zu Ehren kommt, muss man erst demütig werden.",
+  "new": "Die Furcht des HERRN ist Zucht und Weisheit; und ehe man zu Ehren kommt, muß man zuvor leiden."
+ },
+ {
+  "id": "q_wisdom_022",
+  "file": "wisdom.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Sprüche 17:28",
+  "correct": "Mund",
+  "wrong": [
+   "Frieden",
+   "Reden",
+   "Worte"
+  ],
+  "hint": "Dies ist ein Teil des Gesichts zum Sprechen",
+  "old": "Auch ein Tor, wenn er schweigt, wird für weise gehalten und für verständig, wenn er den Mund hält.",
+  "new": "Ein Narr, wenn er schwiege, wurde auch für weise gerechnet, und für verständig, wenn er das Maul hielte."
+ },
+ {
+  "id": "q_wisdom_023",
+  "file": "wisdom.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Sprüche 18:15",
+  "correct": "Erkenntnis",
+  "wrong": [
+   "Weisheit",
+   "Verstand",
+   "Wahrheit"
+  ],
+  "hint": "Dies ist Wissen und Verstehen",
+  "old": "Ein verständiges Herz erwirbt Erkenntnis, und das Ohr der Weisen sucht Erkenntnis.",
+  "new": "Ein verständiges Herz weiß sich vernünftig zu halten; und die Weisen hören gern, wie man vernünftig handelt."
+ },
+ {
+  "id": "q_wisdom_028",
+  "file": "wisdom.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Prediger 8:1",
+  "correct": "verhasst",
+  "wrong": [
+   "verachtet",
+   "gemieden",
+   "abgelehnt"
+  ],
+  "hint": "Dies bedeutet, nicht gemocht zu werden",
+  "old": "Wer ist so weise? Wer kann das auslegen? Die Weisheit des Menschen erleuchtet sein Angesicht; und wer frech blickt, wird verhasst.",
+  "new": "Wer ist wie der Weise, und wer kann die Dinge auslegen? Die Weisheit des Menschen erleuchtet sein Angesicht; aber ein freches Angesicht wird gehaßt."
+ },
+ {
+  "id": "q_wisdom_030",
+  "file": "wisdom.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Prediger 10:10",
+  "correct": "Vorteil",
+  "wrong": [
+   "Erfolg",
+   "Gewinn",
+   "Nutzen"
+  ],
+  "hint": "Dies ist ein positives Ergebnis",
+  "old": "Wenn das Eisen stumpf wird und er die Schneide nicht gewetzt hat, muss er mehr Kraft anwenden; aber Weisheit bringt Vorteil.",
+  "new": "Wenn ein Eisen stumpf wird und an der Schneide ungeschliffen bleibt, muß man's mit Macht wieder schärfen; also folgt auch Weisheit dem Fleiß."
+ },
+ {
+  "id": "q_wisdom_033",
+  "file": "wisdom.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Psalm 19:8",
+  "correct": "Einfältigen",
+  "wrong": [
+   "Demütigen",
+   "Sanftmütigen",
+   "Jungen"
+  ],
+  "hint": "Dies beschreibt jemanden, der unerfahren oder naiv ist",
+  "old": "Das Gesetz des HERRN ist vollkommen und erquickt die Seele. Das Zeugnis des HERRN ist gewiss und macht die Einfältigen weise.",
+  "new": "Das Gesetz des HERRN ist vollkommen und erquickt die Seele; das Zeugnis des HERRN ist gewiß und macht die Unverständigen weise."
+ },
+ {
+  "id": "q_wisdom_039",
+  "file": "wisdom.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Matthäus 7:24",
+  "correct": "Fels",
+  "wrong": [
+   "Stein",
+   "Grund",
+   "Boden"
+  ],
+  "hint": "Dies ist ein festes Fundament",
+  "old": "Darum, wer diese meine Rede hört und tut sie, der gleicht einem klugen Mann, der sein Haus auf Fels baute.",
+  "new": "Darum, wer diese meine Rede hört und tut sie, den vergleiche ich einem klugen Mann, der sein Haus auf einen Felsen baute."
+ },
+ {
+  "id": "q_wisdom_043",
+  "file": "wisdom.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "1. Korinther 2:6",
+  "correct": "Herrscher",
+  "wrong": [
+   "Mächtigen",
+   "Weisen",
+   "Führer"
+  ],
+  "hint": "Dies sind Menschen mit Autorität",
+  "old": "Wovon wir auch reden unter den Vollkommenen; doch von einer Weisheit, die nicht von dieser Welt ist, auch nicht der Herrscher dieser Welt, die vergehen.",
+  "new": "Wovon wir aber reden, das ist dennoch Weisheit bei den Vollkommenen; nicht eine Weisheit dieser Welt, auch nicht der Obersten dieser Welt, welche vergehen."
+ },
+ {
+  "id": "q_wisdom_044",
+  "file": "wisdom.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "1. Korinther 3:19",
+  "correct": "List",
+  "wrong": [
+   "Klugheit",
+   "Schlauheit",
+   "Plänen"
+  ],
+  "hint": "Dies ist Gerissenheit oder trügerische Klugheit",
+  "old": "Denn die Weisheit dieser Welt ist Torheit bei Gott. Denn es steht geschrieben: »Die Weisen fängt er in ihrer List.«",
+  "new": "Denn dieser Welt Weisheit ist Torheit bei Gott. Denn es steht geschrieben: “Die Weisen erhascht er in ihrer Klugheit.”"
+ },
+ {
+  "id": "q_wisdom_046",
+  "file": "wisdom.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Epheser 5:15",
+  "correct": "Weise",
+  "wrong": [
+   "Kluge",
+   "Vorsichtige",
+   "Besonnene"
+  ],
+  "hint": "Dies ist das Gegenteil von unweise",
+  "old": "So seht nun sorgfältig darauf, wie ihr euer Leben führt, nicht als Unweise, sondern als Weise.",
+  "new": "So sehet nun zu, wie ihr vorsichtig wandelt, nicht als die Unweisen, sondern als die Weisen,"
+ },
+ {
+  "id": "q_wisdom_047",
+  "file": "wisdom.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Kolosser 1:9",
+  "correct": "Einsicht",
+  "wrong": [
+   "Verstand",
+   "Erkenntnis",
+   "Klugheit"
+  ],
+  "hint": "Dies ist tiefes Verstehen",
+  "old": "Darum lassen wir auch von dem Tag an, an dem wir's gehört haben, nicht ab, für euch zu beten und zu bitten, dass ihr erfüllt werdet mit der Erkenntnis seines Willens in aller geistlichen Weisheit und Einsicht.",
+  "new": "Derhalben auch wir von dem Tage an, da wir's gehört haben, hören wir nicht auf, für euch zu beten und zu bitten, daß ihr erfüllt werdet mit Erkenntnis seines Willens in allerlei geistlicher Weisheit und Verständnis,"
+ }
+]

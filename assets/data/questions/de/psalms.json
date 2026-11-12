@@ -9,11 +9,12 @@
     ],
     "hint": "Diese Person kümmert sich um Schafe",
     "explanation": "Gott wird als fürsorglicher Hirte dargestellt, der für alle unsere Bedürfnisse sorgt.",
-    "full_verse": "Der HERR ist mein Hirte, mir wird nichts mangeln.",
-    "verse_ref": "Psalm 23:1"
+    "full_verse": "Der HERR ist mein Hirte; mir wird nichts mangeln.",
+    "verse_ref": "Psalm 23:1",
+    "text_source": "Lutherbibel 1912 · gemeinfrei"
   },
   "q_psalms_002": {
-    "question": "Fülle die Lücke aus: 'Und ob ich schon wanderte im finstern Tal, fürchte ich kein _____, denn du bist bei mir, dein Stecken und Stab trösten mich.'",
+    "question": "Fülle die Lücke aus: 'Und ob ich schon wanderte im finstern Tal, fürchte ich kein _____; denn du bist bei mir, dein Stecken und dein Stab trösten mich.'",
     "correct": "Unglück",
     "wrong": [
       "Böses",
@@ -22,11 +23,12 @@
     ],
     "hint": "Dies ist etwas Schlimmes, das passieren könnte",
     "explanation": "Gottes Gegenwart gibt uns Mut selbst in den schwierigsten Umständen.",
-    "full_verse": "Und ob ich schon wanderte im finstern Tal, fürchte ich kein Unglück; denn du bist bei mir, dein Stecken und Stab trösten mich.",
-    "verse_ref": "Psalm 23:4"
+    "full_verse": "Und ob ich schon wanderte im finstern Tal, fürchte ich kein Unglück; denn du bist bei mir, dein Stecken und dein Stab trösten mich.",
+    "verse_ref": "Psalm 23:4",
+    "text_source": "Lutherbibel 1912 · gemeinfrei"
   },
   "q_psalms_003": {
-    "question": "Fülle die Lücke aus: 'Gott ist unsre Zuversicht und Stärke, eine Hilfe in den großen _____, die uns getroffen haben.'",
+    "question": "Fülle die Lücke aus: 'Gott ist unsre Zuversicht und Stärke. Eine Hilfe in den großen _____, die uns getroffen haben.'",
     "correct": "Nöten",
     "wrong": [
       "Gefahren",
@@ -35,11 +37,12 @@
     ],
     "hint": "Dieses Wort bedeutet Schwierigkeiten oder Bedrängnisse",
     "explanation": "Gott ist immer bereit, uns in Zeiten der Schwierigkeit zu helfen.",
-    "full_verse": "Gott ist unsre Zuversicht und Stärke, eine Hilfe in den großen Nöten, die uns getroffen haben.",
-    "verse_ref": "Psalm 46:2"
+    "full_verse": "Gott ist unsre Zuversicht und Stärke. Eine Hilfe in den großen Nöten, die uns getroffen haben.",
+    "verse_ref": "Psalm 46:2",
+    "text_source": "Lutherbibel 1912 · gemeinfrei"
   },
   "q_psalms_004": {
-    "question": "Fülle die Lücke aus: 'Der HERR ist mein Licht und mein Heil; vor wem sollte ich mich _____? Der HERR ist meines Lebens Kraft; vor wem sollte mir grauen?'",
+    "question": "Fülle die Lücke aus: 'Der HERR ist mein Licht und mein Heil; vor wem sollte ich mich _____! Der HERR ist meines Lebens Kraft; vor wem sollte mir grauen!'",
     "correct": "fürchten",
     "wrong": [
       "verstecken",
@@ -48,11 +51,12 @@
     ],
     "hint": "Dies ist, was wir nicht fühlen müssen, wenn Gott bei uns ist",
     "explanation": "Mit Gott als unserem Licht und Heil haben wir keinen Grund, uns vor irgendjemandem zu fürchten.",
-    "full_verse": "Der HERR ist mein Licht und mein Heil; vor wem sollte ich mich fürchten? Der HERR ist meines Lebens Kraft; vor wem sollte mir grauen?",
-    "verse_ref": "Psalm 27:1"
+    "full_verse": "Der HERR ist mein Licht und mein Heil; vor wem sollte ich mich fürchten! Der HERR ist meines Lebens Kraft; vor wem sollte mir grauen!",
+    "verse_ref": "Psalm 27:1",
+    "text_source": "Lutherbibel 1912 · gemeinfrei"
   },
   "q_psalms_005": {
-    "question": "Fülle die Lücke aus: 'Dein Wort ist meines Fußes Leuchte und ein _____ auf meinem Wege.'",
+    "question": "Fülle die Lücke aus: 'Dein Wort ist meine Fußes Leuchte und ein _____ auf meinem Wege.'",
     "correct": "Licht",
     "wrong": [
       "Führer",
@@ -61,11 +65,12 @@
     ],
     "hint": "Dies erhellt den Weg vor uns",
     "explanation": "Gottes Wort gibt uns Führung und Richtung für unser Leben.",
-    "full_verse": "Dein Wort ist meines Fußes Leuchte und ein Licht auf meinem Wege.",
-    "verse_ref": "Psalm 119:105"
+    "full_verse": "Dein Wort ist meine Fußes Leuchte und ein Licht auf meinem Wege.",
+    "verse_ref": "Psalm 119:105",
+    "text_source": "Lutherbibel 1912 · gemeinfrei"
   },
   "q_psalms_006": {
-    "question": "Fülle die Lücke aus: 'Wohl dem, der nicht wandelt im Rat der Gottlosen noch tritt auf den Weg der Sünder noch sitzt, wo die _____ sitzen.'",
+    "question": "Fülle die Lücke aus: 'Wohl dem, der nicht wandelt im Rat der Gottlosen noch tritt auf den Weg Sünder noch sitzt, da die _____ sitzen,'",
     "correct": "Spötter",
     "wrong": [
       "Sünder",
@@ -74,11 +79,12 @@
     ],
     "hint": "Diese Menschen verspotten andere",
     "explanation": "Wahre Seligkeit kommt davon, den Einfluss derer zu meiden, die Gottes Wege verspotten.",
-    "full_verse": "Wohl dem, der nicht wandelt im Rat der Gottlosen noch tritt auf den Weg der Sünder noch sitzt, wo die Spötter sitzen.",
-    "verse_ref": "Psalm 1:1"
+    "full_verse": "Wohl dem, der nicht wandelt im Rat der Gottlosen noch tritt auf den Weg Sünder noch sitzt, da die Spötter sitzen,",
+    "verse_ref": "Psalm 1:1",
+    "text_source": "Lutherbibel 1912 · gemeinfrei"
   },
   "q_psalms_007": {
-    "question": "Fülle die Lücke aus: 'Jauchzet dem HERRN, alle _____!'",
+    "question": "Fülle die Lücke aus: 'Ein Dankpsalm. Jauchzet dem HERRN, alle _____!'",
     "correct": "Welt",
     "wrong": [
       "Völker",
@@ -87,11 +93,12 @@
     ],
     "hint": "Dies bezeichnet alle Menschen auf der Erde",
     "explanation": "Wir sind aufgerufen, unsere Freude an Gott enthusiastisch auszudrücken.",
-    "full_verse": "Jauchzet dem HERRN, alle Welt!",
-    "verse_ref": "Psalm 100:1"
+    "full_verse": "Ein Dankpsalm. Jauchzet dem HERRN, alle Welt!",
+    "verse_ref": "Psalm 100:1",
+    "text_source": "Lutherbibel 1912 · gemeinfrei"
   },
   "q_psalms_008": {
-    "question": "Fülle die Lücke aus: 'Dies ist der Tag, den der HERR macht; lasst uns freuen und _____ sein an ihm.'",
+    "question": "Fülle die Lücke aus: 'Dies ist der Tag, den der HERR macht; lasset uns freuen und _____ darinnen sein.'",
     "correct": "fröhlich",
     "wrong": [
       "dankbar",
@@ -100,8 +107,9 @@
     ],
     "hint": "Dies bedeutet, glücklich zu sein",
     "explanation": "Jeder Tag ist ein Geschenk von Gott, würdig gefeiert zu werden.",
-    "full_verse": "Dies ist der Tag, den der HERR macht; lasst uns freuen und fröhlich sein an ihm.",
-    "verse_ref": "Psalm 118:24"
+    "full_verse": "Dies ist der Tag, den der HERR macht; lasset uns freuen und fröhlich darinnen sein.",
+    "verse_ref": "Psalm 118:24",
+    "text_source": "Lutherbibel 1912 · gemeinfrei"
   },
   "q_psalms_009": {
     "question": "Fülle die Lücke aus: 'Alles, was _____ hat, lobe den HERRN! Halleluja!'",
@@ -114,23 +122,25 @@
     "hint": "Dies ist, was alle lebenden Geschöpfe haben",
     "explanation": "Alle Lebewesen sind aufgerufen, Gott zu loben.",
     "full_verse": "Alles, was Odem hat, lobe den HERRN! Halleluja!",
-    "verse_ref": "Psalm 150:6"
+    "verse_ref": "Psalm 150:6",
+    "text_source": "Lutherbibel 1912 · gemeinfrei"
   },
   "q_psalms_010": {
-    "question": "Fülle die Lücke aus: 'Schmecket und sehet, wie freundlich der HERR ist. Wohl dem, der auf ihn _____!'",
-    "correct": "trauet",
+    "question": "Fülle die Lücke aus: 'Schmecket und sehet, wie _____ der HERR ist. Wohl dem, der auf ihn traut!'",
+    "correct": "freundlich",
     "wrong": [
-      "hofft",
-      "baut",
-      "vertraut"
+      "mächtig",
+      "heilig",
+      "gerecht"
     ],
     "hint": "Dies bedeutet, Vertrauen zu haben",
     "explanation": "Wir können Gottes Güte persönlich erfahren, wenn wir ihm vertrauen.",
-    "full_verse": "Schmecket und sehet, wie freundlich der HERR ist. Wohl dem, der auf ihn trauet!",
-    "verse_ref": "Psalm 34:9"
+    "full_verse": "Schmecket und sehet, wie freundlich der HERR ist. Wohl dem, der auf ihn traut!",
+    "verse_ref": "Psalm 34:9",
+    "text_source": "Lutherbibel 1912 · gemeinfrei"
   },
   "q_psalms_011": {
-    "question": "Fülle die Lücke aus: 'Habe deine Lust am HERRN; der wird dir geben, was dein _____ wünscht.'",
+    "question": "Fülle die Lücke aus: 'Habe Deine Lust am HERRN; der wird dir geben, was dein _____ wünschet.'",
     "correct": "Herz",
     "wrong": [
       "Seele",
@@ -139,11 +149,12 @@
     ],
     "hint": "Dies ist das Zentrum deiner Gefühle und Wünsche",
     "explanation": "Wenn wir Freude in Gott finden, formt und erfüllt er unsere tiefsten Wünsche.",
-    "full_verse": "Habe deine Lust am HERRN; der wird dir geben, was dein Herz wünscht.",
-    "verse_ref": "Psalm 37:4"
+    "full_verse": "Habe Deine Lust am HERRN; der wird dir geben, was dein Herz wünschet.",
+    "verse_ref": "Psalm 37:4",
+    "text_source": "Lutherbibel 1912 · gemeinfrei"
   },
   "q_psalms_012": {
-    "question": "Fülle die Lücke aus: 'Schaffe in mir, Gott, ein reines Herz, und gib mir einen neuen, beständigen _____.'",
+    "question": "Fülle die Lücke aus: 'Schaffe in mir, Gott, ein reines Herz und gib mir einen neuen, gewissen _____.'",
     "correct": "Geist",
     "wrong": [
       "Sinn",
@@ -152,11 +163,12 @@
     ],
     "hint": "Dies ist der innere Teil einer Person",
     "explanation": "David bittet Gott um innere Verwandlung und erneuerte Hingabe.",
-    "full_verse": "Schaffe in mir, Gott, ein reines Herz, und gib mir einen neuen, beständigen Geist.",
-    "verse_ref": "Psalm 51:12"
+    "full_verse": "Schaffe in mir, Gott, ein reines Herz und gib mir einen neuen, gewissen Geist.",
+    "verse_ref": "Psalm 51:12",
+    "text_source": "Lutherbibel 1912 · gemeinfrei"
   },
   "q_psalms_013": {
-    "question": "Fülle die Lücke aus: 'Wer unter dem Schirm des Höchsten sitzt und unter dem _____ des Allmächtigen bleibt.'",
+    "question": "Fülle die Lücke aus: 'Wer unter dem Schirm des Höchsten sitzt und unter dem _____ des Allmächtigen bleibt,'",
     "correct": "Schatten",
     "wrong": [
       "Schutz",
@@ -165,8 +177,9 @@
     ],
     "hint": "Dies entsteht, wenn Licht blockiert wird",
     "explanation": "Gott bietet Schutz und Ruhe für diejenigen, die ihm nahe bleiben.",
-    "full_verse": "Wer unter dem Schirm des Höchsten sitzt und unter dem Schatten des Allmächtigen bleibt.",
-    "verse_ref": "Psalm 91:1"
+    "full_verse": "Wer unter dem Schirm des Höchsten sitzt und unter dem Schatten des Allmächtigen bleibt,",
+    "verse_ref": "Psalm 91:1",
+    "text_source": "Lutherbibel 1912 · gemeinfrei"
   },
   "q_psalms_014": {
     "question": "Fülle die Lücke aus: 'Lobe den HERRN, meine Seele, und was in mir ist, seinen heiligen _____!'",
@@ -179,10 +192,11 @@
     "hint": "Dies repräsentiert Gottes Identität und Charakter",
     "explanation": "Wir preisen Gottes Namen, weil er repräsentiert, wer er ist.",
     "full_verse": "Lobe den HERRN, meine Seele, und was in mir ist, seinen heiligen Namen!",
-    "verse_ref": "Psalm 103:1"
+    "verse_ref": "Psalm 103:1",
+    "text_source": "Lutherbibel 1912 · gemeinfrei"
   },
   "q_psalms_015": {
-    "question": "Fülle die Lücke aus: 'Ich danke dir dafür, dass ich wunderbar gemacht bin; wunderbar sind deine Werke; das erkennt meine _____ wohl.'",
+    "question": "Fülle die Lücke aus: 'Ich danke dir dafür, daß ich wunderbar gemacht bin; wunderbar sind deine Werke, und das erkennt meine _____ wohl.'",
     "correct": "Seele",
     "wrong": [
       "Herz",
@@ -191,8 +205,9 @@
     ],
     "hint": "Dies ist der spirituelle Teil einer Person",
     "explanation": "Wir sind mit großer Sorgfalt und Absicht von Gott geschaffen.",
-    "full_verse": "Ich danke dir dafür, dass ich wunderbar gemacht bin; wunderbar sind deine Werke; das erkennt meine Seele wohl.",
-    "verse_ref": "Psalm 139:14"
+    "full_verse": "Ich danke dir dafür, daß ich wunderbar gemacht bin; wunderbar sind deine Werke, und das erkennt meine Seele wohl.",
+    "verse_ref": "Psalm 139:14",
+    "text_source": "Lutherbibel 1912 · gemeinfrei"
   },
   "q_psalms_016": {
     "question": "Fülle die Lücke aus: 'Die Himmel erzählen die Ehre Gottes, und die Feste verkündigt seiner _____ Werk.'",
@@ -205,11 +220,12 @@
     "hint": "Diese sind Körperteile zum Erschaffen von Dingen",
     "explanation": "Die Schöpfung selbst bezeugt Gottes schöpferische Kraft.",
     "full_verse": "Die Himmel erzählen die Ehre Gottes, und die Feste verkündigt seiner Hände Werk.",
-    "verse_ref": "Psalm 19:2"
+    "verse_ref": "Psalm 19:2",
+    "text_source": "Lutherbibel 1912 · gemeinfrei"
   },
   "q_psalms_017": {
-    "question": "Fülle die Lücke aus: 'Seid stille und erkennet, dass ich _____ bin! Ich will der Höchste sein unter den Heiden, der Höchste auf Erden.'",
-    "correct": "Gott",
+    "question": "Fülle die Lücke aus: 'Seid stille und erkennet, daß ich _____ bin. Ich will Ehre einlegen unter den Heiden; ich will Ehre einlegen auf Erden.'",
+    "correct": "GOTT",
     "wrong": [
       "Herr",
       "heilig",
@@ -217,8 +233,9 @@
     ],
     "hint": "Dies ist das göttliche Wesen",
     "explanation": "Wir sind aufgerufen, still zu werden und Gottes Souveränität anzuerkennen.",
-    "full_verse": "Seid stille und erkennet, dass ich Gott bin! Ich will der Höchste sein unter den Heiden, der Höchste auf Erden.",
-    "verse_ref": "Psalm 46:11"
+    "full_verse": "Seid stille und erkennet, daß ich GOTT bin. Ich will Ehre einlegen unter den Heiden; ich will Ehre einlegen auf Erden.",
+    "verse_ref": "Psalm 46:11",
+    "text_source": "Lutherbibel 1912 · gemeinfrei"
   },
   "q_psalms_018": {
     "question": "Fülle die Lücke aus: 'Gutes und Barmherzigkeit werden mir folgen mein Leben lang, und ich werde bleiben im Hause des HERRN _____.'",
@@ -231,10 +248,11 @@
     "hint": "Dies bedeutet für alle Zeit",
     "explanation": "Gottes Güte begleitet uns durch das Leben und in die Ewigkeit.",
     "full_verse": "Gutes und Barmherzigkeit werden mir folgen mein Leben lang, und ich werde bleiben im Hause des HERRN immerdar.",
-    "verse_ref": "Psalm 23:6"
+    "verse_ref": "Psalm 23:6",
+    "text_source": "Lutherbibel 1912 · gemeinfrei"
   },
   "q_psalms_019": {
-    "question": "Fülle die Lücke aus: 'Ich hebe meine Augen auf zu den Bergen. Woher kommt mir Hilfe? Meine Hilfe kommt vom HERRN, der Himmel und _____ gemacht hat.'",
+    "question": "Fülle die Lücke aus: 'Ich hebe meine Augen auf zu den Bergen von welchen mir Hilfe kommt. Meine Hilfe kommt von dem HERRN, der Himmel und _____ gemacht hat.'",
     "correct": "Erde",
     "wrong": [
       "Welt",
@@ -243,11 +261,12 @@
     ],
     "hint": "Dies ist der Boden, auf dem wir stehen",
     "explanation": "Unsere Hilfe kommt vom Schöpfer aller Dinge.",
-    "full_verse": "Ich hebe meine Augen auf zu den Bergen. Woher kommt mir Hilfe? Meine Hilfe kommt vom HERRN, der Himmel und Erde gemacht hat.",
-    "verse_ref": "Psalm 121:1-2"
+    "full_verse": "Ich hebe meine Augen auf zu den Bergen von welchen mir Hilfe kommt. Meine Hilfe kommt von dem HERRN, der Himmel und Erde gemacht hat.",
+    "verse_ref": "Psalm 121:1-2",
+    "text_source": "Lutherbibel 1912 · gemeinfrei"
   },
   "q_psalms_020": {
-    "question": "Fülle die Lücke aus: 'Der HERR ist nahe denen, die zerbrochenen Herzens sind, und hilft denen, die ein zerschlagenes _____ haben.'",
+    "question": "Fülle die Lücke aus: 'Der HERR ist nahe bei denen, die zerbrochnes Herzens sind, und hilft denen, die ein zerschlagen _____ haben.'",
     "correct": "Gemüt",
     "wrong": [
       "Herz",
@@ -256,11 +275,12 @@
     ],
     "hint": "Dies ist der innere Teil einer Person",
     "explanation": "Gott ist besonders nahe bei denen, die emotionalen Schmerz erleben.",
-    "full_verse": "Der HERR ist nahe denen, die zerbrochenen Herzens sind, und hilft denen, die ein zerschlagenes Gemüt haben.",
-    "verse_ref": "Psalm 34:19"
+    "full_verse": "Der HERR ist nahe bei denen, die zerbrochnes Herzens sind, und hilft denen, die ein zerschlagen Gemüt haben.",
+    "verse_ref": "Psalm 34:19",
+    "text_source": "Lutherbibel 1912 · gemeinfrei"
   },
   "q_psalms_021": {
-    "question": "Fülle die Lücke aus: 'Wie der Hirsch schreit nach frischem Wasser, so schreit meine _____ Gott, zu dir.'",
+    "question": "Fülle die Lücke aus: 'Wie der Hirsch schreit nach frischem Wasser, so schreit meine _____, Gott, zu dir.'",
     "correct": "Seele",
     "wrong": [
       "Herz",
@@ -270,10 +290,11 @@
     "hint": "Dies ist der spirituelle Teil einer Person",
     "explanation": "Unsere Seele sollte nach Gott verlangen wie ein durstiges Tier nach Wasser sucht.",
     "full_verse": "Wie der Hirsch schreit nach frischem Wasser, so schreit meine Seele, Gott, zu dir.",
-    "verse_ref": "Psalm 42:2"
+    "verse_ref": "Psalm 42:2",
+    "text_source": "Lutherbibel 1912 · gemeinfrei"
   },
   "q_psalms_022": {
-    "question": "Fülle die Lücke aus: 'Wirf dein Anliegen auf den HERRN; der wird dich _____. Er wird den Gerechten nimmermehr in Unruhe lassen.'",
+    "question": "Fülle die Lücke aus: 'Wirf dein Anliegen auf den HERRN; der wird dich _____ und wird den Gerechten nicht ewiglich in Unruhe lassen.'",
     "correct": "versorgen",
     "wrong": [
       "tragen",
@@ -282,11 +303,12 @@
     ],
     "hint": "Dies bedeutet, für jemanden zu sorgen",
     "explanation": "Gott lädt uns ein, ihm unsere Sorgen zu geben, und verspricht, uns zu versorgen.",
-    "full_verse": "Wirf dein Anliegen auf den HERRN; der wird dich versorgen. Er wird den Gerechten nimmermehr in Unruhe lassen.",
-    "verse_ref": "Psalm 55:23"
+    "full_verse": "Wirf dein Anliegen auf den HERRN; der wird dich versorgen und wird den Gerechten nicht ewiglich in Unruhe lassen.",
+    "verse_ref": "Psalm 55:23",
+    "text_source": "Lutherbibel 1912 · gemeinfrei"
   },
   "q_psalms_023": {
-    "question": "Fülle die Lücke aus: 'Denn Gott der HERR ist Sonne und Schild; der HERR gibt Gnade und Ehre. Er wird kein Gutes mangeln lassen den _____, die da wandeln.'",
+    "question": "Fülle die Lücke aus: 'Denn Gott der HERR ist Sonne und Schild; der HERR gibt Gnade und Ehre: er wird kein Gutes mangeln lassen den _____.'",
     "correct": "Frommen",
     "wrong": [
       "Gerechten",
@@ -295,11 +317,12 @@
     ],
     "hint": "Dies bedeutet gottesfürchtig oder rechtschaffen",
     "explanation": "Gott gibt großzügig denen, die in Integrität leben.",
-    "full_verse": "Denn Gott der HERR ist Sonne und Schild; der HERR gibt Gnade und Ehre. Er wird kein Gutes mangeln lassen den Frommen.",
-    "verse_ref": "Psalm 84:12"
+    "full_verse": "Denn Gott der HERR ist Sonne und Schild; der HERR gibt Gnade und Ehre: er wird kein Gutes mangeln lassen den Frommen.",
+    "verse_ref": "Psalm 84:12",
+    "text_source": "Lutherbibel 1912 · gemeinfrei"
   },
   "q_psalms_024": {
-    "question": "Fülle die Lücke aus: 'Denn er hat seinen Engeln befohlen, dass sie dich behüten auf allen deinen _____.'",
+    "question": "Fülle die Lücke aus: 'Denn er hat seinen Engeln befohlen über dir, daß sie dich behüten auf allen deinen _____,'",
     "correct": "Wegen",
     "wrong": [
       "Pfaden",
@@ -308,11 +331,12 @@
     ],
     "hint": "Dies bezieht sich auf deine Richtungen oder Aktivitäten",
     "explanation": "Gott sendet Engel, um sein Volk zu beschützen.",
-    "full_verse": "Denn er hat seinen Engeln befohlen, dass sie dich behüten auf allen deinen Wegen.",
-    "verse_ref": "Psalm 91:11"
+    "full_verse": "Denn er hat seinen Engeln befohlen über dir, daß sie dich behüten auf allen deinen Wegen,",
+    "verse_ref": "Psalm 91:11",
+    "text_source": "Lutherbibel 1912 · gemeinfrei"
   },
   "q_psalms_025": {
-    "question": "Fülle die Lücke aus: 'Der HERR ist nahe allen, die ihn anrufen, allen, die ihn ernstlich _____.'",
+    "question": "Fülle die Lücke aus: 'Der HERR ist nahe allen, die ihn anrufen, allen, die ihn mit Ernst _____.'",
     "correct": "anrufen",
     "wrong": [
       "suchen",
@@ -321,11 +345,12 @@
     ],
     "hint": "Dies bedeutet, um Hilfe zu rufen",
     "explanation": "Gott nähert sich denen, die ihn aufrichtig suchen.",
-    "full_verse": "Der HERR ist nahe allen, die ihn anrufen, allen, die ihn ernstlich anrufen.",
-    "verse_ref": "Psalm 145:18"
+    "full_verse": "Der HERR ist nahe allen, die ihn anrufen, allen, die ihn mit Ernst anrufen.",
+    "verse_ref": "Psalm 145:18",
+    "text_source": "Lutherbibel 1912 · gemeinfrei"
   },
   "q_psalms_026": {
-    "question": "Fülle die Lücke aus: 'Wenn ich sehe die Himmel, deiner Finger Werk, den Mond und die Sterne, die du bereitet hast: was ist der _____, dass du seiner gedenkst, und des Menschen Kind, dass du dich seiner annimmst?'",
+    "question": "Fülle die Lücke aus: 'Wenn ich sehe die Himmel, deiner Finger Werk, den Mond und die Sterne, die du bereitet hast: was ist der _____, daß du seiner gedenkst, und des Menschenkind, daß du sich seiner annimmst?'",
     "correct": "Mensch",
     "wrong": [
       "Sterbliche",
@@ -334,24 +359,26 @@
     ],
     "hint": "Dies bezeichnet die Menschheit",
     "explanation": "Trotz der Weite der Schöpfung kümmert sich Gott tief um die Menschheit.",
-    "full_verse": "Wenn ich sehe die Himmel, deiner Finger Werk, den Mond und die Sterne, die du bereitet hast: was ist der Mensch, dass du seiner gedenkst, und des Menschen Kind, dass du dich seiner annimmst?",
-    "verse_ref": "Psalm 8:4-5"
+    "full_verse": "Wenn ich sehe die Himmel, deiner Finger Werk, den Mond und die Sterne, die du bereitet hast: was ist der Mensch, daß du seiner gedenkst, und des Menschenkind, daß du sich seiner annimmst?",
+    "verse_ref": "Psalm 8:4-5",
+    "text_source": "Lutherbibel 1912 · gemeinfrei"
   },
   "q_psalms_027": {
-    "question": "Fülle die Lücke aus: 'Du tust mir kund den Weg zum Leben: Vor dir ist Freude die Fülle und _____ zu deiner Rechten ewiglich.'",
-    "correct": "Wonne",
+    "question": "Fülle die Lücke aus: 'Du tust mir kund den Weg zum Leben; vor dir ist _____ die Fülle und liebliches Wesen zu deiner Rechten ewiglich.'",
+    "correct": "Freude",
     "wrong": [
-      "Segen",
-      "Glück",
-      "Friede"
+      "Ruhe",
+      "Ehre",
+      "Gnade"
     ],
     "hint": "Dies bedeutet große Freude oder Seligkeit",
     "explanation": "Gottes Gegenwart bringt vollkommene Freude und ewigen Segen.",
-    "full_verse": "Du tust mir kund den Weg zum Leben: Vor dir ist Freude die Fülle und Wonne zu deiner Rechten ewiglich.",
-    "verse_ref": "Psalm 16:11"
+    "full_verse": "Du tust mir kund den Weg zum Leben; vor dir ist Freude die Fülle und liebliches Wesen zu deiner Rechten ewiglich.",
+    "verse_ref": "Psalm 16:11",
+    "text_source": "Lutherbibel 1912 · gemeinfrei"
   },
   "q_psalms_028": {
-    "question": "Fülle die Lücke aus: 'Lass dir wohlgefallen die Rede meines Mundes und das Gespräch meines Herzens vor dir, HERR, mein Fels und mein _____.'",
+    "question": "Fülle die Lücke aus: 'Laß dir wohl gefallen die Rede meines Mundes und das Gespräch meines Herzens vor dir, HERR, mein Hort und mein _____.'",
     "correct": "Erlöser",
     "wrong": [
       "Retter",
@@ -360,24 +387,26 @@
     ],
     "hint": "Dies ist jemand, der durch Zahlung eines Preises rettet",
     "explanation": "Wir wünschen uns, dass sowohl unsere Worte als auch unsere Gedanken Gott ehren.",
-    "full_verse": "Lass dir wohlgefallen die Rede meines Mundes und das Gespräch meines Herzens vor dir, HERR, mein Fels und mein Erlöser.",
-    "verse_ref": "Psalm 19:15"
+    "full_verse": "Laß dir wohl gefallen die Rede meines Mundes und das Gespräch meines Herzens vor dir, HERR, mein Hort und mein Erlöser.",
+    "verse_ref": "Psalm 19:15",
+    "text_source": "Lutherbibel 1912 · gemeinfrei"
   },
   "q_psalms_029": {
-    "question": "Fülle die Lücke aus: 'Die Erde ist des HERRN und was darinnen ist, der Erdkreis und die darauf _____.'",
-    "correct": "wohnen",
+    "question": "Fülle die Lücke aus: 'Die _____ ist des HERRN und was darinnen ist, der Erdboden und was darauf wohnt.'",
+    "correct": "Erde",
     "wrong": [
-      "leben",
-      "sind",
-      "wandeln"
+      "Welt",
+      "Himmel",
+      "Stadt"
     ],
     "hint": "Dies bedeutet, an einem Ort zu leben",
     "explanation": "Gott besitzt alles in der Schöpfung, einschließlich aller Menschen.",
-    "full_verse": "Die Erde ist des HERRN und was darinnen ist, der Erdkreis und die darauf wohnen.",
-    "verse_ref": "Psalm 24:1"
+    "full_verse": "Die Erde ist des HERRN und was darinnen ist, der Erdboden und was darauf wohnt.",
+    "verse_ref": "Psalm 24:1",
+    "text_source": "Lutherbibel 1912 · gemeinfrei"
   },
   "q_psalms_030": {
-    "question": "Fülle die Lücke aus: 'Ich will dich unterweisen und dir den Weg zeigen, den du gehen sollst; ich will dich mit meinen _____ leiten.'",
+    "question": "Fülle die Lücke aus: '“Ich will dich unterweisen und dir den Weg zeigen, den du wandeln sollst; ich will dich mit meinen _____ leiten.”'",
     "correct": "Augen",
     "wrong": [
       "Händen",
@@ -386,11 +415,12 @@
     ],
     "hint": "Diese Körperteile werden zum Sehen benutzt",
     "explanation": "Gott verspricht, uns persönlich zu führen und zu beraten.",
-    "full_verse": "Ich will dich unterweisen und dir den Weg zeigen, den du gehen sollst; ich will dich mit meinen Augen leiten.",
-    "verse_ref": "Psalm 32:8"
+    "full_verse": "“Ich will dich unterweisen und dir den Weg zeigen, den du wandeln sollst; ich will dich mit meinen Augen leiten.”",
+    "verse_ref": "Psalm 32:8",
+    "text_source": "Lutherbibel 1912 · gemeinfrei"
   },
   "q_psalms_031": {
-    "question": "Fülle die Lücke aus: 'Von dem HERRN werden eines Mannes Schritte befestigt, und er hat Gefallen an seinem Wege. Fällt er, so wird er nicht weggeworfen; denn der HERR hält ihn bei der _____.'",
+    "question": "Fülle die Lücke aus: 'Von dem HERRN wird solches Mannes Gang gefördert, und er hat Lust an seinem Wege. Fällt er, so wird er nicht weggeworfen; denn der HERR hält ihn bei der _____.'",
     "correct": "Hand",
     "wrong": [
       "Seite",
@@ -399,24 +429,26 @@
     ],
     "hint": "Dieser Körperteil wird benutzt, um jemanden zu halten",
     "explanation": "Gott stützt diejenigen, die sich an ihm erfreuen, selbst wenn sie stolpern.",
-    "full_verse": "Von dem HERRN werden eines Mannes Schritte befestigt, und er hat Gefallen an seinem Wege. Fällt er, so wird er nicht weggeworfen; denn der HERR hält ihn bei der Hand.",
-    "verse_ref": "Psalm 37:23-24"
+    "full_verse": "Von dem HERRN wird solches Mannes Gang gefördert, und er hat Lust an seinem Wege. Fällt er, so wird er nicht weggeworfen; denn der HERR hält ihn bei der Hand.",
+    "verse_ref": "Psalm 37:23-24",
+    "text_source": "Lutherbibel 1912 · gemeinfrei"
   },
   "q_psalms_032": {
-    "question": "Fülle die Lücke aus: 'Ich harrte des HERRN, und er neigte sich zu mir und hörte mein Schreien. Er zog mich aus der grausigen Grube, aus lauter _____ und Schlamm.'",
-    "correct": "Schmutz",
+    "question": "Fülle die Lücke aus: 'Ich harrte des HERRN; und er neigte sich zu mir und hörte mein Schreien und zog mich aus der grausamen Grube und aus dem _____ und stellte meine Füße auf einen Fels, daß ich gewiß treten kann;'",
+    "correct": "Schlamm",
     "wrong": [
-      "Dreck",
-      "Morast",
-      "Lehm"
+      "Staub",
+      "Sand",
+      "Kot"
     ],
     "hint": "Dies ist tiefer, nasser Schlamm",
     "explanation": "Gott rettet uns aus verzweifelten Situationen und gibt uns Stabilität.",
-    "full_verse": "Ich harrte des HERRN, und er neigte sich zu mir und hörte mein Schreien. Er zog mich aus der grausigen Grube, aus lauter Schmutz und Schlamm.",
-    "verse_ref": "Psalm 40:2-3"
+    "full_verse": "Ich harrte des HERRN; und er neigte sich zu mir und hörte mein Schreien und zog mich aus der grausamen Grube und aus dem Schlamm und stellte meine Füße auf einen Fels, daß ich gewiß treten kann;",
+    "verse_ref": "Psalm 40:2-3",
+    "text_source": "Lutherbibel 1912 · gemeinfrei"
   },
   "q_psalms_033": {
-    "question": "Fülle die Lücke aus: 'Die Opfer, die Gott gefallen, sind ein geängsteter Geist, ein geängstetes, zerschlagenes _____ wirst du, Gott, nicht verachten.'",
+    "question": "Fülle die Lücke aus: 'Die Opfer, die Gott gefallen, sind ein geängsteter Geist; ein geängstet und zerschlagen _____ wirst du, Gott, nicht verachten.'",
     "correct": "Herz",
     "wrong": [
       "Gemüt",
@@ -425,8 +457,9 @@
     ],
     "hint": "Dies ist das Zentrum der Gefühle",
     "explanation": "Gott schätzt echte Reue mehr als äußere religiöse Rituale.",
-    "full_verse": "Die Opfer, die Gott gefallen, sind ein geängsteter Geist, ein geängstetes, zerschlagenes Herz wirst du, Gott, nicht verachten.",
-    "verse_ref": "Psalm 51:19"
+    "full_verse": "Die Opfer, die Gott gefallen, sind ein geängsteter Geist; ein geängstet und zerschlagen Herz wirst du, Gott, nicht verachten.",
+    "verse_ref": "Psalm 51:19",
+    "text_source": "Lutherbibel 1912 · gemeinfrei"
   },
   "q_psalms_034": {
     "question": "Fülle die Lücke aus: 'Wenn ich mich _____, so hoffe ich auf dich.'",
@@ -439,10 +472,11 @@
     "hint": "Dies ist ein Gefühl bei Gefahr",
     "explanation": "Furcht sollte uns dazu bringen, mehr auf Gott zu vertrauen.",
     "full_verse": "Wenn ich mich fürchte, so hoffe ich auf dich.",
-    "verse_ref": "Psalm 56:4"
+    "verse_ref": "Psalm 56:4",
+    "text_source": "Lutherbibel 1912 · gemeinfrei"
   },
   "q_psalms_035": {
-    "question": "Fülle die Lücke aus: 'Meine Seele ist stille zu Gott, der mir hilft. Denn er ist mein Fels, meine Hilfe, mein _____; so werde ich nicht wanken.'",
+    "question": "Fülle die Lücke aus: 'Meine Seele sei stille zu Gott, der mir hilft. Denn er ist mein Hort, meine Hilfe, meine _____, daß mich kein Fall stürzen wird, wie groß er ist.'",
     "correct": "Schutz",
     "wrong": [
       "Schild",
@@ -451,8 +485,9 @@
     ],
     "hint": "Dies ist Bewahrung vor Gefahr",
     "explanation": "Gott allein bietet wahre Ruhe und Sicherheit für unsere Seelen.",
-    "full_verse": "Meine Seele ist stille zu Gott, der mir hilft. Denn er ist mein Fels, meine Hilfe, mein Schutz, daß ich nicht wanken werde.",
-    "verse_ref": "Psalm 62:2-3"
+    "full_verse": "Meine Seele sei stille zu Gott, der mir hilft. Denn er ist mein Hort, meine Hilfe, meine Schutz, daß mich kein Fall stürzen wird, wie groß er ist.",
+    "verse_ref": "Psalm 62:2-3",
+    "text_source": "Lutherbibel 1912 · gemeinfrei"
   },
   "q_psalms_036": {
     "question": "Fülle die Lücke aus: 'Wenn mir gleich Leib und Seele verschmachtet, so bist du doch, Gott, allezeit meines Herzens Trost und mein _____.'",
@@ -465,7 +500,8 @@
     "hint": "Dies bedeutet jemandes Anteil oder Zuteilung",
     "explanation": "Selbst wenn unser Körper versagt, bleibt Gott unser ewiges Erbteil.",
     "full_verse": "Wenn mir gleich Leib und Seele verschmachtet, so bist du doch, Gott, allezeit meines Herzens Trost und mein Teil.",
-    "verse_ref": "Psalm 73:26"
+    "verse_ref": "Psalm 73:26",
+    "text_source": "Lutherbibel 1912 · gemeinfrei"
   },
   "q_psalms_037": {
     "question": "Fülle die Lücke aus: 'Denn du, Herr, bist gut und gnädig, von großer Güte allen, die dich _____.'",
@@ -478,10 +514,11 @@
     "hint": "Dies bedeutet, um Hilfe zu rufen",
     "explanation": "Gottes Liebe und Vergebung sind für alle verfügbar, die ihn suchen.",
     "full_verse": "Denn du, Herr, bist gut und gnädig, von großer Güte allen, die dich anrufen.",
-    "verse_ref": "Psalm 86:5"
+    "verse_ref": "Psalm 86:5",
+    "text_source": "Lutherbibel 1912 · gemeinfrei"
   },
   "q_psalms_038": {
-    "question": "Fülle die Lücke aus: 'Lehre uns bedenken, dass wir sterben müssen, auf dass wir klug _____.'",
+    "question": "Fülle die Lücke aus: 'Lehre uns bedenken, daß wir sterben müssen, auf daß wir klug _____.'",
     "correct": "werden",
     "wrong": [
       "handeln",
@@ -490,11 +527,12 @@
     ],
     "hint": "Dies beschreibt eine Veränderung oder Entwicklung",
     "explanation": "Das Erkennen der Kürze des Lebens hilft uns, weise zu leben.",
-    "full_verse": "Lehre uns bedenken, dass wir sterben müssen, auf dass wir klug werden.",
-    "verse_ref": "Psalm 90:12"
+    "full_verse": "Lehre uns bedenken, daß wir sterben müssen, auf daß wir klug werden.",
+    "verse_ref": "Psalm 90:12",
+    "text_source": "Lutherbibel 1912 · gemeinfrei"
   },
   "q_psalms_039": {
-    "question": "Fülle die Lücke aus: 'Singet dem HERRN ein neues _____; singet dem HERRN, alle Welt!'",
+    "question": "Fülle die Lücke aus: 'Singet dem HERRN ein neues _____; singet dem HERRN alle Welt!'",
     "correct": "Lied",
     "wrong": [
       "Lob",
@@ -503,11 +541,12 @@
     ],
     "hint": "Dies ist eine musikalische Komposition mit Worten",
     "explanation": "Wir sind aufgerufen, Gott ständig neues Lob darzubringen.",
-    "full_verse": "Singet dem HERRN ein neues Lied; singet dem HERRN, alle Welt!",
-    "verse_ref": "Psalm 96:1"
+    "full_verse": "Singet dem HERRN ein neues Lied; singet dem HERRN alle Welt!",
+    "verse_ref": "Psalm 96:1",
+    "text_source": "Lutherbibel 1912 · gemeinfrei"
   },
   "q_psalms_040": {
-    "question": "Fülle die Lücke aus: 'So fern der Morgen ist vom Abend, lässt er unsre _____ von uns sein.'",
+    "question": "Fülle die Lücke aus: 'So ferne der Morgen ist vom Abend, läßt er unsre _____ von uns sein.'",
     "correct": "Übertretungen",
     "wrong": [
       "Sünden",
@@ -516,11 +555,12 @@
     ],
     "hint": "Dies ist ein anderes Wort für Sünden oder Vergehen",
     "explanation": "Gott entfernt unsere Sünden vollständig von uns.",
-    "full_verse": "So fern der Morgen ist vom Abend, lässt er unsre Übertretungen von uns sein.",
-    "verse_ref": "Psalm 103:12"
+    "full_verse": "So ferne der Morgen ist vom Abend, läßt er unsre Übertretungen von uns sein.",
+    "verse_ref": "Psalm 103:12",
+    "text_source": "Lutherbibel 1912 · gemeinfrei"
   },
   "q_psalms_041": {
-    "question": "Fülle die Lücke aus: 'Danket dem HERRN, denn er ist freundlich, und seine Güte währet _____.'",
+    "question": "Fülle die Lücke aus: 'Danket dem HERRN; denn er ist freundlich, und seine Güte währet _____.'",
     "correct": "ewiglich",
     "wrong": [
       "immer",
@@ -529,11 +569,12 @@
     ],
     "hint": "Dies bedeutet für alle Zeit ohne Ende",
     "explanation": "Gottes Liebe ist ewig und unveränderlich.",
-    "full_verse": "Danket dem HERRN, denn er ist freundlich, und seine Güte währet ewiglich.",
-    "verse_ref": "Psalm 107:1"
+    "full_verse": "Danket dem HERRN; denn er ist freundlich, und seine Güte währet ewiglich.",
+    "verse_ref": "Psalm 107:1",
+    "text_source": "Lutherbibel 1912 · gemeinfrei"
   },
   "q_psalms_042": {
-    "question": "Fülle die Lücke aus: 'Ich behalte dein Wort in meinem Herzen, damit ich nicht wider dich _____.'",
+    "question": "Fülle die Lücke aus: 'Ich behalte dein Wort in meinem Herzen, auf daß ich nicht wieder dich _____.'",
     "correct": "sündige",
     "wrong": [
       "handle",
@@ -542,8 +583,9 @@
     ],
     "hint": "Dies ist Unrecht gegen Gott",
     "explanation": "Das Auswendiglernen der Schrift hilft uns, Versuchungen zu widerstehen.",
-    "full_verse": "Ich behalte dein Wort in meinem Herzen, damit ich nicht wider dich sündige.",
-    "verse_ref": "Psalm 119:11"
+    "full_verse": "Ich behalte dein Wort in meinem Herzen, auf daß ich nicht wieder dich sündige.",
+    "verse_ref": "Psalm 119:11",
+    "text_source": "Lutherbibel 1912 · gemeinfrei"
   },
   "q_psalms_043": {
     "question": "Fülle die Lücke aus: 'Siehe, Kinder sind eine Gabe des HERRN, und Leibesfrucht ist ein _____.'",
@@ -556,10 +598,11 @@
     "hint": "Dies ist etwas, das gegeben wird",
     "explanation": "Kinder sind ein kostbares Geschenk und Segen von Gott.",
     "full_verse": "Siehe, Kinder sind eine Gabe des HERRN, und Leibesfrucht ist ein Geschenk.",
-    "verse_ref": "Psalm 127:3"
+    "verse_ref": "Psalm 127:3",
+    "text_source": "Lutherbibel 1912 · gemeinfrei"
   },
   "q_psalms_044": {
-    "question": "Fülle die Lücke aus: 'Siehe, wie fein und lieblich ist's, wenn Brüder _____ beieinander wohnen!'",
+    "question": "Fülle die Lücke aus: 'Siehe, wie fein und lieblich ist's, daß Brüder _____ beieinander wohnen!'",
     "correct": "einträchtig",
     "wrong": [
       "friedlich",
@@ -568,11 +611,12 @@
     ],
     "hint": "Dies bedeutet Einheit oder Zusammengehörigkeit",
     "explanation": "Einheit unter Gläubigen gefällt Gott.",
-    "full_verse": "Siehe, wie fein und lieblich ist's, wenn Brüder einträchtig beieinander wohnen!",
-    "verse_ref": "Psalm 133:1"
+    "full_verse": "Siehe, wie fein und lieblich ist's, daß Brüder einträchtig beieinander wohnen!",
+    "verse_ref": "Psalm 133:1",
+    "text_source": "Lutherbibel 1912 · gemeinfrei"
   },
   "q_psalms_045": {
-    "question": "Fülle die Lücke aus: 'Erforsche mich, Gott, und erkenne mein Herz; prüfe mich und erkenne, wie ich's meine. Und sieh, ob ich auf bösem Wege bin, und leite mich auf _____ Wege.'",
+    "question": "Fülle die Lücke aus: 'Erforsche mich, Gott, und erfahre mein Herz; prüfe mich und erfahre, wie ich's meine. Und siehe, ob ich auf bösem Wege bin, und leite mich auf _____ Wege.'",
     "correct": "ewigem",
     "wrong": [
       "rechtem",
@@ -581,11 +625,12 @@
     ],
     "hint": "Dies bedeutet für immer dauernd",
     "explanation": "Wir laden Gott ein, uns zu prüfen und uns zum ewigen Leben zu führen.",
-    "full_verse": "Erforsche mich, Gott, und erkenne mein Herz; prüfe mich und erkenne, wie ich's meine. Und sieh, ob ich auf bösem Wege bin, und leite mich auf ewigem Wege.",
-    "verse_ref": "Psalm 139:23-24"
+    "full_verse": "Erforsche mich, Gott, und erfahre mein Herz; prüfe mich und erfahre, wie ich's meine. Und siehe, ob ich auf bösem Wege bin, und leite mich auf ewigem Wege.",
+    "verse_ref": "Psalm 139:23-24",
+    "text_source": "Lutherbibel 1912 · gemeinfrei"
   },
   "q_psalms_046": {
-    "question": "Fülle die Lücke aus: 'Lass mich am Morgen hören deine Gnade; denn ich hoffe auf dich. Tu mir kund den Weg, den ich gehen soll; denn mich _____ nach dir.'",
+    "question": "Fülle die Lücke aus: 'Laß mich frühe hören deine Gnade; denn ich hoffe auf dich. Tue mir kund den Weg, darauf ich gehen soll; denn mich _____ nach dir.'",
     "correct": "verlangt",
     "wrong": [
       "sehnt",
@@ -594,24 +639,26 @@
     ],
     "hint": "Dies bedeutet, stark nach etwas zu streben",
     "explanation": "Wir suchen Gottes Führung und Liebe jeden Morgen.",
-    "full_verse": "Lass mich am Morgen hören deine Gnade; denn ich hoffe auf dich. Tu mir kund den Weg, den ich gehen soll; denn mich verlangt nach dir.",
-    "verse_ref": "Psalm 143:8"
+    "full_verse": "Laß mich frühe hören deine Gnade; denn ich hoffe auf dich. Tue mir kund den Weg, darauf ich gehen soll; denn mich verlangt nach dir.",
+    "verse_ref": "Psalm 143:8",
+    "text_source": "Lutherbibel 1912 · gemeinfrei"
   },
   "q_psalms_047": {
-    "question": "Fülle die Lücke aus: 'Er heilt, die zerbrochenen Herzens sind, und verbindet ihre _____.'",
-    "correct": "Wunden",
+    "question": "Fülle die Lücke aus: 'Er heilt, die zerbrochnes Herzens sind, und verbindet ihre _____.'",
+    "correct": "Schmerzen",
     "wrong": [
-      "Herzen",
-      "Schmerzen",
-      "Leiden"
+      "Sünden",
+      "Wege",
+      "Tränen"
     ],
     "hint": "Diese sind Verletzungen, die Heilung brauchen",
     "explanation": "Gott bringt Heilung für die, die emotional verwundet sind.",
-    "full_verse": "Er heilt, die zerbrochenen Herzens sind, und verbindet ihre Wunden.",
-    "verse_ref": "Psalm 147:3"
+    "full_verse": "Er heilt, die zerbrochnes Herzens sind, und verbindet ihre Schmerzen.",
+    "verse_ref": "Psalm 147:3",
+    "text_source": "Lutherbibel 1912 · gemeinfrei"
   },
   "q_psalms_048": {
-    "question": "Fülle die Lücke aus: 'Er weidet mich auf einer grünen Aue und führet mich zum frischen Wasser. Er erquicket meine _____.'",
+    "question": "Fülle die Lücke aus: 'Er weidet mich auf einer grünen Aue und führet mich zum frischen Wasser. Er erquicket meine _____; er führet mich auf rechter Straße um seines Namens willen.'",
     "correct": "Seele",
     "wrong": [
       "Geist",
@@ -620,11 +667,12 @@
     ],
     "hint": "Dies ist der spirituelle Teil einer Person",
     "explanation": "Gott sorgt für Ruhe und Erneuerung für unser Innerstes.",
-    "full_verse": "Er weidet mich auf einer grünen Aue und führet mich zum frischen Wasser. Er erquicket meine Seele.",
-    "verse_ref": "Psalm 23:2-3"
+    "full_verse": "Er weidet mich auf einer grünen Aue und führet mich zum frischen Wasser. Er erquicket meine Seele; er führet mich auf rechter Straße um seines Namens willen.",
+    "verse_ref": "Psalm 23:2-3",
+    "text_source": "Lutherbibel 1912 · gemeinfrei"
   },
   "q_psalms_049": {
-    "question": "Fülle die Lücke aus: 'Denn sein Zorn währet einen Augenblick und lebenslang seine Gnade. Den Abend lang währet das Weinen, aber des _____ ist Freude.'",
+    "question": "Fülle die Lücke aus: 'Denn sein Zorn währt einen Augenblick, und lebenslang seine Gnade; den Abend lang währt das Weinen, aber des _____ ist Freude.'",
     "correct": "Morgens",
     "wrong": [
       "Tages",
@@ -633,11 +681,12 @@
     ],
     "hint": "Dies ist, wenn ein neuer Tag beginnt",
     "explanation": "Gottes Gunst überdauert seine Zucht bei weitem, und Freude folgt auf Trauer.",
-    "full_verse": "Denn sein Zorn währet einen Augenblick und lebenslang seine Gnade. Den Abend lang währet das Weinen, aber des Morgens ist Freude.",
-    "verse_ref": "Psalm 30:6"
+    "full_verse": "Denn sein Zorn währt einen Augenblick, und lebenslang seine Gnade; den Abend lang währt das Weinen, aber des Morgens ist Freude.",
+    "verse_ref": "Psalm 30:6",
+    "text_source": "Lutherbibel 1912 · gemeinfrei"
   },
   "q_psalms_050": {
-    "question": "Fülle die Lücke aus: 'Denn der HERR ist freundlich, und seine Gnade währet ewig und seine Treue für und _____.'",
+    "question": "Fülle die Lücke aus: 'Denn der HERR ist freundlich, und seine Gnade währet ewig und seine Wahrheit für und _____.'",
     "correct": "für",
     "wrong": [
       "ewig",
@@ -646,7 +695,8 @@
     ],
     "hint": "Dieses Wort wird wiederholt für Betonung",
     "explanation": "Gottes Treue erstreckt sich auf jede Generation.",
-    "full_verse": "Denn der HERR ist freundlich, und seine Gnade währet ewig und seine Treue für und für.",
-    "verse_ref": "Psalm 100:5"
+    "full_verse": "Denn der HERR ist freundlich, und seine Gnade währet ewig und seine Wahrheit für und für.",
+    "verse_ref": "Psalm 100:5",
+    "text_source": "Lutherbibel 1912 · gemeinfrei"
   }
 }

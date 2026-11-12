@@ -1,0 +1,1952 @@
+[
+ {
+  "id": "q_comfort_006",
+  "file": "comfort.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Psalm 34:18",
+  "correct": "brokenhearted",
+  "wrong": [
+   "righteous",
+   "faithful",
+   "humble"
+  ],
+  "hint": "God draws near to those with wounded hearts",
+  "old": "The LORD is close to the brokenhearted and saves those who are crushed in spirit.",
+  "new": "The LORD is near to those who have a broken heart, and saves those who have a crushed spirit."
+ },
+ {
+  "id": "q_comfort_015",
+  "file": "comfort.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Psalm 94:19",
+  "correct": "joy",
+  "wrong": [
+   "peace",
+   "rest",
+   "hope"
+  ],
+  "hint": "God's comfort produces this positive emotion",
+  "old": "When anxiety was great within me, your consolation brought me joy.",
+  "new": "In the multitude of my thoughts within me, your comforts delight my soul."
+ },
+ {
+  "id": "q_comfort_016",
+  "file": "comfort.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Psalm 119:50",
+  "correct": "promise",
+  "wrong": [
+   "word",
+   "love",
+   "grace"
+  ],
+  "hint": "God's commitment gives life",
+  "old": "My comfort in my suffering is this: Your promise preserves my life.",
+  "new": "This is my comfort in my affliction, for your word has revived me."
+ },
+ {
+  "id": "q_comfort_017",
+  "file": "comfort.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Psalm 119:76",
+  "correct": "promise",
+  "wrong": [
+   "word",
+   "covenant",
+   "mercy"
+  ],
+  "hint": "The psalmist appeals to what God said",
+  "old": "May your unfailing love be my comfort, according to your promise to your servant.",
+  "new": "Please let your loving kindness be for my comfort, according to your word to your servant."
+ },
+ {
+  "id": "q_comfort_020",
+  "file": "comfort.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Isaiah 49:13",
+  "correct": "comforts",
+  "wrong": [
+   "loves",
+   "saves",
+   "blesses"
+  ],
+  "hint": "All creation celebrates God's consolation",
+  "old": "Shout for joy, you heavens; rejoice, you earth; burst into song, you mountains! For the LORD comforts his people and will have compassion on his afflicted ones.",
+  "new": "Sing, heavens, and be joyful, earth! Break out into singing, mountains! For the LORD has comforted his people, and will have compassion on his afflicted."
+ },
+ {
+  "id": "q_comfort_022",
+  "file": "comfort.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Isaiah 54:10",
+  "correct": "love",
+  "wrong": [
+   "mercy",
+   "grace",
+   "promise"
+  ],
+  "hint": "God's emotion toward us is unshakeable",
+  "old": "Though the mountains be shaken and the hills be removed, yet my unfailing love for you will not be shaken nor my covenant of peace be removed, says the LORD, who has compassion on you.",
+  "new": "For the mountains may depart, and the hills be removed, but my loving kindness will not depart from you, and my covenant of peace will not be removed,” says the LORD who has mercy on you."
+ },
+ {
+  "id": "q_comfort_023",
+  "file": "comfort.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Isaiah 61:1",
+  "correct": "poor",
+  "wrong": [
+   "lost",
+   "broken",
+   "humble"
+  ],
+  "hint": "Good news comes to those in need",
+  "old": "The Spirit of the Sovereign LORD is on me, because the LORD has anointed me to proclaim good news to the poor. He has sent me to bind up the brokenhearted, to proclaim freedom for the captives.",
+  "new": "The Lord GOD’s Spirit is on me, because the LORD has anointed me to preach good news to the humble. He has sent me to bind up the broken hearted, to proclaim liberty to the captives and release to those who are bound,"
+ },
+ {
+  "id": "q_comfort_027",
+  "file": "comfort.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Zephaniah 3:17",
+  "correct": "saves",
+  "wrong": [
+   "fights",
+   "protects",
+   "conquers"
+  ],
+  "hint": "God as a warrior brings deliverance",
+  "old": "The LORD your God is with you, the Mighty Warrior who saves. He will take great delight in you; in his love he will no longer rebuke you, but will rejoice over you with singing.",
+  "new": "The LORD, your God, is among you, a mighty one who will save. He will rejoice over you with joy. He will calm you in his love. He will rejoice over you with singing."
+ },
+ {
+  "id": "q_comfort_041",
+  "file": "comfort.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Revelation 7:17",
+  "correct": "water",
+  "wrong": [
+   "hope",
+   "life",
+   "grace"
+  ],
+  "hint": "The Lamb provides refreshment",
+  "old": "For the Lamb at the center of the throne will be their shepherd; he will lead them to springs of living water. And God will wipe away every tear from their eyes.",
+  "new": "for the Lamb who is in the middle of the throne shepherds them and leads them to springs of life-giving waters. And God will wipe away every tear from their eyes.”"
+ },
+ {
+  "id": "q_faith_001",
+  "file": "faith.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Hebrews 11:1",
+  "correct": "see",
+  "wrong": [
+   "know",
+   "have",
+   "understand"
+  ],
+  "hint": "Faith relates to the invisible",
+  "old": "Now faith is confidence in what we hope for and assurance about what we do not see.",
+  "new": "Now faith is assurance of things hoped for, proof of things not seen."
+ },
+ {
+  "id": "q_faith_002",
+  "file": "faith.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Romans 10:17",
+  "correct": "Christ",
+  "wrong": [
+   "God",
+   "salvation",
+   "truth"
+  ],
+  "hint": "Faith comes through hearing about this person",
+  "old": "Consequently, faith comes from hearing the message, and the message is heard through the word about Christ.",
+  "new": "So faith comes by hearing, and hearing by the word of God."
+ },
+ {
+  "id": "q_faith_009",
+  "file": "faith.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Hebrews 11:6",
+  "correct": "please",
+  "wrong": [
+   "know",
+   "love",
+   "serve"
+  ],
+  "hint": "Faith is required to satisfy God",
+  "old": "And without faith it is impossible to please God, because anyone who comes to him must believe that he exists and that he rewards those who earnestly seek him.",
+  "new": "Without faith it is impossible to be well pleasing to him, for he who comes to God must believe that he exists, and that he is a rewarder of those who seek him."
+ },
+ {
+  "id": "q_faith_011",
+  "file": "faith.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "James 1:6",
+  "correct": "doubt",
+  "wrong": [
+   "fear",
+   "worry",
+   "hesitate"
+  ],
+  "hint": "The opposite of believing",
+  "old": "But when you ask, you must believe and not doubt, because the one who doubts is like a wave of the sea, blown and tossed by the wind.",
+  "new": "But let him ask in faith, without any doubting, for he who doubts is like a wave of the sea, driven by the wind and tossed."
+ },
+ {
+  "id": "q_faith_024",
+  "file": "faith.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Colossians 2:6-7",
+  "correct": "thankfulness",
+  "wrong": [
+   "joy",
+   "love",
+   "hope"
+  ],
+  "hint": "Gratitude should overflow",
+  "old": "So then, just as you received Christ Jesus as Lord, continue to live your lives in him, rooted and built up in him, strengthened in the faith as you were taught, and overflowing with thankfulness.",
+  "new": "As therefore you received Christ Jesus the Lord, walk in him, rooted and built up in him and established in the faith, even as you were taught, abounding in it in thanksgiving."
+ },
+ {
+  "id": "q_faith_030",
+  "file": "faith.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Hebrews 11:7",
+  "correct": "ark",
+  "wrong": [
+   "altar",
+   "house",
+   "boat"
+  ],
+  "hint": "Noah built this vessel",
+  "old": "By faith Noah, when warned about things not yet seen, in holy fear built an ark to save his family. By his faith he condemned the world and became heir of the righteousness that is in keeping with faith.",
+  "new": "By faith Noah, being warned about things not yet seen, moved with godly fear, prepared a ship for the saving of his house, through which he condemned the world and became heir of the righteousness which is according to faith."
+ },
+ {
+  "id": "q_faith_034",
+  "file": "faith.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Hebrews 11:24-25",
+  "correct": "Pharaoh",
+  "wrong": [
+   "Egypt",
+   "the king",
+   "Rameses"
+  ],
+  "hint": "The ruler of Egypt",
+  "old": "By faith Moses, when he had grown up, refused to be known as the son of Pharaoh's daughter. He chose to be mistreated along with the people of God rather than to enjoy the fleeting pleasures of sin.",
+  "new": "By faith Moses, when he had grown up, refused to be called the son of Pharaoh’s daughter, choosing rather to share ill treatment with God’s people than to enjoy the pleasures of sin for a time,"
+ },
+ {
+  "id": "q_faith_035",
+  "file": "faith.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Hebrews 11:29",
+  "correct": "drowned",
+  "wrong": [
+   "destroyed",
+   "killed",
+   "lost"
+  ],
+  "hint": "The Egyptians perished in water",
+  "old": "By faith the people passed through the Red Sea as on dry land; but when the Egyptians tried to do so, they were drowned.",
+  "new": "By faith they passed through the Red Sea as on dry land. When the Egyptians tried to do so, they were swallowed up."
+ },
+ {
+  "id": "q_faith_040",
+  "file": "faith.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Matthew 9:22",
+  "correct": "healed",
+  "wrong": [
+   "saved",
+   "helped",
+   "blessed"
+  ],
+  "hint": "The woman was made well",
+  "old": "Jesus turned and saw her. 'Take heart, daughter,' he said, 'your faith has healed you.' And the woman was healed at that moment.",
+  "new": "But Jesus, turning around and seeing her, said, “Daughter, cheer up! Your faith has made you well.” And the woman was made well from that hour."
+ },
+ {
+  "id": "q_faith_041",
+  "file": "faith.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Matthew 15:28",
+  "correct": "granted",
+  "wrong": [
+   "heard",
+   "answered",
+   "fulfilled"
+  ],
+  "hint": "Jesus gave what she asked for",
+  "old": "Then Jesus said to her, 'Woman, you have great faith! Your request is granted.' And her daughter was healed at that moment.",
+  "new": "Then Jesus answered her, “Woman, great is your faith! Be it done to you even as you desire.” And her daughter was healed from that hour."
+ },
+ {
+  "id": "q_faith_044",
+  "file": "faith.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Acts 3:16",
+  "correct": "healed",
+  "wrong": [
+   "saved",
+   "restored",
+   "cured"
+  ],
+  "hint": "The lame man was made whole",
+  "old": "By faith in the name of Jesus, this man whom you see and know was made strong. It is Jesus' name and the faith that comes through him that has completely healed him, as you can all see.",
+  "new": "By faith in his name, his name has made this man strong, whom you see and know. Yes, the faith which is through him has given him this perfect soundness in the presence of you all."
+ },
+ {
+  "id": "q_faith_047",
+  "file": "faith.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Ephesians 6:16",
+  "correct": "arrows",
+  "wrong": [
+   "darts",
+   "attacks",
+   "weapons"
+  ],
+  "hint": "Satan's weapons are like these projectiles",
+  "old": "In addition to all this, take up the shield of faith, with which you can extinguish all the flaming arrows of the evil one.",
+  "new": "above all, taking up the shield of faith, with which you will be able to quench all the fiery darts of the evil one."
+ },
+ {
+  "id": "q_forgiveness_001",
+  "file": "forgiveness.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "1 John 1:9",
+  "correct": "purify",
+  "wrong": [
+   "cleanse",
+   "free",
+   "save"
+  ],
+  "hint": "God does more than just forgive",
+  "old": "If we confess our sins, he is faithful and just and will forgive us our sins and purify us from all unrighteousness.",
+  "new": "If we confess our sins, he is faithful and righteous to forgive us the sins and to cleanse us from all unrighteousness."
+ },
+ {
+  "id": "q_forgiveness_003",
+  "file": "forgiveness.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Colossians 3:13",
+  "correct": "Lord",
+  "wrong": [
+   "Father",
+   "Christ",
+   "God"
+  ],
+  "hint": "Our forgiveness should mirror His",
+  "old": "Bear with each other and forgive one another if any of you has a grievance against someone. Forgive as the Lord forgave you.",
+  "new": "bearing with one another, and forgiving each other, if any man has a complaint against any; even as Christ forgave you, so you also do."
+ },
+ {
+  "id": "q_forgiveness_010",
+  "file": "forgiveness.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Luke 6:37",
+  "correct": "forgiven",
+  "wrong": [
+   "blessed",
+   "saved",
+   "loved"
+  ],
+  "hint": "What we give, we receive",
+  "old": "Do not judge, and you will not be judged. Do not condemn, and you will not be condemned. Forgive, and you will be forgiven.",
+  "new": "Don’t judge, and you won’t be judged. Don’t condemn, and you won’t be condemned. Set free, and you will be set free."
+ },
+ {
+  "id": "q_forgiveness_023",
+  "file": "forgiveness.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Psalm 32:5",
+  "correct": "guilt",
+  "wrong": [
+   "weight",
+   "burden",
+   "stain"
+  ],
+  "hint": "The moral responsibility for sin",
+  "old": "Then I acknowledged my sin to you and did not cover up my iniquity. I said, 'I will confess my transgressions to the LORD.' And you forgave the guilt of my sin.",
+  "new": "I acknowledged my sin to you. I didn’t hide my iniquity. I said, I will confess my transgressions to the LORD, and you forgave the iniquity of my sin. Selah."
+ },
+ {
+  "id": "q_forgiveness_024",
+  "file": "forgiveness.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Psalm 51:1",
+  "correct": "compassion",
+  "wrong": [
+   "mercy",
+   "grace",
+   "kindness"
+  ],
+  "hint": "God's tender feeling toward us",
+  "old": "Have mercy on me, O God, according to your unfailing love; according to your great compassion blot out my transgressions.",
+  "new": "Have mercy on me, God, according to your loving kindness. According to the multitude of your tender mercies, blot out my transgressions."
+ },
+ {
+  "id": "q_forgiveness_025",
+  "file": "forgiveness.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Psalm 86:5",
+  "correct": "mercy",
+  "wrong": [
+   "grace",
+   "love",
+   "kindness"
+  ],
+  "hint": "God is rich in this quality",
+  "old": "For you, Lord, are good, and ready to forgive, and abundant in mercy to all who call upon you.",
+  "new": "For you, Lord, are good, and ready to forgive, abundant in loving kindness to all those who call on you."
+ },
+ {
+  "id": "q_forgiveness_027",
+  "file": "forgiveness.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Psalm 130:4",
+  "correct": "reverence",
+  "wrong": [
+   "joy",
+   "love",
+   "faith"
+  ],
+  "hint": "Holy respect for God",
+  "old": "But with you there is forgiveness, so that we can, with reverence, serve you.",
+  "new": "But there is forgiveness with you, therefore you are feared."
+ },
+ {
+  "id": "q_forgiveness_029",
+  "file": "forgiveness.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Isaiah 43:25",
+  "correct": "more",
+  "wrong": [
+   "longer",
+   "again",
+   "further"
+  ],
+  "hint": "God chooses to forget",
+  "old": "I, even I, am he who blots out your transgressions, for my own sake, and remembers your sins no more.",
+  "new": "I, even I, am he who blots out your transgressions for my own sake; and I will not remember your sins."
+ },
+ {
+  "id": "q_forgiveness_033",
+  "file": "forgiveness.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Matthew 6:15",
+  "correct": "sins",
+  "wrong": [
+   "debts",
+   "wrongs",
+   "faults"
+  ],
+  "hint": "What we need forgiven",
+  "old": "But if you do not forgive others their sins, your Father will not forgive your sins.",
+  "new": "But if you don’t forgive men their trespasses, neither will your Father forgive your trespasses."
+ },
+ {
+  "id": "q_forgiveness_039",
+  "file": "forgiveness.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Luke 7:47",
+  "correct": "love",
+  "wrong": [
+   "faith",
+   "tears",
+   "devotion"
+  ],
+  "hint": "Her emotion demonstrated forgiveness received",
+  "old": "Therefore, I tell you, her many sins have been forgiven—as her great love has shown. But whoever has been forgiven little loves little.",
+  "new": "Therefore I tell you, her sins, which are many, are forgiven, for she loved much. But one to whom little is forgiven, loves little.”"
+ },
+ {
+  "id": "q_forgiveness_046",
+  "file": "forgiveness.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Colossians 2:13",
+  "correct": "sins",
+  "wrong": [
+   "debts",
+   "wrongs",
+   "faults"
+  ],
+  "hint": "Everything we did wrong",
+  "old": "When you were dead in your sins and in the uncircumcision of your flesh, God made you alive with Christ. He forgave us all our sins.",
+  "new": "You were dead through your trespasses and the uncircumcision of your flesh. He made you alive together with him, having forgiven us all our trespasses,"
+ },
+ {
+  "id": "q_forgiveness_048",
+  "file": "forgiveness.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "1 John 2:12",
+  "correct": "name",
+  "wrong": [
+   "blood",
+   "death",
+   "love"
+  ],
+  "hint": "Forgiveness comes through this",
+  "old": "I am writing to you, dear children, because your sins have been forgiven on account of his name.",
+  "new": "I write to you, little children, because your sins are forgiven you for his name’s sake."
+ },
+ {
+  "id": "q_hope_003",
+  "file": "hope.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Romans 8:24",
+  "correct": "have",
+  "wrong": [
+   "see",
+   "know",
+   "own"
+  ],
+  "hint": "Possessing something",
+  "old": "For in this hope we were saved. But hope that is seen is no hope at all. Who hopes for what they already have?",
+  "new": "For we were saved in hope, but hope that is seen is not hope. For who hopes for that which he sees?"
+ },
+ {
+  "id": "q_hope_004",
+  "file": "hope.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Hebrews 6:19",
+  "correct": "secure",
+  "wrong": [
+   "strong",
+   "steady",
+   "stable"
+  ],
+  "hint": "Safe and protected",
+  "old": "We have this hope as an anchor for the soul, firm and secure. It enters the inner sanctuary behind the curtain.",
+  "new": "This hope we have as an anchor of the soul, a hope both sure and steadfast and entering into that which is within the veil,"
+ },
+ {
+  "id": "q_hope_008",
+  "file": "hope.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Lamentations 3:24",
+  "correct": "wait",
+  "wrong": [
+   "hope",
+   "trust",
+   "believe"
+  ],
+  "hint": "Patiently expecting",
+  "old": "I say to myself, 'The LORD is my portion; therefore I will wait for him.'",
+  "new": "“The LORD is my portion,” says my soul. “Therefore I will hope in him.”"
+ },
+ {
+  "id": "q_hope_021",
+  "file": "hope.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Isaiah 25:9",
+  "correct": "saved",
+  "wrong": [
+   "helped",
+   "blessed",
+   "loved"
+  ],
+  "hint": "God delivered His people",
+  "old": "In that day they will say, 'Surely this is our God; we trusted in him, and he saved us. This is the LORD, we trusted in him; let us rejoice and be glad in his salvation.'",
+  "new": "It shall be said in that day, “Behold, this is our God! We have waited for him, and he will save us! This is the LORD! We have waited for him. We will be glad and rejoice in his salvation!”"
+ },
+ {
+  "id": "q_hope_023",
+  "file": "hope.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Zechariah 9:12",
+  "correct": "twice",
+  "wrong": [
+   "double",
+   "much",
+   "all"
+  ],
+  "hint": "Two times",
+  "old": "Return to your fortress, you prisoners of hope; even now I announce that I will restore twice as much to you.",
+  "new": "Turn to the stronghold, you prisoners of hope! Even today I declare that I will restore double to you."
+ },
+ {
+  "id": "q_hope_025",
+  "file": "hope.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Romans 8:25",
+  "correct": "patiently",
+  "wrong": [
+   "eagerly",
+   "hopefully",
+   "quietly"
+  ],
+  "hint": "With endurance",
+  "old": "But if we hope for what we do not yet have, we wait for it patiently.",
+  "new": "But if we hope for that which we don’t see, we wait for it with patience."
+ },
+ {
+  "id": "q_hope_029",
+  "file": "hope.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Ephesians 1:18",
+  "correct": "called",
+  "wrong": [
+   "chosen",
+   "saved",
+   "blessed"
+  ],
+  "hint": "God's invitation",
+  "old": "I pray that the eyes of your heart may be enlightened in order that you may know the hope to which he has called you, the riches of his glorious inheritance in his holy people.",
+  "new": "having the eyes of your hearts enlightened, that you may know what is the hope of his calling, and what are the riches of the glory of his inheritance in the saints,"
+ },
+ {
+  "id": "q_hope_031",
+  "file": "hope.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Colossians 1:5",
+  "correct": "heaven",
+  "wrong": [
+   "glory",
+   "God",
+   "Christ"
+  ],
+  "hint": "Where God dwells",
+  "old": "The faith and love that spring from the hope stored up for you in heaven and about which you have already heard in the true message of the gospel.",
+  "new": "because of the hope which is laid up for you in the heavens, of which you heard before in the word of the truth of the Good News"
+ },
+ {
+  "id": "q_hope_040",
+  "file": "hope.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Hebrews 3:6",
+  "correct": "glory",
+  "wrong": [
+   "trust",
+   "stand",
+   "live"
+  ],
+  "hint": "We take pride in this hope",
+  "old": "But Christ is faithful as the Son over God's house. And we are his house, if indeed we hold firmly to our confidence and the hope in which we glory.",
+  "new": "but Christ is faithful as a Son over his house. We are his house, if we hold fast our confidence and the glorying of our hope firm to the end."
+ },
+ {
+  "id": "q_hope_041",
+  "file": "hope.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Hebrews 6:18",
+  "correct": "anchor",
+  "wrong": [
+   "shield",
+   "refuge",
+   "fortress"
+  ],
+  "hint": "Something that keeps a ship steady",
+  "old": "We who have fled to take hold of the hope set before us may be greatly encouraged. We have this hope as an anchor for the soul, firm and secure.",
+  "new": "that by two immutable things, in which it is impossible for God to lie, we may have a strong encouragement, who have fled for refuge to take hold of the hope set before us."
+ },
+ {
+  "id": "q_hope_044",
+  "file": "hope.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Hebrews 11:1",
+  "correct": "see",
+  "wrong": [
+   "know",
+   "have",
+   "understand"
+  ],
+  "hint": "Faith relates to the invisible",
+  "old": "Now faith is confidence in what we hope for and assurance about what we do not see.",
+  "new": "Now faith is assurance of things hoped for, proof of things not seen."
+ },
+ {
+  "id": "q_hope_045",
+  "file": "hope.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "1 Peter 1:13",
+  "correct": "revealed",
+  "wrong": [
+   "seen",
+   "shown",
+   "appearing"
+  ],
+  "hint": "When Christ appears",
+  "old": "Therefore, with minds that are alert and fully sober, set your hope on the grace to be brought to you when Jesus Christ is revealed at his coming.",
+  "new": "Therefore prepare your minds for action. Be sober, and set your hope fully on the grace that will be brought to you at the revelation of Jesus Christ—"
+ },
+ {
+  "id": "q_hope_047",
+  "file": "hope.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "1 Peter 3:15",
+  "correct": "have",
+  "wrong": [
+   "hold",
+   "keep",
+   "share"
+  ],
+  "hint": "Possessing hope",
+  "old": "But in your hearts revere Christ as Lord. Always be prepared to give an answer to everyone who asks you to give the reason for the hope that you have. But do this with gentleness and respect.",
+  "new": "But sanctify the Lord God in your hearts. Always be ready to give an answer to everyone who asks you a reason concerning the hope that is in you, with humility and fear,"
+ },
+ {
+  "id": "q_jesus_003",
+  "file": "jesus.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "John 11:25",
+  "correct": "die",
+  "wrong": [
+   "fall",
+   "fail",
+   "sin"
+  ],
+  "hint": "Physical death cannot stop believers",
+  "old": "Jesus said to her, 'I am the resurrection and the life. The one who believes in me will live, even though they die.'",
+  "new": "Jesus said to her, “I am the resurrection and the life. He who believes in me will still live, even if he dies."
+ },
+ {
+  "id": "q_jesus_036",
+  "file": "jesus.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Galatians 4:4-5",
+  "correct": "sonship",
+  "wrong": [
+   "glory",
+   "heaven",
+   "grace"
+  ],
+  "hint": "Becoming God's children",
+  "old": "But when the set time had fully come, God sent his Son, born of a woman, born under the law, to redeem those under the law, that we might receive adoption to sonship.",
+  "new": "But when the fullness of the time came, God sent out his Son, born to a woman, born under the law, that he might redeem those who were under the law, that we might receive the adoption as children."
+ },
+ {
+  "id": "q_love_011",
+  "file": "love.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Ephesians 5:25",
+  "correct": "church",
+  "wrong": [
+   "disciples",
+   "world",
+   "Father"
+  ],
+  "hint": "Christ's sacrificial love for believers is the model",
+  "old": "Husbands, love your wives, just as Christ loved the church and gave himself up for her.",
+  "new": "Husbands, love your wives, even as Christ also loved the assembly and gave himself up for her,"
+ },
+ {
+  "id": "q_love_022",
+  "file": "love.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "1 Corinthians 13:7",
+  "correct": "perseveres",
+  "wrong": [
+   "endures",
+   "believes",
+   "forgives"
+  ],
+  "hint": "Love continues despite difficulties",
+  "old": "It always protects, always trusts, always hopes, always perseveres.",
+  "new": "bears all things, believes all things, hopes all things, and endures all things."
+ },
+ {
+  "id": "q_love_028",
+  "file": "love.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Colossians 3:14",
+  "correct": "unity",
+  "wrong": [
+   "harmony",
+   "peace",
+   "order"
+  ],
+  "hint": "Love creates complete togetherness",
+  "old": "And over all these virtues put on love, which binds them all together in perfect unity.",
+  "new": "Above all these things, walk in love, which is the bond of perfection."
+ },
+ {
+  "id": "q_love_032",
+  "file": "love.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Romans 12:10",
+  "correct": "yourselves",
+  "wrong": [
+   "others",
+   "all",
+   "everything"
+  ],
+  "hint": "Put others first",
+  "old": "Be devoted to one another in love. Honor one another above yourselves.",
+  "new": "In love of the brothers be tenderly affectionate to one another; in honor prefer one another,"
+ },
+ {
+  "id": "q_love_033",
+  "file": "love.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "1 Thessalonians 3:12",
+  "correct": "overflow",
+  "wrong": [
+   "abound",
+   "multiply",
+   "spread"
+  ],
+  "hint": "Love should spill over abundantly",
+  "old": "May the Lord make your love increase and overflow for each other and for everyone else, just as ours does for you.",
+  "new": "May the Lord make you to increase and abound in love toward one another and toward all men, even as we also do toward you,"
+ },
+ {
+  "id": "q_love_036",
+  "file": "love.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "1 John 4:12",
+  "correct": "complete",
+  "wrong": [
+   "perfect",
+   "whole",
+   "full"
+  ],
+  "hint": "God's love reaches its goal in us",
+  "old": "No one has ever seen God; but if we love one another, God lives in us and his love is made complete in us.",
+  "new": "No one has seen God at any time. If we love one another, God remains in us, and his love has been perfected in us."
+ },
+ {
+  "id": "q_love_037",
+  "file": "love.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "2 John 1:6",
+  "correct": "obedience",
+  "wrong": [
+   "response",
+   "accordance",
+   "submission"
+  ],
+  "hint": "Love is demonstrated through following God's instructions",
+  "old": "And this is love: that we walk in obedience to his commands. As you have heard from the beginning, his command is that you walk in love.",
+  "new": "This is love, that we should walk according to his commandments. This is the commandment, even as you heard from the beginning, that you should walk in it."
+ },
+ {
+  "id": "q_love_040",
+  "file": "love.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "1 Corinthians 13:5",
+  "correct": "angered",
+  "wrong": [
+   "offended",
+   "hurt",
+   "provoked"
+  ],
+  "hint": "Love maintains composure",
+  "old": "It does not dishonor others, it is not self-seeking, it is not easily angered, it keeps no record of wrongs.",
+  "new": "doesn’t behave itself inappropriately, doesn’t seek its own way, is not provoked, takes no account of evil;"
+ },
+ {
+  "id": "q_love_045",
+  "file": "love.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Romans 12:9",
+  "correct": "sincere",
+  "wrong": [
+   "pure",
+   "true",
+   "genuine"
+  ],
+  "hint": "Love should be without pretense",
+  "old": "Love must be sincere. Hate what is evil; cling to what is good.",
+  "new": "Let love be without hypocrisy. Abhor that which is evil. Cling to that which is good."
+ },
+ {
+  "id": "q_love_046",
+  "file": "love.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "1 Corinthians 13:5",
+  "correct": "wrongs",
+  "wrong": [
+   "sins",
+   "faults",
+   "debts"
+  ],
+  "hint": "Love doesn't hold grudges",
+  "old": "It does not dishonor others, it is not self-seeking, it is not easily angered, it keeps no record of wrongs.",
+  "new": "doesn’t behave itself inappropriately, doesn’t seek its own way, is not provoked, takes no account of evil;"
+ },
+ {
+  "id": "q_love_048",
+  "file": "love.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "1 Corinthians 13:11",
+  "correct": "childhood",
+  "wrong": [
+   "youth",
+   "immaturity",
+   "children"
+  ],
+  "hint": "Growing up means leaving this stage behind",
+  "old": "When I was a child, I talked like a child, I thought like a child, I reasoned like a child. When I became a man, I put the ways of childhood behind me.",
+  "new": "When I was a child, I spoke as a child, I felt as a child, I thought as a child. Now that I have become a man, I have put away childish things."
+ },
+ {
+  "id": "q_prayer_007",
+  "file": "prayer.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "1 John 5:14",
+  "correct": "hears",
+  "wrong": [
+   "answers",
+   "helps",
+   "blesses"
+  ],
+  "hint": "God pays attention to our prayers",
+  "old": "This is the confidence we have in approaching God: that if we ask anything according to his will, he hears us.",
+  "new": "This is the boldness which we have toward him, that if we ask anything according to his will, he listens to us."
+ },
+ {
+  "id": "q_prayer_010",
+  "file": "prayer.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Romans 8:26",
+  "correct": "groans",
+  "wrong": [
+   "prayers",
+   "sighs",
+   "cries"
+  ],
+  "hint": "Deep expressions beyond words",
+  "old": "In the same way, the Spirit helps us in our weakness. We do not know what we ought to pray for, but the Spirit himself intercedes for us through wordless groans.",
+  "new": "In the same way, the Spirit also helps our weaknesses, for we don’t know how to pray as we ought. But the Spirit himself makes intercession for us with groanings which can’t be uttered."
+ },
+ {
+  "id": "q_prayer_018",
+  "file": "prayer.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "John 16:24",
+  "correct": "complete",
+  "wrong": [
+   "full",
+   "perfect",
+   "great"
+  ],
+  "hint": "Joy reaching its fullness",
+  "old": "Until now you have not asked for anything in my name. Ask and you will receive, and your joy will be complete.",
+  "new": "Until now, you have asked nothing in my name. Ask, and you will receive, that your joy may be made full."
+ },
+ {
+  "id": "q_prayer_019",
+  "file": "prayer.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Colossians 4:2",
+  "correct": "thankful",
+  "wrong": [
+   "faithful",
+   "hopeful",
+   "prayerful"
+  ],
+  "hint": "Expressing gratitude",
+  "old": "Devote yourselves to prayer, being watchful and thankful.",
+  "new": "Continue steadfastly in prayer, watching in it with thanksgiving,"
+ },
+ {
+  "id": "q_prayer_020",
+  "file": "prayer.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Ephesians 6:18",
+  "correct": "Lord's people",
+  "wrong": [
+   "believers",
+   "saints",
+   "Christians"
+  ],
+  "hint": "Fellow believers",
+  "old": "And pray in the Spirit on all occasions with all kinds of prayers and requests. With this in mind, be alert and always keep on praying for all the Lord's people.",
+  "new": "with all prayer and requests, praying at all times in the Spirit, and being watchful to this end in all perseverance and requests for all the saints."
+ },
+ {
+  "id": "q_prayer_021",
+  "file": "prayer.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "1 Timothy 2:8",
+  "correct": "disputing",
+  "wrong": [
+   "arguing",
+   "fighting",
+   "doubting"
+  ],
+  "hint": "Quarreling or disagreement",
+  "old": "Therefore I want the men everywhere to pray, lifting up holy hands without anger or disputing.",
+  "new": "I desire therefore that the men in every place pray, lifting up holy hands without anger and doubting."
+ },
+ {
+  "id": "q_prayer_023",
+  "file": "prayer.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "James 1:5",
+  "correct": "fault",
+  "wrong": [
+   "blame",
+   "error",
+   "wrong"
+  ],
+  "hint": "God doesn't criticize us for asking",
+  "old": "If any of you lacks wisdom, you should ask God, who gives generously to all without finding fault, and it will be given to you.",
+  "new": "But if any of you lacks wisdom, let him ask of God, who gives to all liberally and without reproach, and it will be given to him."
+ },
+ {
+  "id": "q_prayer_028",
+  "file": "prayer.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Psalm 17:6",
+  "correct": "prayer",
+  "wrong": [
+   "voice",
+   "cry",
+   "words"
+  ],
+  "hint": "Communication with God",
+  "old": "I call on you, my God, for you will answer me; turn your ear to me and hear my prayer.",
+  "new": "I have called on you, for you will answer me, God. Turn your ear to me. Hear my speech."
+ },
+ {
+  "id": "q_prayer_029",
+  "file": "prayer.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Psalm 55:17",
+  "correct": "hears",
+  "wrong": [
+   "answers",
+   "knows",
+   "receives"
+  ],
+  "hint": "God pays attention",
+  "old": "Evening, morning and noon I cry out in distress, and he hears my voice.",
+  "new": "Evening, morning, and at noon, I will cry out in distress. He will hear my voice."
+ },
+ {
+  "id": "q_prayer_031",
+  "file": "prayer.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Psalm 86:6",
+  "correct": "mercy",
+  "wrong": [
+   "help",
+   "grace",
+   "aid"
+  ],
+  "hint": "Asking for God's compassion",
+  "old": "Hear my prayer, LORD; listen to my cry for mercy.",
+  "new": "Hear, LORD, my prayer. Listen to the voice of my petitions."
+ },
+ {
+  "id": "q_prayer_032",
+  "file": "prayer.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Psalm 102:17",
+  "correct": "plea",
+  "wrong": [
+   "cry",
+   "prayer",
+   "request"
+  ],
+  "hint": "An earnest request",
+  "old": "He will respond to the prayer of the destitute; he will not despise their plea.",
+  "new": "He has responded to the prayer of the destitute, and has not despised their prayer."
+ },
+ {
+  "id": "q_prayer_037",
+  "file": "prayer.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Daniel 9:18",
+  "correct": "mercy",
+  "wrong": [
+   "love",
+   "grace",
+   "compassion"
+  ],
+  "hint": "God's kindness",
+  "old": "Give ear, our God, and hear; open your eyes and see the desolation of the city that bears your Name. We do not make requests of you because we are righteous, but because of your great mercy.",
+  "new": "My God, turn your ear and hear. Open your eyes and see our desolations, and the city which is called by your name; for we do not present our petitions before you for our righteousness, but for your great mercies’ sake."
+ },
+ {
+  "id": "q_prayer_038",
+  "file": "prayer.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Matthew 6:7",
+  "correct": "words",
+  "wrong": [
+   "prayers",
+   "requests",
+   "offerings"
+  ],
+  "hint": "Quantity of speech",
+  "old": "And when you pray, do not keep on babbling like pagans, for they think they will be heard because of their many words.",
+  "new": "In praying, don’t use vain repetitions as the Gentiles do; for they think that they will be heard for their much speaking."
+ },
+ {
+  "id": "q_prayer_046",
+  "file": "prayer.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "1 Timothy 2:1",
+  "correct": "people",
+  "wrong": [
+   "nations",
+   "believers",
+   "saints"
+  ],
+  "hint": "Everyone",
+  "old": "I urge, then, first of all, that petitions, prayers, intercession and thanksgiving be made for all people.",
+  "new": "I exhort therefore, first of all, that petitions, prayers, intercessions, and givings of thanks be made for all men,"
+ },
+ {
+  "id": "q_prayer_047",
+  "file": "prayer.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Hebrews 5:7",
+  "correct": "submission",
+  "wrong": [
+   "faith",
+   "prayer",
+   "obedience"
+  ],
+  "hint": "Humble yielding to God",
+  "old": "During the days of Jesus' life on earth, he offered up prayers and petitions with fervent cries and tears to the one who could save him from death, and he was heard because of his reverent submission.",
+  "new": "He, in the days of his flesh, having offered up prayers and petitions with strong crying and tears to him who was able to save him from death, and having been heard for his godly fear,"
+ },
+ {
+  "id": "q_prayer_049",
+  "file": "prayer.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "1 John 3:22",
+  "correct": "pleases",
+  "wrong": [
+   "honors",
+   "glorifies",
+   "serves"
+  ],
+  "hint": "What makes God happy",
+  "old": "And receive from him anything we ask, because we keep his commands and do what pleases him.",
+  "new": "so whatever we ask, we receive from him, because we keep his commandments and do the things that are pleasing in his sight."
+ },
+ {
+  "id": "q_proverbs_003",
+  "file": "proverbs.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Proverbs 22:6",
+  "correct": "children",
+  "wrong": [
+   "youth",
+   "disciples",
+   "believers"
+  ],
+  "hint": "This refers to young ones being raised",
+  "old": "Start children in the way they should go, and even when they are old they will not turn from it.",
+  "new": "Train up a child in the way he should go, and when he is old he will not depart from it."
+ },
+ {
+  "id": "q_proverbs_005",
+  "file": "proverbs.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Proverbs 3:3",
+  "correct": "faithfulness",
+  "wrong": [
+   "truth",
+   "mercy",
+   "kindness"
+  ],
+  "hint": "This virtue relates to being loyal and reliable",
+  "old": "Let love and faithfulness never leave you; bind them around your neck, write them on the tablet of your heart.",
+  "new": "Don’t let kindness and truth forsake you. Bind them around your neck. Write them on the tablet of your heart."
+ },
+ {
+  "id": "q_proverbs_008",
+  "file": "proverbs.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Proverbs 27:17",
+  "correct": "another",
+  "wrong": [
+   "himself",
+   "others",
+   "friends"
+  ],
+  "hint": "This refers to a single other individual",
+  "old": "As iron sharpens iron, so one person sharpens another.",
+  "new": "Iron sharpens iron; so a man sharpens his friend’s countenance."
+ },
+ {
+  "id": "q_proverbs_010",
+  "file": "proverbs.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Proverbs 11:25",
+  "correct": "prosper",
+  "wrong": [
+   "thrive",
+   "succeed",
+   "flourish"
+  ],
+  "hint": "This means to do well or succeed",
+  "old": "A generous person will prosper; whoever refreshes others will be refreshed.",
+  "new": "The liberal soul shall be made fat. He who waters shall be watered also himself."
+ },
+ {
+  "id": "q_proverbs_011",
+  "file": "proverbs.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Proverbs 3:9",
+  "correct": "firstfruits",
+  "wrong": [
+   "best",
+   "tithe",
+   "harvest"
+  ],
+  "hint": "This refers to the first portion of your harvest",
+  "old": "Honor the LORD with your wealth, with the firstfruits of all your crops.",
+  "new": "Honor the LORD with your substance, with the first fruits of all your increase;"
+ },
+ {
+  "id": "q_proverbs_013",
+  "file": "proverbs.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Proverbs 11:2",
+  "correct": "disgrace",
+  "wrong": [
+   "shame",
+   "downfall",
+   "destruction"
+  ],
+  "hint": "This is the opposite of honor",
+  "old": "When pride comes, then comes disgrace, but with humility comes wisdom.",
+  "new": "When pride comes, then comes shame, but with humility comes wisdom."
+ },
+ {
+  "id": "q_proverbs_014",
+  "file": "proverbs.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Proverbs 12:25",
+  "correct": "up",
+  "wrong": [
+   "along",
+   "greatly",
+   "always"
+  ],
+  "hint": "This small word indicates the direction of lifting",
+  "old": "Anxiety weighs down the heart, but a kind word cheers it up.",
+  "new": "Anxiety in a man’s heart weighs it down, but a kind word makes it glad."
+ },
+ {
+  "id": "q_proverbs_021",
+  "file": "proverbs.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Proverbs 19:21",
+  "correct": "purpose",
+  "wrong": [
+   "will",
+   "plan",
+   "way"
+  ],
+  "hint": "This refers to God's intention or design",
+  "old": "Many are the plans in a person's heart, but it is the LORD's purpose that prevails.",
+  "new": "There are many plans in a man’s heart, but the LORD’s counsel will prevail."
+ },
+ {
+  "id": "q_proverbs_023",
+  "file": "proverbs.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Proverbs 21:21",
+  "correct": "prosperity",
+  "wrong": [
+   "peace",
+   "joy",
+   "blessing"
+  ],
+  "hint": "This word means success and flourishing",
+  "old": "Whoever pursues righteousness and love finds life, prosperity, and honor.",
+  "new": "He who follows after righteousness and kindness finds life, righteousness, and honor."
+ },
+ {
+  "id": "q_proverbs_034",
+  "file": "proverbs.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Proverbs 3:11-12",
+  "correct": "rebuke",
+  "wrong": [
+   "correction",
+   "punishment",
+   "guidance"
+  ],
+  "hint": "This is a sharp expression of disapproval",
+  "old": "My son, do not despise the LORD's discipline, and do not resent his rebuke, because the LORD disciplines those he loves, as a father the son he delights in.",
+  "new": "My son, don’t despise the LORD’s discipline, neither be weary of his correction; for whom the LORD loves, he corrects, even as a father reproves the son in whom he delights."
+ },
+ {
+  "id": "q_proverbs_036",
+  "file": "proverbs.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Proverbs 6:16-19",
+  "correct": "evil",
+  "wrong": [
+   "sin",
+   "trouble",
+   "mischief"
+  ],
+  "hint": "This is the opposite of good",
+  "old": "There are six things the LORD hates, seven that are detestable to him: haughty eyes, a lying tongue, hands that shed innocent blood, a heart that devises wicked schemes, feet that are quick to rush into evil, a false witness who pours out lies and a person who stirs up conflict in the community.",
+  "new": "There are six things which the LORD hates; yes, seven which are an abomination to him: arrogant eyes, a lying tongue, hands that shed innocent blood, a heart that devises wicked schemes, feet that are swift in running to mischief, a false witness who utters lies, and he who sows discord among brothers."
+ },
+ {
+  "id": "q_proverbs_038",
+  "file": "proverbs.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Proverbs 10:22",
+  "correct": "toil",
+  "wrong": [
+   "labor",
+   "work",
+   "effort"
+  ],
+  "hint": "This is hard, exhausting work",
+  "old": "The blessing of the LORD brings wealth, without painful toil for it.",
+  "new": "The LORD’s blessing brings wealth, and he adds no trouble to it."
+ },
+ {
+  "id": "q_proverbs_039",
+  "file": "proverbs.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Proverbs 11:14",
+  "correct": "advisers",
+  "wrong": [
+   "counselors",
+   "leaders",
+   "elders"
+  ],
+  "hint": "These are people who give advice",
+  "old": "For lack of guidance a nation falls, but victory is won through many advisers.",
+  "new": "Where there is no wise guidance, the nation falls, but in the multitude of counselors there is victory."
+ },
+ {
+  "id": "q_proverbs_040",
+  "file": "proverbs.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Proverbs 12:15",
+  "correct": "advice",
+  "wrong": [
+   "counsel",
+   "wisdom",
+   "others"
+  ],
+  "hint": "This is guidance or recommendations from others",
+  "old": "The way of fools seems right to them, but the wise listen to advice.",
+  "new": "The way of a fool is right in his own eyes, but he who is wise listens to counsel."
+ },
+ {
+  "id": "q_proverbs_046",
+  "file": "proverbs.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Proverbs 20:22",
+  "correct": "avenge",
+  "wrong": [
+   "help",
+   "save",
+   "deliver"
+  ],
+  "hint": "This means to take revenge on someone's behalf",
+  "old": "Do not say, \"I'll pay you back for this wrong!\" Wait for the LORD, and he will avenge you.",
+  "new": "Don’t say, “I will pay back evil.” Wait for the LORD, and he will save you."
+ },
+ {
+  "id": "q_psalms_006",
+  "file": "psalms.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Psalm 1:1",
+  "correct": "mockers",
+  "wrong": [
+   "sinners",
+   "fools",
+   "scoffers"
+  ],
+  "hint": "These people ridicule others",
+  "old": "Blessed is the one who does not walk in step with the wicked or stand in the way that sinners take or sit in the company of mockers.",
+  "new": "Blessed is the man who doesn’t walk in the counsel of the wicked, nor stand on the path of sinners, nor sit in the seat of scoffers;"
+ },
+ {
+  "id": "q_psalms_016",
+  "file": "psalms.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Psalm 19:1",
+  "correct": "hands",
+  "wrong": [
+   "power",
+   "creation",
+   "majesty"
+  ],
+  "hint": "These are body parts used for making things",
+  "old": "The heavens declare the glory of God; the skies proclaim the work of his hands.",
+  "new": "The heavens declare the glory of God. The expanse shows his handiwork."
+ },
+ {
+  "id": "q_psalms_023",
+  "file": "psalms.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Psalm 84:11",
+  "correct": "blameless",
+  "wrong": [
+   "righteous",
+   "faithful",
+   "holy"
+  ],
+  "hint": "This means without fault",
+  "old": "For the LORD God is a sun and shield; the LORD bestows favor and honor; no good thing does he withhold from those whose walk is blameless.",
+  "new": "For the LORD God is a sun and a shield. The LORD will give grace and glory. He withholds no good thing from those who walk blamelessly."
+ },
+ {
+  "id": "q_psalms_026",
+  "file": "psalms.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Psalm 8:3-4",
+  "correct": "mindful",
+  "wrong": [
+   "aware",
+   "thinking",
+   "conscious"
+  ],
+  "hint": "This means being aware of or thinking about",
+  "old": "When I consider your heavens, the work of your fingers, the moon and the stars, which you have set in place, what is mankind that you are mindful of them, human beings that you care for them?",
+  "new": "When I consider your heavens, the work of your fingers, the moon and the stars, which you have ordained, what is man, that you think of him? What is the son of man, that you care for him?"
+ },
+ {
+  "id": "q_psalms_029",
+  "file": "psalms.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Psalm 24:1",
+  "correct": "live",
+  "wrong": [
+   "dwell",
+   "abide",
+   "exist"
+  ],
+  "hint": "This means to reside or exist",
+  "old": "The earth is the LORD's, and everything in it, the world, and all who live in it.",
+  "new": "The earth is the LORD’s, with its fullness; the world, and those who dwell in it."
+ },
+ {
+  "id": "q_psalms_031",
+  "file": "psalms.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Psalm 37:23",
+  "correct": "hand",
+  "wrong": [
+   "arm",
+   "power",
+   "strength"
+  ],
+  "hint": "This body part is used to hold someone",
+  "old": "The LORD makes firm the steps of the one who delights in him; though he may stumble, he will not fall, for the LORD upholds him with his hand.",
+  "new": "A man’s steps are established by the LORD. He delights in his way."
+ },
+ {
+  "id": "q_psalms_032",
+  "file": "psalms.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Psalm 40:1-2",
+  "correct": "mire",
+  "wrong": [
+   "clay",
+   "dirt",
+   "dust"
+  ],
+  "hint": "This is deep, wet mud",
+  "old": "I waited patiently for the LORD; he turned to me and heard my cry. He lifted me out of the slimy pit, out of the mud and mire; he set my feet on a rock and gave me a firm place to stand.",
+  "new": "I waited patiently for the LORD. He turned to me, and heard my cry. He brought me up also out of a horrible pit, out of the miry clay. He set my feet on a rock, and gave me a firm place to stand."
+ },
+ {
+  "id": "q_salvation_011",
+  "file": "salvation.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "John 3:17",
+  "correct": "save",
+  "wrong": [
+   "judge",
+   "redeem",
+   "heal"
+  ],
+  "hint": "This is the purpose of Jesus coming",
+  "old": "For God did not send his Son into the world to condemn the world, but to save the world through him.",
+  "new": "For God didn’t send his Son into the world to judge the world, but that the world should be saved through him."
+ },
+ {
+  "id": "q_salvation_030",
+  "file": "salvation.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Hebrews 7:25",
+  "correct": "intercede",
+  "wrong": [
+   "pray",
+   "speak",
+   "plead"
+  ],
+  "hint": "This means to pray on behalf of others",
+  "old": "Therefore he is able to save completely those who come to God through him, because he always lives to intercede for them.",
+  "new": "Therefore he is also able to save to the uttermost those who draw near to God through him, seeing that he lives forever to make intercession for them."
+ },
+ {
+  "id": "q_salvation_031",
+  "file": "salvation.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Hebrews 9:28",
+  "correct": "salvation",
+  "wrong": [
+   "peace",
+   "glory",
+   "life"
+  ],
+  "hint": "This is deliverance from sin",
+  "old": "So Christ was sacrificed once to take away the sins of many; and he will appear a second time, not to bear sin, but to bring salvation to those who are waiting for him.",
+  "new": "so Christ also, having been offered once to bear the sins of many, will appear a second time, not to deal with sin, but to save those who are eagerly waiting for him."
+ },
+ {
+  "id": "q_salvation_044",
+  "file": "salvation.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Psalm 27:1",
+  "correct": "stronghold",
+  "wrong": [
+   "strength",
+   "refuge",
+   "shield"
+  ],
+  "hint": "This is a fortified place of protection",
+  "old": "The LORD is my light and my salvation—whom shall I fear? The LORD is the stronghold of my life—of whom shall I be afraid?",
+  "new": "The LORD is my light and my salvation. Whom shall I fear? The LORD is the strength of my life. Of whom shall I be afraid?"
+ },
+ {
+  "id": "q_salvation_045",
+  "file": "salvation.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Psalm 62:1",
+  "correct": "rest",
+  "wrong": [
+   "peace",
+   "hope",
+   "joy"
+  ],
+  "hint": "This is a state of relaxation or stillness",
+  "old": "Truly my soul finds rest in God; my salvation comes from him.",
+  "new": "My soul rests in God alone. My salvation is from him."
+ },
+ {
+  "id": "q_strength_001",
+  "file": "strength.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Philippians 4:13",
+  "correct": "strength",
+  "wrong": [
+   "power",
+   "courage",
+   "hope"
+  ],
+  "hint": "This is the ability to overcome challenges",
+  "old": "I can do all this through him who gives me strength.",
+  "new": "I can do all things through Christ who strengthens me."
+ },
+ {
+  "id": "q_strength_008",
+  "file": "strength.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Ephesians 6:10",
+  "correct": "power",
+  "wrong": [
+   "strength",
+   "grace",
+   "love"
+  ],
+  "hint": "This is God's ability to act",
+  "old": "Finally, be strong in the Lord and in his mighty power.",
+  "new": "Finally, be strong in the Lord and in the strength of his might."
+ },
+ {
+  "id": "q_strength_009",
+  "file": "strength.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Psalm 18:32",
+  "correct": "secure",
+  "wrong": [
+   "safe",
+   "straight",
+   "clear"
+  ],
+  "hint": "This means protected or stable",
+  "old": "It is God who arms me with strength and keeps my way secure.",
+  "new": "the God who arms me with strength, and makes my way perfect?"
+ },
+ {
+  "id": "q_strength_023",
+  "file": "strength.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Psalm 138:3",
+  "correct": "emboldened",
+  "wrong": [
+   "strengthened",
+   "encouraged",
+   "helped"
+  ],
+  "hint": "This means to give courage",
+  "old": "When I called, you answered me; you greatly emboldened me.",
+  "new": "In the day that I called, you answered me. You encouraged me with strength in my soul."
+ },
+ {
+  "id": "q_strength_024",
+  "file": "strength.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Isaiah 12:2",
+  "correct": "defense",
+  "wrong": [
+   "shield",
+   "refuge",
+   "song"
+  ],
+  "hint": "This is protection against attack",
+  "old": "Surely God is my salvation; I will trust and not be afraid. The LORD, the LORD himself, is my strength and my defense; he has become my salvation.",
+  "new": "Behold, God is my salvation. I will trust, and will not be afraid; for the LORD, the LORD, is my strength and song; and he has become my salvation.”"
+ },
+ {
+  "id": "q_strength_028",
+  "file": "strength.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Habakkuk 3:19",
+  "correct": "heights",
+  "wrong": [
+   "mountains",
+   "hills",
+   "rocks"
+  ],
+  "hint": "This refers to high places",
+  "old": "The Sovereign LORD is my strength; he makes my feet like the feet of a deer, he enables me to tread on the heights.",
+  "new": "GOD, the Lord, is my strength. He makes my feet like deer’s feet, and enables me to go in high places. For the music director, on my stringed instruments."
+ },
+ {
+  "id": "q_strength_035",
+  "file": "strength.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Ephesians 3:16",
+  "correct": "being",
+  "wrong": [
+   "self",
+   "soul",
+   "heart"
+  ],
+  "hint": "This is the core of who you are",
+  "old": "I pray that out of his glorious riches he may strengthen you with power through his Spirit in your inner being.",
+  "new": "that he would grant you, according to the riches of his glory, that you may be strengthened with power through his Spirit in the inner person,"
+ },
+ {
+  "id": "q_strength_036",
+  "file": "strength.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Colossians 1:11",
+  "correct": "patience",
+  "wrong": [
+   "faith",
+   "hope",
+   "peace"
+  ],
+  "hint": "This is the ability to wait calmly",
+  "old": "Being strengthened with all power according to his glorious might so that you may have great endurance and patience.",
+  "new": "strengthened with all power, according to the might of his glory, for all endurance and perseverance with joy,"
+ },
+ {
+  "id": "q_strength_037",
+  "file": "strength.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "2 Timothy 1:7",
+  "correct": "self-discipline",
+  "wrong": [
+   "wisdom",
+   "courage",
+   "faith"
+  ],
+  "hint": "This is self-control",
+  "old": "For the Spirit God gave us does not make us timid, but gives us power, love and self-discipline.",
+  "new": "For God didn’t give us a spirit of fear, but of power, love, and self-control."
+ },
+ {
+  "id": "q_strength_041",
+  "file": "strength.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "1 Peter 5:10",
+  "correct": "steadfast",
+  "wrong": [
+   "stable",
+   "secure",
+   "faithful"
+  ],
+  "hint": "This means firmly established",
+  "old": "And the God of all grace, who called you to his eternal glory in Christ, after you have suffered a little while, will himself restore you and make you strong, firm and steadfast.",
+  "new": "But may the God of all grace, who called you to his eternal glory by Christ Jesus, after you have suffered a little while, perfect, establish, strengthen, and settle you."
+ },
+ {
+  "id": "q_strength_043",
+  "file": "strength.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Exodus 15:2",
+  "correct": "defense",
+  "wrong": [
+   "shield",
+   "song",
+   "refuge"
+  ],
+  "hint": "This is protection against attack",
+  "old": "The LORD is my strength and my defense; he has become my salvation. He is my God, and I will praise him, my father's God, and I will exalt him.",
+  "new": "The LORD is my strength and song. He has become my salvation. This is my God, and I will praise him; my father’s God, and I will exalt him."
+ },
+ {
+  "id": "q_strength_044",
+  "file": "strength.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "2 Samuel 22:33",
+  "correct": "secure",
+  "wrong": [
+   "safe",
+   "straight",
+   "clear"
+  ],
+  "hint": "This means protected or stable",
+  "old": "It is God who arms me with strength and keeps my path secure.",
+  "new": "God is my strong fortress. He makes my way perfect."
+ },
+ {
+  "id": "q_strength_048",
+  "file": "strength.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Psalm 105:4",
+  "correct": "always",
+  "wrong": [
+   "continually",
+   "daily",
+   "forever"
+  ],
+  "hint": "This means at all times",
+  "old": "Look to the LORD and his strength; seek his face always.",
+  "new": "Seek the LORD and his strength. Seek his face forever more."
+ },
+ {
+  "id": "q_wisdom_001",
+  "file": "wisdom.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "James 1:5",
+  "correct": "fault",
+  "wrong": [
+   "blame",
+   "error",
+   "guilt"
+  ],
+  "hint": "This means criticizing or condemning",
+  "old": "If any of you lacks wisdom, you should ask God, who gives generously to all without finding fault, and it will be given to you.",
+  "new": "But if any of you lacks wisdom, let him ask of God, who gives to all liberally and without reproach, and it will be given to him."
+ },
+ {
+  "id": "q_wisdom_005",
+  "file": "wisdom.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Colossians 3:16",
+  "correct": "gratitude",
+  "wrong": [
+   "joy",
+   "praise",
+   "love"
+  ],
+  "hint": "This is thankfulness",
+  "old": "Let the message of Christ dwell among you richly as you teach and admonish one another with all wisdom through psalms, hymns, and songs from the Spirit, singing to God with gratitude in your hearts.",
+  "new": "Let the word of Christ dwell in you richly; in all wisdom teaching and admonishing one another with psalms, hymns, and spiritual songs, singing with grace in your heart to the Lord."
+ },
+ {
+  "id": "q_wisdom_010",
+  "file": "wisdom.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "James 3:17",
+  "correct": "sincere",
+  "wrong": [
+   "honest",
+   "truthful",
+   "genuine"
+  ],
+  "hint": "This means without hypocrisy",
+  "old": "But the wisdom that comes from heaven is first of all pure; then peace-loving, considerate, submissive, full of mercy and good fruit, impartial and sincere.",
+  "new": "But the wisdom that is from above is first pure, then peaceful, gentle, reasonable, full of mercy and good fruits, without partiality, and without hypocrisy."
+ },
+ {
+  "id": "q_wisdom_013",
+  "file": "wisdom.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Proverbs 4:5",
+  "correct": "them",
+  "wrong": [
+   "me",
+   "it",
+   "wisdom"
+  ],
+  "hint": "This pronoun refers to the speaker's words",
+  "old": "Get wisdom, get understanding; do not forget my words or turn away from them.",
+  "new": "Get wisdom. Get understanding. Don’t forget, and don’t deviate from the words of my mouth."
+ },
+ {
+  "id": "q_wisdom_014",
+  "file": "wisdom.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Proverbs 8:11",
+  "correct": "her",
+  "wrong": [
+   "it",
+   "wisdom",
+   "them"
+  ],
+  "hint": "Wisdom is personified as a female",
+  "old": "For wisdom is more precious than rubies, and nothing you desire can compare with her.",
+  "new": "For wisdom is better than rubies. All the things that may be desired can’t be compared to it."
+ },
+ {
+  "id": "q_wisdom_017",
+  "file": "wisdom.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Proverbs 12:15",
+  "correct": "advice",
+  "wrong": [
+   "counsel",
+   "wisdom",
+   "others"
+  ],
+  "hint": "This is guidance from others",
+  "old": "The way of fools seems right to them, but the wise listen to advice.",
+  "new": "The way of a fool is right in his own eyes, but he who is wise listens to counsel."
+ },
+ {
+  "id": "q_wisdom_022",
+  "file": "wisdom.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Proverbs 17:28",
+  "correct": "tongues",
+  "wrong": [
+   "peace",
+   "words",
+   "speech"
+  ],
+  "hint": "This is part of the mouth used for speaking",
+  "old": "Even fools are thought wise if they keep silent, and discerning if they hold their tongues.",
+  "new": "Even a fool, when he keeps silent, is counted wise. When he shuts his lips, he is thought to be discerning."
+ },
+ {
+  "id": "q_wisdom_023",
+  "file": "wisdom.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Proverbs 18:15",
+  "correct": "out",
+  "wrong": [
+   "eagerly",
+   "always",
+   "daily"
+  ],
+  "hint": "This small word completes 'seek it ___'",
+  "old": "The heart of the discerning acquires knowledge, for the ears of the wise seek it out.",
+  "new": "The heart of the discerning gets knowledge. The ear of the wise seeks knowledge."
+ },
+ {
+  "id": "q_wisdom_024",
+  "file": "wisdom.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Proverbs 19:8",
+  "correct": "prosper",
+  "wrong": [
+   "thrive",
+   "succeed",
+   "flourish"
+  ],
+  "hint": "This means to do well",
+  "old": "The one who gets wisdom loves life; the one who cherishes understanding will soon prosper.",
+  "new": "He who gets wisdom loves his own soul. He who keeps understanding shall find good."
+ },
+ {
+  "id": "q_wisdom_028",
+  "file": "wisdom.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Ecclesiastes 8:1",
+  "correct": "appearance",
+  "wrong": [
+   "look",
+   "expression",
+   "features"
+  ],
+  "hint": "This is how one looks",
+  "old": "Who is like the wise? Who knows the explanation of things? A person's wisdom brightens their face and changes its hard appearance.",
+  "new": "Who is like the wise man? And who knows the interpretation of a thing? A man’s wisdom makes his face shine, and the hardness of his face is changed."
+ },
+ {
+  "id": "q_wisdom_029",
+  "file": "wisdom.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Ecclesiastes 9:16",
+  "correct": "heeded",
+  "wrong": [
+   "heard",
+   "followed",
+   "remembered"
+  ],
+  "hint": "This means to pay attention to",
+  "old": "So I said, \"Wisdom is better than strength.\" But the poor man's wisdom is despised, and his words are no longer heeded.",
+  "new": "Then I said, “Wisdom is better than strength.” Nevertheless the poor man’s wisdom is despised, and his words are not heard."
+ },
+ {
+  "id": "q_wisdom_034",
+  "file": "wisdom.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Psalm 37:30",
+  "correct": "just",
+  "wrong": [
+   "true",
+   "right",
+   "good"
+  ],
+  "hint": "This means fair and righteous",
+  "old": "The mouths of the righteous utter wisdom, and their tongues speak what is just.",
+  "new": "The mouth of the righteous talks of wisdom. His tongue speaks justice."
+ },
+ {
+  "id": "q_wisdom_038",
+  "file": "wisdom.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Daniel 2:21",
+  "correct": "discerning",
+  "wrong": [
+   "humble",
+   "faithful",
+   "righteous"
+  ],
+  "hint": "These are people with good judgment",
+  "old": "He changes times and seasons; he deposes kings and raises up others. He gives wisdom to the wise and knowledge to the discerning.",
+  "new": "He changes the times and the seasons. He removes kings and sets up kings. He gives wisdom to the wise, and knowledge to those who have understanding."
+ },
+ {
+  "id": "q_wisdom_041",
+  "file": "wisdom.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "1 Corinthians 1:25",
+  "correct": "strength",
+  "wrong": [
+   "power",
+   "might",
+   "force"
+  ],
+  "hint": "This is the ability to overcome",
+  "old": "For the foolishness of God is wiser than human wisdom, and the weakness of God is stronger than human strength.",
+  "new": "because the foolishness of God is wiser than men, and the weakness of God is stronger than men."
+ },
+ {
+  "id": "q_wisdom_047",
+  "file": "wisdom.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Colossians 1:9",
+  "correct": "Spirit",
+  "wrong": [
+   "Lord",
+   "Word",
+   "Father"
+  ],
+  "hint": "This is the third person of the Trinity",
+  "old": "For this reason, since the day we heard about you, we have not stopped praying for you. We continually ask God to fill you with the knowledge of his will through all the wisdom and understanding that the Spirit gives.",
+  "new": "For this cause, we also, since the day we heard this, don’t cease praying and making requests for you, that you may be filled with the knowledge of his will in all spiritual wisdom and understanding,"
+ }
+]

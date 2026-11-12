@@ -1,6 +1,6 @@
 {
   "q_salvation_001": {
-    "question": "Fill in the blank: 'For God so loved the world that he gave his one and only Son, that whoever believes in him shall not perish but have eternal _____.'",
+    "question": "Fill in the blank: 'For God so loved the world, that he gave his only born Son, that whoever believes in him should not perish, but have eternal _____.'",
     "correct": "life",
     "wrong": [
       "peace",
@@ -9,11 +9,12 @@
     ],
     "hint": "This is what lasts forever",
     "explanation": "God's love provided the gift of eternal life through faith in Jesus.",
-    "full_verse": "For God so loved the world that he gave his one and only Son, that whoever believes in him shall not perish but have eternal life.",
-    "verse_ref": "John 3:16"
+    "full_verse": "For God so loved the world, that he gave his only born Son, that whoever believes in him should not perish, but have eternal life.",
+    "verse_ref": "John 3:16",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_salvation_002": {
-    "question": "Fill in the blank: 'If you declare with your mouth, \"Jesus is Lord,\" and believe in your heart that God raised him from the dead, you will be _____.'",
+    "question": "Fill in the blank: 'that if you will confess with your mouth that Jesus is Lord and believe in your heart that God raised him from the dead, you will be _____.'",
     "correct": "saved",
     "wrong": [
       "blessed",
@@ -22,11 +23,12 @@
     ],
     "hint": "This means rescued from sin",
     "explanation": "Salvation comes through confessing Jesus as Lord and believing in His resurrection.",
-    "full_verse": "If you declare with your mouth, \"Jesus is Lord,\" and believe in your heart that God raised him from the dead, you will be saved.",
-    "verse_ref": "Romans 10:9"
+    "full_verse": "that if you will confess with your mouth that Jesus is Lord and believe in your heart that God raised him from the dead, you will be saved.",
+    "verse_ref": "Romans 10:9",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_salvation_003": {
-    "question": "Fill in the blank: 'For it is by grace you have been saved, through faith—and this is not from yourselves, it is the gift of God—not by _____, so that no one can boast.'",
+    "question": "Fill in the blank: 'for by grace you have been saved through faith, and that not of yourselves; it is the gift of God, not of _____, that no one would boast.'",
     "correct": "works",
     "wrong": [
       "effort",
@@ -35,11 +37,12 @@
     ],
     "hint": "These are actions or deeds we do",
     "explanation": "Salvation is God's free gift, not earned through our own efforts.",
-    "full_verse": "For it is by grace you have been saved, through faith—and this is not from yourselves, it is the gift of God—not by works, so that no one can boast.",
-    "verse_ref": "Ephesians 2:8-9"
+    "full_verse": "for by grace you have been saved through faith, and that not of yourselves; it is the gift of God, not of works, that no one would boast.",
+    "verse_ref": "Ephesians 2:8-9",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_salvation_004": {
-    "question": "Fill in the blank: 'Salvation is found in no one else, for there is no other _____ under heaven given to mankind by which we must be saved.'",
+    "question": "Fill in the blank: 'There is salvation in no one else, for there is no other _____ under heaven that is given among men, by which we must be saved!”'",
     "correct": "name",
     "wrong": [
       "way",
@@ -48,11 +51,12 @@
     ],
     "hint": "This represents a person's identity",
     "explanation": "Jesus Christ is the only source of salvation for humanity.",
-    "full_verse": "Salvation is found in no one else, for there is no other name under heaven given to mankind by which we must be saved.",
-    "verse_ref": "Acts 4:12"
+    "full_verse": "There is salvation in no one else, for there is no other name under heaven that is given among men, by which we must be saved!”",
+    "verse_ref": "Acts 4:12",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_salvation_005": {
-    "question": "Fill in the blank: 'Jesus answered, \"I am the way and the truth and the life. No one comes to the Father except through _____.\"'",
+    "question": "Fill in the blank: 'Jesus said to him, “I am the way, the truth, and the life. No one comes to the Father, except through _____.'",
     "correct": "me",
     "wrong": [
       "faith",
@@ -61,11 +65,12 @@
     ],
     "hint": "Jesus is referring to Himself",
     "explanation": "Jesus is the exclusive way to God the Father.",
-    "full_verse": "Jesus answered, \"I am the way and the truth and the life. No one comes to the Father except through me.\"",
-    "verse_ref": "John 14:6"
+    "full_verse": "Jesus said to him, “I am the way, the truth, and the life. No one comes to the Father, except through me.",
+    "verse_ref": "John 14:6",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_salvation_006": {
-    "question": "Fill in the blank: 'For the wages of sin is death, but the gift of God is eternal life in Christ Jesus our _____.'",
+    "question": "Fill in the blank: 'For the wages of sin is death, but the free gift of God is eternal life in Christ Jesus our _____.'",
     "correct": "Lord",
     "wrong": [
       "Savior",
@@ -74,11 +79,12 @@
     ],
     "hint": "This title shows Jesus' authority",
     "explanation": "Sin leads to death, but God offers eternal life through Jesus.",
-    "full_verse": "For the wages of sin is death, but the gift of God is eternal life in Christ Jesus our Lord.",
-    "verse_ref": "Romans 6:23"
+    "full_verse": "For the wages of sin is death, but the free gift of God is eternal life in Christ Jesus our Lord.",
+    "verse_ref": "Romans 6:23",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_salvation_007": {
-    "question": "Fill in the blank: 'They replied, \"Believe in the Lord Jesus, and you will be saved—you and your _____.\"'",
+    "question": "Fill in the blank: 'They said, “Believe in the Lord Jesus Christ, and you will be saved, you and your _____.”'",
     "correct": "household",
     "wrong": [
       "family",
@@ -87,11 +93,12 @@
     ],
     "hint": "This refers to everyone living in your home",
     "explanation": "Faith in Jesus brings salvation that can impact entire families.",
-    "full_verse": "They replied, \"Believe in the Lord Jesus, and you will be saved—you and your household.\"",
-    "verse_ref": "Acts 16:31"
+    "full_verse": "They said, “Believe in the Lord Jesus Christ, and you will be saved, you and your household.”",
+    "verse_ref": "Acts 16:31",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_salvation_008": {
-    "question": "Fill in the blank: 'He saved us, not because of righteous things we had done, but because of his _____. He saved us through the washing of rebirth and renewal by the Holy Spirit.'",
+    "question": "Fill in the blank: 'not by works of righteousness which we did ourselves, but according to his _____, he saved us through the washing of regeneration and renewing by the Holy Spirit,'",
     "correct": "mercy",
     "wrong": [
       "grace",
@@ -100,11 +107,12 @@
     ],
     "hint": "This is compassion shown to those who don't deserve it",
     "explanation": "Our salvation is based on God's mercy, not our own righteousness.",
-    "full_verse": "He saved us, not because of righteous things we had done, but because of his mercy. He saved us through the washing of rebirth and renewal by the Holy Spirit.",
-    "verse_ref": "Titus 3:5"
+    "full_verse": "not by works of righteousness which we did ourselves, but according to his mercy, he saved us through the washing of regeneration and renewing by the Holy Spirit,",
+    "verse_ref": "Titus 3:5",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_salvation_009": {
-    "question": "Fill in the blank: 'Yet to all who did receive him, to those who believed in his name, he gave the right to become _____ of God.'",
+    "question": "Fill in the blank: 'But as many as received him, to them he gave the right to become God’s _____, to those who believe in his name:'",
     "correct": "children",
     "wrong": [
       "servants",
@@ -113,11 +121,12 @@
     ],
     "hint": "This describes a family relationship",
     "explanation": "Believing in Jesus gives us the right to become part of God's family.",
-    "full_verse": "Yet to all who did receive him, to those who believed in his name, he gave the right to become children of God.",
-    "verse_ref": "John 1:12"
+    "full_verse": "But as many as received him, to them he gave the right to become God’s children, to those who believe in his name:",
+    "verse_ref": "John 1:12",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_salvation_010": {
-    "question": "Fill in the blank: 'But God demonstrates his own love for us in this: While we were still _____, Christ died for us.'",
+    "question": "Fill in the blank: 'But God commends his own love toward us, in that while we were yet _____, Christ died for us.'",
     "correct": "sinners",
     "wrong": [
       "lost",
@@ -126,24 +135,26 @@
     ],
     "hint": "This describes people who have done wrong",
     "explanation": "God's love is shown in that Christ died for us despite our sinfulness.",
-    "full_verse": "But God demonstrates his own love for us in this: While we were still sinners, Christ died for us.",
-    "verse_ref": "Romans 5:8"
+    "full_verse": "But God commends his own love toward us, in that while we were yet sinners, Christ died for us.",
+    "verse_ref": "Romans 5:8",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_salvation_011": {
-    "question": "Fill in the blank: 'For God did not send his Son into the world to condemn the world, but to _____ the world through him.'",
-    "correct": "save",
+    "question": "Fill in the blank: 'For God didn’t send his Son into the world to judge the world, but that the world should be _____ through him.'",
+    "correct": "saved",
     "wrong": [
-      "judge",
-      "redeem",
-      "heal"
+      "judged",
+      "changed",
+      "healed"
     ],
     "hint": "This is the purpose of Jesus coming",
     "explanation": "Jesus came not to condemn but to rescue the world.",
-    "full_verse": "For God did not send his Son into the world to condemn the world, but to save the world through him.",
-    "verse_ref": "John 3:17"
+    "full_verse": "For God didn’t send his Son into the world to judge the world, but that the world should be saved through him.",
+    "verse_ref": "John 3:17",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_salvation_012": {
-    "question": "Fill in the blank: 'Very truly I tell you, whoever hears my word and believes him who sent me has eternal life and will not be judged but has crossed over from death to _____.'",
+    "question": "Fill in the blank: '“Most certainly I tell you, he who hears my word and believes him who sent me has eternal life, and doesn’t come into judgment, but has passed out of death into _____.'",
     "correct": "life",
     "wrong": [
       "glory",
@@ -152,11 +163,12 @@
     ],
     "hint": "This is the opposite of death",
     "explanation": "Believing in Jesus means passing from spiritual death to eternal life.",
-    "full_verse": "Very truly I tell you, whoever hears my word and believes him who sent me has eternal life and will not be judged but has crossed over from death to life.",
-    "verse_ref": "John 5:24"
+    "full_verse": "“Most certainly I tell you, he who hears my word and believes him who sent me has eternal life, and doesn’t come into judgment, but has passed out of death into life.",
+    "verse_ref": "John 5:24",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_salvation_013": {
-    "question": "Fill in the blank: 'Very truly I tell you, the one who _____ has eternal life.'",
+    "question": "Fill in the blank: 'Most certainly, I tell you, he who _____ in me has eternal life.'",
     "correct": "believes",
     "wrong": [
       "obeys",
@@ -165,11 +177,12 @@
     ],
     "hint": "This means to have faith",
     "explanation": "Eternal life comes through believing in Jesus.",
-    "full_verse": "Very truly I tell you, the one who believes has eternal life.",
-    "verse_ref": "John 6:47"
+    "full_verse": "Most certainly, I tell you, he who believes in me has eternal life.",
+    "verse_ref": "John 6:47",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_salvation_014": {
-    "question": "Fill in the blank: 'I am the gate; whoever enters through me will be saved. They will come in and go out, and find _____.'",
+    "question": "Fill in the blank: 'I am the door. If anyone enters in by me, he will be saved, and will go in and go out and will find _____.'",
     "correct": "pasture",
     "wrong": [
       "rest",
@@ -178,11 +191,12 @@
     ],
     "hint": "This is where sheep graze",
     "explanation": "Jesus is the entrance to salvation and spiritual nourishment.",
-    "full_verse": "I am the gate; whoever enters through me will be saved. They will come in and go out, and find pasture.",
-    "verse_ref": "John 10:9"
+    "full_verse": "I am the door. If anyone enters in by me, he will be saved, and will go in and go out and will find pasture.",
+    "verse_ref": "John 10:9",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_salvation_015": {
-    "question": "Fill in the blank: 'I give them eternal life, and they shall never _____; no one will snatch them out of my hand.'",
+    "question": "Fill in the blank: 'I give eternal life to them. They will never _____, and no one will snatch them out of my hand.'",
     "correct": "perish",
     "wrong": [
       "die",
@@ -191,11 +205,12 @@
     ],
     "hint": "This means to be destroyed",
     "explanation": "Jesus guarantees eternal security for His followers.",
-    "full_verse": "I give them eternal life, and they shall never perish; no one will snatch them out of my hand.",
-    "verse_ref": "John 10:28"
+    "full_verse": "I give eternal life to them. They will never perish, and no one will snatch them out of my hand.",
+    "verse_ref": "John 10:28",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_salvation_016": {
-    "question": "Fill in the blank: 'And everyone who calls on the name of the Lord will be _____.'",
+    "question": "Fill in the blank: 'It will be that whoever will call on the name of the Lord will be _____.’'",
     "correct": "saved",
     "wrong": [
       "blessed",
@@ -204,11 +219,12 @@
     ],
     "hint": "This means rescued from sin",
     "explanation": "Salvation is available to all who call on the Lord.",
-    "full_verse": "And everyone who calls on the name of the Lord will be saved.",
-    "verse_ref": "Acts 2:21"
+    "full_verse": "It will be that whoever will call on the name of the Lord will be saved.’",
+    "verse_ref": "Acts 2:21",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_salvation_017": {
-    "question": "Fill in the blank: 'For I am not ashamed of the gospel, because it is the power of God that brings salvation to everyone who _____: first to the Jew, then to the Gentile.'",
+    "question": "Fill in the blank: 'For I am not ashamed of the Good News of Christ, because it is the power of God for salvation for everyone who _____, for the Jew first, and also for the Greek.'",
     "correct": "believes",
     "wrong": [
       "obeys",
@@ -217,11 +233,12 @@
     ],
     "hint": "This means to have faith",
     "explanation": "The gospel is God's powerful message of salvation through faith.",
-    "full_verse": "For I am not ashamed of the gospel, because it is the power of God that brings salvation to everyone who believes: first to the Jew, then to the Gentile.",
-    "verse_ref": "Romans 1:16"
+    "full_verse": "For I am not ashamed of the Good News of Christ, because it is the power of God for salvation for everyone who believes, for the Jew first, and also for the Greek.",
+    "verse_ref": "Romans 1:16",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_salvation_018": {
-    "question": "Fill in the blank: 'For all have sinned and fall short of the glory of God, and all are justified freely by his _____ through the redemption that came by Christ Jesus.'",
+    "question": "Fill in the blank: 'for all have sinned, and fall short of the glory of God; being justified freely by his _____ through the redemption that is in Christ Jesus,'",
     "correct": "grace",
     "wrong": [
       "mercy",
@@ -230,11 +247,12 @@
     ],
     "hint": "This is unmerited favor",
     "explanation": "Everyone has sinned, but justification is freely given through God's grace.",
-    "full_verse": "For all have sinned and fall short of the glory of God, and all are justified freely by his grace through the redemption that came by Christ Jesus.",
-    "verse_ref": "Romans 3:23-24"
+    "full_verse": "for all have sinned, and fall short of the glory of God; being justified freely by his grace through the redemption that is in Christ Jesus,",
+    "verse_ref": "Romans 3:23-24",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_salvation_019": {
-    "question": "Fill in the blank: 'Since we have now been justified by his blood, how much more shall we be saved from God's _____ through him!'",
+    "question": "Fill in the blank: 'Much more then, being now justified by his blood, we will be saved from God’s _____ through him.'",
     "correct": "wrath",
     "wrong": [
       "judgment",
@@ -243,11 +261,12 @@
     ],
     "hint": "This is God's righteous anger against sin",
     "explanation": "Christ's blood saves us from the wrath we deserve.",
-    "full_verse": "Since we have now been justified by his blood, how much more shall we be saved from God's wrath through him!",
-    "verse_ref": "Romans 5:9"
+    "full_verse": "Much more then, being now justified by his blood, we will be saved from God’s wrath through him.",
+    "verse_ref": "Romans 5:9",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_salvation_020": {
-    "question": "Fill in the blank: 'Therefore, there is now no _____ for those who are in Christ Jesus.'",
+    "question": "Fill in the blank: 'There is therefore now no _____ to those who are in Christ Jesus, who don’t walk according to the flesh, but according to the Spirit.'",
     "correct": "condemnation",
     "wrong": [
       "judgment",
@@ -256,11 +275,12 @@
     ],
     "hint": "This means a declaration of guilt",
     "explanation": "Those in Christ are free from the sentence of sin.",
-    "full_verse": "Therefore, there is now no condemnation for those who are in Christ Jesus.",
-    "verse_ref": "Romans 8:1"
+    "full_verse": "There is therefore now no condemnation to those who are in Christ Jesus, who don’t walk according to the flesh, but according to the Spirit.",
+    "verse_ref": "Romans 8:1",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_salvation_021": {
-    "question": "Fill in the blank: 'For, \"Everyone who calls on the _____ of the Lord will be saved.\"'",
+    "question": "Fill in the blank: 'For, “Whoever will call on the _____ of the Lord will be saved.”'",
     "correct": "name",
     "wrong": [
       "power",
@@ -269,11 +289,12 @@
     ],
     "hint": "This represents God's identity",
     "explanation": "Calling on the Lord's name brings salvation.",
-    "full_verse": "For, \"Everyone who calls on the name of the Lord will be saved.\"",
-    "verse_ref": "Romans 10:13"
+    "full_verse": "For, “Whoever will call on the name of the Lord will be saved.”",
+    "verse_ref": "Romans 10:13",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_salvation_022": {
-    "question": "Fill in the blank: 'Therefore, if anyone is in Christ, the new creation has come: The old has gone, the _____ is here!'",
+    "question": "Fill in the blank: 'Therefore if anyone is in Christ, he is a _____ creation. The old things have passed away. Behold, all things have become new.'",
     "correct": "new",
     "wrong": [
       "life",
@@ -282,11 +303,12 @@
     ],
     "hint": "This is the opposite of old",
     "explanation": "In Christ, we become completely new creations.",
-    "full_verse": "Therefore, if anyone is in Christ, the new creation has come: The old has gone, the new is here!",
-    "verse_ref": "2 Corinthians 5:17"
+    "full_verse": "Therefore if anyone is in Christ, he is a new creation. The old things have passed away. Behold, all things have become new.",
+    "verse_ref": "2 Corinthians 5:17",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_salvation_023": {
-    "question": "Fill in the blank: 'Know that a person is not justified by the works of the law, but by faith in Jesus Christ. So we, too, have put our _____ in Christ Jesus that we may be justified by faith in Christ.'",
+    "question": "Fill in the blank: 'yet knowing that a man is not justified by the works of the law but through _____ in Jesus Christ, even we believed in Christ Jesus, that we might be justified by faith in Christ and not by the works of the law, because no flesh will be justified by the works of the law.'",
     "correct": "faith",
     "wrong": [
       "trust",
@@ -295,11 +317,12 @@
     ],
     "hint": "This is confident belief",
     "explanation": "Justification comes through faith in Christ, not by following the law.",
-    "full_verse": "Know that a person is not justified by the works of the law, but by faith in Jesus Christ. So we, too, have put our faith in Christ Jesus that we may be justified by faith in Christ and not by the works of the law.",
-    "verse_ref": "Galatians 2:16"
+    "full_verse": "yet knowing that a man is not justified by the works of the law but through faith in Jesus Christ, even we believed in Christ Jesus, that we might be justified by faith in Christ and not by the works of the law, because no flesh will be justified by the works of the law.",
+    "verse_ref": "Galatians 2:16",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_salvation_024": {
-    "question": "Fill in the blank: 'In him we have redemption through his blood, the forgiveness of sins, in accordance with the riches of God's _____.'",
+    "question": "Fill in the blank: 'In him we have our redemption through his blood, the forgiveness of our trespasses, according to the riches of his _____'",
     "correct": "grace",
     "wrong": [
       "mercy",
@@ -308,11 +331,12 @@
     ],
     "hint": "This is unmerited favor from God",
     "explanation": "Redemption and forgiveness come through Christ's blood and God's abundant grace.",
-    "full_verse": "In him we have redemption through his blood, the forgiveness of sins, in accordance with the riches of God's grace.",
-    "verse_ref": "Ephesians 1:7"
+    "full_verse": "In him we have our redemption through his blood, the forgiveness of our trespasses, according to the riches of his grace",
+    "verse_ref": "Ephesians 1:7",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_salvation_025": {
-    "question": "Fill in the blank: 'For he has rescued us from the dominion of _____ and brought us into the kingdom of the Son he loves, in whom we have redemption, the forgiveness of sins.'",
+    "question": "Fill in the blank: 'who delivered us out of the power of _____, and translated us into the Kingdom of the Son of his love, in whom we have our redemption, the forgiveness of our sins.'",
     "correct": "darkness",
     "wrong": [
       "sin",
@@ -321,11 +345,12 @@
     ],
     "hint": "This is the opposite of light",
     "explanation": "God rescues us from the power of darkness and brings us into Christ's kingdom.",
-    "full_verse": "For he has rescued us from the dominion of darkness and brought us into the kingdom of the Son he loves, in whom we have redemption, the forgiveness of sins.",
-    "verse_ref": "Colossians 1:13-14"
+    "full_verse": "who delivered us out of the power of darkness, and translated us into the Kingdom of the Son of his love, in whom we have our redemption, the forgiveness of our sins.",
+    "verse_ref": "Colossians 1:13-14",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_salvation_026": {
-    "question": "Fill in the blank: 'Here is a trustworthy saying that deserves full acceptance: Christ Jesus came into the world to save _____—of whom I am the worst.'",
+    "question": "Fill in the blank: 'The saying is faithful and worthy of all acceptance, that Christ Jesus came into the world to save _____, of whom I am chief.'",
     "correct": "sinners",
     "wrong": [
       "souls",
@@ -334,11 +359,12 @@
     ],
     "hint": "These are people who have done wrong",
     "explanation": "Jesus came specifically to save those who have sinned.",
-    "full_verse": "Here is a trustworthy saying that deserves full acceptance: Christ Jesus came into the world to save sinners—of whom I am the worst.",
-    "verse_ref": "1 Timothy 1:15"
+    "full_verse": "The saying is faithful and worthy of all acceptance, that Christ Jesus came into the world to save sinners, of whom I am chief.",
+    "verse_ref": "1 Timothy 1:15",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_salvation_027": {
-    "question": "Fill in the blank: 'Who wants all people to be saved and to come to a knowledge of the _____.'",
+    "question": "Fill in the blank: 'who desires all people to be saved and come to full knowledge of the _____.'",
     "correct": "truth",
     "wrong": [
       "gospel",
@@ -347,11 +373,12 @@
     ],
     "hint": "This is what is real and correct",
     "explanation": "God desires everyone to be saved and know the truth.",
-    "full_verse": "Who wants all people to be saved and to come to a knowledge of the truth.",
-    "verse_ref": "1 Timothy 2:4"
+    "full_verse": "who desires all people to be saved and come to full knowledge of the truth.",
+    "verse_ref": "1 Timothy 2:4",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_salvation_028": {
-    "question": "Fill in the blank: 'He has saved us and called us to a holy life—not because of anything we have done but because of his own purpose and _____.'",
+    "question": "Fill in the blank: 'who saved us and called us with a holy calling, not according to our works, but according to his own purpose and _____, which was given to us in Christ Jesus before times eternal,'",
     "correct": "grace",
     "wrong": [
       "will",
@@ -360,11 +387,12 @@
     ],
     "hint": "This is unmerited favor",
     "explanation": "Salvation is based on God's grace and purpose, not our works.",
-    "full_verse": "He has saved us and called us to a holy life—not because of anything we have done but because of his own purpose and grace.",
-    "verse_ref": "2 Timothy 1:9"
+    "full_verse": "who saved us and called us with a holy calling, not according to our works, but according to his own purpose and grace, which was given to us in Christ Jesus before times eternal,",
+    "verse_ref": "2 Timothy 1:9",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_salvation_029": {
-    "question": "Fill in the blank: 'And, once made perfect, he became the source of eternal salvation for all who _____ him.'",
+    "question": "Fill in the blank: 'Having been made perfect, he became to all of those who _____ him the author of eternal salvation,'",
     "correct": "obey",
     "wrong": [
       "follow",
@@ -373,37 +401,40 @@
     ],
     "hint": "This means to follow commands",
     "explanation": "Jesus is the source of salvation for those who obey Him.",
-    "full_verse": "And, once made perfect, he became the source of eternal salvation for all who obey him.",
-    "verse_ref": "Hebrews 5:9"
+    "full_verse": "Having been made perfect, he became to all of those who obey him the author of eternal salvation,",
+    "verse_ref": "Hebrews 5:9",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_salvation_030": {
-    "question": "Fill in the blank: 'Therefore he is able to save completely those who come to God through him, because he always lives to _____ for them.'",
-    "correct": "intercede",
+    "question": "Fill in the blank: 'Therefore he is also able to save to the uttermost those who draw near to God through him, seeing that he lives forever to make _____ for them.'",
+    "correct": "intercession",
     "wrong": [
-      "pray",
-      "speak",
-      "plead"
+      "sacrifice",
+      "atonement",
+      "peace"
     ],
     "hint": "This means to pray on behalf of others",
     "explanation": "Jesus continually intercedes for believers before God.",
-    "full_verse": "Therefore he is able to save completely those who come to God through him, because he always lives to intercede for them.",
-    "verse_ref": "Hebrews 7:25"
+    "full_verse": "Therefore he is also able to save to the uttermost those who draw near to God through him, seeing that he lives forever to make intercession for them.",
+    "verse_ref": "Hebrews 7:25",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_salvation_031": {
-    "question": "Fill in the blank: 'So Christ was sacrificed once to take away the sins of many; and he will appear a second time, not to bear sin, but to bring _____ to those who are waiting for him.'",
-    "correct": "salvation",
+    "question": "Fill in the blank: 'so Christ also, having been offered _____ to bear the sins of many, will appear a second time, not to deal with sin, but to save those who are eagerly waiting for him.'",
+    "correct": "once",
     "wrong": [
-      "peace",
-      "glory",
-      "life"
+      "twice",
+      "freely",
+      "fully"
     ],
     "hint": "This is deliverance from sin",
     "explanation": "Christ's second coming will bring final salvation to His people.",
-    "full_verse": "So Christ was sacrificed once to take away the sins of many; and he will appear a second time, not to bear sin, but to bring salvation to those who are waiting for him.",
-    "verse_ref": "Hebrews 9:28"
+    "full_verse": "so Christ also, having been offered once to bear the sins of many, will appear a second time, not to deal with sin, but to save those who are eagerly waiting for him.",
+    "verse_ref": "Hebrews 9:28",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_salvation_032": {
-    "question": "Fill in the blank: 'Praise be to the God and Father of our Lord Jesus Christ! In his great mercy he has given us new birth into a living hope through the resurrection of Jesus Christ from the dead, and into an inheritance that can never perish, spoil or _____.'",
+    "question": "Fill in the blank: 'Blessed be the God and Father of our Lord Jesus Christ, who according to his great mercy caused us to be born again to a living hope through the resurrection of Jesus Christ from the dead, to an incorruptible and undefiled inheritance that doesn’t _____ away, reserved in Heaven for you,'",
     "correct": "fade",
     "wrong": [
       "end",
@@ -412,11 +443,12 @@
     ],
     "hint": "This means to lose color or disappear",
     "explanation": "Our heavenly inheritance is eternal and unchanging.",
-    "full_verse": "Praise be to the God and Father of our Lord Jesus Christ! In his great mercy he has given us new birth into a living hope through the resurrection of Jesus Christ from the dead, and into an inheritance that can never perish, spoil or fade.",
-    "verse_ref": "1 Peter 1:3-4"
+    "full_verse": "Blessed be the God and Father of our Lord Jesus Christ, who according to his great mercy caused us to be born again to a living hope through the resurrection of Jesus Christ from the dead, to an incorruptible and undefiled inheritance that doesn’t fade away, reserved in Heaven for you,",
+    "verse_ref": "1 Peter 1:3-4",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_salvation_033": {
-    "question": "Fill in the blank: 'For you are receiving the end result of your faith, the salvation of your _____.'",
+    "question": "Fill in the blank: 'receiving the result of your faith, the salvation of your _____.'",
     "correct": "souls",
     "wrong": [
       "lives",
@@ -425,11 +457,12 @@
     ],
     "hint": "This is the spiritual part of a person",
     "explanation": "Faith's ultimate goal is the salvation of our souls.",
-    "full_verse": "For you are receiving the end result of your faith, the salvation of your souls.",
-    "verse_ref": "1 Peter 1:9"
+    "full_verse": "receiving the result of your faith, the salvation of your souls.",
+    "verse_ref": "1 Peter 1:9",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_salvation_034": {
-    "question": "Fill in the blank: '\"He himself bore our sins\" in his body on the cross, so that we might die to sins and live for righteousness; \"by his _____ you have been healed.\"'",
+    "question": "Fill in the blank: 'He himself bore our sins in his body on the tree, that we, having died to sins, might live to righteousness. You were healed by his _____.'",
     "correct": "wounds",
     "wrong": [
       "blood",
@@ -438,11 +471,12 @@
     ],
     "hint": "These are injuries on the body",
     "explanation": "Christ's suffering on the cross brings our spiritual healing.",
-    "full_verse": "\"He himself bore our sins\" in his body on the cross, so that we might die to sins and live for righteousness; \"by his wounds you have been healed.\"",
-    "verse_ref": "1 Peter 2:24"
+    "full_verse": "He himself bore our sins in his body on the tree, that we, having died to sins, might live to righteousness. You were healed by his wounds.",
+    "verse_ref": "1 Peter 2:24",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_salvation_035": {
-    "question": "Fill in the blank: 'For Christ also suffered once for sins, the righteous for the unrighteous, to bring you to _____.'",
+    "question": "Fill in the blank: 'Because Christ also suffered for sins once, the righteous for the unrighteous, that he might bring you to _____, being put to death in the flesh, but made alive in the Spirit,'",
     "correct": "God",
     "wrong": [
       "heaven",
@@ -451,11 +485,12 @@
     ],
     "hint": "This is who Christ brings us to",
     "explanation": "Christ's suffering was to reconcile us to God.",
-    "full_verse": "For Christ also suffered once for sins, the righteous for the unrighteous, to bring you to God.",
-    "verse_ref": "1 Peter 3:18"
+    "full_verse": "Because Christ also suffered for sins once, the righteous for the unrighteous, that he might bring you to God, being put to death in the flesh, but made alive in the Spirit,",
+    "verse_ref": "1 Peter 3:18",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_salvation_036": {
-    "question": "Fill in the blank: 'The Lord is not slow in keeping his promise, as some understand slowness. Instead he is patient with you, not wanting anyone to _____, but everyone to come to repentance.'",
+    "question": "Fill in the blank: 'The Lord is not slow concerning his promise, as some count slowness; but he is patient with us, not wishing that anyone should _____, but that all should come to repentance.'",
     "correct": "perish",
     "wrong": [
       "die",
@@ -464,11 +499,12 @@
     ],
     "hint": "This means to be destroyed",
     "explanation": "God patiently waits for all to repent and be saved.",
-    "full_verse": "The Lord is not slow in keeping his promise, as some understand slowness. Instead he is patient with you, not wanting anyone to perish, but everyone to come to repentance.",
-    "verse_ref": "2 Peter 3:9"
+    "full_verse": "The Lord is not slow concerning his promise, as some count slowness; but he is patient with us, not wishing that anyone should perish, but that all should come to repentance.",
+    "verse_ref": "2 Peter 3:9",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_salvation_037": {
-    "question": "Fill in the blank: 'But if we walk in the light, as he is in the light, we have fellowship with one another, and the blood of Jesus, his Son, purifies us from all _____.'",
+    "question": "Fill in the blank: 'But if we walk in the light as he is in the light, we have fellowship with one another, and the blood of Jesus Christ his Son cleanses us from all _____.'",
     "correct": "sin",
     "wrong": [
       "guilt",
@@ -477,11 +513,12 @@
     ],
     "hint": "This is wrongdoing against God",
     "explanation": "Jesus' blood cleanses believers from all sin.",
-    "full_verse": "But if we walk in the light, as he is in the light, we have fellowship with one another, and the blood of Jesus, his Son, purifies us from all sin.",
-    "verse_ref": "1 John 1:7"
+    "full_verse": "But if we walk in the light as he is in the light, we have fellowship with one another, and the blood of Jesus Christ his Son cleanses us from all sin.",
+    "verse_ref": "1 John 1:7",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_salvation_038": {
-    "question": "Fill in the blank: 'And we have seen and testify that the Father has sent his Son to be the Savior of the _____.'",
+    "question": "Fill in the blank: 'We have seen and testify that the Father has sent the Son as the Savior of the _____.'",
     "correct": "world",
     "wrong": [
       "church",
@@ -490,11 +527,12 @@
     ],
     "hint": "This includes all of humanity",
     "explanation": "Jesus was sent to save the entire world.",
-    "full_verse": "And we have seen and testify that the Father has sent his Son to be the Savior of the world.",
-    "verse_ref": "1 John 4:14"
+    "full_verse": "We have seen and testify that the Father has sent the Son as the Savior of the world.",
+    "verse_ref": "1 John 4:14",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_salvation_039": {
-    "question": "Fill in the blank: 'And this is the testimony: God has given us eternal life, and this life is in his _____. Whoever has the Son has life; whoever does not have the Son of God does not have life.'",
+    "question": "Fill in the blank: 'The testimony is this: that God gave to us eternal life, and this life is in his _____. He who has the Son has the life. He who doesn’t have God’s Son doesn’t have the life.'",
     "correct": "Son",
     "wrong": [
       "word",
@@ -503,11 +541,12 @@
     ],
     "hint": "This refers to Jesus",
     "explanation": "Eternal life is found only in Jesus Christ.",
-    "full_verse": "And this is the testimony: God has given us eternal life, and this life is in his Son. Whoever has the Son has life; whoever does not have the Son of God does not have life.",
-    "verse_ref": "1 John 5:11-12"
+    "full_verse": "The testimony is this: that God gave to us eternal life, and this life is in his Son. He who has the Son has the life. He who doesn’t have God’s Son doesn’t have the life.",
+    "verse_ref": "1 John 5:11-12",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_salvation_040": {
-    "question": "Fill in the blank: 'Here I am! I stand at the door and knock. If anyone hears my voice and opens the door, I will come in and eat with that person, and they with _____.'",
+    "question": "Fill in the blank: 'Behold, I stand at the door and knock. If anyone hears my voice and opens the door, then I will come in to him and will dine with him, and he with _____.'",
     "correct": "me",
     "wrong": [
       "God",
@@ -516,11 +555,12 @@
     ],
     "hint": "Jesus is referring to Himself",
     "explanation": "Jesus invites us to open our hearts and have fellowship with Him.",
-    "full_verse": "Here I am! I stand at the door and knock. If anyone hears my voice and opens the door, I will come in and eat with that person, and they with me.",
-    "verse_ref": "Revelation 3:20"
+    "full_verse": "Behold, I stand at the door and knock. If anyone hears my voice and opens the door, then I will come in to him and will dine with him, and he with me.",
+    "verse_ref": "Revelation 3:20",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_salvation_041": {
-    "question": "Fill in the blank: 'But he was pierced for our transgressions, he was crushed for our iniquities; the punishment that brought us peace was on him, and by his _____ we are healed.'",
+    "question": "Fill in the blank: 'But he was pierced for our transgressions. He was crushed for our iniquities. The punishment that brought our peace was on him; and by his _____ we are healed.'",
     "correct": "wounds",
     "wrong": [
       "blood",
@@ -529,11 +569,12 @@
     ],
     "hint": "These are injuries on the body",
     "explanation": "Christ's suffering and wounds bring us healing and peace with God.",
-    "full_verse": "But he was pierced for our transgressions, he was crushed for our iniquities; the punishment that brought us peace was on him, and by his wounds we are healed.",
-    "verse_ref": "Isaiah 53:5"
+    "full_verse": "But he was pierced for our transgressions. He was crushed for our iniquities. The punishment that brought our peace was on him; and by his wounds we are healed.",
+    "verse_ref": "Isaiah 53:5",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_salvation_042": {
-    "question": "Fill in the blank: 'We all, like sheep, have gone astray, each of us has turned to our own way; and the LORD has laid on him the _____ of us all.'",
+    "question": "Fill in the blank: 'All we like sheep have gone astray. Everyone has turned to his own way; and the LORD has laid on him the _____ of us all.'",
     "correct": "iniquity",
     "wrong": [
       "sin",
@@ -542,11 +583,12 @@
     ],
     "hint": "This is another word for sin or wickedness",
     "explanation": "Christ bore the sins of all humanity on Himself.",
-    "full_verse": "We all, like sheep, have gone astray, each of us has turned to our own way; and the LORD has laid on him the iniquity of us all.",
-    "verse_ref": "Isaiah 53:6"
+    "full_verse": "All we like sheep have gone astray. Everyone has turned to his own way; and the LORD has laid on him the iniquity of us all.",
+    "verse_ref": "Isaiah 53:6",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_salvation_043": {
-    "question": "Fill in the blank: 'Surely the arm of the LORD is not too short to save, nor his _____ too dull to hear.'",
+    "question": "Fill in the blank: 'Behold, the LORD’s hand is not shortened, that it can’t save; nor his _____ dull, that it can’t hear.'",
     "correct": "ear",
     "wrong": [
       "eye",
@@ -555,37 +597,40 @@
     ],
     "hint": "This body part is used for listening",
     "explanation": "God is fully able to save and hear our prayers.",
-    "full_verse": "Surely the arm of the LORD is not too short to save, nor his ear too dull to hear.",
-    "verse_ref": "Isaiah 59:1"
+    "full_verse": "Behold, the LORD’s hand is not shortened, that it can’t save; nor his ear dull, that it can’t hear.",
+    "verse_ref": "Isaiah 59:1",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_salvation_044": {
-    "question": "Fill in the blank: 'The LORD is my light and my salvation—whom shall I fear? The LORD is the _____ of my life—of whom shall I be afraid?'",
-    "correct": "stronghold",
+    "question": "Fill in the blank: 'The LORD is my _____ and my salvation. Whom shall I fear? The LORD is the strength of my life. Of whom shall I be afraid?'",
+    "correct": "light",
     "wrong": [
-      "strength",
+      "shield",
       "refuge",
-      "shield"
+      "song"
     ],
     "hint": "This is a fortified place of protection",
     "explanation": "God is our light, salvation, and secure fortress.",
-    "full_verse": "The LORD is my light and my salvation—whom shall I fear? The LORD is the stronghold of my life—of whom shall I be afraid?",
-    "verse_ref": "Psalm 27:1"
+    "full_verse": "The LORD is my light and my salvation. Whom shall I fear? The LORD is the strength of my life. Of whom shall I be afraid?",
+    "verse_ref": "Psalm 27:1",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_salvation_045": {
-    "question": "Fill in the blank: 'Truly my soul finds _____ in God; my salvation comes from him.'",
-    "correct": "rest",
+    "question": "Fill in the blank: 'My soul _____ in God alone. My salvation is from him.'",
+    "correct": "rests",
     "wrong": [
-      "peace",
-      "hope",
-      "joy"
+      "waits",
+      "hopes",
+      "trusts"
     ],
     "hint": "This is a state of relaxation or stillness",
     "explanation": "Our souls find true rest only in God, our source of salvation.",
-    "full_verse": "Truly my soul finds rest in God; my salvation comes from him.",
-    "verse_ref": "Psalm 62:1"
+    "full_verse": "My soul rests in God alone. My salvation is from him.",
+    "verse_ref": "Psalm 62:1",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_salvation_046": {
-    "question": "Fill in the blank: 'Our God is a God who saves; from the Sovereign LORD comes escape from _____.'",
+    "question": "Fill in the blank: 'God is to us a God of deliverance. To GOD, the Lord, belongs escape from _____.'",
     "correct": "death",
     "wrong": [
       "sin",
@@ -594,11 +639,12 @@
     ],
     "hint": "This is the end of life",
     "explanation": "God has power over death and provides deliverance from it.",
-    "full_verse": "Our God is a God who saves; from the Sovereign LORD comes escape from death.",
-    "verse_ref": "Psalm 68:20"
+    "full_verse": "God is to us a God of deliverance. To GOD, the Lord, belongs escape from death.",
+    "verse_ref": "Psalm 68:20",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_salvation_047": {
-    "question": "Fill in the blank: 'The LORD is my strength and my defense; he has become my _____.'",
+    "question": "Fill in the blank: 'The LORD is my strength and song. He has become my _____.'",
     "correct": "salvation",
     "wrong": [
       "shield",
@@ -607,11 +653,12 @@
     ],
     "hint": "This is deliverance from danger or sin",
     "explanation": "God Himself is our salvation and defense.",
-    "full_verse": "The LORD is my strength and my defense; he has become my salvation.",
-    "verse_ref": "Psalm 118:14"
+    "full_verse": "The LORD is my strength and song. He has become my salvation.",
+    "verse_ref": "Psalm 118:14",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_salvation_048": {
-    "question": "Fill in the blank: 'For the Son of Man came to seek and to save the _____.'",
+    "question": "Fill in the blank: 'For the Son of Man came to seek and to save that which was _____.”'",
     "correct": "lost",
     "wrong": [
       "world",
@@ -620,11 +667,12 @@
     ],
     "hint": "This describes people who are spiritually wandering",
     "explanation": "Jesus' mission was to find and rescue those who are spiritually lost.",
-    "full_verse": "For the Son of Man came to seek and to save the lost.",
-    "verse_ref": "Luke 19:10"
+    "full_verse": "For the Son of Man came to seek and to save that which was lost.”",
+    "verse_ref": "Luke 19:10",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_salvation_049": {
-    "question": "Fill in the blank: 'She will give birth to a son, and you are to give him the name Jesus, because he will save his _____ from their sins.'",
+    "question": "Fill in the blank: 'She shall give birth to a son. You shall name him Jesus, for it is he who shall save his _____ from their sins.”'",
     "correct": "people",
     "wrong": [
       "children",
@@ -633,11 +681,12 @@
     ],
     "hint": "This refers to those who belong to Him",
     "explanation": "The name Jesus means 'the Lord saves' because He saves His people from sin.",
-    "full_verse": "She will give birth to a son, and you are to give him the name Jesus, because he will save his people from their sins.",
-    "verse_ref": "Matthew 1:21"
+    "full_verse": "She shall give birth to a son. You shall name him Jesus, for it is he who shall save his people from their sins.”",
+    "verse_ref": "Matthew 1:21",
+    "text_source": "World English Bible (WEB) · public domain"
   },
   "q_salvation_050": {
-    "question": "Fill in the blank: 'Whoever believes and is baptized will be saved, but whoever does not believe will be _____.'",
+    "question": "Fill in the blank: 'He who believes and is baptized will be saved; but he who disbelieves will be _____.'",
     "correct": "condemned",
     "wrong": [
       "lost",
@@ -646,7 +695,8 @@
     ],
     "hint": "This means declared guilty",
     "explanation": "Faith leads to salvation, while unbelief leads to condemnation.",
-    "full_verse": "Whoever believes and is baptized will be saved, but whoever does not believe will be condemned.",
-    "verse_ref": "Mark 16:16"
+    "full_verse": "He who believes and is baptized will be saved; but he who disbelieves will be condemned.",
+    "verse_ref": "Mark 16:16",
+    "text_source": "World English Bible (WEB) · public domain"
   }
 }

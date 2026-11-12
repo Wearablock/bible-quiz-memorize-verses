@@ -1,0 +1,548 @@
+{
+"q_comfort_018": [
+"Schmerzen",
+"Sünden",
+"Wege",
+"Tränen"
+],
+"q_comfort_023": [
+"Elenden",
+"Reichen",
+"Weisen",
+"Starken"
+],
+"q_comfort_027": [
+"Heiland",
+"König",
+"Richter",
+"Hirte"
+],
+"q_comfort_030": [
+"Tröster",
+"Lehrer",
+"Hirten",
+"Freund"
+],
+"q_comfort_035": [
+"reichlich",
+"selten",
+"langsam",
+"kaum"
+],
+"q_comfort_039": [
+"verlassen",
+"vergessen",
+"verstoßen",
+"verdammen"
+],
+"q_comfort_041": [
+"Tränen",
+"Sünden",
+"Sorgen",
+"Schmerzen"
+],
+"q_faith_002": [
+"Predigt",
+"Schrift",
+"Stille",
+"Lehre"
+],
+"q_faith_006": [
+"Senfkorn",
+"Weizenkorn",
+"Sandkorn",
+"Samenkorn"
+],
+"q_faith_013": [
+"Glaubens",
+"Gesetzes",
+"Werkes",
+"Opfers"
+],
+"q_faith_018": [
+"Glaubens",
+"Gesetzes",
+"Werkes",
+"Opfers"
+],
+"q_faith_026": [
+"Glauben",
+"Opfer",
+"Werk",
+"Recht"
+],
+"q_faith_031": [
+"Land",
+"Haus",
+"Volk",
+"Reich"
+],
+"q_faith_033": [
+"Isaak",
+"Ismael",
+"Jakob",
+"Esau"
+],
+"q_faith_034": [
+"Tochter",
+"Schwester",
+"Magd",
+"Frau"
+],
+"q_faith_035": [
+"Rote",
+"Tote",
+"Große",
+"Weite"
+],
+"q_faith_046": [
+"selig",
+"reich",
+"weise",
+"frei"
+],
+"q_forgiveness_002": [
+"freundlich",
+"geduldig",
+"demütig",
+"treu"
+],
+"q_forgiveness_003": [
+"Christus",
+"Gott",
+"Vater",
+"Geist"
+],
+"q_forgiveness_005": [
+"Fehler",
+"Schulden",
+"Wege",
+"Gedanken"
+],
+"q_forgiveness_006": [
+"Buße",
+"Gutes",
+"Frieden",
+"Recht"
+],
+"q_forgiveness_009": [
+"Erbteils",
+"Volkes",
+"Landes",
+"Hauses"
+],
+"q_forgiveness_012": [
+"reut",
+"schmerzt",
+"freut",
+"kränkt"
+],
+"q_forgiveness_023": [
+"Missetat",
+"Schande",
+"Klage",
+"Bürde"
+],
+"q_forgiveness_029": [
+"Übertretungen",
+"Gedanken",
+"Wege",
+"Worte"
+],
+"q_forgiveness_033": [
+"Fehler",
+"Schulden",
+"Wege",
+"Gaben"
+],
+"q_forgiveness_039": [
+"geliebt",
+"gegeben",
+"gebetet",
+"geweint"
+],
+"q_forgiveness_048": [
+"Namen",
+"Blut",
+"Wort",
+"Geist"
+],
+"q_hope_002": [
+"Friedens",
+"Glückes",
+"Segens",
+"Lebens"
+],
+"q_hope_010": [
+"Herz",
+"Haus",
+"Leben",
+"Wort"
+],
+"q_hope_012": [
+"Hoffnung",
+"Freude",
+"Gnade",
+"Ruhe"
+],
+"q_hope_022": [
+"hören",
+"segnen",
+"führen",
+"trösten"
+],
+"q_hope_023": [
+"Zwiefältiges",
+"Gutes",
+"Neues",
+"Großes"
+],
+"q_hope_029": [
+"Berufung",
+"Gnade",
+"Liebe",
+"Wahrheit"
+],
+"q_hope_040": [
+"behalten",
+"bewahren",
+"tragen",
+"halten"
+],
+"q_hope_041": [
+"Trost",
+"Schutz",
+"Lohn",
+"Halt"
+],
+"q_jesus_012": [
+"Ebenbild",
+"Wort",
+"Licht",
+"Kind"
+],
+"q_jesus_028": [
+"Kreuz",
+"Joch",
+"Leid",
+"Los"
+],
+"q_jesus_038": [
+"Kniee",
+"Herzen",
+"Häupter",
+"Hände"
+],
+"q_jesus_042": [
+"Held",
+"Hirte",
+"König",
+"Richter"
+],
+"q_love_012": [
+"schuldig",
+"feind",
+"fremd",
+"gleich"
+],
+"q_love_026": [
+"Gebot",
+"Wort",
+"Werk",
+"Lied"
+],
+"q_love_033": [
+"völlig",
+"groß",
+"stark",
+"rein"
+],
+"q_love_038": [
+"Jünger",
+"Freunde",
+"Brüder",
+"Knechte"
+],
+"q_love_046": [
+"Böse",
+"Gute",
+"Alte",
+"Kleine"
+],
+"q_prayer_002": [
+"Unterlaß",
+"Furcht",
+"Zweifel",
+"Zorn"
+],
+"q_prayer_007": [
+"Willen",
+"Wort",
+"Namen",
+"Weg"
+],
+"q_prayer_016": [
+"allezeit",
+"morgens",
+"selten",
+"heimlich"
+],
+"q_prayer_031": [
+"Flehens",
+"Herzens",
+"Mundes",
+"Volkes"
+],
+"q_prayer_033": [
+"Räuchopfer",
+"Brandopfer",
+"Dankopfer",
+"Morgenopfer"
+],
+"q_proverbs_007": [
+"Schloß",
+"Turm",
+"Berg",
+"Haus"
+],
+"q_proverbs_013": [
+"Schmach",
+"Freude",
+"Ehre",
+"Ruhe"
+],
+"q_proverbs_014": [
+"erfreut",
+"stärkt",
+"heilt",
+"tröstet"
+],
+"q_proverbs_025": [
+"Zucht",
+"Ruhe",
+"Arbeit",
+"Freude"
+],
+"q_proverbs_035": [
+"Klugheit",
+"Ehre",
+"Reichtum",
+"Macht"
+],
+"q_proverbs_036": [
+"Greuel",
+"Freude",
+"Rätsel",
+"Segen"
+],
+"q_psalms_010": [
+"freundlich",
+"mächtig",
+"heilig",
+"gerecht"
+],
+"q_psalms_027": [
+"Freude",
+"Ruhe",
+"Ehre",
+"Gnade"
+],
+"q_psalms_029": [
+"Erde",
+"Welt",
+"Himmel",
+"Stadt"
+],
+"q_psalms_032": [
+"Schlamm",
+"Staub",
+"Sand",
+"Kot"
+],
+"q_psalms_047": [
+"Schmerzen",
+"Sünden",
+"Wege",
+"Tränen"
+],
+"q_salvation_020": [
+"Verdammliches",
+"Böses",
+"Fremdes",
+"Schweres"
+],
+"q_strength_009": [
+"Kraft",
+"Macht",
+"Gnade",
+"Weisheit"
+],
+"q_strength_012": [
+"getrost",
+"stille",
+"fromm",
+"weise"
+],
+"q_strength_013": [
+"Angesicht",
+"Wort",
+"Recht",
+"Reich"
+],
+"q_strength_027": [
+"Zuflucht",
+"Freude",
+"Hoffnung",
+"Burg"
+],
+"q_strength_036": [
+"Geduld",
+"Weisheit",
+"Hoffnung",
+"Treue"
+],
+"q_strength_037": [
+"Zucht",
+"Weisheit",
+"Hoffnung",
+"Ehre"
+],
+"q_strength_048": [
+"Antlitz",
+"Wort",
+"Recht",
+"Reich"
+],
+"q_strength_049": [
+"Hort",
+"Hirte",
+"König",
+"Retter"
+],
+"q_strength_050": [
+"stark",
+"reich",
+"alt",
+"fromm"
+],
+"q_wisdom_001": [
+"einfältig",
+"reichlich",
+"heimlich",
+"selten"
+],
+"q_wisdom_002": [
+"Ruchlosen",
+"Weisen",
+"Frommen",
+"Alten"
+],
+"q_wisdom_005": [
+"Herzen",
+"Hause",
+"Leben",
+"Munde"
+],
+"q_wisdom_009": [
+"Klugheit",
+"Freude",
+"Ehre",
+"Gabe"
+],
+"q_wisdom_012": [
+"klug",
+"reich",
+"stark",
+"alt"
+],
+"q_wisdom_014": [
+"Perlen",
+"Gold",
+"Silber",
+"Kronen"
+],
+"q_wisdom_015": [
+"Narr",
+"Weiser",
+"Fürst",
+"Knecht"
+],
+"q_wisdom_018": [
+"Hader",
+"Freude",
+"Friede",
+"Ruhe"
+],
+"q_wisdom_019": [
+"Weiber",
+"Männer",
+"Kinder",
+"Knechte"
+],
+"q_wisdom_020": [
+"Ehren",
+"Freude",
+"Reichtum",
+"Macht"
+],
+"q_wisdom_022": [
+"weise",
+"reich",
+"stark",
+"fromm"
+],
+"q_wisdom_023": [
+"Herz",
+"Ohr",
+"Auge",
+"Wort"
+],
+"q_wisdom_028": [
+"Angesicht",
+"Herz",
+"Wort",
+"Haus"
+],
+"q_wisdom_030": [
+"Fleiß",
+"Glück",
+"Zufall",
+"Reichtum"
+],
+"q_wisdom_033": [
+"weise",
+"reich",
+"froh",
+"stark"
+],
+"q_wisdom_039": [
+"Felsen",
+"Sand",
+"Berg",
+"Hügel"
+],
+"q_wisdom_043": [
+"Vollkommenen",
+"Weisen",
+"Frommen",
+"Alten"
+],
+"q_wisdom_044": [
+"Torheit",
+"Gnade",
+"Ehre",
+"Kraft"
+],
+"q_wisdom_046": [
+"vorsichtig",
+"fröhlich",
+"schnell",
+"heimlich"
+],
+"q_wisdom_047": [
+"Erkenntnis",
+"Freude",
+"Hoffnung",
+"Gnade"
+]
+}
