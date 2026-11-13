@@ -1,0 +1,183 @@
+[
+ {
+  "id": "faith_014",
+  "file": "faith.json",
+  "why": "질문 틀을 못 읽음",
+  "ref": "Marc 11:23",
+  "q": "Selon Marc 11:23, celui qui dit à cette _____ : « Ôte-toi de là » et croit, cela arrivera.",
+  "new": "Je vous le dis en vérité, si quelqu’un dit à cette montagne: Ote-toi de là et jette-toi dans la mer, et s’il ne doute point en son cœur, mais croit que ce qu’il dit arrive, il le verra s’accomplir."
+ },
+ {
+  "id": "faith_019",
+  "file": "faith.json",
+  "why": "질문 틀을 못 읽음",
+  "ref": "Matthieu 17:20",
+  "q": "Selon Matthieu 17:20, si vous aviez de la foi comme un grain de _____...",
+  "new": "C’est à cause de votre incrédulité, leur dit Jésus. Je vous le dis en vérité, si vous aviez de la foi comme un grain de sénevé, vous diriez à cette montagne: Transporte-toi d’ici là, et elle se transporterait; rien ne vous serait impossible."
+ },
+ {
+  "id": "q_forgiveness_006",
+  "file": "forgiveness.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Actes 3:19",
+  "correct": "rafraîchissement",
+  "wrong": [
+   "bénédiction",
+   "guérison",
+   "paix"
+  ],
+  "hint": "Le pardon apporte un renouveau spirituel.",
+  "old": "Repentez-vous donc et convertissez-vous, pour que vos péchés soient effacés, afin que des temps de rafraîchissement viennent de la part du Seigneur.",
+  "new": "Repentez-vous donc et convertissez-vous, pour que vos péchés soient effacés,"
+ },
+ {
+  "id": "q_forgiveness_022",
+  "file": "forgiveness.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Psaume 32:1",
+  "correct": "couvert",
+  "wrong": [
+   "effacé",
+   "oublié",
+   "pardonné"
+  ],
+  "hint": "Le péché est caché de la vue.",
+  "old": "Heureux celui à qui la transgression est remise, à qui le péché est couvert!",
+  "new": "Heureux celui à qui la transgression est remise, A qui le péché est pardonné!"
+ },
+ {
+  "id": "q_hope_017",
+  "file": "hope.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Psaume 119:114",
+  "correct": "parole",
+  "wrong": [
+   "promesse",
+   "nom",
+   "grâce"
+  ],
+  "hint": "La vérité prononcée par Dieu.",
+  "old": "Tu es mon asile et mon bouclier; J'espère en ta parole.",
+  "new": "Tu es mon asile et mon bouclier; J’espère en ta promesse."
+ },
+ {
+  "id": "q_hope_018",
+  "file": "hope.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Psaume 130:5",
+  "correct": "parole",
+  "wrong": [
+   "promesse",
+   "grâce",
+   "venue"
+  ],
+  "hint": "Ce que Dieu a dit.",
+  "old": "J'espère en l'Éternel, mon âme espère, Et j'attends sa parole.",
+  "new": "J’espère en l’Éternel, mon âme espère, Et j’attends sa promesse."
+ },
+ {
+  "id": "q_hope_027",
+  "file": "hope.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "1 Corinthiens 13:13",
+  "correct": "amour",
+  "wrong": [
+   "foi",
+   "espérance",
+   "grâce"
+  ],
+  "hint": "La vertu suprême.",
+  "old": "Maintenant donc ces trois choses demeurent: la foi, l'espérance, l'amour; mais la plus grande de ces choses, c'est l'amour.",
+  "new": "Maintenant donc ces trois choses demeurent: la foi, l’espérance, la charité; mais la plus grande de ces choses, c’est la charité."
+ },
+ {
+  "id": "q_love_002",
+  "file": "love.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "1 Corinthiens 13:4",
+  "correct": "serviable",
+  "wrong": [
+   "fort",
+   "sage",
+   "pur"
+  ],
+  "hint": "Cette qualité implique gentillesse et considération.",
+  "old": "L'amour est patient, il est plein de bonté; l'amour n'est point envieux; l'amour ne se vante point, il ne s'enfle point d'orgueil.",
+  "new": "La charité est patiente, elle est pleine de bonté; la charité n’est point envieuse; la charité ne se vante point, elle ne s’enfle point d’orgueil,"
+ },
+ {
+  "id": "q_love_004",
+  "file": "love.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "1 Corinthiens 13:13",
+  "correct": "amour",
+  "wrong": [
+   "foi",
+   "espérance",
+   "paix"
+  ],
+  "hint": "Paul déclare celle-ci comme suprême parmi les trois.",
+  "old": "Maintenant donc ces trois choses demeurent: la foi, l'espérance, l'amour; mais la plus grande de ces choses, c'est l'amour.",
+  "new": "Maintenant donc ces trois choses demeurent: la foi, l’espérance, la charité; mais la plus grande de ces choses, c’est la charité."
+ },
+ {
+  "id": "q_love_020",
+  "file": "love.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "1 Corinthiens 16:14",
+  "correct": "amour",
+  "wrong": [
+   "foi",
+   "paix",
+   "joie"
+  ],
+  "hint": "Cela devrait motiver toutes nos actions.",
+  "old": "Que tout ce que vous faites se fasse avec amour!",
+  "new": "Que tout ce que vous faites se fasse avec charité!"
+ },
+ {
+  "id": "q_love_047",
+  "file": "love.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Galates 5:6",
+  "correct": "amour",
+  "wrong": [
+   "œuvre",
+   "action",
+   "obéissance"
+  ],
+  "hint": "La foi devrait se démontrer de cette façon.",
+  "old": "Car, en Jésus-Christ, ni la circoncision ni l'incirconcision n'a de valeur, mais la foi qui est agissante par l'amour.",
+  "new": "Car, en Jésus-Christ, ni la circoncision ni l’incirconcision n’a de valeur, mais la foi qui est agissante par la charité."
+ },
+ {
+  "id": "q_proverbs_034",
+  "file": "proverbs.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Proverbes 3:11-12",
+  "correct": "réprimandes",
+  "wrong": [
+   "corrections",
+   "punitions",
+   "conseils"
+  ],
+  "hint": "C'est une expression forte de désapprobation",
+  "old": "Mon fils, ne méprise pas la correction de l'Éternel, et ne t'effraie point de ses réprimandes; car l'Éternel châtie celui qu'il aime, comme un père l'enfant qu'il chérit.",
+  "new": "Mon fils, ne méprise pas la correction de l’Éternel, Et ne t’effraie point de ses châtiments; Car l’Éternel châtie celui qu’il aime, Comme un père l’enfant qu’il chérit."
+ },
+ {
+  "id": "q_strength_016",
+  "file": "strength.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Psaume 29:11",
+  "correct": "paix",
+  "wrong": [
+   "joie",
+   "espérance",
+   "amour"
+  ],
+  "hint": "C'est un état de calme et de tranquillité",
+  "old": "L'Éternel donne la force à son peuple; l'Éternel bénit son peuple et lui donne la paix.",
+  "new": "L’Éternel donne la force à son peuple; L’Éternel bénit son peuple et le rend heureux."
+ }
+]

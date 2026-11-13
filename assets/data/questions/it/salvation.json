@@ -1,6 +1,6 @@
 {
   "q_salvation_001": {
-    "question": "Completa il versetto: 'Perché Dio ha tanto amato il mondo, che ha dato il suo unigenito Figlio, affinché chiunque crede in lui non perisca, ma abbia vita _____.'",
+    "question": "Completa il versetto: 'Poiché Iddio ha tanto amato il mondo, che ha dato il suo unigenito Figliuolo, affinché chiunque crede in lui non perisca, ma abbia vita _____.'",
     "correct": "eterna",
     "wrong": [
       "abbondante",
@@ -9,11 +9,12 @@
     ],
     "hint": "Questa è la vita che dura per sempre",
     "explanation": "L'amore di Dio ha provveduto il dono della vita eterna attraverso la fede in Gesù.",
-    "full_verse": "Perché Dio ha tanto amato il mondo, che ha dato il suo unigenito Figlio, affinché chiunque crede in lui non perisca, ma abbia vita eterna.",
-    "verse_ref": "Giovanni 3:16"
+    "full_verse": "Poiché Iddio ha tanto amato il mondo, che ha dato il suo unigenito Figliuolo, affinché chiunque crede in lui non perisca, ma abbia vita eterna.",
+    "verse_ref": "Giovanni 3:16",
+    "text_source": "Riveduta 1927 · pubblico dominio"
   },
   "q_salvation_002": {
-    "question": "Completa il versetto: 'Se con la bocca avrai confessato Gesù come Signore e avrai creduto con il cuore che Dio lo ha risuscitato dai morti, sarai _____.'",
+    "question": "Completa il versetto: 'perché, se con la bocca avrai confessato Gesù come Signore, e avrai creduto col cuore che Dio l’ha risuscitato dai morti, sarai _____;'",
     "correct": "salvato",
     "wrong": [
       "benedetto",
@@ -22,11 +23,12 @@
     ],
     "hint": "Questo significa essere liberato dal peccato",
     "explanation": "La salvezza viene dalla confessione di Gesù come Signore e dalla fede nella Sua risurrezione.",
-    "full_verse": "Se con la bocca avrai confessato Gesù come Signore e avrai creduto con il cuore che Dio lo ha risuscitato dai morti, sarai salvato.",
-    "verse_ref": "Romani 10:9"
+    "full_verse": "perché, se con la bocca avrai confessato Gesù come Signore, e avrai creduto col cuore che Dio l’ha risuscitato dai morti, sarai salvato;",
+    "verse_ref": "Romani 10:9",
+    "text_source": "Riveduta 1927 · pubblico dominio"
   },
   "q_salvation_003": {
-    "question": "Completa il versetto: 'Infatti è per grazia che siete stati salvati, mediante la fede; e ciò non viene da voi; è il dono di Dio. Non è in virtù di _____ affinché nessuno se ne vanti.'",
+    "question": "Completa il versetto: 'Poiché gli è per grazia che voi siete stati salvati, mediante la fede; e ciò non vien da voi; è il dono di Dio. Non è in virtù d’_____, affinché niuno si glori;'",
     "correct": "opere",
     "wrong": [
       "meriti",
@@ -35,11 +37,12 @@
     ],
     "hint": "Queste sono azioni o cose che facciamo",
     "explanation": "La salvezza è un dono gratuito di Dio, non guadagnato attraverso i nostri sforzi.",
-    "full_verse": "Infatti è per grazia che siete stati salvati, mediante la fede; e ciò non viene da voi; è il dono di Dio. Non è in virtù di opere affinché nessuno se ne vanti.",
-    "verse_ref": "Efesini 2:8-9"
+    "full_verse": "Poiché gli è per grazia che voi siete stati salvati, mediante la fede; e ciò non vien da voi; è il dono di Dio. Non è in virtù d’opere, affinché niuno si glori;",
+    "verse_ref": "Efesini 2:8-9",
+    "text_source": "Riveduta 1927 · pubblico dominio"
   },
   "q_salvation_004": {
-    "question": "Completa il versetto: 'In nessun altro è la salvezza; perché non vi è sotto il cielo nessun altro _____ che sia stato dato agli uomini, per il quale noi dobbiamo essere salvati.'",
+    "question": "Completa il versetto: 'E in nessun altro è la salvezza; poiché non v’è sotto il cielo alcun altro _____ che sia stato dato agli uomini, per il quale noi abbiamo ad esser salvati.'",
     "correct": "nome",
     "wrong": [
       "via",
@@ -48,11 +51,12 @@
     ],
     "hint": "Questo rappresenta l'identità di una persona",
     "explanation": "Gesù Cristo è l'unica fonte di salvezza per l'umanità.",
-    "full_verse": "In nessun altro è la salvezza; perché non vi è sotto il cielo nessun altro nome che sia stato dato agli uomini, per il quale noi dobbiamo essere salvati.",
-    "verse_ref": "Atti 4:12"
+    "full_verse": "E in nessun altro è la salvezza; poiché non v’è sotto il cielo alcun altro nome che sia stato dato agli uomini, per il quale noi abbiamo ad esser salvati.",
+    "verse_ref": "Atti 4:12",
+    "text_source": "Riveduta 1927 · pubblico dominio"
   },
   "q_salvation_005": {
-    "question": "Completa il versetto: 'Gesù gli disse: \"Io sono la via, la verità e la vita; nessuno viene al Padre se non per mezzo di _____.\"'",
+    "question": "Completa il versetto: 'Gesù gli disse: Io sono la via, la verità e la vita; nessuno viene al Padre se non per mezzo di _____.'",
     "correct": "me",
     "wrong": [
       "fede",
@@ -61,11 +65,12 @@
     ],
     "hint": "Gesù si sta riferendo a se stesso",
     "explanation": "Gesù è l'unica via per raggiungere Dio Padre.",
-    "full_verse": "Gesù gli disse: \"Io sono la via, la verità e la vita; nessuno viene al Padre se non per mezzo di me.\"",
-    "verse_ref": "Giovanni 14:6"
+    "full_verse": "Gesù gli disse: Io sono la via, la verità e la vita; nessuno viene al Padre se non per mezzo di me.",
+    "verse_ref": "Giovanni 14:6",
+    "text_source": "Riveduta 1927 · pubblico dominio"
   },
   "q_salvation_006": {
-    "question": "Completa il versetto: 'Perché il salario del peccato è la morte, ma il dono di Dio è la vita eterna in Cristo Gesù, nostro _____.'",
+    "question": "Completa il versetto: 'poiché il salario del peccato è la morte; ma il dono di Dio è la vita eterna in Cristo Gesù, nostro _____.'",
     "correct": "Signore",
     "wrong": [
       "Salvatore",
@@ -74,24 +79,26 @@
     ],
     "hint": "Questo titolo mostra l'autorità di Gesù",
     "explanation": "Il peccato porta alla morte, ma Dio offre la vita eterna attraverso Gesù.",
-    "full_verse": "Perché il salario del peccato è la morte, ma il dono di Dio è la vita eterna in Cristo Gesù, nostro Signore.",
-    "verse_ref": "Romani 6:23"
+    "full_verse": "poiché il salario del peccato è la morte; ma il dono di Dio è la vita eterna in Cristo Gesù, nostro Signore.",
+    "verse_ref": "Romani 6:23",
+    "text_source": "Riveduta 1927 · pubblico dominio"
   },
   "q_salvation_007": {
-    "question": "Completa il versetto: 'Ed essi risposero: \"Credi nel Signore Gesù, e sarai salvato tu e la tua _____.\"'",
-    "correct": "famiglia",
+    "question": "Completa il versetto: 'Ed essi risposero: Credi nel Signor Gesù, e sarai salvato tu e la _____ tua.'",
+    "correct": "casa",
     "wrong": [
-      "casa",
-      "discendenza",
-      "gente"
+      "terra",
+      "città",
+      "nave"
     ],
-    "hint": "Questo si riferisce alle persone che vivono con te",
+    "hint": "Le persone che vivono con te",
     "explanation": "La fede in Gesù porta una salvezza che può influenzare intere famiglie.",
-    "full_verse": "Ed essi risposero: \"Credi nel Signore Gesù, e sarai salvato tu e la tua famiglia.\"",
-    "verse_ref": "Atti 16:31"
+    "full_verse": "Ed essi risposero: Credi nel Signor Gesù, e sarai salvato tu e la casa tua.",
+    "verse_ref": "Atti 16:31",
+    "text_source": "Riveduta 1927 · pubblico dominio"
   },
   "q_salvation_008": {
-    "question": "Completa il versetto: 'Egli ci ha salvati non per opere giuste da noi compiute, ma per la sua _____. Ci ha salvati mediante il lavacro della rigenerazione e del rinnovamento dello Spirito Santo.'",
+    "question": "Completa il versetto: 'Egli ci ha salvati non per opere giuste che noi avessimo fatte, ma secondo la sua _____, mediante il lavacro della rigenerazione e il rinnovamento dello Spirito Santo,'",
     "correct": "misericordia",
     "wrong": [
       "grazia",
@@ -100,24 +107,26 @@
     ],
     "hint": "Questa è la compassione mostrata a chi non la merita",
     "explanation": "La nostra salvezza si basa sulla misericordia di Dio, non sulla nostra giustizia.",
-    "full_verse": "Egli ci ha salvati non per opere giuste da noi compiute, ma per la sua misericordia. Ci ha salvati mediante il lavacro della rigenerazione e del rinnovamento dello Spirito Santo.",
-    "verse_ref": "Tito 3:5"
+    "full_verse": "Egli ci ha salvati non per opere giuste che noi avessimo fatte, ma secondo la sua misericordia, mediante il lavacro della rigenerazione e il rinnovamento dello Spirito Santo,",
+    "verse_ref": "Tito 3:5",
+    "text_source": "Riveduta 1927 · pubblico dominio"
   },
   "q_salvation_009": {
-    "question": "Completa il versetto: 'Ma a tutti quelli che l'hanno ricevuto egli ha dato il diritto di diventare _____ di Dio, a quelli cioè che credono nel suo nome.'",
-    "correct": "figli",
+    "question": "Completa il versetto: 'ma a tutti quelli che l’hanno ricevuto egli ha dato il diritto di diventar _____ di Dio; a quelli, cioè, che credono nel suo nome;'",
+    "correct": "figliuoli",
     "wrong": [
       "servi",
       "seguaci",
-      "discepoli"
+      "stranieri"
     ],
-    "hint": "Questo descrive una relazione familiare",
+    "hint": "Una relazione familiare",
     "explanation": "Credere in Gesù ci dà il diritto di entrare a far parte della famiglia di Dio.",
-    "full_verse": "Ma a tutti quelli che l'hanno ricevuto egli ha dato il diritto di diventare figli di Dio, a quelli cioè che credono nel suo nome.",
-    "verse_ref": "Giovanni 1:12"
+    "full_verse": "ma a tutti quelli che l’hanno ricevuto egli ha dato il diritto di diventar figliuoli di Dio; a quelli, cioè, che credono nel suo nome;",
+    "verse_ref": "Giovanni 1:12",
+    "text_source": "Riveduta 1927 · pubblico dominio"
   },
   "q_salvation_010": {
-    "question": "Completa il versetto: 'Ma Dio dimostra il suo amore verso di noi in questo: che, mentre eravamo ancora _____, Cristo è morto per noi.'",
+    "question": "Completa il versetto: 'ma Iddio mostra la grandezza del proprio amore per noi, in quanto che, mentre eravamo ancora _____, Cristo è morto per noi.'",
     "correct": "peccatori",
     "wrong": [
       "perduti",
@@ -126,11 +135,12 @@
     ],
     "hint": "Questo descrive persone che hanno fatto del male",
     "explanation": "L'amore di Dio si manifesta nel fatto che Cristo è morto per noi nonostante la nostra peccaminosità.",
-    "full_verse": "Ma Dio dimostra il suo amore verso di noi in questo: che, mentre eravamo ancora peccatori, Cristo è morto per noi.",
-    "verse_ref": "Romani 5:8"
+    "full_verse": "ma Iddio mostra la grandezza del proprio amore per noi, in quanto che, mentre eravamo ancora peccatori, Cristo è morto per noi.",
+    "verse_ref": "Romani 5:8",
+    "text_source": "Riveduta 1927 · pubblico dominio"
   },
   "q_salvation_011": {
-    "question": "Completa il versetto: 'Dio infatti non ha mandato suo Figlio nel mondo per condannare il mondo, ma perché il mondo sia _____ per mezzo di lui.'",
+    "question": "Completa il versetto: 'Infatti Iddio non ha mandato il suo Figliuolo nel mondo per giudicare il mondo, ma perché il mondo sia _____ per mezzo di lui.'",
     "correct": "salvato",
     "wrong": [
       "giudicato",
@@ -139,11 +149,12 @@
     ],
     "hint": "Questo è lo scopo della venuta di Gesù",
     "explanation": "Gesù è venuto non per condannare ma per salvare il mondo.",
-    "full_verse": "Dio infatti non ha mandato suo Figlio nel mondo per condannare il mondo, ma perché il mondo sia salvato per mezzo di lui.",
-    "verse_ref": "Giovanni 3:17"
+    "full_verse": "Infatti Iddio non ha mandato il suo Figliuolo nel mondo per giudicare il mondo, ma perché il mondo sia salvato per mezzo di lui.",
+    "verse_ref": "Giovanni 3:17",
+    "text_source": "Riveduta 1927 · pubblico dominio"
   },
   "q_salvation_012": {
-    "question": "Completa il versetto: 'In verità, in verità vi dico: chi ascolta la mia parola e crede a colui che mi ha mandato, ha vita eterna e non viene in giudizio, ma è passato dalla morte alla _____.'",
+    "question": "Completa il versetto: 'In verità, in verità io vi dico: Chi ascolta la mia parola e crede a Colui che mi ha mandato, ha vita eterna; e non viene in giudizio, ma è passato dalla morte alla _____.'",
     "correct": "vita",
     "wrong": [
       "gloria",
@@ -152,11 +163,12 @@
     ],
     "hint": "Questo è l'opposto della morte",
     "explanation": "Credere in Gesù significa passare dalla morte spirituale alla vita eterna.",
-    "full_verse": "In verità, in verità vi dico: chi ascolta la mia parola e crede a colui che mi ha mandato, ha vita eterna e non viene in giudizio, ma è passato dalla morte alla vita.",
-    "verse_ref": "Giovanni 5:24"
+    "full_verse": "In verità, in verità io vi dico: Chi ascolta la mia parola e crede a Colui che mi ha mandato, ha vita eterna; e non viene in giudizio, ma è passato dalla morte alla vita.",
+    "verse_ref": "Giovanni 5:24",
+    "text_source": "Riveduta 1927 · pubblico dominio"
   },
   "q_salvation_013": {
-    "question": "Completa il versetto: 'In verità, in verità vi dico: chi _____ ha vita eterna.'",
+    "question": "Completa il versetto: 'In verità, in verità io vi dico: Chi _____ ha vita eterna.'",
     "correct": "crede",
     "wrong": [
       "obbedisce",
@@ -165,24 +177,26 @@
     ],
     "hint": "Questo significa avere fede",
     "explanation": "La vita eterna viene dalla fede in Gesù.",
-    "full_verse": "In verità, in verità vi dico: chi crede ha vita eterna.",
-    "verse_ref": "Giovanni 6:47"
+    "full_verse": "In verità, in verità io vi dico: Chi crede ha vita eterna.",
+    "verse_ref": "Giovanni 6:47",
+    "text_source": "Riveduta 1927 · pubblico dominio"
   },
   "q_salvation_014": {
-    "question": "Completa il versetto: 'Io sono la porta; se uno entra per me, sarà salvato, entrerà e uscirà, e troverà _____.'",
-    "correct": "pascolo",
+    "question": "Completa il versetto: 'Io son la porta; se uno entra per me, sarà salvato, ed entrerà ed uscirà, e troverà _____.'",
+    "correct": "pastura",
     "wrong": [
-      "riposo",
-      "pace",
-      "vita"
+      "prigione",
+      "fatica",
+      "sventura"
     ],
-    "hint": "Questo è dove pascolano le pecore",
+    "hint": "Dove pascolano le pecore",
     "explanation": "Gesù è l'ingresso alla salvezza e al nutrimento spirituale.",
-    "full_verse": "Io sono la porta; se uno entra per me, sarà salvato, entrerà e uscirà, e troverà pascolo.",
-    "verse_ref": "Giovanni 10:9"
+    "full_verse": "Io son la porta; se uno entra per me, sarà salvato, ed entrerà ed uscirà, e troverà pastura.",
+    "verse_ref": "Giovanni 10:9",
+    "text_source": "Riveduta 1927 · pubblico dominio"
   },
   "q_salvation_015": {
-    "question": "Completa il versetto: 'Io do loro la vita eterna e non _____ mai, e nessuno le rapirà dalla mia mano.'",
+    "question": "Completa il versetto: 'e io do loro la vita eterna, e non _____ mai, e nessuno le rapirà dalla mia mano.'",
     "correct": "periranno",
     "wrong": [
       "moriranno",
@@ -191,11 +205,12 @@
     ],
     "hint": "Questo significa essere distrutti",
     "explanation": "Gesù garantisce la sicurezza eterna per i Suoi seguaci.",
-    "full_verse": "Io do loro la vita eterna e non periranno mai, e nessuno le rapirà dalla mia mano.",
-    "verse_ref": "Giovanni 10:28"
+    "full_verse": "e io do loro la vita eterna, e non periranno mai, e nessuno le rapirà dalla mia mano.",
+    "verse_ref": "Giovanni 10:28",
+    "text_source": "Riveduta 1927 · pubblico dominio"
   },
   "q_salvation_016": {
-    "question": "Completa il versetto: 'E avverrà che chiunque avrà invocato il nome del Signore sarà _____.'",
+    "question": "Completa il versetto: 'Ed avverrà che chiunque avrà invocato il nome del Signore sarà _____.'",
     "correct": "salvato",
     "wrong": [
       "benedetto",
@@ -204,24 +219,26 @@
     ],
     "hint": "Questo significa essere liberato dal peccato",
     "explanation": "La salvezza è disponibile per tutti coloro che invocano il Signore.",
-    "full_verse": "E avverrà che chiunque avrà invocato il nome del Signore sarà salvato.",
-    "verse_ref": "Atti 2:21"
+    "full_verse": "Ed avverrà che chiunque avrà invocato il nome del Signore sarà salvato.",
+    "verse_ref": "Atti 2:21",
+    "text_source": "Riveduta 1927 · pubblico dominio"
   },
   "q_salvation_017": {
-    "question": "Completa il versetto: 'Infatti non mi vergogno del vangelo, perché è la potenza di Dio per la salvezza di chiunque _____: prima del Giudeo, poi del Greco.'",
-    "correct": "crede",
+    "question": "Completa il versetto: 'Poiché io non mi vergogno dell’Evangelo; perché esso è potenza di Dio per la salvezza d’ogni _____; del Giudeo prima e poi del Greco;'",
+    "correct": "credente",
     "wrong": [
-      "obbedisce",
-      "si pente",
-      "segue"
+      "sapiente",
+      "potente",
+      "giusto"
     ],
-    "hint": "Questo significa avere fede",
+    "hint": "Chi ha fede",
     "explanation": "Il vangelo è il potente messaggio di salvezza di Dio attraverso la fede.",
-    "full_verse": "Infatti non mi vergogno del vangelo, perché è la potenza di Dio per la salvezza di chiunque crede: prima del Giudeo, poi del Greco.",
-    "verse_ref": "Romani 1:16"
+    "full_verse": "Poiché io non mi vergogno dell’Evangelo; perché esso è potenza di Dio per la salvezza d’ogni credente; del Giudeo prima e poi del Greco;",
+    "verse_ref": "Romani 1:16",
+    "text_source": "Riveduta 1927 · pubblico dominio"
   },
   "q_salvation_018": {
-    "question": "Completa il versetto: 'Tutti hanno peccato e sono privi della gloria di Dio, ma sono giustificati gratuitamente per la sua _____, mediante la redenzione che è in Cristo Gesù.'",
+    "question": "Completa il versetto: 'difatti, tutti hanno peccato e son privi della gloria di Dio, e son giustificati gratuitamente per la sua _____, mediante la redenzione che è in Cristo Gesù,'",
     "correct": "grazia",
     "wrong": [
       "misericordia",
@@ -230,11 +247,12 @@
     ],
     "hint": "Questo è il favore immeritato",
     "explanation": "Tutti hanno peccato, ma la giustificazione è data gratuitamente attraverso la grazia di Dio.",
-    "full_verse": "Tutti hanno peccato e sono privi della gloria di Dio, ma sono giustificati gratuitamente per la sua grazia, mediante la redenzione che è in Cristo Gesù.",
-    "verse_ref": "Romani 3:23-24"
+    "full_verse": "difatti, tutti hanno peccato e son privi della gloria di Dio, e son giustificati gratuitamente per la sua grazia, mediante la redenzione che è in Cristo Gesù,",
+    "verse_ref": "Romani 3:23-24",
+    "text_source": "Riveduta 1927 · pubblico dominio"
   },
   "q_salvation_019": {
-    "question": "Completa il versetto: 'Tanto più dunque, essendo ora giustificati per il suo sangue, saremo per mezzo di lui salvati dall'_____.'",
+    "question": "Completa il versetto: 'Tanto più dunque, essendo ora giustificati per il suo sangue, sarem per mezzo di lui salvati dall’_____.'",
     "correct": "ira",
     "wrong": [
       "giudizio",
@@ -243,11 +261,12 @@
     ],
     "hint": "Questa è la giusta indignazione di Dio contro il peccato",
     "explanation": "Il sangue di Cristo ci salva dall'ira che meritiamo.",
-    "full_verse": "Tanto più dunque, essendo ora giustificati per il suo sangue, saremo per mezzo di lui salvati dall'ira.",
-    "verse_ref": "Romani 5:9"
+    "full_verse": "Tanto più dunque, essendo ora giustificati per il suo sangue, sarem per mezzo di lui salvati dall’ira.",
+    "verse_ref": "Romani 5:9",
+    "text_source": "Riveduta 1927 · pubblico dominio"
   },
   "q_salvation_020": {
-    "question": "Completa il versetto: 'Non c'è dunque più nessuna _____ per quelli che sono in Cristo Gesù.'",
+    "question": "Completa il versetto: 'Non v’è dunque ora alcuna _____ per quelli che sono in Cristo Gesù;'",
     "correct": "condanna",
     "wrong": [
       "giudizio",
@@ -256,11 +275,12 @@
     ],
     "hint": "Questa è una dichiarazione di colpevolezza",
     "explanation": "Coloro che sono in Cristo sono liberi dalla sentenza del peccato.",
-    "full_verse": "Non c'è dunque più nessuna condanna per quelli che sono in Cristo Gesù.",
-    "verse_ref": "Romani 8:1"
+    "full_verse": "Non v’è dunque ora alcuna condanna per quelli che sono in Cristo Gesù;",
+    "verse_ref": "Romani 8:1",
+    "text_source": "Riveduta 1927 · pubblico dominio"
   },
   "q_salvation_021": {
-    "question": "Completa il versetto: 'Infatti chiunque avrà invocato il _____ del Signore sarà salvato.'",
+    "question": "Completa il versetto: 'poiché chiunque avrà invocato il _____ del Signore, sarà salvato.'",
     "correct": "nome",
     "wrong": [
       "potenza",
@@ -269,11 +289,12 @@
     ],
     "hint": "Questo rappresenta l'identità di Dio",
     "explanation": "Invocare il nome del Signore porta la salvezza.",
-    "full_verse": "Infatti chiunque avrà invocato il nome del Signore sarà salvato.",
-    "verse_ref": "Romani 10:13"
+    "full_verse": "poiché chiunque avrà invocato il nome del Signore, sarà salvato.",
+    "verse_ref": "Romani 10:13",
+    "text_source": "Riveduta 1927 · pubblico dominio"
   },
   "q_salvation_022": {
-    "question": "Completa il versetto: 'Se dunque uno è in Cristo, egli è una nuova creatura; le cose vecchie sono passate: ecco, sono diventate _____.'",
+    "question": "Completa il versetto: 'Se dunque uno è in Cristo, egli è una nuova creatura; le cose vecchie son passate: ecco, son diventate _____.'",
     "correct": "nuove",
     "wrong": [
       "vive",
@@ -282,11 +303,12 @@
     ],
     "hint": "Questo è l'opposto di vecchio",
     "explanation": "In Cristo diventiamo creature completamente nuove.",
-    "full_verse": "Se dunque uno è in Cristo, egli è una nuova creatura; le cose vecchie sono passate: ecco, sono diventate nuove.",
-    "verse_ref": "2 Corinzi 5:17"
+    "full_verse": "Se dunque uno è in Cristo, egli è una nuova creatura; le cose vecchie son passate: ecco, son diventate nuove.",
+    "verse_ref": "2 Corinzi 5:17",
+    "text_source": "Riveduta 1927 · pubblico dominio"
   },
   "q_salvation_023": {
-    "question": "Completa il versetto: 'Sappiamo che l'uomo non è giustificato per le opere della legge ma soltanto per mezzo della fede in Cristo Gesù, e abbiamo anche noi creduto in Cristo Gesù per essere giustificati per la _____ in Cristo.'",
+    "question": "Completa il versetto: 'avendo pur nondimeno riconosciuto che l’uomo non è giustificato per le opere della legge ma lo è soltanto per mezzo della fede in Cristo Gesù, abbiamo anche noi creduto in Cristo Gesù affin d’esser giustificati per la _____ in Cristo e non per le opere della legge, poiché per le opere della legge nessuna carne sarà giustificata.'",
     "correct": "fede",
     "wrong": [
       "fiducia",
@@ -295,11 +317,12 @@
     ],
     "hint": "Questa è una convinzione sicura",
     "explanation": "La giustificazione viene dalla fede in Cristo, non dall'osservanza della legge.",
-    "full_verse": "Sappiamo che l'uomo non è giustificato per le opere della legge ma soltanto per mezzo della fede in Cristo Gesù, e abbiamo anche noi creduto in Cristo Gesù per essere giustificati per la fede in Cristo e non per le opere della legge.",
-    "verse_ref": "Galati 2:16"
+    "full_verse": "avendo pur nondimeno riconosciuto che l’uomo non è giustificato per le opere della legge ma lo è soltanto per mezzo della fede in Cristo Gesù, abbiamo anche noi creduto in Cristo Gesù affin d’esser giustificati per la fede in Cristo e non per le opere della legge, poiché per le opere della legge nessuna carne sarà giustificata.",
+    "verse_ref": "Galati 2:16",
+    "text_source": "Riveduta 1927 · pubblico dominio"
   },
   "q_salvation_024": {
-    "question": "Completa il versetto: 'In lui abbiamo la redenzione mediante il suo sangue, il perdono dei peccati secondo le ricchezze della sua _____.'",
+    "question": "Completa il versetto: 'Poiché in Lui noi abbiamo la redenzione mediante il suo sangue, la remissione de’ peccati, secondo le ricchezze della sua _____;'",
     "correct": "grazia",
     "wrong": [
       "misericordia",
@@ -308,11 +331,12 @@
     ],
     "hint": "Questo è il favore immeritato di Dio",
     "explanation": "La redenzione e il perdono vengono attraverso il sangue di Cristo e l'abbondante grazia di Dio.",
-    "full_verse": "In lui abbiamo la redenzione mediante il suo sangue, il perdono dei peccati secondo le ricchezze della sua grazia.",
-    "verse_ref": "Efesini 1:7"
+    "full_verse": "Poiché in Lui noi abbiamo la redenzione mediante il suo sangue, la remissione de’ peccati, secondo le ricchezze della sua grazia;",
+    "verse_ref": "Efesini 1:7",
+    "text_source": "Riveduta 1927 · pubblico dominio"
   },
   "q_salvation_025": {
-    "question": "Completa il versetto: 'Egli ci ha liberati dal potere delle _____ e ci ha trasportati nel regno del suo amato Figlio. In lui abbiamo la redenzione, il perdono dei peccati.'",
+    "question": "Completa il versetto: 'Egli ci ha riscossi dalla potestà delle _____ e ci ha trasportati nel regno del suo amato Figliuolo, nel quale abbiamo la redenzione, la remissione dei peccati;'",
     "correct": "tenebre",
     "wrong": [
       "peccato",
@@ -321,11 +345,12 @@
     ],
     "hint": "Questo è l'opposto della luce",
     "explanation": "Dio ci libera dal potere delle tenebre e ci porta nel regno di Cristo.",
-    "full_verse": "Egli ci ha liberati dal potere delle tenebre e ci ha trasportati nel regno del suo amato Figlio. In lui abbiamo la redenzione, il perdono dei peccati.",
-    "verse_ref": "Colossesi 1:13-14"
+    "full_verse": "Egli ci ha riscossi dalla potestà delle tenebre e ci ha trasportati nel regno del suo amato Figliuolo, nel quale abbiamo la redenzione, la remissione dei peccati;",
+    "verse_ref": "Colossesi 1:13-14",
+    "text_source": "Riveduta 1927 · pubblico dominio"
   },
   "q_salvation_026": {
-    "question": "Completa il versetto: 'Certa è quest'affermazione e degna di essere pienamente accettata: Cristo Gesù è venuto nel mondo per salvare i _____, dei quali io sono il primo.'",
+    "question": "Completa il versetto: 'Certa è questa parola e degna d’essere pienamente accettata: che Cristo Gesù è venuto nel mondo per salvare i _____, dei quali io sono il primo.'",
     "correct": "peccatori",
     "wrong": [
       "perduti",
@@ -334,11 +359,12 @@
     ],
     "hint": "Queste sono persone che hanno fatto del male",
     "explanation": "Gesù è venuto specificamente per salvare coloro che hanno peccato.",
-    "full_verse": "Certa è quest'affermazione e degna di essere pienamente accettata: Cristo Gesù è venuto nel mondo per salvare i peccatori, dei quali io sono il primo.",
-    "verse_ref": "1 Timoteo 1:15"
+    "full_verse": "Certa è questa parola e degna d’essere pienamente accettata: che Cristo Gesù è venuto nel mondo per salvare i peccatori, dei quali io sono il primo.",
+    "verse_ref": "1 Timoteo 1:15",
+    "text_source": "Riveduta 1927 · pubblico dominio"
   },
   "q_salvation_027": {
-    "question": "Completa il versetto: 'Il quale vuole che tutti gli uomini siano salvati e vengano alla conoscenza della _____.'",
+    "question": "Completa il versetto: 'il quale vuole che tutti gli uomini siano salvati e vengano alla conoscenza della _____.'",
     "correct": "verità",
     "wrong": [
       "vangelo",
@@ -347,11 +373,12 @@
     ],
     "hint": "Questo è ciò che è reale e corretto",
     "explanation": "Dio desidera che tutti siano salvati e conoscano la verità.",
-    "full_verse": "Il quale vuole che tutti gli uomini siano salvati e vengano alla conoscenza della verità.",
-    "verse_ref": "1 Timoteo 2:4"
+    "full_verse": "il quale vuole che tutti gli uomini siano salvati e vengano alla conoscenza della verità.",
+    "verse_ref": "1 Timoteo 2:4",
+    "text_source": "Riveduta 1927 · pubblico dominio"
   },
   "q_salvation_028": {
-    "question": "Completa il versetto: 'Egli ci ha salvati e ci ha chiamati con una santa vocazione, non a motivo delle nostre opere, ma secondo il suo proposito e la sua _____.'",
+    "question": "Completa il versetto: 'il quale ci ha salvati e ci ha rivolto una sua santa chiamata, non secondo le nostre opere, ma secondo il proprio proponimento e la _____ che ci è stata fatta in Cristo Gesù avanti i secoli,'",
     "correct": "grazia",
     "wrong": [
       "volontà",
@@ -360,24 +387,26 @@
     ],
     "hint": "Questo è il favore immeritato",
     "explanation": "La salvezza si basa sulla grazia e sul proposito di Dio, non sulle nostre opere.",
-    "full_verse": "Egli ci ha salvati e ci ha chiamati con una santa vocazione, non a motivo delle nostre opere, ma secondo il suo proposito e la sua grazia.",
-    "verse_ref": "2 Timoteo 1:9"
+    "full_verse": "il quale ci ha salvati e ci ha rivolto una sua santa chiamata, non secondo le nostre opere, ma secondo il proprio proponimento e la grazia che ci è stata fatta in Cristo Gesù avanti i secoli,",
+    "verse_ref": "2 Timoteo 1:9",
+    "text_source": "Riveduta 1927 · pubblico dominio"
   },
   "q_salvation_029": {
-    "question": "Completa il versetto: 'E, reso perfetto, divenne autore di salvezza eterna per tutti quelli che gli _____.'",
-    "correct": "obbediscono",
+    "question": "Completa il versetto: 'ed essendo stato reso perfetto, divenne per tutti quelli che gli _____,'",
+    "correct": "ubbidiscono",
     "wrong": [
-      "seguono",
-      "credono",
-      "si affidano"
+      "resistono",
+      "dimenticano",
+      "odiano"
     ],
-    "hint": "Questo significa seguire i comandamenti",
+    "hint": "Seguire i comandamenti",
     "explanation": "Gesù è la fonte della salvezza per coloro che gli obbediscono.",
-    "full_verse": "E, reso perfetto, divenne autore di salvezza eterna per tutti quelli che gli obbediscono.",
-    "verse_ref": "Ebrei 5:9"
+    "full_verse": "ed essendo stato reso perfetto, divenne per tutti quelli che gli ubbidiscono,",
+    "verse_ref": "Ebrei 5:9",
+    "text_source": "Riveduta 1927 · pubblico dominio"
   },
   "q_salvation_030": {
-    "question": "Completa il versetto: 'Perciò egli può salvare perfettamente quelli che per mezzo di lui si avvicinano a Dio, essendo sempre vivente per _____ per loro.'",
+    "question": "Completa il versetto: 'ond’è che può anche salvar appieno quelli che per mezzo di lui si accostano a Dio, vivendo egli sempre per _____ per loro.'",
     "correct": "intercedere",
     "wrong": [
       "pregare",
@@ -386,11 +415,12 @@
     ],
     "hint": "Questo significa pregare per conto di altri",
     "explanation": "Gesù intercede continuamente per i credenti davanti a Dio.",
-    "full_verse": "Perciò egli può salvare perfettamente quelli che per mezzo di lui si avvicinano a Dio, essendo sempre vivente per intercedere per loro.",
-    "verse_ref": "Ebrei 7:25"
+    "full_verse": "ond’è che può anche salvar appieno quelli che per mezzo di lui si accostano a Dio, vivendo egli sempre per intercedere per loro.",
+    "verse_ref": "Ebrei 7:25",
+    "text_source": "Riveduta 1927 · pubblico dominio"
   },
   "q_salvation_031": {
-    "question": "Completa il versetto: 'Così anche Cristo, dopo essersi offerto una volta sola per portare i peccati di molti, apparirà una seconda volta, senza peccato, a quelli che lo aspettano per la loro _____.'",
+    "question": "Completa il versetto: 'così anche Cristo, dopo essere stato offerto una volta sola, per portare i peccati di molti, apparirà una seconda volta, senza peccato, a quelli che l’aspettano per la loro _____.'",
     "correct": "salvezza",
     "wrong": [
       "pace",
@@ -399,24 +429,26 @@
     ],
     "hint": "Questa è la liberazione dal peccato",
     "explanation": "La seconda venuta di Cristo porterà la salvezza finale al Suo popolo.",
-    "full_verse": "Così anche Cristo, dopo essersi offerto una volta sola per portare i peccati di molti, apparirà una seconda volta, senza peccato, a quelli che lo aspettano per la loro salvezza.",
-    "verse_ref": "Ebrei 9:28"
+    "full_verse": "così anche Cristo, dopo essere stato offerto una volta sola, per portare i peccati di molti, apparirà una seconda volta, senza peccato, a quelli che l’aspettano per la loro salvezza.",
+    "verse_ref": "Ebrei 9:28",
+    "text_source": "Riveduta 1927 · pubblico dominio"
   },
   "q_salvation_032": {
-    "question": "Completa il versetto: 'Benedetto sia il Dio e Padre del nostro Signore Gesù Cristo, che nella sua grande misericordia ci ha fatti rinascere a una speranza viva mediante la risurrezione di Gesù Cristo dai morti, per un'eredità che non può perire, né guastarsi, né _____.'",
-    "correct": "svanire",
+    "question": "Completa il versetto: 'Benedetto sia l’Iddio e Padre del Signor nostro Gesù Cristo, il quale nella sua gran misericordia ci ha fatti rinascere, mediante la risurrezione di Gesù Cristo dai morti, ad una speranza viva in vista di una eredità incorruttibile, immacolata ed _____, conservata ne’ cieli per voi,'",
+    "correct": "immarcescibile",
     "wrong": [
-      "finire",
-      "decadere",
-      "diminuire"
+      "passeggera",
+      "terrena",
+      "limitata"
     ],
-    "hint": "Questo significa perdere colore o scomparire",
+    "hint": "Che non può svanire",
     "explanation": "La nostra eredità celeste è eterna e immutabile.",
-    "full_verse": "Benedetto sia il Dio e Padre del nostro Signore Gesù Cristo, che nella sua grande misericordia ci ha fatti rinascere a una speranza viva mediante la risurrezione di Gesù Cristo dai morti, per un'eredità che non può perire, né guastarsi, né svanire.",
-    "verse_ref": "1 Pietro 1:3-4"
+    "full_verse": "Benedetto sia l’Iddio e Padre del Signor nostro Gesù Cristo, il quale nella sua gran misericordia ci ha fatti rinascere, mediante la risurrezione di Gesù Cristo dai morti, ad una speranza viva in vista di una eredità incorruttibile, immacolata ed immarcescibile, conservata ne’ cieli per voi,",
+    "verse_ref": "1 Pietro 1:3-4",
+    "text_source": "Riveduta 1927 · pubblico dominio"
   },
   "q_salvation_033": {
-    "question": "Completa il versetto: 'Perché ottenete il fine della vostra fede: la salvezza delle _____.'",
+    "question": "Completa il versetto: 'ottenendo il fine della fede: la salvezza della _____.'",
     "correct": "anime",
     "wrong": [
       "vite",
@@ -425,11 +457,12 @@
     ],
     "hint": "Questa è la parte spirituale di una persona",
     "explanation": "L'obiettivo finale della fede è la salvezza delle nostre anime.",
-    "full_verse": "Perché ottenete il fine della vostra fede: la salvezza delle anime.",
-    "verse_ref": "1 Pietro 1:9"
+    "full_verse": "ottenendo il fine della fede: la salvezza della anime.",
+    "verse_ref": "1 Pietro 1:9",
+    "text_source": "Riveduta 1927 · pubblico dominio"
   },
   "q_salvation_034": {
-    "question": "Completa il versetto: 'Egli stesso portò i nostri peccati nel suo corpo sul legno della croce, affinché, morti al peccato, vivessimo per la giustizia; e dalle sue _____ siete stati guariti.'",
+    "question": "Completa il versetto: 'egli, che ha portato egli stesso i nostri peccati nel suo corpo, sul legno, affinché, morti al peccato, vivessimo per la giustizia, e mediante le cui _____ siete stati sanati.'",
     "correct": "lividure",
     "wrong": [
       "sangue",
@@ -438,11 +471,12 @@
     ],
     "hint": "Queste sono ferite sul corpo",
     "explanation": "La sofferenza di Cristo sulla croce porta la nostra guarigione spirituale.",
-    "full_verse": "Egli stesso portò i nostri peccati nel suo corpo sul legno della croce, affinché, morti al peccato, vivessimo per la giustizia; e dalle sue lividure siete stati guariti.",
-    "verse_ref": "1 Pietro 2:24"
+    "full_verse": "egli, che ha portato egli stesso i nostri peccati nel suo corpo, sul legno, affinché, morti al peccato, vivessimo per la giustizia, e mediante le cui lividure siete stati sanati.",
+    "verse_ref": "1 Pietro 2:24",
+    "text_source": "Riveduta 1927 · pubblico dominio"
   },
   "q_salvation_035": {
-    "question": "Completa il versetto: 'Anche Cristo ha sofferto una volta per i peccati, lui giusto per gli ingiusti, per condurvi a _____.'",
+    "question": "Completa il versetto: 'Poiché anche Cristo ha sofferto un volta per i peccati, egli giusto per gl’ingiusti, per condurci a _____; essendo stato messo a morte, quanto alla carne, ma vivificato quanto allo spirito;'",
     "correct": "Dio",
     "wrong": [
       "cielo",
@@ -451,24 +485,26 @@
     ],
     "hint": "Questo è chi Cristo ci porta",
     "explanation": "La sofferenza di Cristo aveva lo scopo di riconciliarci con Dio.",
-    "full_verse": "Anche Cristo ha sofferto una volta per i peccati, lui giusto per gli ingiusti, per condurvi a Dio.",
-    "verse_ref": "1 Pietro 3:18"
+    "full_verse": "Poiché anche Cristo ha sofferto un volta per i peccati, egli giusto per gl’ingiusti, per condurci a Dio; essendo stato messo a morte, quanto alla carne, ma vivificato quanto allo spirito;",
+    "verse_ref": "1 Pietro 3:18",
+    "text_source": "Riveduta 1927 · pubblico dominio"
   },
   "q_salvation_036": {
-    "question": "Completa il versetto: 'Il Signore non ritarda l'adempimento della sua promessa, come alcuni credono che egli faccia. Invece usa pazienza verso di voi, non volendo che qualcuno _____, ma che tutti giungano al ravvedimento.'",
-    "correct": "perisca",
+    "question": "Completa il versetto: 'Il Signore non ritarda l’adempimento della sua promessa, come alcuni reputano che faccia; ma egli è paziente verso voi, non volendo che alcuni _____, ma che tutti giungano a ravvedersi.'",
+    "correct": "periscano",
     "wrong": [
-      "muoia",
-      "soffra",
-      "cada"
+      "soffrano",
+      "cadano",
+      "fuggano"
     ],
-    "hint": "Questo significa essere distrutti",
+    "hint": "Essere distrutti",
     "explanation": "Dio attende pazientemente che tutti si ravvedano e siano salvati.",
-    "full_verse": "Il Signore non ritarda l'adempimento della sua promessa, come alcuni credono che egli faccia. Invece usa pazienza verso di voi, non volendo che qualcuno perisca, ma che tutti giungano al ravvedimento.",
-    "verse_ref": "2 Pietro 3:9"
+    "full_verse": "Il Signore non ritarda l’adempimento della sua promessa, come alcuni reputano che faccia; ma egli è paziente verso voi, non volendo che alcuni periscano, ma che tutti giungano a ravvedersi.",
+    "verse_ref": "2 Pietro 3:9",
+    "text_source": "Riveduta 1927 · pubblico dominio"
   },
   "q_salvation_037": {
-    "question": "Completa il versetto: 'Ma se camminiamo nella luce, com'egli è nella luce, abbiamo comunione gli uni con gli altri, e il sangue di Gesù Cristo, suo Figlio, ci purifica da ogni _____.'",
+    "question": "Completa il versetto: 'ma se camminiamo nella luce, com’Egli è nella luce, abbiam comunione l’uno con l’altro, e il sangue di Gesù, suo Figliuolo, ci purifica da ogni _____.'",
     "correct": "peccato",
     "wrong": [
       "colpa",
@@ -477,11 +513,12 @@
     ],
     "hint": "Questa è la trasgressione contro Dio",
     "explanation": "Il sangue di Gesù purifica i credenti da ogni peccato.",
-    "full_verse": "Ma se camminiamo nella luce, com'egli è nella luce, abbiamo comunione gli uni con gli altri, e il sangue di Gesù Cristo, suo Figlio, ci purifica da ogni peccato.",
-    "verse_ref": "1 Giovanni 1:7"
+    "full_verse": "ma se camminiamo nella luce, com’Egli è nella luce, abbiam comunione l’uno con l’altro, e il sangue di Gesù, suo Figliuolo, ci purifica da ogni peccato.",
+    "verse_ref": "1 Giovanni 1:7",
+    "text_source": "Riveduta 1927 · pubblico dominio"
   },
   "q_salvation_038": {
-    "question": "Completa il versetto: 'E noi abbiamo veduto e testimoniamo che il Padre ha mandato il Figlio per essere il Salvatore del _____.'",
+    "question": "Completa il versetto: 'E noi abbiamo veduto e testimoniamo che il Padre ha mandato il Figliuolo per essere il Salvatore del _____.'",
     "correct": "mondo",
     "wrong": [
       "chiesa",
@@ -490,37 +527,40 @@
     ],
     "hint": "Questo include tutta l'umanità",
     "explanation": "Gesù è stato mandato per salvare il mondo intero.",
-    "full_verse": "E noi abbiamo veduto e testimoniamo che il Padre ha mandato il Figlio per essere il Salvatore del mondo.",
-    "verse_ref": "1 Giovanni 4:14"
+    "full_verse": "E noi abbiamo veduto e testimoniamo che il Padre ha mandato il Figliuolo per essere il Salvatore del mondo.",
+    "verse_ref": "1 Giovanni 4:14",
+    "text_source": "Riveduta 1927 · pubblico dominio"
   },
   "q_salvation_039": {
-    "question": "Completa il versetto: 'E la testimonianza è questa: Dio ci ha dato la vita eterna, e questa vita è nel suo _____. Chi ha il Figlio ha la vita; chi non ha il Figlio di Dio non ha la vita.'",
-    "correct": "Figlio",
+    "question": "Completa il versetto: 'E la _____ è questa: Iddio ci ha data la vita eterna, e questa vita è nel suo Figliuolo. Chi ha il Figliuolo ha la vita; chi non ha il Figliuolo di Dio, non ha la vita.'",
+    "correct": "testimonianza",
     "wrong": [
-      "parola",
-      "grazia",
-      "spirito"
+      "profezia",
+      "legge",
+      "storia"
     ],
-    "hint": "Questo si riferisce a Gesù",
+    "hint": "Ciò che Dio dichiara a noi",
     "explanation": "La vita eterna si trova solo in Gesù Cristo.",
-    "full_verse": "E la testimonianza è questa: Dio ci ha dato la vita eterna, e questa vita è nel suo Figlio. Chi ha il Figlio ha la vita; chi non ha il Figlio di Dio non ha la vita.",
-    "verse_ref": "1 Giovanni 5:11-12"
+    "full_verse": "E la testimonianza è questa: Iddio ci ha data la vita eterna, e questa vita è nel suo Figliuolo. Chi ha il Figliuolo ha la vita; chi non ha il Figliuolo di Dio, non ha la vita.",
+    "verse_ref": "1 Giovanni 5:11-12",
+    "text_source": "Riveduta 1927 · pubblico dominio"
   },
   "q_salvation_040": {
-    "question": "Completa il versetto: 'Ecco, io sto alla porta e busso; se qualcuno ode la mia voce e apre la porta, io entrerò da lui e cenerò con lui ed egli con _____.'",
-    "correct": "me",
+    "question": "Completa il versetto: 'Ecco, io sto alla porta e picchio: se uno ode la mia voce ed apre la porta, io entrerò da lui e cenerò con lui ed egli _____.'",
+    "correct": "meco",
     "wrong": [
-      "Dio",
-      "lui",
-      "loro"
+      "teco",
+      "seco",
+      "solo"
     ],
-    "hint": "Gesù si sta riferendo a se stesso",
+    "hint": "Gesù parla di se stesso",
     "explanation": "Gesù ci invita ad aprire i nostri cuori e avere comunione con Lui.",
-    "full_verse": "Ecco, io sto alla porta e busso; se qualcuno ode la mia voce e apre la porta, io entrerò da lui e cenerò con lui ed egli con me.",
-    "verse_ref": "Apocalisse 3:20"
+    "full_verse": "Ecco, io sto alla porta e picchio: se uno ode la mia voce ed apre la porta, io entrerò da lui e cenerò con lui ed egli meco.",
+    "verse_ref": "Apocalisse 3:20",
+    "text_source": "Riveduta 1927 · pubblico dominio"
   },
   "q_salvation_041": {
-    "question": "Completa il versetto: 'Egli è stato trafitto per le nostre trasgressioni, schiacciato per le nostre iniquità; il castigo, per cui abbiamo pace, è caduto su di lui e dalle sue _____ siamo stati guariti.'",
+    "question": "Completa il versetto: 'Ma egli è stato trafitto a motivo delle nostre trasgressioni, fiaccato a motivo delle nostre iniquità; il castigo, per cui abbiam pace, è stato su lui, e per le sue _____ noi abbiamo avuto guarigione.'",
     "correct": "lividure",
     "wrong": [
       "sangue",
@@ -529,11 +569,12 @@
     ],
     "hint": "Queste sono ferite sul corpo",
     "explanation": "La sofferenza e le ferite di Cristo ci portano guarigione e pace con Dio.",
-    "full_verse": "Egli è stato trafitto per le nostre trasgressioni, schiacciato per le nostre iniquità; il castigo, per cui abbiamo pace, è caduto su di lui e dalle sue lividure siamo stati guariti.",
-    "verse_ref": "Isaia 53:5"
+    "full_verse": "Ma egli è stato trafitto a motivo delle nostre trasgressioni, fiaccato a motivo delle nostre iniquità; il castigo, per cui abbiam pace, è stato su lui, e per le sue lividure noi abbiamo avuto guarigione.",
+    "verse_ref": "Isaia 53:5",
+    "text_source": "Riveduta 1927 · pubblico dominio"
   },
   "q_salvation_042": {
-    "question": "Completa il versetto: 'Noi tutti eravamo smarriti come pecore, ognuno di noi seguiva la propria via; e il SIGNORE ha fatto ricadere su di lui l'_____ di noi tutti.'",
+    "question": "Completa il versetto: 'Noi tutti eravamo erranti come pecore, ognuno di noi seguiva la sua propria via; e l’Eterno ha fatto cader su lui l’_____ di noi tutti.'",
     "correct": "iniquità",
     "wrong": [
       "peccato",
@@ -542,11 +583,12 @@
     ],
     "hint": "Questa è un'altra parola per peccato o malvagità",
     "explanation": "Cristo ha portato su di sé i peccati di tutta l'umanità.",
-    "full_verse": "Noi tutti eravamo smarriti come pecore, ognuno di noi seguiva la propria via; e il SIGNORE ha fatto ricadere su di lui l'iniquità di noi tutti.",
-    "verse_ref": "Isaia 53:6"
+    "full_verse": "Noi tutti eravamo erranti come pecore, ognuno di noi seguiva la sua propria via; e l’Eterno ha fatto cader su lui l’iniquità di noi tutti.",
+    "verse_ref": "Isaia 53:6",
+    "text_source": "Riveduta 1927 · pubblico dominio"
   },
   "q_salvation_043": {
-    "question": "Completa il versetto: 'Ecco, la mano del SIGNORE non è troppo corta per salvare, né il suo _____ troppo duro per udire.'",
+    "question": "Completa il versetto: 'Ecco, la mano dell’Eterno non è troppo corta per salvare, né il suo _____ troppo duro per udire;'",
     "correct": "orecchio",
     "wrong": [
       "occhio",
@@ -555,37 +597,40 @@
     ],
     "hint": "Questa parte del corpo serve per ascoltare",
     "explanation": "Dio è pienamente capace di salvare e ascoltare le nostre preghiere.",
-    "full_verse": "Ecco, la mano del SIGNORE non è troppo corta per salvare, né il suo orecchio troppo duro per udire.",
-    "verse_ref": "Isaia 59:1"
+    "full_verse": "Ecco, la mano dell’Eterno non è troppo corta per salvare, né il suo orecchio troppo duro per udire;",
+    "verse_ref": "Isaia 59:1",
+    "text_source": "Riveduta 1927 · pubblico dominio"
   },
   "q_salvation_044": {
-    "question": "Completa il versetto: 'Il SIGNORE è la mia luce e la mia salvezza; di chi temerò? Il SIGNORE è il _____ della mia vita; di chi avrò paura?'",
-    "correct": "rifugio",
+    "question": "Completa il versetto: 'L’Eterno è la mia luce e la mia salvezza; di chi temerò? L’Eterno è il _____ della mia vita; di chi avrò paura?'",
+    "correct": "baluardo",
     "wrong": [
-      "forza",
-      "scudo",
-      "sostegno"
+      "peso",
+      "nemico",
+      "giudice"
     ],
-    "hint": "Questo è un luogo fortificato di protezione",
+    "hint": "Un luogo fortificato di protezione",
     "explanation": "Dio è la nostra luce, salvezza e fortezza sicura.",
-    "full_verse": "Il SIGNORE è la mia luce e la mia salvezza; di chi temerò? Il SIGNORE è il rifugio della mia vita; di chi avrò paura?",
-    "verse_ref": "Salmo 27:1"
+    "full_verse": "L’Eterno è la mia luce e la mia salvezza; di chi temerò? L’Eterno è il baluardo della mia vita; di chi avrò paura?",
+    "verse_ref": "Salmo 27:1",
+    "text_source": "Riveduta 1927 · pubblico dominio"
   },
   "q_salvation_045": {
-    "question": "Completa il versetto: 'Sì, l'anima mia trova _____ in Dio; da lui viene la mia salvezza.'",
-    "correct": "riposo",
+    "question": "Completa il versetto: 'L’anima mia s’_____ in Dio solo; da lui viene la mia salvezza.'",
+    "correct": "acqueta",
     "wrong": [
-      "pace",
-      "speranza",
-      "gioia"
+      "agita",
+      "turba",
+      "stanca"
     ],
-    "hint": "Questo è uno stato di rilassamento o quiete",
+    "hint": "Uno stato di quiete",
     "explanation": "Le nostre anime trovano vero riposo solo in Dio, la nostra fonte di salvezza.",
-    "full_verse": "Sì, l'anima mia trova riposo in Dio; da lui viene la mia salvezza.",
-    "verse_ref": "Salmo 62:1"
+    "full_verse": "L’anima mia s’acqueta in Dio solo; da lui viene la mia salvezza.",
+    "verse_ref": "Salmo 62:1",
+    "text_source": "Riveduta 1927 · pubblico dominio"
   },
   "q_salvation_046": {
-    "question": "Completa il versetto: 'Il nostro Dio è un Dio che salva; al SIGNORE, al Signore, appartiene la liberazione dalla _____.'",
+    "question": "Completa il versetto: 'Iddio è per noi l’Iddio delle liberazioni; e all’Eterno, al Signore, appartiene il preservar dalla _____.'",
     "correct": "morte",
     "wrong": [
       "peccato",
@@ -594,11 +639,12 @@
     ],
     "hint": "Questa è la fine della vita",
     "explanation": "Dio ha potere sulla morte e provvede la liberazione da essa.",
-    "full_verse": "Il nostro Dio è un Dio che salva; al SIGNORE, al Signore, appartiene la liberazione dalla morte.",
-    "verse_ref": "Salmo 68:20"
+    "full_verse": "Iddio è per noi l’Iddio delle liberazioni; e all’Eterno, al Signore, appartiene il preservar dalla morte.",
+    "verse_ref": "Salmo 68:20",
+    "text_source": "Riveduta 1927 · pubblico dominio"
   },
   "q_salvation_047": {
-    "question": "Completa il versetto: 'Il SIGNORE è la mia forza e il mio cantico; egli è stato la mia _____.'",
+    "question": "Completa il versetto: 'L’Eterno è la mia forza e il mio cantico, ed è stato la mia _____.'",
     "correct": "salvezza",
     "wrong": [
       "scudo",
@@ -607,24 +653,26 @@
     ],
     "hint": "Questa è la liberazione dal pericolo o dal peccato",
     "explanation": "Dio stesso è la nostra salvezza e difesa.",
-    "full_verse": "Il SIGNORE è la mia forza e il mio cantico; egli è stato la mia salvezza.",
-    "verse_ref": "Salmo 118:14"
+    "full_verse": "L’Eterno è la mia forza e il mio cantico, ed è stato la mia salvezza.",
+    "verse_ref": "Salmo 118:14",
+    "text_source": "Riveduta 1927 · pubblico dominio"
   },
   "q_salvation_048": {
-    "question": "Completa il versetto: 'Perché il Figlio dell'uomo è venuto per cercare e salvare ciò che era _____.'",
-    "correct": "perduto",
+    "question": "Completa il versetto: 'poiché il Figliuol dell’uomo è venuto per cercare e salvare ciò che era _____.'",
+    "correct": "perito",
     "wrong": [
-      "mondo",
-      "peccatori",
-      "deboli"
+      "nascosto",
+      "venduto",
+      "rubato"
     ],
-    "hint": "Questo descrive persone spiritualmente smarrite",
+    "hint": "Persone spiritualmente smarrite",
     "explanation": "La missione di Gesù era trovare e salvare coloro che sono spiritualmente perduti.",
-    "full_verse": "Perché il Figlio dell'uomo è venuto per cercare e salvare ciò che era perduto.",
-    "verse_ref": "Luca 19:10"
+    "full_verse": "poiché il Figliuol dell’uomo è venuto per cercare e salvare ciò che era perito.",
+    "verse_ref": "Luca 19:10",
+    "text_source": "Riveduta 1927 · pubblico dominio"
   },
   "q_salvation_049": {
-    "question": "Completa il versetto: 'Ella partorirà un figlio e tu gli porrai nome Gesù, perché è lui che salverà il suo _____ dai loro peccati.'",
+    "question": "Completa il versetto: 'Ed ella partorirà un figliuolo, e tu gli porrai nome Gesù, perché è lui che salverà il suo _____ dai loro peccati.'",
     "correct": "popolo",
     "wrong": [
       "figli",
@@ -633,8 +681,9 @@
     ],
     "hint": "Questo si riferisce a coloro che appartengono a Lui",
     "explanation": "Il nome Gesù significa 'il Signore salva' perché Egli salva il Suo popolo dal peccato.",
-    "full_verse": "Ella partorirà un figlio e tu gli porrai nome Gesù, perché è lui che salverà il suo popolo dai loro peccati.",
-    "verse_ref": "Matteo 1:21"
+    "full_verse": "Ed ella partorirà un figliuolo, e tu gli porrai nome Gesù, perché è lui che salverà il suo popolo dai loro peccati.",
+    "verse_ref": "Matteo 1:21",
+    "text_source": "Riveduta 1927 · pubblico dominio"
   },
   "q_salvation_050": {
     "question": "Completa il versetto: 'Chi avrà creduto e sarà stato battezzato sarà salvato; ma chi non avrà creduto sarà _____.'",
@@ -647,6 +696,7 @@
     "hint": "Questo significa essere dichiarato colpevole",
     "explanation": "La fede conduce alla salvezza, mentre l'incredulità porta alla condanna.",
     "full_verse": "Chi avrà creduto e sarà stato battezzato sarà salvato; ma chi non avrà creduto sarà condannato.",
-    "verse_ref": "Marco 16:16"
+    "verse_ref": "Marco 16:16",
+    "text_source": "Riveduta 1927 · pubblico dominio"
   }
 }

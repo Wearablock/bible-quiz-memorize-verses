@@ -1,0 +1,2597 @@
+[
+ {
+  "id": "q_comfort_002",
+  "file": "comfort.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "2 Cô-rinh-tô 1:3-4",
+  "correct": "an ủi",
+  "wrong": [
+   "thương xót",
+   "ân điển",
+   "yêu thương"
+  ],
+  "hint": "Điều này mô tả bản tính an ủi của Đức Chúa Trời",
+  "old": "Chúc tụng Đức Chúa Trời, Cha của Chúa Giê-xu Christ chúng ta, là Cha hay thương xót và Đức Chúa Trời của mọi sự an ủi, Ngài an ủi chúng ta trong mọi hoạn nạn.",
+  "new": "Chúc tạ Đức Chúa Trời, Cha Đức Chúa Jêsus Christ chúng ta, là Cha hay thương xót, là Đức Chúa Trời ban mọi sự yên ủi. Ngài yên ủi chúng tôi trong mọi sự khốn nạn, hầu cho nhơn sự yên ủi mà Ngài đã yên ủi chúng tôi, thì chúng tôi cũng có thể yên ủi kẻ khác trong sự khốn nạn nào họ gặp!"
+ },
+ {
+  "id": "q_comfort_003",
+  "file": "comfort.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Ma-thi-ơ 5:4",
+  "correct": "an ủi",
+  "wrong": [
+   "chữa lành",
+   "ban phước",
+   "cứu rỗi"
+  ],
+  "hint": "Chúa Giê-xu hứa sự an ủi cho người đau buồn",
+  "old": "Phước cho những người than khóc, vì họ sẽ được an ủi.",
+  "new": "Phước cho những kẻ than khóc, vì sẽ được yên ủi!"
+ },
+ {
+  "id": "q_comfort_007",
+  "file": "comfort.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Ma-thi-ơ 11:28",
+  "correct": "nghỉ ngơi",
+  "wrong": [
+   "bình an",
+   "hy vọng",
+   "sức mạnh"
+  ],
+  "hint": "Chúa Giê-xu ban cho sự giải thoát khỏi kiệt sức",
+  "old": "Hỡi những ai mệt mỏi và gánh nặng, hãy đến với Ta, Ta sẽ cho các ngươi được nghỉ ngơi.",
+  "new": "Hỡi những kẻ mệt mỏi và gánh nặng, hãy đến cùng ta, ta sẽ cho các ngươi được yên nghỉ."
+ },
+ {
+  "id": "q_comfort_009",
+  "file": "comfort.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Thi Thiên 46:1",
+  "correct": "hoạn nạn",
+  "wrong": [
+   "nhu cầu",
+   "nguy hiểm",
+   "khốn khổ"
+  ],
+  "hint": "Khi khó khăn đến, Đức Chúa Trời ở đó",
+  "old": "Đức Chúa Trời là nơi nương náu và sức mạnh của chúng ta, là sự giúp đỡ luôn có trong hoạn nạn.",
+  "new": "Đức Chúa Trời là nơi nương náu và sức lực của chúng tôi, Ngài sẵn giúp đỡ trong cơn gian truân."
+ },
+ {
+  "id": "q_comfort_010",
+  "file": "comfort.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Ê-sai 66:13",
+  "correct": "an ủi",
+  "wrong": [
+   "yêu thương",
+   "bảo vệ",
+   "dẫn dắt"
+  ],
+  "hint": "Đức Chúa Trời hứa sự an ủi như người mẹ",
+  "old": "Như mẹ an ủi con, Ta cũng sẽ an ủi các ngươi; và các ngươi sẽ được an ủi tại Giê-ru-sa-lem.",
+  "new": "Ta sẽ yên ủi các ngươi như mẹ yên ủi con, và ấy là tại trong Giê-ru-sa-lem mà các ngươi sẽ được yên ủi."
+ },
+ {
+  "id": "q_comfort_011",
+  "file": "comfort.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Thi Thiên 23:1",
+  "correct": "Đấng Chăn Chiên",
+  "wrong": [
+   "Đức Chúa Trời",
+   "Vua",
+   "Cha"
+  ],
+  "hint": "Hình ảnh ẩn dụ này thể hiện sự hướng dẫn đầy quan tâm của Đức Chúa Trời",
+  "old": "CHÚA là Đấng Chăn Chiên tôi; tôi chẳng thiếu thốn gì.",
+  "new": "Đức Giê-hô-va là Đấng chăn giữ tôi: tôi sẽ chẳng thiếu thốn gì."
+ },
+ {
+  "id": "q_comfort_015",
+  "file": "comfort.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Thi Thiên 94:19",
+  "correct": "niềm vui",
+  "wrong": [
+   "bình an",
+   "nghỉ ngơi",
+   "hy vọng"
+  ],
+  "hint": "Sự an ủi của Đức Chúa Trời tạo ra cảm xúc tích cực này",
+  "old": "Khi trong tôi đầy lo âu, sự an ủi của Chúa mang lại niềm vui cho linh hồn tôi.",
+  "new": "Khi tư tưởng bộn bề trong lòng tôi, Thì sự an ủi Ngài làm vui vẻ linh hồn tôi."
+ },
+ {
+  "id": "q_comfort_016",
+  "file": "comfort.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Thi Thiên 119:50",
+  "correct": "Lời hứa",
+  "wrong": [
+   "Lời",
+   "Tình yêu",
+   "Ân điển"
+  ],
+  "hint": "Cam kết của Đức Chúa Trời mang lại sự sống",
+  "old": "Sự an ủi của tôi trong đau khổ là đây: Lời hứa Chúa gìn giữ sự sống tôi.",
+  "new": "Lời Chúa làm cho tôi được sống lại, Aáy là sự an ủi tôi trong cơn hoạn nạn."
+ },
+ {
+  "id": "q_comfort_017",
+  "file": "comfort.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Thi Thiên 119:76",
+  "correct": "lời",
+  "wrong": [
+   "điều",
+   "giao ước",
+   "ơn thương xót"
+  ],
+  "hint": "Tác giả Thi Thiên cầu xin dựa trên điều Đức Chúa Trời đã nói",
+  "old": "Xin tình yêu thương bền vững của Chúa an ủi tôi, theo lời Chúa đã hứa với đầy tớ Ngài.",
+  "new": "Chúa ơi, nguyện sự nhân từ Chúa an ủi tôi, Y như Chúa đã phán cùng kẻ tôi tớ Chúa."
+ },
+ {
+  "id": "q_comfort_018",
+  "file": "comfort.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Thi Thiên 147:3",
+  "correct": "vết thương",
+  "wrong": [
+   "tấm lòng",
+   "nỗi buồn",
+   "đau đớn"
+  ],
+  "hint": "Đức Chúa Trời chữa lành những tổn thương về cảm xúc",
+  "old": "Ngài chữa lành những tấm lòng tan vỡ và băng bó vết thương của họ.",
+  "new": "Chữa lành người có lòng đau thương, Và bó vít của họ."
+ },
+ {
+  "id": "q_comfort_020",
+  "file": "comfort.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Ê-sai 49:13",
+  "correct": "an ủi",
+  "wrong": [
+   "yêu thương",
+   "cứu",
+   "ban phước"
+  ],
+  "hint": "Tất cả tạo vật vui mừng vì sự an ủi của Đức Chúa Trời",
+  "old": "Hỡi các tầng trời, hãy reo vui; hỡi đất, hãy mừng rỡ; hỡi các núi, hãy cất tiếng hát! Vì CHÚA an ủi dân Ngài và thương xót những người khốn khổ của Ngài.",
+  "new": "Hỡi trời, hãy hát! Hỡi đất, hãy vui mừng! Hỡi các núi, hãy lên tiếng hát xướng! Vì Đức Giê-hô-va đã yên ủi dân Ngài, cũng thương xót kẻ khốn khó."
+ },
+ {
+  "id": "q_comfort_021",
+  "file": "comfort.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Ê-sai 51:12",
+  "correct": "an ủi",
+  "wrong": [
+   "cứu",
+   "yêu thương",
+   "bảo vệ"
+  ],
+  "hint": "Đức Chúa Trời đích thân ban sự an ủi",
+  "old": "Ta, chính Ta là Đấng an ủi các ngươi. Ngươi là ai mà sợ loài người hay chết, sợ con cái loài người sẽ trở nên như cỏ?",
+  "new": "Ta, chính ta, là Đấng yên ủi các ngươi. Ngươi là ai, mà sợ loài người hay chết, sợ con trai loài người là kẻ sẽ trở nên như cỏ?"
+ },
+ {
+  "id": "q_comfort_022",
+  "file": "comfort.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Ê-sai 54:10",
+  "correct": "tình yêu thương",
+  "wrong": [
+   "ơn thương xót",
+   "ân điển",
+   "lời hứa"
+  ],
+  "hint": "Cảm xúc của Đức Chúa Trời dành cho chúng ta không lay chuyển",
+  "old": "Dù núi có dời, dù đồi có chuyển, nhưng tình yêu thương Ta dành cho ngươi sẽ không dời, giao ước bình an của Ta sẽ không chuyển, CHÚA là Đấng thương xót ngươi phán vậy.",
+  "new": "Dầu núi dời, dầu đồi chuyển, nhưng lòng nhân từ ta đối với ngươi chẳng dời khỏi ngươi, lời giao ước bình an của ta chẳng chuyển, Đức Giê-hô-va, là Đấng thương xót ngươi, phán vậy."
+ },
+ {
+  "id": "q_comfort_023",
+  "file": "comfort.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Ê-sai 61:1",
+  "correct": "nghèo khổ",
+  "wrong": [
+   "lạc lõng",
+   "tan vỡ",
+   "khiêm nhường"
+  ],
+  "hint": "Tin lành đến với những người có nhu cầu",
+  "old": "Thần của Chúa là CHÚA ngự trên Ta, vì CHÚA đã xức dầu cho Ta để rao tin lành cho người nghèo khổ. Ngài sai Ta đến để băng bó những tấm lòng tan vỡ, để rao sự tự do cho kẻ bị giam cầm.",
+  "new": "Thần của Chúa Giê-hô-va ngự trên ta; vì Đức Giê-hô-va đã xức dầu cho ta, đặng giảng tin lành cho kẻ khiêm nhường. Ngài đã sai ta đến đặng rịt những kẻ vỡ lòng, đặng rao cho kẻ phu tù được tự do, kẻ bị cầm tù được ra khỏi ngục;"
+ },
+ {
+  "id": "q_comfort_025",
+  "file": "comfort.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Ca Thương 3:22-23",
+  "correct": "cạn",
+  "wrong": [
+   "dứt",
+   "hết",
+   "ngừng"
+  ],
+  "hint": "Ơn thương xót của Đức Chúa Trời không bao giờ thất bại",
+  "old": "Nhờ tình yêu thương lớn lao của CHÚA, chúng ta không bị tiêu diệt, vì lòng thương xót của Ngài không bao giờ cạn. Mỗi buổi sáng đều mới mẻ; sự thành tín của Ngài thật lớn lao.",
+  "new": "Aáy là nhờ sự nhân từ Đức Giê-hô-va mà chúng ta chưa tuyệt. Vì sự thương xót của Ngài chẳng dứt. Mỗi buổi sáng thì lại mới luôn, sự thành tín Ngài là lớn lắm."
+ },
+ {
+  "id": "q_comfort_030",
+  "file": "comfort.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Giăng 14:16",
+  "correct": "mãi mãi",
+  "wrong": [
+   "luôn luôn",
+   "vĩnh cửu",
+   "hằng ngày"
+  ],
+  "hint": "Sự hiện diện của Đấng Giúp Đỡ không có kết thúc",
+  "old": "Ta sẽ cầu xin Cha, và Ngài sẽ ban cho các ngươi một Đấng Giúp Đỡ khác để ở với các ngươi mãi mãi.",
+  "new": "Ta lại sẽ nài xin Cha, Ngài sẽ ban cho các ngươi một Đấng Yên ủi khác, để ở với các ngươi đời đời,"
+ },
+ {
+  "id": "q_comfort_034",
+  "file": "comfort.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Rô-ma 15:4",
+  "correct": "hy vọng",
+  "wrong": [
+   "đức tin",
+   "bình an",
+   "niềm vui"
+  ],
+  "hint": "Kinh Thánh tạo ra kỳ vọng này",
+  "old": "Vì mọi điều đã được viết ra từ trước đều được viết để dạy dỗ chúng ta, để nhờ sự kiên nhẫn và sự khích lệ từ Kinh Thánh mà chúng ta có hy vọng.",
+  "new": "Vả, mọi sự đã chép từ xưa đều để dạy dỗ chúng ta, hầu cho bởi sự nhịn nhục và sự yên ủi của Kinh Thánh dạy mà chúng ta được sự trông cậy."
+ },
+ {
+  "id": "q_comfort_035",
+  "file": "comfort.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "2 Cô-rinh-tô 1:5",
+  "correct": "sự an ủi",
+  "wrong": [
+   "niềm vui",
+   "hy vọng",
+   "bình an"
+  ],
+  "hint": "Đau khổ và an ủi được kết nối",
+  "old": "Vì như chúng ta được chia sẻ dư dật trong sự đau khổ của Đấng Christ, thì sự an ủi của chúng ta cũng dư dật qua Đấng Christ.",
+  "new": "Vì như những sự đau đớn của Đấng Christ chan chứa trong chúng tôi thể nào, thì sự yên ủi của chúng tôi bởi Đấng Christ mà chứa chan cũng thể ấy."
+ },
+ {
+  "id": "q_comfort_037",
+  "file": "comfort.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "2 Tê-sa-lô-ni-ca 2:16-17",
+  "correct": "hy vọng",
+  "wrong": [
+   "tin tức",
+   "đức tin",
+   "lời hứa"
+  ],
+  "hint": "Đức Chúa Trời ban cho chúng ta kỳ vọng tích cực",
+  "old": "Nguyện chính Chúa Giê-xu Christ chúng ta và Đức Chúa Trời, Cha chúng ta, là Đấng đã yêu thương chúng ta và bởi ân điển ban cho chúng ta sự khích lệ đời đời và hy vọng tốt lành, khích lệ lòng các anh chị em và thêm sức cho mọi việc lành và lời nói.",
+  "new": "Nguyền xin chính Đức Chúa Jêsus Christ chúng ta, và Đức Chúa Trời Cha chúng ta, là Đấng đã yêu thương chúng ta, và đã lấy ân điển Ngài mà ban cho chúng ta sự yên ủi đời đời và sự trông cậy tốt lành, hãy yên ủi lòng anh em, khiến anh em được bền vững trong mọi việc lành cùng mọi lời nói lành."
+ },
+ {
+  "id": "q_comfort_038",
+  "file": "comfort.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Hê-bơ-rơ 4:16",
+  "correct": "cần thiết",
+  "wrong": [
+   "hoạn nạn",
+   "khốn khổ",
+   "yếu đuối"
+  ],
+  "hint": "Ân điển có sẵn khi chúng ta cần",
+  "old": "Vậy, chúng ta hãy dạn dĩ đến gần ngai ân điển, để nhận được ơn thương xót và tìm được ân điển giúp đỡ chúng ta trong lúc cần thiết.",
+  "new": "Vậy, chúng ta hãy vững lòng đến gần ngôi ơn phước, hầu cho được thương xót và tìm được ơn để giúp chúng ta trong thì giờ có cần dùng."
+ },
+ {
+  "id": "q_comfort_040",
+  "file": "comfort.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "1 Phi-e-rơ 5:7",
+  "correct": "chăm sóc",
+  "wrong": [
+   "yêu thương",
+   "chu cấp",
+   "canh giữ"
+  ],
+  "hint": "Sự quan tâm của Đức Chúa Trời thúc đẩy việc giao những lo lắng cho Ngài",
+  "old": "Hãy trao mọi lo lắng cho Ngài, vì Ngài chăm sóc các anh chị em.",
+  "new": "lại hãy trao mọi điều lo lắng mình cho Ngài, vì Ngài hay săn sóc anh em."
+ },
+ {
+  "id": "q_comfort_041",
+  "file": "comfort.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Khải Huyền 7:17",
+  "correct": "sự sống",
+  "wrong": [
+   "hy vọng",
+   "đời đời",
+   "ân điển"
+  ],
+  "hint": "Chiên Con cung cấp sự tươi mát",
+  "old": "Vì Chiên Con ở giữa ngai sẽ chăn dắt họ; Ngài sẽ dẫn họ đến các suối nước sự sống. Và Đức Chúa Trời sẽ lau ráo mọi nước mắt khỏi mắt họ.",
+  "new": "Vì Chiên Con ở giữa ngôi sẽ chăn giữ và đưa chúng đến những suối nước sống; Đức Chúa Trời sẽ lau hết nước mắt nơi mắt chúng."
+ },
+ {
+  "id": "q_comfort_044",
+  "file": "comfort.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Giô-suê 1:9",
+  "correct": "can đảm",
+  "wrong": [
+   "trung tín",
+   "dũng cảm",
+   "bạo dạn"
+  ],
+  "hint": "Đức Chúa Trời ra lệnh sự mạnh mẽ và phẩm chất này",
+  "old": "Ta há không phán dặn ngươi sao? Hãy mạnh mẽ và can đảm. Đừng sợ hãi, đừng nản lòng, vì CHÚA, Đức Chúa Trời ngươi, ở cùng ngươi bất cứ nơi nào ngươi đi.",
+  "new": "Ta há không có phán dặn ngươi sao? Hãy vững lòng bền chí, chớ run sợ, chớ kinh khủng; vì Giê-hô-va Đức Chúa Trời ngươi vẫn ở cùng ngươi trong mọi nơi ngươi đi."
+ },
+ {
+  "id": "q_comfort_045",
+  "file": "comfort.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Thi Thiên 9:9",
+  "correct": "hoạn nạn",
+  "wrong": [
+   "nhu cầu",
+   "nguy hiểm",
+   "khốn khổ"
+  ],
+  "hint": "Đức Chúa Trời bảo vệ trong những mùa khó khăn",
+  "old": "CHÚA là nơi nương náu cho kẻ bị áp bức, là thành lũy trong thời hoạn nạn.",
+  "new": "Đức Giê-hô-va sẽ làm nơi náu ẩn cao cho kẻ bị hà hiếp, Một nơi náu ẩn cao trong thì gian truân."
+ },
+ {
+  "id": "q_comfort_048",
+  "file": "comfort.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Thi Thiên 42:5",
+  "correct": "ca ngợi",
+  "wrong": [
+   "cảm tạ",
+   "thờ phượng",
+   "tin cậy"
+  ],
+  "hint": "Tác giả Thi Thiên khuyến khích sự thờ phượng trong tương lai",
+  "old": "Hỡi linh hồn ta, sao ngươi buồn rầu? Sao ngươi bồn chồn trong ta? Hãy hy vọng nơi Đức Chúa Trời, vì ta sẽ còn ca ngợi Ngài, Đấng Cứu Rỗi và Đức Chúa Trời ta.",
+  "new": "Hỡi linh hồn ta, vì sao ngươi sờn ngã và bồn chồn trong mình ta? Hãy trông cậy nơi Đức Chúa Trời; ta sẽ còn ngợi khen Ngài nữa; Vì nhờ mặt Ngài, bèn được cứu rỗi."
+ },
+ {
+  "id": "q_comfort_050",
+  "file": "comfort.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Thi Thiên 121:1-2",
+  "correct": "CHÚA",
+  "wrong": [
+   "các tầng trời",
+   "Đấng Chí Cao",
+   "Đấng Toàn Năng"
+  ],
+  "hint": "Tác giả Thi Thiên xác định nguồn giúp đỡ",
+  "old": "Tôi ngước mắt lên các núi—sự giúp đỡ tôi đến từ đâu? Sự giúp đỡ tôi đến từ CHÚA, Đấng tạo dựng trời và đất.",
+  "new": "Tôi ngước mắt lên trên núi: Sự tiếp trợ tôi đến từ đâu? Sự tiếp trợ tôi đến từ Đức Giê-hô-va, Là Đấng đã dựng nên trời và đất."
+ },
+ {
+  "id": "q_faith_003",
+  "file": "faith.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Ê-phê-sô 2:8",
+  "correct": "món quà",
+  "wrong": [
+   "công việc",
+   "kế hoạch",
+   "ý muốn"
+  ],
+  "hint": "Sự cứu rỗi được ban cho cách nhưng không",
+  "old": "Vì nhờ ân điển, bởi đức tin mà anh chị em được cứu—điều này không phải từ anh chị em, đó là món quà của Đức Chúa Trời.",
+  "new": "Vả, ấy là nhờ ân điển, bởi đức tin, mà anh em được cứu, điều đó không phải đến từ anh em, bèn là sự ban cho của Đức Chúa Trời."
+ },
+ {
+  "id": "q_faith_009",
+  "file": "faith.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Hê-bơ-rơ 11:6",
+  "correct": "đẹp lòng",
+  "wrong": [
+   "biết",
+   "yêu",
+   "phục vụ"
+  ],
+  "hint": "Đức tin là yêu cầu để làm hài lòng Đức Chúa Trời",
+  "old": "Không có đức tin thì không thể đẹp lòng Đức Chúa Trời, vì ai đến gần Ngài phải tin rằng Ngài hiện hữu và Ngài thưởng cho những ai hết lòng tìm kiếm Ngài.",
+  "new": "Vả, không có đức tin, thì chẳng hề có thế nào ở cho đẹp ý Ngài; vì kẻ đến gần Đức Chúa Trời phải tin rằng có Đức Chúa Trời, và Ngài là Đấng hay thưởng cho kẻ tìm kiếm Ngài."
+ },
+ {
+  "id": "q_faith_014",
+  "file": "faith.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Rô-ma 4:20",
+  "correct": "vinh hiển",
+  "wrong": [
+   "cảm tạ",
+   "ca ngợi",
+   "tôn vinh"
+  ],
+  "hint": "Đức tin của Áp-ra-ham tôn vinh Đức Chúa Trời",
+  "old": "Ông không dao động vì vô tín đối với lời hứa của Đức Chúa Trời, nhưng được mạnh mẽ trong đức tin và dâng vinh hiển cho Đức Chúa Trời.",
+  "new": "Người chẳng có lưỡng lự hoặc hồ nghi về lời hứa Đức Chúa Trời, nhưng càng mạnh mẽ trong đức tin, và ngợi khen Đức Chúa Trời,"
+ },
+ {
+  "id": "q_faith_015",
+  "file": "faith.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Mác 9:23",
+  "correct": "có thể",
+  "wrong": [
+   "được ban",
+   "được làm",
+   "đạt được"
+  ],
+  "hint": "Không có gì nằm ngoài tầm với của đức tin",
+  "old": "'Nếu ngươi có thể?' Đức Chúa Giê-xu nói. 'Mọi sự đều có thể cho người tin.'",
+  "new": "Đức Chúa Jêsus đáp rằng: Sao ngươi nói: Nếu thầy làm được? Kẻ nào tin thì mọi việc đều được cả."
+ },
+ {
+  "id": "q_faith_024",
+  "file": "faith.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Cô-lô-se 2:6-7",
+  "correct": "biết ơn",
+  "wrong": [
+   "vui mừng",
+   "yêu thương",
+   "hy vọng"
+  ],
+  "hint": "Lòng biết ơn nên tràn đầy",
+  "old": "Vậy, như anh chị em đã tiếp nhận Đức Chúa Giê-xu Christ làm Chúa, hãy tiếp tục sống trong Ngài, đâm rễ và được xây dựng trong Ngài, được vững vàng trong đức tin như anh chị em đã học, và tràn đầy sự biết ơn.",
+  "new": "Anh em đã nhận Đức Chúa Jêsus Christ thể nào, thì hãy bước đi trong Ngài thể ấy; hãy châm rễ và lập nền trong Ngài, lấy đức tin làm cho bền vững, tùy theo anh em đã được dạy dỗ, và hãy dư dật trong sự cảm tạ."
+ },
+ {
+  "id": "q_faith_028",
+  "file": "faith.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Ga-la-ti 5:6",
+  "correct": "tình yêu thương",
+  "wrong": [
+   "việc làm",
+   "hành động",
+   "công việc"
+  ],
+  "hint": "Đức tin hoạt động qua cảm xúc này",
+  "old": "Vì trong Đấng Christ Giê-xu, cắt bì hay không cắt bì đều không có giá trị gì. Điều duy nhất có giá trị là đức tin bày tỏ qua tình yêu thương.",
+  "new": "Vì trong Đức Chúa Jêsus Christ, cái điều có giá trị, không phải tại chịu phép cắt bì hoặc không chịu phép cắt bì, nhưng tại đức tin hay làm ra bởi sự yêu thương vậy."
+ },
+ {
+  "id": "q_faith_035",
+  "file": "faith.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Hê-bơ-rơ 11:29",
+  "correct": "chết đuối",
+  "wrong": [
+   "tiêu diệt",
+   "giết chết",
+   "mất"
+  ],
+  "hint": "Người Ai Cập chết trong nước",
+  "old": "Bởi đức tin, dân chúng đi qua Biển Đỏ như trên đất khô; nhưng khi người Ai Cập thử làm vậy, họ đã bị chết đuối.",
+  "new": "Bởi đức tin, dân Y-sơ-ra-ên vượt qua Biển đỏ như đi trên đất khô, còn người Ê-díp-tô thử đi qua, bị nuốt mất tại đó."
+ },
+ {
+  "id": "q_faith_037",
+  "file": "faith.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Hê-bơ-rơ 11:31",
+  "correct": "không vâng lời",
+  "wrong": [
+   "không trung tín",
+   "không tin",
+   "gian ác"
+  ],
+  "hint": "Những người không vâng phục",
+  "old": "Bởi đức tin, kỹ nữ Ra-háp vì đã tiếp đón các thám tử, nên không bị giết chung với những kẻ không vâng lời.",
+  "new": "Bởi đức tin, kỵ nữ Ra-háp không chết với kẻ chẳng tin, vì nàng đã lấy ý tốt tiếp rước các kẻ do thám."
+ },
+ {
+  "id": "q_faith_040",
+  "file": "faith.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Ma-thi-ơ 9:22",
+  "correct": "chữa lành",
+  "wrong": [
+   "cứu",
+   "giúp",
+   "ban phước"
+  ],
+  "hint": "Người phụ nữ được khỏe mạnh",
+  "old": "Đức Chúa Giê-xu quay lại nhìn bà và nói: 'Hỡi con gái, hãy vững lòng, đức tin con đã chữa lành con.' Và ngay lúc ấy người phụ nữ được chữa lành.",
+  "new": "Đức Chúa Jêsus xây mặt lại, thấy người đàn bà, thì phán rằng: hỡi con, hãy vững lòng, đức tin con đã làm cho con được lành. Liền trong giờ đó, người đàn bà lành bịnh."
+ },
+ {
+  "id": "q_faith_041",
+  "file": "faith.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Ma-thi-ơ 15:28",
+  "correct": "ban cho",
+  "wrong": [
+   "nghe",
+   "đáp",
+   "thực hiện"
+  ],
+  "hint": "Chúa Giê-xu ban điều bà xin",
+  "old": "Bấy giờ Đức Chúa Giê-xu nói với bà: 'Hỡi người đàn bà, đức tin của ngươi thật lớn! Điều ngươi cầu xin được ban cho.' Và ngay lúc ấy con gái bà được chữa lành.",
+  "new": "Ngài bèn phán rằng: Hỡi đàn bà kia, ngươi có đức tin lớn; việc phải xảy ra theo ý ngươi muốn! Cũng một giờ đó, con gái người liền được lành."
+ },
+ {
+  "id": "q_faith_044",
+  "file": "faith.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Công Vụ 3:16",
+  "correct": "chữa lành",
+  "wrong": [
+   "cứu",
+   "phục hồi",
+   "chữa"
+  ],
+  "hint": "Người què được làm cho lành mạnh",
+  "old": "Bởi đức tin trong danh Đức Chúa Giê-xu, người này mà các ngươi thấy và biết đã được mạnh mẽ. Chính danh Đức Chúa Giê-xu và đức tin đến từ Ngài đã hoàn toàn chữa lành người, như tất cả các ngươi thấy.",
+  "new": "Aáy là bởi đức tin trong danh Ngài, nên danh Ngài làm cho vững người nầy là người các ngươi thấy và biết; nghĩa là đức tin bởi Ngài mà ra, đã ban cho người nầy sự mạnh khỏe trọn vẹn, tại trước mặt hết thảy các ngươi."
+ },
+ {
+  "id": "q_faith_045",
+  "file": "faith.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Rô-ma 4:3",
+  "correct": "công chính",
+  "wrong": [
+   "đức tin",
+   "thánh khiết",
+   "công bằng"
+  ],
+  "hint": "Niềm tin của Áp-ra-ham được kể là điều này",
+  "old": "Kinh Thánh nói gì? 'Áp-ra-ham tin Đức Chúa Trời, và điều đó được kể là công chính cho ông.'",
+  "new": "Vì Kinh Thánh có dạy chi? Aùp-ra-ham tin Đức Chúa Trời, và điều đó kể là công bình cho người."
+ },
+ {
+  "id": "q_faith_048",
+  "file": "faith.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "1 Tê-sa-lô-ni-ca 5:8",
+  "correct": "mũ trụ",
+  "wrong": [
+   "thuẫn",
+   "mão miện",
+   "áo giáp"
+  ],
+  "hint": "Áo giáp bảo vệ đầu",
+  "old": "Nhưng vì chúng ta thuộc về ban ngày, hãy tỉnh thức, mặc đức tin và tình yêu thương làm áo giáp, và hy vọng về sự cứu rỗi làm mũ trụ.",
+  "new": "Nhưng chúng ta thuộc về ban ngày, nên hãy dè giữ, mặc áo giáp bằng đức tin và lòng yêu thương, lấy sự trông cậy về sự cứu rỗi làm mão trụ."
+ },
+ {
+  "id": "q_forgiveness_001",
+  "file": "forgiveness.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "1 Giăng 1:9",
+  "correct": "thanh tẩy",
+  "wrong": [
+   "rửa sạch",
+   "giải thoát",
+   "cứu"
+  ],
+  "hint": "Đức Chúa Trời làm nhiều hơn là chỉ tha thứ",
+  "old": "Nếu chúng ta xưng tội mình, Ngài là thành tín và công chính sẽ tha tội cho chúng ta và thanh tẩy chúng ta khỏi mọi điều bất chính.",
+  "new": "Còn nếu chúng ta xưng tội mình, thì Ngài là thành tín công bình để tha tội cho chúng ta, và làm cho chúng ta sạch mọi điều gian ác."
+ },
+ {
+  "id": "q_forgiveness_006",
+  "file": "forgiveness.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Công Vụ 3:19",
+  "correct": "tươi mới",
+  "wrong": [
+   "phước lành",
+   "chữa lành",
+   "bình an"
+  ],
+  "hint": "Sự tha thứ mang lại sự đổi mới thuộc linh",
+  "old": "Vậy, hãy ăn năn và quay về với Đức Chúa Trời, để tội lỗi anh chị em được xóa bỏ, hầu cho những thời kỳ tươi mới đến từ Chúa.",
+  "new": "Vậy, các ngươi hãy ăn năn và trở lại, đặng cho tội lỗi mình được xóa đi,"
+ },
+ {
+  "id": "q_forgiveness_007",
+  "file": "forgiveness.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Thi Thiên 103:12",
+  "correct": "tội lỗi",
+  "wrong": [
+   "lỗi lầm",
+   "tội ác",
+   "sự xấu hổ"
+  ],
+  "hint": "Đức Chúa Trời tách những điều này khỏi chúng ta hoàn toàn",
+  "old": "Phương đông xa cách phương tây bao nhiêu, Ngài đã đem tội lỗi chúng ta xa khỏi chúng ta bấy nhiêu.",
+  "new": "Phương đông xa cách phương tây bao nhiêu, Thì Ngài đã đem sự vi phạm chúng tôi khỏi xa chúng tôi bấy nhiêu."
+ },
+ {
+  "id": "q_forgiveness_009",
+  "file": "forgiveness.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Mi-chê 7:18",
+  "correct": "phần còn lại",
+  "wrong": [
+   "dân",
+   "con cái",
+   "người được chọn"
+  ],
+  "hint": "Phần trung tín của dân Đức Chúa Trời",
+  "old": "Ai là Đức Chúa Trời giống như Ngài, là Đấng tha thứ tội ác và bỏ qua sự vi phạm của phần còn lại sản nghiệp Ngài? Ngài không giữ cơn giận mãi mãi nhưng vui thích bày tỏ lòng thương xót.",
+  "new": "Ai là Đức Chúa Trời giống như Ngài, tha thứ sự gian ác, và bỏ qua sự phạm pháp của dân sót của sản nghiệp Ngài? Ngài không cưu giận đời đời, vì Ngài lấy sự nhân từ làm vui thích."
+ },
+ {
+  "id": "q_forgiveness_013",
+  "file": "forgiveness.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Lu-ca 23:34",
+  "correct": "làm gì",
+  "wrong": [
+   "nói gì",
+   "nghĩ gì",
+   "gây ra gì"
+  ],
+  "hint": "Chúa Giê-xu cầu nguyện điều này trên thập tự giá",
+  "old": "Đức Chúa Giê-xu nói: 'Lạy Cha, xin tha thứ cho họ, vì họ không biết mình đang làm gì.' Và họ chia nhau áo Ngài bằng cách bốc thăm.",
+  "new": "Song Đức Chúa Jêsus cầu rằng: Lạy Cha, xin tha cho họ, vì họ không biết mình làm điều gì. Đoạn, họ bắt thăm chia nhau áo xống của Ngài."
+ },
+ {
+  "id": "q_forgiveness_016",
+  "file": "forgiveness.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Công Vụ 13:38",
+  "correct": "công bố",
+  "wrong": [
+   "ban cho",
+   "dâng",
+   "hứa"
+  ],
+  "hint": "Sứ điệp đang được loan báo",
+  "old": "Vậy, hỡi anh em, tôi muốn anh em biết rằng qua Đức Chúa Giê-xu, sự tha tội được công bố cho anh em.",
+  "new": "Vậy, hỡi anh em, khá biết rằng nhờ Đấng đó mà sự tha tội được rao truyền cho anh em;"
+ },
+ {
+  "id": "q_forgiveness_018",
+  "file": "forgiveness.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "2 Cô-rinh-tô 5:19",
+  "correct": "hòa giải",
+  "wrong": [
+   "tha thứ",
+   "cứu rỗi",
+   "bình an"
+  ],
+  "hint": "Sứ điệp về việc được đem trở lại với nhau",
+  "old": "Đức Chúa Trời đã ở trong Đấng Christ để hòa giải thế gian với chính Ngài, không kể tội lỗi họ. Và Ngài đã giao cho chúng tôi sứ điệp hòa giải.",
+  "new": "Vì chưng Đức Chúa Trời vốn ở trong Đấng Christ, làm cho thế gian lại hòa với Ngài, chẳng kể tội lỗi cho loài người, và đã phó đạo giảng hòa cho chúng tôi."
+ },
+ {
+  "id": "q_forgiveness_021",
+  "file": "forgiveness.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Gia-cơ 5:15",
+  "correct": "tha thứ",
+  "wrong": [
+   "chữa lành",
+   "phục hồi",
+   "cứu"
+  ],
+  "hint": "Tội lỗi được đề cập cùng với bệnh tật",
+  "old": "Lời cầu nguyện bởi đức tin sẽ cứu người bệnh; Chúa sẽ đỡ người dậy. Nếu người đã phạm tội, sẽ được tha thứ.",
+  "new": "Sự cầu nguyện bởi đức tin sẽ cứu kẻ bịnh, Chúa sẽ đỡ kẻ ấy dậy; nếu kẻ bịnh có phạm tội, cũng sẽ được tha."
+ },
+ {
+  "id": "q_forgiveness_022",
+  "file": "forgiveness.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Thi Thiên 32:1",
+  "correct": "che đậy",
+  "wrong": [
+   "cất đi",
+   "rửa sạch",
+   "quên đi"
+  ],
+  "hint": "Tội lỗi được che khuất",
+  "old": "Phước cho người có tội lỗi được tha, có tội được che đậy.",
+  "new": "Phước thay cho người nào được tha sự vi phạm mình! Được khỏa lấp tội lỗi mình!"
+ },
+ {
+  "id": "q_forgiveness_023",
+  "file": "forgiveness.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Thi Thiên 32:5",
+  "correct": "mặc cảm",
+  "wrong": [
+   "gánh nặng",
+   "sức nặng",
+   "vết nhơ"
+  ],
+  "hint": "Trách nhiệm đạo đức về tội lỗi",
+  "old": "Bấy giờ tôi thừa nhận tội lỗi với Ngài và không che giấu sự gian ác của tôi. Tôi nói: 'Tôi sẽ xưng tội với CHÚA.' Và Ngài tha mặc cảm tội lỗi tôi.",
+  "new": "Tôi đã thú tội cùng Chúa, không giấu gian ác tôi; Tôi nói: Tôi sẽ xưng các sự vi phạm tôi cùng Đức Giê-hô-va; Còn Chúa tha tội ác của tôi."
+ },
+ {
+  "id": "q_forgiveness_025",
+  "file": "forgiveness.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Thi Thiên 86:5",
+  "correct": "thương xót",
+  "wrong": [
+   "ân điển",
+   "yêu thương",
+   "nhân từ"
+  ],
+  "hint": "Đức Chúa Trời giàu có về phẩm chất này",
+  "old": "Vì Chúa là thiện, sẵn lòng tha thứ, và giàu lòng thương xót với tất cả những ai kêu cầu Ngài.",
+  "new": "Chúa ôi! Chúa là thiện, sẵn tha thứ cho, Ban sự nhân từ dư dật cho những người kêu cầu cùng Chúa."
+ },
+ {
+  "id": "q_forgiveness_026",
+  "file": "forgiveness.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Thi Thiên 103:3",
+  "correct": "bệnh tật",
+  "wrong": [
+   "vết thương",
+   "đau ốm",
+   "đau đớn"
+  ],
+  "hint": "Các chứng bệnh về thể xác",
+  "old": "Ngài tha thứ mọi tội lỗi ngươi và chữa lành mọi bệnh tật ngươi.",
+  "new": "Aáy là Ngài tha thứ các tội ác ngươi, Chữa lành mọi bịnh tật ngươi,"
+ },
+ {
+  "id": "q_forgiveness_028",
+  "file": "forgiveness.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Châm Ngôn 17:9",
+  "correct": "bạn bè",
+  "wrong": [
+   "tấm lòng",
+   "mối ràng buộc",
+   "người thân"
+  ],
+  "hint": "Các mối quan hệ bị ảnh hưởng",
+  "old": "Ai muốn nuôi dưỡng tình yêu thì che đậy lỗi lầm, nhưng ai nhắc đi nhắc lại việc ấy làm xa cách bạn bè thân.",
+  "new": "Kẻ nào lấp giấu tội lỗi tìm cầu điều tình ái; Còn ai nhắc lập lại điều gì chia rẽ bạn bậu thiết cốt."
+ },
+ {
+  "id": "q_forgiveness_032",
+  "file": "forgiveness.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Đa-ni-ên 9:9",
+  "correct": "nổi loạn",
+  "wrong": [
+   "phạm tội",
+   "quay lưng",
+   "chống lại"
+  ],
+  "hint": "Sự chống đối chủ động với Đức Chúa Trời",
+  "old": "Chúa, Đức Chúa Trời chúng tôi, có lòng thương xót và hay tha thứ, dù chúng tôi đã nổi loạn chống Ngài.",
+  "new": "Những sự thương xót và tha thứ đều thuộc về Chúa là Đức Chúa Trời chúng tôi; bởi chúng tôi đã bạn nghịch cùng Ngài."
+ },
+ {
+  "id": "q_forgiveness_033",
+  "file": "forgiveness.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Ma-thi-ơ 6:15",
+  "correct": "tội",
+  "wrong": [
+   "nợ",
+   "lỗi",
+   "sai phạm"
+  ],
+  "hint": "Điều chúng ta cần được tha thứ",
+  "old": "Nhưng nếu anh chị em không tha thứ cho người khác, thì Cha cũng sẽ không tha tội cho anh chị em.",
+  "new": "Song nếu không tha lỗi cho người ta, thì Cha các ngươi cũng sẽ không tha lỗi cho các ngươi."
+ },
+ {
+  "id": "q_forgiveness_039",
+  "file": "forgiveness.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Lu-ca 7:47",
+  "correct": "tình yêu",
+  "wrong": [
+   "đức tin",
+   "nước mắt",
+   "sự sùng kính"
+  ],
+  "hint": "Cảm xúc của bà cho thấy sự tha thứ đã nhận",
+  "old": "Vậy Ta nói với ngươi, nhiều tội của người này đã được tha—như tình yêu lớn của người đã cho thấy. Nhưng ai được tha ít thì yêu ít.",
+  "new": "Vậy nên ta nói cùng ngươi, tội lỗi đàn bà nầy nhiều lắm, đã được tha hết, vì người đã yêu mến nhiều; song kẻ được tha ít thì yêu mến ít."
+ },
+ {
+  "id": "q_forgiveness_043",
+  "file": "forgiveness.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Công Vụ 26:18",
+  "correct": "thánh hóa",
+  "wrong": [
+   "cứu",
+   "ban phước",
+   "chọn"
+  ],
+  "hint": "Được làm cho thánh",
+  "old": "Để mở mắt họ, đem họ từ bóng tối ra ánh sáng, từ quyền lực của Sa-tan đến với Đức Chúa Trời, hầu cho họ nhận được sự tha tội và một chỗ giữa những người được thánh hóa bởi đức tin nơi Ta.",
+  "new": "đặng mở mắt họ, hầu cho họ từ tối tăm mà qua sáng láng, từ quyền lực của quỉ Sa-tan mà đến Đức Chúa Trời, và cho họ bởi đức tin nơi ta được sự tha tội, cùng phần gia tài với các thánh đồ."
+ },
+ {
+  "id": "q_forgiveness_049",
+  "file": "forgiveness.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "2 Sử Ký 7:14",
+  "correct": "đất",
+  "wrong": [
+   "lòng",
+   "dân tộc",
+   "dân"
+  ],
+  "hint": "Đức Chúa Trời hứa phục hồi lãnh thổ của họ",
+  "old": "Nếu dân Ta, là dân được gọi bằng danh Ta, hạ mình xuống, cầu nguyện, tìm kiếm mặt Ta và từ bỏ đường lối gian ác, thì Ta sẽ nghe từ trời, tha thứ tội họ và chữa lành đất họ.",
+  "new": "và nhược bằng dân sự ta, là dân gọi bằng danh ta, hạ mình xuống, cầu nguyện, tìm kiếm mặt ta, và trở lại, bỏ con đường tà, thì ta ở trên trời sẽ nghe, tha thứ tội chúng nó, và cứu xứ họ khỏi tai vạ."
+ },
+ {
+  "id": "q_forgiveness_050",
+  "file": "forgiveness.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Dân Số Ký 14:18",
+  "correct": "tư",
+  "wrong": [
+   "năm",
+   "sáu",
+   "bảy"
+  ],
+  "hint": "Hậu quả của tội lỗi tiếp tục qua các dòng dõi gia đình",
+  "old": "CHÚA chậm giận, giàu tình yêu thương và hay tha thứ tội lỗi và sự nổi loạn. Tuy nhiên Ngài không để kẻ có tội không bị phạt; Ngài phạt con cái vì tội của cha mẹ đến đời thứ ba và thứ tư.",
+  "new": "Đức Giê-hô-va vốn chậm nóng giận và đầy ơn; hay xá điều gian ác và tội lỗi; nhưng không kể kẻ có tội là vô tội, và nhơn tội tổ phụ phạt con cháu trải ba bốn đời."
+ },
+ {
+  "id": "q_hope_002",
+  "file": "hope.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Giê-rê-mi 29:11",
+  "correct": "tương lai",
+  "wrong": [
+   "lời hứa",
+   "phước lành",
+   "mục đích"
+  ],
+  "hint": "Điều đến sau hôm nay",
+  "old": "Vì Ta biết các kế hoạch Ta dành cho các ngươi, CHÚA phán, là các kế hoạch ban phước chứ không phải tai họa, ban cho các ngươi hy vọng và tương lai.",
+  "new": "Đức Giê-hô-va phán: Vì ta biết ý tưởng ta nghĩ đối cùng các ngươi, là ý tưởng bình an, không phải tai họa, để cho các ngươi được sự trông cậy trong lúc cuối cùng của mình."
+ },
+ {
+  "id": "q_hope_003",
+  "file": "hope.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Rô-ma 8:24",
+  "correct": "có",
+  "wrong": [
+   "thấy",
+   "biết",
+   "sở hữu"
+  ],
+  "hint": "Sở hữu điều gì đó",
+  "old": "Vì trong hy vọng này chúng ta được cứu. Nhưng hy vọng mà nhìn thấy thì không còn là hy vọng nữa. Ai lại hy vọng điều mình đã có?",
+  "new": "Vì chúng ta được cứu trong sự trông cậy, nhưng khi người ta đã thấy điều mình trông rồi, ấy không phải là trông nữa: mình thấy rồi, sao còn trông làm chi?"
+ },
+ {
+  "id": "q_hope_004",
+  "file": "hope.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Hê-bơ-rơ 6:19",
+  "correct": "an toàn",
+  "wrong": [
+   "mạnh mẽ",
+   "vững vàng",
+   "ổn định"
+  ],
+  "hint": "Được bảo vệ và an ninh",
+  "old": "Chúng ta có hy vọng này như neo của linh hồn, vững chắc và an toàn. Nó đi vào nơi chí thánh phía sau bức màn.",
+  "new": "Chúng ta giữ điều trông cậy nầy như cái neo của linh hồn, vững vàng bền chặt, thấu vào phía trong màn,"
+ },
+ {
+  "id": "q_hope_005",
+  "file": "hope.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "1 Phi-e-rơ 1:3",
+  "correct": "hy vọng",
+  "wrong": [
+   "đức tin",
+   "sự sống",
+   "lời hứa"
+  ],
+  "hint": "Hy vọng này sống động",
+  "old": "Chúc tụng Đức Chúa Trời, Cha của Chúa Giê-xu Christ chúng ta! Trong lòng thương xót lớn lao, Ngài đã cho chúng ta được tái sinh vào một hy vọng sống động qua sự phục sinh của Đức Chúa Giê-xu Christ từ cõi chết.",
+  "new": "Ngợi khen Đức Chúa Trời, là Cha Đức Chúa Jêsus Christ chúng ta, Ngài lấy lòng thương xót cả thể khiến chúng ta lại sanh, đặng chúng ta nhờ sự Đức Chúa Jêsus Christ sống lại từ trong kẻ chết mà có sự trông cậy sống,"
+ },
+ {
+  "id": "q_hope_006",
+  "file": "hope.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Thi Thiên 42:11",
+  "correct": "ca ngợi",
+  "wrong": [
+   "cảm tạ",
+   "thờ phượng",
+   "tin cậy"
+  ],
+  "hint": "Sự thờ phượng trong tương lai dành cho Đức Chúa Trời",
+  "old": "Hỡi linh hồn ta, sao ngươi buồn rầu? Sao ngươi bồn chồn trong ta? Hãy hy vọng nơi Đức Chúa Trời, vì ta sẽ còn ca ngợi Ngài, Đấng Cứu Rỗi và Đức Chúa Trời ta.",
+  "new": "Hỡi linh hồn ta, cớ sao ngươi sờn ngã và bồn chồn trong mình ta? Hãy trông cậy nơi Đức Chúa Trời; ta sẽ còn khen ngợi Ngài nữa: Ngài là sự cứu rỗi của mặt ta, và là Đức Chúa Trời ta."
+ },
+ {
+  "id": "q_hope_007",
+  "file": "hope.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Ê-sai 40:31",
+  "correct": "đại bàng",
+  "wrong": [
+   "thiên sứ",
+   "chim",
+   "bồ câu"
+  ],
+  "hint": "Một loài chim oai nghiêm",
+  "old": "Nhưng những ai hy vọng nơi CHÚA sẽ được sức mới. Họ sẽ cất cánh bay cao như chim đại bàng; họ sẽ chạy mà không mệt mỏi, sẽ đi mà không kiệt sức.",
+  "new": "Nhưng ai trông đợi Đức Giê-hô-va thì chắc được sức mới, cất cánh bay cao như chim ưng; chạy mà không mệt nhọc, đi mà không mòn mỏi."
+ },
+ {
+  "id": "q_hope_008",
+  "file": "hope.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Ca Thương 3:24",
+  "correct": "chờ đợi",
+  "wrong": [
+   "hy vọng",
+   "tin cậy",
+   "tin"
+  ],
+  "hint": "Kiên nhẫn trông mong",
+  "old": "Tôi tự nhủ: 'CHÚA là phần sản nghiệp của tôi; vì vậy tôi sẽ chờ đợi Ngài.'",
+  "new": "Hồn ta nói: Đức Giê-hô-va là cơ nghiệp ta, nên ta để lòng trông cậy nơi Ngài."
+ },
+ {
+  "id": "q_hope_009",
+  "file": "hope.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Thi Thiên 31:24",
+  "correct": "CHÚA",
+  "wrong": [
+   "Đức Chúa Trời",
+   "Cứu Chúa",
+   "Vua"
+  ],
+  "hint": "Danh giao ước của Đức Chúa Trời",
+  "old": "Hãy mạnh mẽ và vững lòng, tất cả những ai hy vọng nơi CHÚA.",
+  "new": "Hỡi các người trông cậy nơi Đức Giê-hô-va, Hãy vững lòng bền chí."
+ },
+ {
+  "id": "q_hope_013",
+  "file": "hope.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "1 Tê-sa-lô-ni-ca 4:13",
+  "correct": "hy vọng",
+  "wrong": [
+   "đức tin",
+   "bình an",
+   "sự an ủi"
+  ],
+  "hint": "Các tín hữu có điều này cho tương lai",
+  "old": "Thưa anh chị em, chúng tôi không muốn anh chị em không biết về những người đã ngủ, để anh chị em không buồn rầu như những người khác không có hy vọng.",
+  "new": "Hỡi anh em, chúng tôi chẳng muốn anh em không biết về phần người đã ngủ, hầu cho anh em chớ buồn rầu như người khác không có sự trông cậy."
+ },
+ {
+  "id": "q_hope_014",
+  "file": "hope.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Thi Thiên 39:7",
+  "correct": "Ngài",
+  "wrong": [
+   "Đức Chúa Trời",
+   "Chúa",
+   "thiên đàng"
+  ],
+  "hint": "Đa-vít nói trực tiếp với Đức Chúa Trời",
+  "old": "Nhưng bây giờ, lạy Chúa, tôi còn trông mong gì? Hy vọng của tôi ở nơi Ngài.",
+  "new": "Hỡi Chúa, bây giờ tôi trông đợi gì? Sự trông cậy tôi ở nơi Chúa."
+ },
+ {
+  "id": "q_hope_016",
+  "file": "hope.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Thi Thiên 71:5",
+  "correct": "tuổi trẻ",
+  "wrong": [
+   "lúc sinh",
+   "thơ ấu",
+   "ban đầu"
+  ],
+  "hint": "Những năm đầu đời",
+  "old": "Vì Ngài là hy vọng của tôi, lạy CHÚA Chí Cao, là sự tin cậy của tôi từ thuở tuổi trẻ.",
+  "new": "Vì, Chúa Giê-hô-va ôi, Chúa là sự trông đợi tôi, Và là sự tin cậy tôi từ buổi thơ ấu."
+ },
+ {
+  "id": "q_hope_018",
+  "file": "hope.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Thi Thiên 130:5",
+  "correct": "hy vọng",
+  "wrong": [
+   "niềm tin",
+   "đức tin",
+   "lòng"
+  ],
+  "hint": "Kỳ vọng cho tương lai",
+  "old": "Tôi chờ đợi CHÚA, cả linh hồn tôi chờ đợi, và tôi đặt hy vọng vào lời Ngài.",
+  "new": "Tôi trông đợi Đức Giê-hô-va, linh hồn tôi trông đợi Ngài; Tôi trông cậy lời của Ngài."
+ },
+ {
+  "id": "q_hope_023",
+  "file": "hope.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Xa-cha-ri 9:12",
+  "correct": "đôi",
+  "wrong": [
+   "bội",
+   "nhiều",
+   "tất cả"
+  ],
+  "hint": "Hai lần",
+  "old": "Hãy trở về thành trì của các ngươi, hỡi những tù nhân của hy vọng; ngay bây giờ Ta công bố rằng Ta sẽ phục hồi cho các ngươi gấp đôi.",
+  "new": "Hỡi những kẻ tù có trông cậy, các ngươi khá trở về nơi đồn lũy, chính ngày nay ta rao rằng sẽ báo trả cho ngươi gấp hai."
+ },
+ {
+  "id": "q_hope_024",
+  "file": "hope.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Rô-ma 5:4",
+  "correct": "hy vọng",
+  "wrong": [
+   "đức tin",
+   "tình yêu",
+   "niềm vui"
+  ],
+  "hint": "Kết quả của phẩm chất được phát triển",
+  "old": "Sự kiên trì sinh ra phẩm chất; và phẩm chất sinh ra hy vọng.",
+  "new": "sự nhịn nhục sanh sự rèn tập, sự rèn tập sanh sự trông cậy."
+ },
+ {
+  "id": "q_hope_025",
+  "file": "hope.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Rô-ma 8:25",
+  "correct": "kiên nhẫn",
+  "wrong": [
+   "háo hức",
+   "hy vọng",
+   "yên lặng"
+  ],
+  "hint": "Với sự chịu đựng",
+  "old": "Nhưng nếu chúng ta hy vọng điều chưa có, chúng ta chờ đợi với sự kiên nhẫn.",
+  "new": "Song nếu chúng ta trông điều mình không thấy, ấy là chúng ta chờ đợi điều đó cách nhịn nhục."
+ },
+ {
+  "id": "q_hope_026",
+  "file": "hope.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Rô-ma 12:12",
+  "correct": "sự cầu nguyện",
+  "wrong": [
+   "tình yêu",
+   "đức tin",
+   "sự phục vụ"
+  ],
+  "hint": "Giao tiếp với Đức Chúa Trời",
+  "old": "Hãy vui mừng trong hy vọng, kiên nhẫn trong hoạn nạn, trung tín trong sự cầu nguyện.",
+  "new": "Hãy vui mừng trong sự trông cậy, nhịn nhục trong sự hoạn nạn, bền lòng mà cầu nguyện."
+ },
+ {
+  "id": "q_hope_028",
+  "file": "hope.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Ga-la-ti 5:5",
+  "correct": "hy vọng",
+  "wrong": [
+   "chờ đợi",
+   "cầu xin",
+   "ao ước"
+  ],
+  "hint": "Sự kỳ vọng của chúng ta",
+  "old": "Vì qua Đức Thánh Linh, chúng ta háo hức chờ đợi bởi đức tin sự công chính mà chúng ta hy vọng.",
+  "new": "Về phần chúng ta, ấy là bởi đức tin và nhờ Thánh Linh mà chúng ta được nhận lãnh sự trông cậy của sự công bình."
+ },
+ {
+  "id": "q_hope_030",
+  "file": "hope.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Ê-phê-sô 4:4",
+  "correct": "kêu gọi",
+  "wrong": [
+   "cứu",
+   "chọn",
+   "sinh"
+  ],
+  "hint": "Lời mời của Đức Chúa Trời cho các tín hữu",
+  "old": "Chỉ có một thân thể và một Thánh Linh, cũng như anh chị em đã được kêu gọi đến một hy vọng khi được kêu gọi.",
+  "new": "Chỉ có một thân thể, một Thánh Linh, như anh em bởi chức phận mình đã được gọi đến một sự trông cậy mà thôi;"
+ },
+ {
+  "id": "q_hope_031",
+  "file": "hope.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Cô-lô-se 1:5",
+  "correct": "thiên đàng",
+  "wrong": [
+   "vinh hiển",
+   "Đức Chúa Trời",
+   "Đấng Christ"
+  ],
+  "hint": "Nơi Đức Chúa Trời ngự",
+  "old": "Đức tin và tình yêu thương xuất phát từ hy vọng được dành sẵn cho anh chị em trên thiên đàng và anh chị em đã nghe trong sứ điệp chân thật của Tin Lành.",
+  "new": "vì cớ sự trông cậy để dành cho anh em ở trên trời là sự trước kia anh em đã nhờ đạo Tin Lành chân thật mà biết đến."
+ },
+ {
+  "id": "q_hope_033",
+  "file": "hope.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "1 Tê-sa-lô-ni-ca 5:8",
+  "correct": "mũ trụ",
+  "wrong": [
+   "thuẫn",
+   "gươm",
+   "mão miện"
+  ],
+  "hint": "Áo giáp cho đầu",
+  "old": "Nhưng vì chúng ta thuộc về ban ngày, hãy tỉnh thức, mặc đức tin và tình yêu thương làm áo giáp, và hy vọng về sự cứu rỗi làm mũ trụ.",
+  "new": "Nhưng chúng ta thuộc về ban ngày, nên hãy dè giữ, mặc áo giáp bằng đức tin và lòng yêu thương, lấy sự trông cậy về sự cứu rỗi làm mão trụ."
+ },
+ {
+  "id": "q_hope_034",
+  "file": "hope.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "2 Tê-sa-lô-ni-ca 2:16",
+  "correct": "hy vọng",
+  "wrong": [
+   "tin tức",
+   "đức tin",
+   "lời hứa"
+  ],
+  "hint": "Kỳ vọng tích cực cho tương lai",
+  "old": "Nguyện chính Chúa Giê-xu Christ chúng ta và Đức Chúa Trời, Cha chúng ta, là Đấng đã yêu thương chúng ta và bởi ân điển ban cho chúng ta sự khích lệ đời đời và hy vọng tốt lành.",
+  "new": "Nguyền xin chính Đức Chúa Jêsus Christ chúng ta, và Đức Chúa Trời Cha chúng ta, là Đấng đã yêu thương chúng ta, và đã lấy ân điển Ngài mà ban cho chúng ta sự yên ủi đời đời và sự trông cậy tốt lành,"
+ },
+ {
+  "id": "q_hope_035",
+  "file": "hope.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "1 Ti-mô-thê 1:1",
+  "correct": "hy vọng",
+  "wrong": [
+   "Chúa",
+   "Vua",
+   "Cứu Chúa"
+  ],
+  "hint": "Đấng Christ là sự kỳ vọng của chúng ta",
+  "old": "Phao-lô, sứ đồ của Đức Chúa Giê-xu Christ theo mệnh lệnh của Đức Chúa Trời, Cứu Chúa chúng ta, và Đức Chúa Giê-xu Christ, hy vọng của chúng ta.",
+  "new": "Phao-lô, vâng mạng Đức Chúa Trời là Cứu Chúa chúng ta, và vâng mạng Đức Chúa Jêsus Christ là sự trông cậy chúng ta, làm sứ đồ của Đức Chúa Jêsus Christ,"
+ },
+ {
+  "id": "q_hope_036",
+  "file": "hope.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "1 Ti-mô-thê 4:10",
+  "correct": "tin",
+  "wrong": [
+   "hy vọng",
+   "tin cậy",
+   "theo"
+  ],
+  "hint": "Những người có đức tin",
+  "old": "Đó là lý do chúng tôi lao khổ và phấn đấu, vì chúng tôi đặt hy vọng vào Đức Chúa Trời hằng sống, là Cứu Chúa của mọi người, đặc biệt là những người tin.",
+  "new": "Vả, nếu chúng ta khó nhọc và đánh trận, ấy là đã để sự trông cậy ta trong Đức Chúa Trời hằng sống, Ngài là Cứu Chúa của mọi người, mà nhất là của tín đồ."
+ },
+ {
+  "id": "q_hope_040",
+  "file": "hope.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Hê-bơ-rơ 3:6",
+  "correct": "tự hào",
+  "wrong": [
+   "tin cậy",
+   "đứng vững",
+   "sống"
+  ],
+  "hint": "Chúng ta lấy làm vinh dự về hy vọng này",
+  "old": "Nhưng Đấng Christ thì trung tín như Con cai quản nhà Đức Chúa Trời. Và chúng ta là nhà Ngài, nếu chúng ta giữ vững sự tin tưởng và hy vọng mà chúng ta tự hào cho đến cuối cùng.",
+  "new": "Nhưng Đấng Christ thì trung tín như con trai quản trị nhà Chúa; mà nhà Chúa tức là chúng ta, miễn là chúng ta giữ vững vàng cho đến cuối cùng lòng tin chắc và trông cậy, là sự chúng ta lấy làm vinh hiển."
+ },
+ {
+  "id": "q_hope_041",
+  "file": "hope.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Hê-bơ-rơ 6:18",
+  "correct": "neo",
+  "wrong": [
+   "thuẫn",
+   "nơi nương náu",
+   "thành trì"
+  ],
+  "hint": "Thứ giữ tàu thuyền vững vàng",
+  "old": "Chúng ta là những người đã chạy trốn để nắm lấy hy vọng đặt trước mặt có thể được khích lệ lớn. Chúng ta có hy vọng này như neo cho linh hồn, vững chắc và an toàn.",
+  "new": "hầu cho nhờ hai điều chẳng thay đổi đó, -và về hai điều ấy Đức Chúa Trời chẳng có thể nói dối, mà chúng ta tìm được sự yên ủi lớn mạnh, là kẻ đã trốn đến nơi ẩn náu, mà cầm lấy sự trông cậy đã đặt trước mặt chúng ta."
+ },
+ {
+  "id": "q_hope_045",
+  "file": "hope.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "1 Phi-e-rơ 1:13",
+  "correct": "bày tỏ",
+  "wrong": [
+   "thấy",
+   "hiện ra",
+   "xuất hiện"
+  ],
+  "hint": "Khi Đấng Christ xuất hiện",
+  "old": "Vậy, với tâm trí tỉnh táo và hoàn toàn minh mẫn, hãy đặt hy vọng vào ân điển sẽ được mang đến cho anh chị em khi Đức Chúa Giê-xu Christ được bày tỏ trong ngày Ngài đến.",
+  "new": "Vậy, anh em hãy bền chí như thể thắt lưng, hãy tiết độ, lấy sự trông cậy trọn vẹn đợi chờ ơn sẽ ban cho mình trong khi Đức Chúa Jêsus Christ hiện ra."
+ },
+ {
+  "id": "q_hope_047",
+  "file": "hope.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "1 Phi-e-rơ 3:15",
+  "correct": "có",
+  "wrong": [
+   "giữ",
+   "gìn giữ",
+   "chia sẻ"
+  ],
+  "hint": "Sở hữu hy vọng",
+  "old": "Nhưng trong lòng hãy tôn Đấng Christ làm Chúa. Hãy luôn sẵn sàng trả lời cho mọi người hỏi anh chị em về lý do của hy vọng mà anh chị em có. Nhưng hãy làm điều này với sự nhu mì và kính trọng.",
+  "new": "nhưng hãy tôn Đấng Christ, là Chúa, làm thánh trong lòng mình. Hãy thường thường sẵn sàng để trả lời mọi kẻ hỏi lẽ về sự trông cậy trong anh em, song phải hiền hòa và kính sợ,"
+ },
+ {
+  "id": "q_hope_049",
+  "file": "hope.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Ca Thương 3:21-22",
+  "correct": "tiêu diệt",
+  "wrong": [
+   "hủy hoại",
+   "bỏ rơi",
+   "quên"
+  ],
+  "hint": "Không bị hủy diệt hoàn toàn",
+  "old": "Tôi gọi điều này về tâm trí và vì vậy tôi có hy vọng: Nhờ tình yêu thương lớn lao của CHÚA, chúng ta không bị tiêu diệt, vì lòng thương xót của Ngài không bao giờ cạn.",
+  "new": "Ta nhớ lại sự đó, thì có sự trông mong: Aáy là nhờ sự nhân từ Đức Giê-hô-va mà chúng ta chưa tuyệt. Vì sự thương xót của Ngài chẳng dứt."
+ },
+ {
+  "id": "q_hope_050",
+  "file": "hope.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Gióp 11:18",
+  "correct": "bình yên",
+  "wrong": [
+   "bình an",
+   "an ủi",
+   "an ninh"
+  ],
+  "hint": "Được bảo vệ khỏi nguy hiểm",
+  "old": "Bạn sẽ được an toàn, vì có hy vọng; bạn sẽ nhìn quanh và nghỉ ngơi trong sự bình yên.",
+  "new": "Oâng sẽ bình an vô sự, vì có sự trông cậy; Oâng sẽ tìm tòi bốn bên, rồi nghỉ ngơi yên hàn vô sự."
+ },
+ {
+  "id": "q_jesus_004",
+  "file": "jesus.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Ma-thi-ơ 11:28",
+  "correct": "nghỉ ngơi",
+  "wrong": [
+   "bình an",
+   "hy vọng",
+   "sức mạnh"
+  ],
+  "hint": "Sự giải thoát khỏi kiệt sức",
+  "old": "Hỡi những ai mệt mỏi và gánh nặng, hãy đến với Ta, Ta sẽ cho các ngươi được nghỉ ngơi.",
+  "new": "Hỡi những kẻ mệt mỏi và gánh nặng, hãy đến cùng ta, ta sẽ cho các ngươi được yên nghỉ."
+ },
+ {
+  "id": "q_jesus_005",
+  "file": "jesus.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Giăng 8:12",
+  "correct": "bóng tối",
+  "wrong": [
+   "sợ hãi",
+   "tội lỗi",
+   "xấu hổ"
+  ],
+  "hint": "Điều ngược lại với ánh sáng",
+  "old": "Khi Đức Chúa Giê-xu lại nói với dân chúng, Ngài phán: 'Ta là ánh sáng của thế gian. Ai theo Ta sẽ không bước đi trong bóng tối, nhưng sẽ có ánh sáng của sự sống.'",
+  "new": "Đức Chúa Jêsus lại cất tiếng phán cùng chúng rằng: Ta là sự sáng của thế gian; người nào theo ta, chẳng đi trong nơi tối tăm, nhưng có ánh sáng của sự sống."
+ },
+ {
+  "id": "q_jesus_006",
+  "file": "jesus.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Giăng 10:11",
+  "correct": "mạng sống",
+  "wrong": [
+   "cây gậy",
+   "cây trượng",
+   "tấm lòng"
+  ],
+  "hint": "Sự hy sinh tối thượng",
+  "old": "Ta là người chăn hiền lành. Người chăn hiền lành hy sinh mạng sống mình vì bầy chiên.",
+  "new": "Ta là người chăn hiền lành; người chăn hiền lành vì chiên mình phó sự sống mình."
+ },
+ {
+  "id": "q_jesus_008",
+  "file": "jesus.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Ma-thi-ơ 28:20",
+  "correct": "này",
+  "wrong": [
+   "gian",
+   "đời",
+   "kỳ"
+  ],
+  "hint": "Cho đến hết thời đại này",
+  "old": "Và dạy họ giữ tất cả những điều Ta đã truyền cho các ngươi. Và nầy, Ta ở với các ngươi luôn cho đến tận thế này.",
+  "new": "và dạy họ giữ hết cả mọi điều mà ta đã truyền cho các ngươi. Và nầy, ta thường ở cùng các ngươi luôn cho đến tận thế."
+ },
+ {
+  "id": "q_jesus_012",
+  "file": "jesus.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Cô-lô-se 1:15",
+  "correct": "tạo vật",
+  "wrong": [
+   "muôn vật",
+   "tạo hóa",
+   "sinh vật"
+  ],
+  "hint": "Mọi thứ được tạo dựng",
+  "old": "Con là hình ảnh của Đức Chúa Trời không thấy được, là Đấng sinh ra đầu tiên trên toàn thể tạo vật.",
+  "new": "Aáy chính Ngài là hình ảnh của Đức Chúa Trời không thấy được, là Đấng sanh ra đầu hết thảy mọi vật dựng nên."
+ },
+ {
+  "id": "q_jesus_015",
+  "file": "jesus.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Cô-lô-se 2:9",
+  "correct": "tính",
+  "wrong": [
+   "Đức Chúa Trời",
+   "Thánh Linh",
+   "Cha"
+  ],
+  "hint": "Bản chất thiêng liêng trọn vẹn",
+  "old": "Vì trong Đấng Christ, tất cả sự đầy trọn của thần tính ngự trong thân thể.",
+  "new": "Vì sự đầy dẫy của bản tánh Đức Chúa Trời thảy đều ở trong Đấng ấy như có hình."
+ },
+ {
+  "id": "q_jesus_020",
+  "file": "jesus.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Lu-ca 19:10",
+  "correct": "hư mất",
+  "wrong": [
+   "thế gian",
+   "tội nhân",
+   "tan vỡ"
+  ],
+  "hint": "Những người đã đi lạc",
+  "old": "Vì Con Người đã đến để tìm và cứu kẻ hư mất.",
+  "new": "Bởi Con người đã đến tìm và cứu kẻ bị mất."
+ },
+ {
+  "id": "q_jesus_030",
+  "file": "jesus.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Khải Huyền 22:13",
+  "correct": "Cuối",
+  "wrong": [
+   "Hoàn Tất",
+   "Kết Thúc",
+   "Chung"
+  ],
+  "hint": "Điều ngược lại với khởi đầu",
+  "old": "Ta là An-pha và Ô-mê-ga, Đầu Tiên và Cuối Cùng, Khởi Đầu và Cuối Cùng.",
+  "new": "Ta là An-pha và Ô-mê-ga, là thứ nhất và là sau chót, là đầu và là rốt."
+ },
+ {
+  "id": "q_jesus_031",
+  "file": "jesus.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Giăng 8:58",
+  "correct": "hiện hữu",
+  "wrong": [
+   "đã có",
+   "tồn tại",
+   "sống"
+  ],
+  "hint": "Chúa Giê-xu sử dụng danh giao ước của Đức Chúa Trời",
+  "old": "'Thật vậy, thật vậy, Ta nói cùng các ngươi,' Đức Chúa Giê-xu đáp, 'trước khi Áp-ra-ham sinh ra, Ta hiện hữu!'",
+  "new": "Đức Chúa Jêsus đáp rằng: Quả thật, quả thật, ta nói cùng các ngươi, trước khi chưa có Aùp-ra-ham, đã có ta."
+ },
+ {
+  "id": "q_jesus_037",
+  "file": "jesus.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Ê-phê-sô 1:20-21",
+  "correct": "chủ quyền",
+  "wrong": [
+   "vinh hiển",
+   "sức mạnh",
+   "ngai"
+  ],
+  "hint": "Một loại quyền bính",
+  "old": "Ngài đã khiến Đấng Christ từ cõi chết sống lại và cho ngồi bên phải Ngài trên các tầng trời, cao hơn tất cả các chính quyền, quyền lực, thế lực và chủ quyền, và mọi danh được nêu lên.",
+  "new": "mà Ngài đã tỏ ra trong Đấng Christ, khi khiến Đấng Christ từ kẻ chết sống lại và làm cho ngồi bên hữu mình tại các nơi trên trời, cao hơn hết mọi quyền, mọi phép, mọi thế lực, mọi quân chủ cùng mọi danh vang ra, không những trong đời nầy, mà cũng trong đời hầu đến nữa."
+ },
+ {
+  "id": "q_jesus_040",
+  "file": "jesus.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "1 Phi-e-rơ 2:24",
+  "correct": "chữa lành",
+  "wrong": [
+   "cứu",
+   "tha thứ",
+   "giải thoát"
+  ],
+  "hint": "Được làm lành qua sự chịu khổ của Ngài",
+  "old": "Chính Ngài đã mang tội lỗi chúng ta trong thân thể Ngài trên cây gỗ, hầu cho chúng ta chết với tội lỗi và sống vì sự công chính; nhờ vết thương của Ngài mà anh chị em được chữa lành.",
+  "new": "Ngài gánh tội lỗi chúng ta trong thân thể Ngài trên cây gỗ, hầu cho chúng ta là kẻ đã chết về tội lỗi, được sống cho sự công bình; lại nhân những lằn đòn của Ngài mà anh em đã được lành bịnh."
+ },
+ {
+  "id": "q_jesus_041",
+  "file": "jesus.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "1 Giăng 2:1",
+  "correct": "Chính",
+  "wrong": [
+   "Thánh",
+   "Thành Tín",
+   "Hằng Sống"
+  ],
+  "hint": "Tính cách đạo đức của Chúa Giê-xu",
+  "old": "Hỡi các con nhỏ, tôi viết điều này cho các con để các con không phạm tội. Nhưng nếu ai phạm tội, chúng ta có một Đấng Biện Hộ với Cha—Đức Chúa Giê-xu Christ, Đấng Công Chính.",
+  "new": "Hỡi con cái bé mọn ta, ta viết cho các con những điều nầy, hầu cho các con khỏi phạm tội. Nếu có ai phạm tội, thì chúng ta có Đấng cầu thay ở nơi Đức Chúa Cha, là Đức Chúa Jêsus Christ, tức là Đấng công bình."
+ },
+ {
+  "id": "q_jesus_044",
+  "file": "jesus.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Mi-chê 5:2",
+  "correct": "đời đời",
+  "wrong": [
+   "xưa",
+   "cổ",
+   "xa xưa"
+  ],
+  "hint": "Từ lâu đời",
+  "old": "Nhưng ngươi, Bết-lê-hem Ép-ra-ta, dù ngươi nhỏ trong các chi tộc Giu-đa, từ ngươi sẽ ra một Đấng sẽ cai trị Y-sơ-ra-ên, nguồn gốc từ ngày xưa, từ thời đời đời.",
+  "new": "(05-1) Hỡi Bết-lê-hem Eùp-ra-ta, ngươi ở trong hàng ngàn Giu-đa là nhỏ lắm, song từ nơi ngươi sẽ ra cho ta một Đấng cai trị trong Y-sơ-ra-ên; gốc tích của Ngài bởi từ đời xưa, từ trước vô cùng."
+ },
+ {
+  "id": "q_jesus_047",
+  "file": "jesus.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Lu-ca 24:46-47",
+  "correct": "dân tộc",
+  "wrong": [
+   "người",
+   "dân",
+   "xứ"
+  ],
+  "hint": "Tất cả các nhóm dân tộc",
+  "old": "Ngài nói với họ: 'Có lời chép rằng: Đấng Mê-si phải chịu khổ và ngày thứ ba từ cõi chết sống lại, và sự ăn năn để được tha tội sẽ được rao giảng trong danh Ngài cho mọi dân tộc, bắt đầu từ Giê-ru-sa-lem.'",
+  "new": "Ngài phán: Có lời chép rằng Đấng Christ phải chịu đau đớn dường ấy, ngày thứ ba sẽ từ kẻ chết sống lại, và người ta sẽ nhân danh Ngài mà rao giảng cho dân các nước sự ăn năn để được tha tội, bắt đầu từ thành Giê-ru-sa-lem."
+ },
+ {
+  "id": "q_love_003",
+  "file": "love.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Giăng 15:13",
+  "correct": "mạng sống",
+  "wrong": [
+   "của cải",
+   "lòng kiêu hãnh",
+   "nhà cửa"
+  ],
+  "hint": "Chúa Giê-xu đã chứng minh sự hy sinh tối thượng này",
+  "old": "Không có tình yêu nào lớn hơn điều này: hy sinh mạng sống mình vì bạn hữu.",
+  "new": "Chẳng có sự yêu thương nào lớn hơn là vì bạn hữu mà phó sự sống mình."
+ },
+ {
+  "id": "q_love_006",
+  "file": "love.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Mác 12:31",
+  "correct": "người lân cận",
+  "wrong": [
+   "gia đình",
+   "bạn bè",
+   "anh em"
+  ],
+  "hint": "Mệnh lệnh này mở rộng tình yêu ra ngoài vòng thân thuộc",
+  "old": "Hãy yêu người lân cận như chính mình.",
+  "new": "Nầy là điều thứ hai: Ngươi phải yêu kẻ lân cận như mình. Chẳng có điều răn nào lớn hơn hai điều đó."
+ },
+ {
+  "id": "q_love_007",
+  "file": "love.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "1 Giăng 4:8",
+  "correct": "tình yêu thương",
+  "wrong": [
+   "ánh sáng",
+   "thần linh",
+   "thánh khiết"
+  ],
+  "hint": "Điều này định nghĩa bản chất thiết yếu của Đức Chúa Trời",
+  "old": "Ai không yêu thương thì không biết Đức Chúa Trời, vì Đức Chúa Trời là tình yêu thương.",
+  "new": "Ai chẳng yêu, thì không biết Đức Chúa Trời; vì Đức Chúa Trời là sự yêu thương."
+ },
+ {
+  "id": "q_love_008",
+  "file": "love.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "1 Cô-rinh-tô 13:6",
+  "correct": "chân lý",
+  "wrong": [
+   "công chính",
+   "khiêm nhường",
+   "trung tín"
+  ],
+  "hint": "Tình yêu vui mừng về điều chân thật và thành thật",
+  "old": "Tình yêu thương không vui về điều bất chính, nhưng vui về chân lý.",
+  "new": "chẳng vui về điều không công bình, nhưng vui trong lẽ thật."
+ },
+ {
+  "id": "q_love_014",
+  "file": "love.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Ma-thi-ơ 22:37",
+  "correct": "trí",
+  "wrong": [
+   "thân thể",
+   "đời sống",
+   "của cải"
+  ],
+  "hint": "Điều này liên quan đến khả năng trí tuệ của chúng ta",
+  "old": "Ngươi hãy yêu Chúa là Đức Chúa Trời ngươi hết lòng, hết linh hồn và hết trí.",
+  "new": "Đức Chúa Jêsus đáp rằng: Ngươi hãy hết lòng, hết linh hồn, hết ý mà yêu mến Chúa, là Đức Chúa Trời ngươi."
+ },
+ {
+  "id": "q_love_019",
+  "file": "love.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Giu-đe 1:21",
+  "correct": "lòng thương xót",
+  "wrong": [
+   "sự trở lại",
+   "sự đến",
+   "vinh hiển"
+  ],
+  "hint": "Phẩm chất này dẫn đến sự sống đời đời",
+  "old": "Hãy giữ mình trong tình yêu của Đức Chúa Trời trong khi chờ đợi lòng thương xót của Chúa Giê-xu Christ chúng ta đem anh chị em vào sự sống đời đời.",
+  "new": "hãy giữ mình trong sự yêu mến Đức Chúa Trời, và trông đợi sự thương xót của Đức Chúa Jêsus Christ chúng ta cho được sự sống đời đời."
+ },
+ {
+  "id": "q_love_020",
+  "file": "love.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "1 Cô-rinh-tô 16:14",
+  "correct": "tình yêu thương",
+  "wrong": [
+   "đức tin",
+   "bình an",
+   "vui mừng"
+  ],
+  "hint": "Điều này nên thúc đẩy mọi hành động của chúng ta",
+  "old": "Mọi việc anh chị em làm, hãy làm trong tình yêu thương.",
+  "new": "Mọi điều anh em làm, hãy lấy lòng yêu thương mà làm."
+ },
+ {
+  "id": "q_love_021",
+  "file": "love.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Rô-ma 5:8",
+  "correct": "tội nhân",
+  "wrong": [
+   "hư mất",
+   "tan vỡ",
+   "yếu đuối"
+  ],
+  "hint": "Đấng Christ đã chết vì chúng ta trong tình trạng sa ngã",
+  "old": "Nhưng Đức Chúa Trời bày tỏ tình yêu của Ngài đối với chúng ta trong điều này: Khi chúng ta còn là tội nhân, Đấng Christ đã chết vì chúng ta.",
+  "new": "Nhưng Đức Chúa Trời tỏ lòng yêu thương Ngài đối với chúng ta, khi chúng ta còn là người có tội, thì Đấng Christ vì chúng ta chịu chết."
+ },
+ {
+  "id": "q_love_023",
+  "file": "love.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "1 Giăng 3:16",
+  "correct": "mạng sống",
+  "wrong": [
+   "vinh hiển",
+   "vương miện",
+   "quyền năng"
+  ],
+  "hint": "Chúa Giê-xu đã thực hiện sự hy sinh tối thượng",
+  "old": "Bởi điều này chúng ta biết thế nào là tình yêu thương: Đức Chúa Giê-xu Christ đã phó mạng sống Ngài vì chúng ta. Chúng ta cũng phải phó mạng sống mình vì anh chị em.",
+  "new": "Bởi đó chúng ta nhận biết lòng yêu thương, ấy là Chúa đã vì chúng ta bỏ sự sống; chúng ta cũng nên bỏ sự sống vì anh em mình vậy."
+ },
+ {
+  "id": "q_love_027",
+  "file": "love.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "1 Giăng 2:10",
+  "correct": "ánh sáng",
+  "wrong": [
+   "lẽ thật",
+   "Thánh Linh",
+   "Chúa"
+  ],
+  "hint": "Điều này đối lập với bóng tối",
+  "old": "Ai yêu thương anh em mình thì ở trong ánh sáng, và không có gì làm cho người ấy vấp ngã.",
+  "new": "Ai yêu mến anh em mình, thì ở trong sự sáng, nơi người đó chẳng có điều chi gây cho vấp phạm."
+ },
+ {
+  "id": "q_love_028",
+  "file": "love.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Cô-lô-se 3:14",
+  "correct": "vẹn",
+  "wrong": [
+   "hòa hợp",
+   "bình an",
+   "trật tự"
+  ],
+  "hint": "Tình yêu tạo ra sự hiệp nhất hoàn hảo",
+  "old": "Trên hết mọi điều đó, hãy mặc lấy tình yêu thương, là điều ràng buộc mọi sự trong sự trọn vẹn.",
+  "new": "Nhưng trên hết mọi sự đó, phải mặc lấy lòng yêu thương, vì là dây liên lạc của sự trọn lành."
+ },
+ {
+  "id": "q_love_029",
+  "file": "love.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Rô-ma 8:38-39",
+  "correct": "tình yêu",
+  "wrong": [
+   "ân điển",
+   "quyền năng",
+   "sự hiện diện"
+  ],
+  "hint": "Không gì có thể phá vỡ mối ràng buộc này với Đức Chúa Trời",
+  "old": "Vì tôi tin chắc rằng không điều gì, dù sự chết hay sự sống, dù thiên sứ hay ma quỷ, dù hiện tại hay tương lai, dù quyền lực nào, dù cao hay sâu, dù bất cứ tạo vật nào, có thể phân cách chúng ta khỏi tình yêu của Đức Chúa Trời trong Đức Chúa Giê-xu Christ, Chúa chúng ta.",
+  "new": "Vì tôi chắc rằng bất k” sự chết, sự sống, các thiên sứ, các kẻ cầm quyền, việc bây giờ, việc hầu đến, quyền phép, bề cao, hay là bề sâu, hoặc một vật nào, chẳng có thể phân rẽ chúng ta khỏi sự yêu thương mà Đức Chúa Trời đã chứng cho chúng ta trong Đức Chúa Jêsus Christ, là Chúa chúng ta."
+ },
+ {
+  "id": "q_love_032",
+  "file": "love.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Rô-ma 12:10",
+  "correct": "mình",
+  "wrong": [
+   "người khác",
+   "tất cả",
+   "mọi thứ"
+  ],
+  "hint": "Đặt người khác lên trước",
+  "old": "Hãy yêu thương nhau tha thiết như anh em. Hãy lấy lòng kính trọng nhau hơn mình.",
+  "new": "Hãy lấy lòng yêu thương mềm mại mà yêu nhau như anh em; hãy lấy lẽ kính nhường nhau."
+ },
+ {
+  "id": "q_love_033",
+  "file": "love.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "1 Tê-sa-lô-ni-ca 3:12",
+  "correct": "tràn đầy",
+  "wrong": [
+   "dư dật",
+   "nhân lên",
+   "lan rộng"
+  ],
+  "hint": "Tình yêu nên tràn ra dư dật",
+  "old": "Nguyện Chúa khiến tình yêu của anh chị em gia tăng và tràn đầy đối với nhau và với mọi người, như tình yêu chúng tôi đối với anh chị em.",
+  "new": "Lại nguyền xin Chúa làm cho anh em thêm và đầy lòng yêu thương đối với nhau cùng đối với mọi người, cũng như lòng yêu thương của chúng tôi đối với anh em vậy,"
+ },
+ {
+  "id": "q_love_034",
+  "file": "love.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "1 Cô-rinh-tô 13:3",
+  "correct": "ích gì",
+  "wrong": [
+   "ít",
+   "kém",
+   "trống rỗng"
+  ],
+  "hint": "Không có tình yêu, ngay cả sự hy sinh cũng vô giá trị",
+  "old": "Dù tôi đem hết gia tài mình bố thí, dù tôi phó thân thể mình để chịu đốt, mà không có tình yêu thương, tôi chẳng được ích gì.",
+  "new": "Dầu tôi phân phát gia tài để nuôi kẻ nghèo khó, lại bỏ thân mình để chịu đốt, song không có tình yêu thương, thì điều đó chẳng ích chi cho tôi."
+ },
+ {
+  "id": "q_love_042",
+  "file": "love.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Châm Ngôn 10:12",
+  "correct": "lỗi lầm",
+  "wrong": [
+   "tội lỗi",
+   "khuyết điểm",
+   "sai phạm"
+  ],
+  "hint": "Tình yêu bỏ qua những xúc phạm",
+  "old": "Sự ghét gây ra xung đột, nhưng tình yêu thương che đậy mọi lỗi lầm.",
+  "new": "Sự ghen ghét xui điều cãi lộn; Song lòng thương yêu lấp hết các tội phạm."
+ },
+ {
+  "id": "q_love_045",
+  "file": "love.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Rô-ma 12:9",
+  "correct": "chân thành",
+  "wrong": [
+   "tinh khiết",
+   "thật",
+   "chân thật"
+  ],
+  "hint": "Tình yêu phải không giả vờ",
+  "old": "Tình yêu thương phải chân thành. Hãy ghét điều ác, gắn bó với điều thiện.",
+  "new": "Lòng yêu thương phải cho thành thật. Hãy gớm sự dữ mà mến sự lành."
+ },
+ {
+  "id": "q_love_046",
+  "file": "love.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "1 Cô-rinh-tô 13:5",
+  "correct": "ác",
+  "wrong": [
+   "tội",
+   "lỗi",
+   "nợ"
+  ],
+  "hint": "Tình yêu không giữ thù",
+  "old": "Tình yêu thương không làm điều vô lễ, không tìm lợi riêng, không dễ nóng giận, không ghi nhớ điều ác.",
+  "new": "chẳng làm điều trái phép, chẳng kiếm tư lợi, chẳng nóng giận, chẳng nghi ngờ sự dữ,"
+ },
+ {
+  "id": "q_love_047",
+  "file": "love.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Ga-la-ti 5:6",
+  "correct": "tình yêu thương",
+  "wrong": [
+   "việc làm",
+   "hành động",
+   "công việc"
+  ],
+  "hint": "Đức tin nên được chứng minh theo cách này",
+  "old": "Vì trong Đức Chúa Giê-xu Christ, cắt bì hay không cắt bì đều không có giá trị gì. Điều duy nhất có giá trị là đức tin bày tỏ qua tình yêu thương.",
+  "new": "Vì trong Đức Chúa Jêsus Christ, cái điều có giá trị, không phải tại chịu phép cắt bì hoặc không chịu phép cắt bì, nhưng tại đức tin hay làm ra bởi sự yêu thương vậy."
+ },
+ {
+  "id": "q_love_048",
+  "file": "love.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "1 Cô-rinh-tô 13:11",
+  "correct": "thơ ấu",
+  "wrong": [
+   "tuổi trẻ",
+   "chưa trưởng thành",
+   "trẻ con"
+  ],
+  "hint": "Lớn lên có nghĩa là rời bỏ giai đoạn này",
+  "old": "Khi tôi còn là trẻ con, tôi nói như trẻ con, suy nghĩ như trẻ con, lý luận như trẻ con. Khi tôi trưởng thành, tôi bỏ những cách của thời thơ ấu.",
+  "new": "Khi tôi còn là con trẻ, tôi nói như con trẻ, tư tưởng như con trẻ, suy xét như con trẻ; khi tôi đã thành nhân, bèn bỏ những điều thuộc về con trẻ."
+ },
+ {
+  "id": "q_love_049",
+  "file": "love.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "1 Giăng 3:18",
+  "correct": "chân lý",
+  "wrong": [
+   "việc làm",
+   "đức tin",
+   "thần linh"
+  ],
+  "hint": "Tình yêu phải chân thật và thật sự",
+  "old": "Hỡi các con nhỏ, chúng ta đừng yêu thương bằng lời nói và lưỡi, nhưng bằng hành động và chân lý.",
+  "new": "Hỡi các con cái bé mọn, chớ yêu mến bằng lời nói và lưỡi, nhưng bằng việc làm và lẽ thật."
+ },
+ {
+  "id": "q_prayer_021",
+  "file": "prayer.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "1 Ti-mô-thê 2:8",
+  "correct": "điều",
+  "wrong": [
+   "tranh",
+   "đánh",
+   "nghi"
+  ],
+  "hint": "Cãi vã hoặc bất đồng",
+  "old": "Vậy, ta muốn những người đàn ông đều giơ tay thánh sạch lên trời, mà cầu nguyện khắp mọi nơi, bỏ sự giận dữ và điều cãi.",
+  "new": "Vậy, ta muốn những người đàn ông đều giơ tay thánh sạch lên trời, mà cầu nguyện khắp mọi nơi, chớ có giận dữ và cãi cọ."
+ },
+ {
+  "id": "q_prayer_025",
+  "file": "prayer.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "1 Phi-e-rơ 3:12",
+  "correct": "dữ",
+  "wrong": [
+   "sai",
+   "tội",
+   "ác"
+  ],
+  "hint": "Ngược lại với điều tốt",
+  "old": "Vì mắt Chúa đoái trông người công bình, tai Ngài lắng nghe lời cầu nguyện họ; nhưng mặt Chúa làm nghịch với kẻ làm dữ.",
+  "new": "Vì mắt Chúa đoái trông người công bình, Tai Ngài lắng nghe lời cầu nguyện người, Nhưng mặt Chúa sấp lại nghịch với kẻ làm ác."
+ },
+ {
+  "id": "q_prayer_045",
+  "file": "prayer.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Phi-líp 4:7",
+  "correct": "Giê-xu Crit",
+  "wrong": [
+   "Cha",
+   "Cứu Chúa",
+   "Trời"
+  ],
+  "hint": "Danh đầy đủ của Chúa chúng ta",
+  "old": "Sự bình an của Đức Chúa Trời vượt quá mọi sự hiểu biết, sẽ giữ gìn lòng và ý tưởng anh em trong Đức Chúa Giê-xu Crit.",
+  "new": "Sự bình an của Đức Chúa Trời vượt quá mọi sự hiểu biết, sẽ giữ gìn lòng và ý tưởng anh em trong Đức Chúa Jêsus Christ."
+ },
+ {
+  "id": "q_prayer_049",
+  "file": "prayer.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "1 Giăng 3:22",
+  "correct": "đẹp lòng",
+  "wrong": [
+   "tôn kính",
+   "vinh hiển",
+   "phục vụ"
+  ],
+  "hint": "Điều làm Đức Chúa Trời vui lòng",
+  "old": "Và chúng ta xin điều gì mặc dầu, thì nhận được điều ấy, bởi chúng ta vâng giữ các điều răn của Ngài và làm những điều đẹp lòng trước mặt Ngài.",
+  "new": "và chúng ta xin điều gì mặc dầu, thì nhận được điều ấy, bởi chúng ta vâng giữ các điều răn của Ngài và làm những điều đẹp ý Ngài."
+ },
+ {
+  "id": "q_proverbs_004",
+  "file": "proverbs.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Châm Ngôn 16:3",
+  "correct": "mưu định",
+  "wrong": [
+   "đường lối",
+   "bước chân",
+   "việc làm"
+  ],
+  "hint": "Từ này chỉ những ý định cho tương lai",
+  "old": "Hãy phó thác công việc mình cho Đức Giê-hô-va, thì những mưu định mình sẽ được thành.",
+  "new": "Hãy phó các việc mình cho Đức Giê-hô-va, Thì những mưu ý mình sẽ được thành công."
+ },
+ {
+  "id": "q_proverbs_011",
+  "file": "proverbs.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Châm Ngôn 3:9",
+  "correct": "hoa lợi đầu mùa",
+  "wrong": [
+   "phần tốt nhất",
+   "một phần mười",
+   "thu hoạch"
+  ],
+  "hint": "Đây là phần đầu tiên của mùa thu hoạch",
+  "old": "Hãy lấy tài vật và hoa lợi đầu mùa mùa màng của con mà tôn vinh Đức Giê-hô-va.",
+  "new": "Hãy lấy tài vật và huê lợi đầu mùa của con, Mà tôn vinh Đức Giê-hô-va;"
+ },
+ {
+  "id": "q_proverbs_012",
+  "file": "proverbs.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Châm Ngôn 10:12",
+  "correct": "tội lỗi",
+  "wrong": [
+   "lầm lỗi",
+   "lỗi lầm",
+   "xúc phạm"
+  ],
+  "hint": "Đây là những lỗi lầm hoặc xúc phạm",
+  "old": "Sự ghen ghét sanh ra điều tranh cạnh; nhưng lòng thương yêu lấp hết các tội lỗi.",
+  "new": "Sự ghen ghét xui điều cãi lộn; Song lòng thương yêu lấp hết các tội phạm."
+ },
+ {
+  "id": "q_proverbs_017",
+  "file": "proverbs.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Châm Ngôn 15:1",
+  "correct": "nổi lên",
+  "wrong": [
+   "xung đột",
+   "tranh cãi",
+   "giận dữ"
+  ],
+  "hint": "Cảm xúc này bị kích động bởi lời nặng nề",
+  "old": "Lời đáp êm nhẹ làm nguôi cơn giận; còn lời xẳng xớm trêu thạnh nộ nổi lên.",
+  "new": "Lời đáp êm nhẹ làm nguôi cơn giận; Còn lời xẳng xớm trêu thạnh nộ thêm."
+ },
+ {
+  "id": "q_proverbs_025",
+  "file": "proverbs.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Châm Ngôn 23:12",
+  "correct": "của",
+  "wrong": [
+   "khôn ngoan",
+   "thật",
+   "thông sáng"
+  ],
+  "hint": "Đây là điều sự khuyên dạy nhắm đến",
+  "old": "Hãy chuyên lòng về sự khuyên dạy, và lắng tai nghe các lời của tri thức.",
+  "new": "Hãy chuyên lòng về sự khuyên dạy, Và lắng tai nghe các lời tri thức."
+ },
+ {
+  "id": "q_proverbs_026",
+  "file": "proverbs.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Châm Ngôn 24:16",
+  "correct": "chờ dậy",
+  "wrong": [
+   "đứng",
+   "nhanh chóng",
+   "luôn luôn"
+  ],
+  "hint": "Từ này chỉ sự lặp lại sau khi ngã",
+  "old": "Vì người công bình dầu có ngã bảy lần, cũng chờ dậy lên; nhưng kẻ gian ác bị hoạn nạn đánh đổ.",
+  "new": "Vì người công bình dầu sa ngã bảy lần, cũng chổi dậy; Còn kẻ hung ác bị tai vạ đánh đổ."
+ },
+ {
+  "id": "q_proverbs_028",
+  "file": "proverbs.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Châm Ngôn 26:20",
+  "correct": "yên lặng",
+  "wrong": [
+   "dứt",
+   "chấm dứt",
+   "biến mất"
+  ],
+  "hint": "Đây chỉ người đi nói xấu",
+  "old": "Không có củi, thì lửa phải tắt; không có kẻ thèo lẻo, thì sự tranh cạnh cũng yên lặng đi.",
+  "new": "Lửa tắt tại thiếu củi; Khi chẳng có ai thèo lẻo cuộc tranh cạnh bèn nguôi."
+ },
+ {
+  "id": "q_proverbs_031",
+  "file": "proverbs.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Châm Ngôn 29:25",
+  "correct": "cho người",
+  "wrong": [
+   "bẫy sập",
+   "gánh nặng",
+   "rủa sả"
+  ],
+  "hint": "Đây là điều bắt và mắc bẫy",
+  "old": "Sự sợ loài người gài bẫy cho người; nhưng ai tin cậy nơi Đức Giê-hô-va được yên ổn vô sự.",
+  "new": "Sự sợ loài người gài bẫy; Nhưng ai nhờ cậy Đức Giê-hô-va được yên ổn vô sự."
+ },
+ {
+  "id": "q_proverbs_032",
+  "file": "proverbs.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Châm Ngôn 30:5",
+  "correct": "luyện lọc",
+  "wrong": [
+   "trong sạch",
+   "thật",
+   "hoàn hảo"
+  ],
+  "hint": "Điều này có nghĩa là không có khuyết điểm",
+  "old": "Các lời của Đức Chúa Trời đều đã được luyện lọc cả; Ngài là cái khiên cho những kẻ nương náu mình nơi Ngài.",
+  "new": "Các lời của Đức Chúa Trời đều đã thét luyện: Ngài là cái thuẫn đỡ cho người nương cậy nơi Ngài."
+ },
+ {
+  "id": "q_proverbs_039",
+  "file": "proverbs.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Châm Ngôn 11:14",
+  "correct": "người",
+  "wrong": [
+   "cố vấn",
+   "lãnh đạo",
+   "trưởng lão"
+  ],
+  "hint": "Đây là những người đưa ra lời khuyên",
+  "old": "Dân sự sa ngã tại nơi nào thiếu người khôn ngoan; nhưng nơi nào có nhiều mưu sĩ, nơi ấy có sự bình an.",
+  "new": "Dân sự sa ngã tại không chánh trị; Song nếu có nhiều mưu sĩ, bèn được yên ổn."
+ },
+ {
+  "id": "q_proverbs_043",
+  "file": "proverbs.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Châm Ngôn 16:18",
+  "correct": "té",
+  "wrong": [
+   "sụp",
+   "diệt vong",
+   "thất bại"
+  ],
+  "hint": "Đây là sự ngã đột ngột",
+  "old": "Sự kiêu ngạo đi trước sự bại hoại, và tánh tự cao đi trước sự té ngã.",
+  "new": "Sự kiêu ngạo đi trước, sự bại hoại theo sau, Và tánh tự cao đi trước sự sa ngã."
+ },
+ {
+  "id": "q_proverbs_050",
+  "file": "proverbs.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Châm Ngôn 3:7",
+  "correct": "dữ",
+  "wrong": [
+   "tội",
+   "gian ác",
+   "sai trái"
+  ],
+  "hint": "Đây là điều chúng ta nên tránh",
+  "old": "Chớ khôn ngoan theo mắt mình; hãy kính sợ Đức Giê-hô-va, và lìa khỏi sự dữ.",
+  "new": "Chớ khôn ngoan theo mắt mình; Hãy kính sợ Đức Giê-hô-va, và lìa khỏi sự ác:"
+ },
+ {
+  "id": "q_psalms_003",
+  "file": "psalms.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Thi Thiên 46:1",
+  "correct": "hoạn nạn",
+  "wrong": [
+   "nguy hiểm",
+   "thiếu thốn",
+   "khổ sở"
+  ],
+  "hint": "Từ này có nghĩa là khó khăn hoặc gian khổ",
+  "old": "Đức Chúa Trời là nơi nương náu và sức lực của chúng tôi, Ngài sẵn giúp đỡ trong cơn hoạn nạn.",
+  "new": "Đức Chúa Trời là nơi nương náu và sức lực của chúng tôi, Ngài sẵn giúp đỡ trong cơn gian truân."
+ },
+ {
+  "id": "q_psalms_023",
+  "file": "psalms.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Thi Thiên 84:11",
+  "correct": "thanh liêm",
+  "wrong": [
+   "công bình",
+   "trung tín",
+   "thánh"
+  ],
+  "hint": "Điều này có nghĩa là không có lỗi",
+  "old": "Vì Giê-hô-va Đức Chúa Trời là mặt trời và là cái khiên; Đức Giê-hô-va sẽ ban ân điển và sự vinh hiển; Ngài sẽ chẳng từ chối điều tốt gì cho ai ăn ở cách thanh liêm.",
+  "new": "Vì Giê-hô-va Đức Chúa Trời là mặt trời và là cái khiên; Đức Giê-hô-va sẽ ban ơn-điển và vinh hiển; Ngài sẽ chẳng từ chối điều tốt lành gì cho ai ăn ở ngay thẳng."
+ },
+ {
+  "id": "q_psalms_025",
+  "file": "psalms.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Thi Thiên 145:18",
+  "correct": "thật",
+  "wrong": [
+   "đức tin",
+   "tinh thần",
+   "thành tâm"
+  ],
+  "hint": "Điều này có nghĩa là chân thật hoặc thành thật",
+  "old": "Đức Giê-hô-va ở gần mọi người cầu khẩn Ngài, tức ở gần mọi người có lòng thành thật mà cầu khẩn Ngài.",
+  "new": "Đức Giê-hô-va ở gần mọi người cầu khẩn Ngài. Tức ở gần mọi người có lòng thành thực cầu khẩn Ngài."
+ },
+ {
+  "id": "q_psalms_031",
+  "file": "psalms.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Thi Thiên 37:23",
+  "correct": "tay",
+  "wrong": [
+   "cánh tay",
+   "quyền năng",
+   "sức mạnh"
+  ],
+  "hint": "Bộ phận cơ thể này dùng để giữ ai đó",
+  "old": "Đức Giê-hô-va định liệu các bước của người, và Ngài thích đường lối người; dầu người té ngã, cũng không nằm sải dài, vì Đức Giê-hô-va lấy tay Ngài nâng đỡ người.",
+  "new": "Đức Giê-hô-va định liệu các bước của người, Và Ngài thích đường lối người:"
+ },
+ {
+  "id": "q_psalms_037",
+  "file": "psalms.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Thi Thiên 86:5",
+  "correct": "cầu khẩn",
+  "wrong": [
+   "đến",
+   "cầu nguyện",
+   "quay về"
+  ],
+  "hint": "Điều này có nghĩa là kêu cầu hoặc nài xin",
+  "old": "Chúa ơn, lành hay tha thứ, ban sự nhân từ dư dật cho mọi kẻ cầu khẩn cùng Chúa.",
+  "new": "Chúa ôi! Chúa là thiện, sẵn tha thứ cho, Ban sự nhân từ dư dật cho những người kêu cầu cùng Chúa."
+ },
+ {
+  "id": "q_psalms_040",
+  "file": "psalms.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Thi Thiên 103:12",
+  "correct": "cách xa",
+  "wrong": [
+   "tội",
+   "gian ác",
+   "xúc phạm"
+  ],
+  "hint": "Đây là từ khác chỉ tội lỗi hoặc vi phạm",
+  "old": "Phương đông xa cách phương tây bao nhiêu, thì Ngài đã đem sự vi phạm chúng tôi cách xa khỏi chúng tôi bấy nhiêu.",
+  "new": "Phương đông xa cách phương tây bao nhiêu, Thì Ngài đã đem sự vi phạm chúng tôi khỏi xa chúng tôi bấy nhiêu."
+ },
+ {
+  "id": "q_psalms_044",
+  "file": "psalms.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Thi Thiên 133:1",
+  "correct": "chung",
+  "wrong": [
+   "bình an",
+   "hòa thuận",
+   "yêu thương"
+  ],
+  "hint": "Điều này có nghĩa là sự đoàn kết hoặc hợp nhất",
+  "old": "Kìa, anh em ở chung với nhau thật tốt đẹp thay!",
+  "new": "Kìa, anh em ăn ở hòa thuận nhau Thật tốt đẹp thay!"
+ },
+ {
+  "id": "q_psalms_046",
+  "file": "psalms.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Thi Thiên 143:8",
+  "correct": "tin cậy",
+  "wrong": [
+   "hy vọng",
+   "đức tin",
+   "lòng"
+  ],
+  "hint": "Đây là sự tin tưởng vào ai đó",
+  "old": "Buổi sáng xin cho tôi nghe sự nhân từ Chúa, vì tôi để lòng tin cậy nơi Chúa; xin cho tôi biết con đường phải đi, vì linh hồn tôi hướng về Chúa.",
+  "new": "Vừa buổi sáng, xin cho tôi nghe sự nhân từ Chúa, Vì tôi để lòng trông cậy nơi Chúa; Xin chỉ cho tôi biết con đường phải đi, Vì linh hồn tôi ngưỡng vọng Chúa."
+ },
+ {
+  "id": "q_psalms_047",
+  "file": "psalms.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Thi Thiên 147:3",
+  "correct": "vết thương",
+  "wrong": [
+   "lòng",
+   "đau khổ",
+   "nỗi buồn"
+  ],
+  "hint": "Đây là những chỗ bị thương cần được chữa lành",
+  "old": "Ngài chữa lành người có lòng đau thương, và buộc vết thương họ lại.",
+  "new": "Chữa lành người có lòng đau thương, Và bó vít của họ."
+ },
+ {
+  "id": "q_psalms_050",
+  "file": "psalms.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Thi Thiên 100:5",
+  "correct": "vô cùng",
+  "wrong": [
+   "thời đại",
+   "thời gian",
+   "vĩnh cửu"
+  ],
+  "hint": "Điều này chỉ những nhóm người kế tiếp qua thời gian",
+  "old": "Vì Đức Giê-hô-va là thiện; sự nhân từ Ngài hằng có mãi mãi, sự thành tín Ngài còn đời đời vô cùng.",
+  "new": "Vì Đức Giê-hô-va là thiện; sự nhân từ Ngài hằng có mãi mãi, Và sự thành tín Ngài còn đến đời đời."
+ },
+ {
+  "id": "q_salvation_048",
+  "file": "salvation.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Lu-ca 19:10",
+  "correct": "hư mất",
+  "wrong": [
+   "thế gian",
+   "tội nhân",
+   "yếu đuối"
+  ],
+  "hint": "Điều này mô tả những người đang lạc lối thuộc linh",
+  "old": "Bởi vì Con người đã đến tìm và cứu kẻ bị hư mất.",
+  "new": "Bởi Con người đã đến tìm và cứu kẻ bị mất."
+ },
+ {
+  "id": "q_strength_001",
+  "file": "strength.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Phi-líp 4:13",
+  "correct": "sức lực",
+  "wrong": [
+   "quyền năng",
+   "can đảm",
+   "hy vọng"
+  ],
+  "hint": "Đây là khả năng vượt qua thử thách",
+  "old": "Tôi làm được mọi sự nhờ Đấng ban sức lực cho tôi.",
+  "new": "Tôi làm được mọi sự nhờ Đấng ban thêm sức cho tôi."
+ },
+ {
+  "id": "q_strength_003",
+  "file": "strength.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Thi Thiên 46:1",
+  "correct": "hoạn nạn",
+  "wrong": [
+   "cần thiết",
+   "nguy hiểm",
+   "khốn khổ"
+  ],
+  "hint": "Từ này có nghĩa là khó khăn hoặc gian khổ",
+  "old": "Đức Chúa Trời là nơi nương náu và sức lực của chúng tôi, Ngài sẵn giúp đỡ trong cơn hoạn nạn.",
+  "new": "Đức Chúa Trời là nơi nương náu và sức lực của chúng tôi, Ngài sẵn giúp đỡ trong cơn gian truân."
+ },
+ {
+  "id": "q_strength_012",
+  "file": "strength.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Giô-suê 1:9",
+  "correct": "can đảm",
+  "wrong": [
+   "dũng cảm",
+   "trung tín",
+   "mạnh bạo"
+  ],
+  "hint": "Điều này có nghĩa là có lòng dũng cảm",
+  "old": "Ta há chẳng có phán dặn ngươi sao? Hãy mạnh dạn và can đảm; chớ run sợ, chớ kinh khiếp; vì Giê-hô-va Đức Chúa Trời ngươi vẫn ở cùng ngươi trong mọi nơi ngươi đi.",
+  "new": "Ta há không có phán dặn ngươi sao? Hãy vững lòng bền chí, chớ run sợ, chớ kinh khủng; vì Giê-hô-va Đức Chúa Trời ngươi vẫn ở cùng ngươi trong mọi nơi ngươi đi."
+ },
+ {
+  "id": "q_strength_018",
+  "file": "strength.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Thi Thiên 37:39",
+  "correct": "hoạn nạn",
+  "wrong": [
+   "cần thiết",
+   "nguy hiểm",
+   "thử thách"
+  ],
+  "hint": "Điều này đề cập đến những lúc khó khăn",
+  "old": "Sự cứu rỗi người công bình đến từ Đức Giê-hô-va; Ngài là đồn lũy họ trong thời gian hoạn nạn.",
+  "new": "Nhưng sự cứu rỗi người công bình do Đức Giê-hô-va mà đến; Ngài là đồn lũy của họ trong thì gian truân."
+ },
+ {
+  "id": "q_strength_020",
+  "file": "strength.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Thi Thiên 68:35",
+  "correct": "sức mạnh",
+  "wrong": [
+   "uy quyền",
+   "can đảm",
+   "chiến thắng"
+  ],
+  "hint": "Đây là khả năng vượt qua thử thách",
+  "old": "Hỡi Đức Chúa Trời, Ngài thật đáng sợ trong nơi thánh Ngài: Đức Chúa Trời của Y-sơ-ra-ên ban năng lực và sức mạnh cho dân sự Ngài. Đáng ngợi khen Đức Chúa Trời!",
+  "new": "Hỡi Đức Chúa Trời, Chúa thật đáng sợ trong nơi thánh Chúa: Chính Đức Chúa Trời của Y-sơ-ra-ên ban sức lực và quyền năng cho dân sự Ngài. Đáng ngợi khen Đức Chúa Trời thay!"
+ },
+ {
+  "id": "q_strength_021",
+  "file": "strength.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Thi Thiên 84:5",
+  "correct": "hành hương",
+  "wrong": [
+   "thiên đàng",
+   "thờ phượng",
+   "Đức Chúa Trời"
+  ],
+  "hint": "Đây là cuộc hành trình thuộc linh",
+  "old": "Phước cho người nào được sức lực trong Chúa! Trong lòng họ có những con đường hành hương.",
+  "new": "Phước cho người nào được sức lực trong Chúa, Và có lòng hướng về đường dẫn đến Si-ôn!"
+ },
+ {
+  "id": "q_strength_035",
+  "file": "strength.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Ê-phê-sô 3:16",
+  "correct": "người",
+  "wrong": [
+   "bản thân",
+   "linh hồn",
+   "tấm lòng"
+  ],
+  "hint": "Đây là cốt lõi của con người bạn",
+  "old": "Tôi cầu xin Ngài tùy sự giàu có vinh hiển Ngài khiến anh em được nên mạnh mẽ bởi Thánh Linh Ngài trong người bề trong.",
+  "new": "tôi cầu xin Ngài tùy sự giàu có vinh hiển Ngài khiến anh em được quyền phép bởi Thánh Linh mà nên mạnh mẽ trong lòng;"
+ },
+ {
+  "id": "q_strength_040",
+  "file": "strength.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Hê-bơ-rơ 11:34",
+  "correct": "đạo quân",
+  "wrong": [
+   "kẻ thù",
+   "các nước",
+   "lực lượng"
+  ],
+  "hint": "Đây là lực lượng quân sự",
+  "old": "Tắt ngọn lửa hừng, lánh khỏi lưỡi gươm, sự yếu đổi ra sức mạnh, tỏ mạnh dạn trong chiến tranh, đuổi đạo quân nước thù nghịch chạy.",
+  "new": "tắt ngọn lửa hừng, lánh khỏi lưỡi gươm, thắng bịnh tật, tỏ sự bạo dạn nơi chiến tranh, khiến đạo binh nước thù chạy trốn."
+ },
+ {
+  "id": "q_strength_049",
+  "file": "strength.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Thi Thiên 144:1",
+  "correct": "chiến",
+  "wrong": [
+   "giặc",
+   "đánh",
+   "đấu"
+  ],
+  "hint": "Đây là xung đột quân sự",
+  "old": "Đáng ngợi khen Đức Giê-hô-va, là hòn đá tôi! Ngài dạy tay tôi đánh giặc, Và ngón tay tôi tranh chiến.",
+  "new": "Đáng ngợi khen Đức Giê-hô-va thay, là hòn đá tôi! Ngài dạy tay tôi đánh giặc, Tập ngón tay tôi tranh đấu."
+ },
+ {
+  "id": "q_wisdom_005",
+  "file": "wisdom.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Cô-lô-se 3:16",
+  "correct": "biết ơn",
+  "wrong": [
+   "vui mừng",
+   "ngợi khen",
+   "yêu thương"
+  ],
+  "hint": "Đây là lòng cảm tạ",
+  "old": "Hãy để cho lời của Đấng Christ ở đầy trong lòng anh em, và anh em dùng mọi sự khôn ngoan mà dạy dỗ, khuyên bảo nhau, hát những bài ca thi thiên, thơ ca tụng, bài hát thiêng liêng, đem lòng biết ơn mà hát ngợi khen Chúa.",
+  "new": "Nguyền xin lời của Đấng Christ ở đầy trong lòng anh em, và anh em dư dật mọi sự khôn ngoan. Hãy dùng những ca vịnh, thơ thánh, bài hát thiêng liêng mà dạy và khuyên nhau, vì được đầy ơn Ngài nên hãy hết lòng hát khen Đức Chúa Trời."
+ },
+ {
+  "id": "q_wisdom_009",
+  "file": "wisdom.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Thi Thiên 111:10",
+  "correct": "thông hiểu",
+  "wrong": [
+   "khôn ngoan",
+   "hiểu biết",
+   "tri thức"
+  ],
+  "hint": "Đây là khả năng thấu hiểu",
+  "old": "Sự kính sợ Đức Giê-hô-va là khởi đầu sự khôn ngoan; Phàm kẻ nào làm theo điều răn Ngài có sự thông hiểu tốt. Sự ngợi khen Ngài còn đến đời đời.",
+  "new": "Sự kính sợ Đức Giê-hô-va là khởi đầu sự khôn ngoan; Phàm kẻ nào giữ theo điều răn Ngài có trí hiểu. Sự ngợi khen Ngài còn đến đời đời."
+ },
+ {
+  "id": "q_wisdom_012",
+  "file": "wisdom.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Châm Ngôn 3:21",
+  "correct": "cẩn thận",
+  "wrong": [
+   "khôn ngoan",
+   "thận trọng",
+   "khéo léo"
+  ],
+  "hint": "Đây là sự phán đoán cẩn thận trong lời nói và hành động",
+  "old": "Con ơi, đừng để nó lìa khỏi mắt con; Hãy gìn giữ sự khôn ngoan thật và sự cẩn thận kỹ.",
+  "new": "Hỡi con, khá gìn giữ sự khôn ngoan thật và sự dẽ dặt, Chớ để nó lìa xa mắt con;"
+ },
+ {
+  "id": "q_wisdom_013",
+  "file": "wisdom.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Châm Ngôn 4:5",
+  "correct": "phán",
+  "wrong": [
+   "tôi",
+   "nói",
+   "khôn ngoan"
+  ],
+  "hint": "Đại từ này chỉ lời của người nói",
+  "old": "Hãy cầu lấy sự khôn ngoan, hãy cầu sự thông sáng; Chớ quên, chớ xây bỏ các lời miệng ta phán.",
+  "new": "Khá cầu lấy sự khôn ngoan, khá cầu lấy sự thông sáng, Chớ quên, chớ xây bỏ các lời của miệng ta;"
+ },
+ {
+  "id": "q_wisdom_018",
+  "file": "wisdom.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Châm Ngôn 13:10",
+  "correct": "nhường",
+  "wrong": [
+   "dạy",
+   "chú ý",
+   "cẩn thận"
+  ],
+  "hint": "Đây là sự hướng dẫn hoặc khuyến nghị",
+  "old": "Nơi nào có kiêu ngạo, nơi đó có sỉ nhục; Nhưng sự khôn ngoan ở với kẻ khiêm nhường mình.",
+  "new": "Sự kiêu ngạo chỉ sanh ra điều cãi lộn; Còn sự khôn ngoan ở với người chịu lời khuyên dạy."
+ },
+ {
+  "id": "q_wisdom_025",
+  "file": "wisdom.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Châm Ngôn 24:3",
+  "correct": "bền",
+  "wrong": [
+   "xây",
+   "an toàn",
+   "hoàn thành"
+  ],
+  "hint": "Điều này có nghĩa là được làm cho vững chắc hoặc ổn định",
+  "old": "Nhờ sự khôn ngoan, cửa nhà được cất lên; Và nhờ sự thông sáng, nó được vững bền.",
+  "new": "Nhờ sự khôn ngoan, cửa nhà được xây cất nên, Và được vững vàng bởi sự thông sáng;"
+ },
+ {
+  "id": "q_wisdom_027",
+  "file": "wisdom.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Truyền Đạo 7:19",
+  "correct": "tước",
+  "wrong": [
+   "lãnh đạo",
+   "vua",
+   "trưởng lão"
+  ],
+  "hint": "Đây là những người có quyền lực",
+  "old": "Sự khôn ngoan làm cho người khôn ngoan mạnh hơn mười quan tước ở trong thành.",
+  "new": "Sự khôn ngoan khiến cho người khôn có sức mạnh hơn là mười kẻ cai trị ở trong thành."
+ },
+ {
+  "id": "q_wisdom_030",
+  "file": "wisdom.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Truyền Đạo 10:10",
+  "correct": "công",
+  "wrong": [
+   "chiến thắng",
+   "kết quả",
+   "lợi ích"
+  ],
+  "hint": "Đây là đạt được điều bạn đặt ra để làm",
+  "old": "Nếu sắt đã lụt mà người ta không mài lưỡi nó, thì phải dùng nhiều sức lực hơn; song sự khôn ngoan có ích dẫn đường nẻo thành công.",
+  "new": "Cái rìu lụt mà không mài lưỡi nó lại, ắt phải rán sức còng nhiều; nhưng sự khôn ngoan có ích đặng dẫn dắt."
+ },
+ {
+  "id": "q_wisdom_031",
+  "file": "wisdom.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Gióp 12:12",
+  "correct": "lâu",
+  "wrong": [
+   "khôn ngoan",
+   "tri thức",
+   "hiểu biết"
+  ],
+  "hint": "Đây là khả năng thấu hiểu",
+  "old": "Sự khôn ngoan há chẳng có nơi người già cả, Và sự thông sáng há chẳng có trong những ngày lâu?",
+  "new": "Người già cả có sự khôn ngoan, Kẻ hưởng trường thọ được điều thông sáng."
+ },
+ {
+  "id": "q_wisdom_038",
+  "file": "wisdom.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Đa-ni-ên 2:21",
+  "correct": "hiểu",
+  "wrong": [
+   "khiêm nhường",
+   "trung tín",
+   "công bình"
+  ],
+  "hint": "Đây là những người có sự phán đoán tốt",
+  "old": "Ngài thay đổi thì giờ và mùa; Ngài truất vua và lập vua; Ngài ban sự khôn ngoan cho kẻ khôn ngoan, và sự thông biết cho kẻ thông hiểu.",
+  "new": "Chính Ngài thay đổi thì giờ và mùa, bỏ và lập các vua; ban sự khôn ngoan cho kẻ khôn ngoan, và sự thông biết cho kẻ tỏ sáng."
+ },
+ {
+  "id": "q_wisdom_040",
+  "file": "wisdom.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Rô-ma 11:33",
+  "correct": "dò",
+  "wrong": [
+   "hiểu",
+   "biết",
+   "tìm"
+  ],
+  "hint": "Điều này có nghĩa là theo dõi hoặc lần theo",
+  "old": "Ôi! sâu nhiệm thay là sự giàu có, khôn ngoan và thông biết của Đức Chúa Trời! Sự phán xét của Ngài nào ai thấu được, đường nẻo của Ngài nào ai dò được!",
+  "new": "Oâi! sâu nhiệm thay là sự giàu có, khôn ngoan và thông biết của Đức Chúa Trời! Sự phán xét của Ngài nào ai thấu được, đường nẻo của Ngài nào ai hiểu được!"
+ },
+ {
+  "id": "q_wisdom_043",
+  "file": "wisdom.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "1 Cô-rinh-tô 2:6",
+  "correct": "quyền",
+  "wrong": [
+   "lãnh đạo",
+   "quyền lực",
+   "khôn ngoan"
+  ],
+  "hint": "Đây là những người có quyền lực",
+  "old": "Chúng tôi giảng sự khôn ngoan giữa những người trọn vẹn, song chẳng phải sự khôn ngoan của đời nầy, cũng không phải của các quan quyền đời nầy, là kẻ sẽ bị hủy diệt.",
+  "new": "Dầu vậy, chúng tôi giảng sự khôn ngoan cho những kẻ trọn vẹn, song chẳng phải sự khôn ngoan thuộc về đời nầy, cũng không phải của các người cai quản đời nầy, là kẻ sẽ bị hư mất."
+ },
+ {
+  "id": "q_wisdom_044",
+  "file": "wisdom.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "1 Cô-rinh-tô 3:19",
+  "correct": "quỷ",
+  "wrong": [
+   "mưu kế",
+   "kế hoạch",
+   "thủ đoạn"
+  ],
+  "hint": "Đây là sự xảo quyệt hoặc lừa dối khéo léo",
+  "old": "Vì sự khôn ngoan đời nầy là sự dại dột trước mặt Đức Chúa Trời. Như có chép rằng: Ấy là Ngài bắt những kẻ khôn ngoan trong chính sự quỷ xảo của họ.",
+  "new": "vì sự khôn ngoan đời nầy trước mặt Đức Chúa Trời là sự dại dột. Như có chép rằng: Aáy là Chúa bắt những kẻ khôn ngoan trong mưu kế họ."
+ },
+ {
+  "id": "q_wisdom_045",
+  "file": "wisdom.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Ê-phê-sô 1:17",
+  "correct": "mặc",
+  "wrong": [
+   "thông hiểu",
+   "tri thức",
+   "hiểu biết"
+  ],
+  "hint": "Đây là sự tiết lộ thiêng liêng về lẽ thật",
+  "old": "Tôi cầu xin Đức Chúa Trời của Đức Chúa Giê-xu Christ chúng ta, là Cha vinh hiển, ban thần trí của sự khôn ngoan và của sự mặc khải cho anh em, để nhận biết Ngài.",
+  "new": "Tôi cầu Đức Chúa Trời của Đức Chúa Jêsus Christ chúng ta, là Cha vinh hiển, ban thần trí của sự khôn sáng và của sự tỏ ra cho anh em, để nhận biết Ngài,"
+ },
+ {
+  "id": "q_wisdom_048",
+  "file": "wisdom.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Cô-lô-se 2:3",
+  "correct": "thức",
+  "wrong": [
+   "thông hiểu",
+   "lẽ thật",
+   "hiểu biết"
+  ],
+  "hint": "Đây là thông tin và sự hiểu biết",
+  "old": "Trong Ngài chứa đựng mọi sự giàu có của khôn ngoan và tri thức.",
+  "new": "mà trong Ngài đã giấu kín mọi sự quí báu về khôn ngoan thông sáng."
+ }
+]

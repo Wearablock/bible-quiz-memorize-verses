@@ -63,7 +63,7 @@
     "verse_ref": "Yesaya 40:31"
   },
   "q_hope_008": {
-    "question": "Lengkapi ayat": 'TUHAN adalah bagianku, kataku dalam hatiku, oleh sebab itu aku berharap kepada-_____.'",
+    "question": "Lengkapi ayat: 'TUHAN adalah bagianku, kataku dalam hatiku, oleh sebab itu aku berharap kepada-_____.'",
     "correct": "Nya",
     "wrong": ["Allah", "Tuhan", "Dia"],
     "hint": "Menunggu dengan sabar",

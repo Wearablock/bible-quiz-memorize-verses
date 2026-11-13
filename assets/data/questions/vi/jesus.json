@@ -1,452 +1,702 @@
 {
   "q_jesus_001": {
-    "question": "Điền vào chỗ trống: 'Vì Đức Chúa Trời yêu thương thế gian đến nỗi đã ban Con Một của Ngài, hầu cho hễ ai tin Con ấy không bị hư mất mà được sự _____ đời đời.'",
+    "question": "Điền vào chỗ trống: 'Vì Đức Chúa Trời yêu thương thế gian, đến nỗi đã ban Con một của Ngài, hầu cho hễ ai tin Con ấy không bị hư mất mà được sự _____ đời đời.'",
     "correct": "sống",
-    "wrong": ["vui mừng", "bình an", "hy vọng"],
+    "wrong": [
+      "vui mừng",
+      "bình an",
+      "hy vọng"
+    ],
     "hint": "Món quà của việc tin vào Chúa Giê-xu",
     "explanation": "Câu nổi tiếng này tóm tắt Tin Lành—tình yêu của Đức Chúa Trời dẫn Ngài ban Con Ngài để chúng ta có sự sống đời đời.",
-    "full_verse": "Vì Đức Chúa Trời yêu thương thế gian đến nỗi đã ban Con Một của Ngài, hầu cho hễ ai tin Con ấy không bị hư mất mà được sự sống đời đời.",
-    "verse_ref": "Giăng 3:16"
+    "full_verse": "Vì Đức Chúa Trời yêu thương thế gian, đến nỗi đã ban Con một của Ngài, hầu cho hễ ai tin Con ấy không bị hư mất mà được sự sống đời đời.",
+    "verse_ref": "Giăng 3:16",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_jesus_002": {
-    "question": "Điền vào chỗ trống: 'Đức Chúa Giê-xu đáp: \"Ta là đường đi, chân lý và sự sống. Không ai đến được với Cha mà không qua _____.\"'",
+    "question": "Điền vào chỗ trống: 'Vậy Đức Chúa Jêsus đáp rằng: _____ là đường đi, lẽ thật, và sự sống; chẳng bởi ta thì không ai được đến cùng Cha.'",
     "correct": "Ta",
-    "wrong": ["đức tin", "ân điển", "sự cầu nguyện"],
+    "wrong": [
+      "đức tin",
+      "ân điển",
+      "sự cầu nguyện"
+    ],
     "hint": "Chúa Giê-xu là con đường duy nhất",
     "explanation": "Chúa Giê-xu tuyên bố chính Ngài là con đường duy nhất đến với Đức Chúa Trời Cha.",
-    "full_verse": "Đức Chúa Giê-xu đáp: 'Ta là đường đi, chân lý và sự sống. Không ai đến được với Cha mà không qua Ta.'",
-    "verse_ref": "Giăng 14:6"
+    "full_verse": "Vậy Đức Chúa Jêsus đáp rằng: Ta là đường đi, lẽ thật, và sự sống; chẳng bởi ta thì không ai được đến cùng Cha.",
+    "verse_ref": "Giăng 14:6",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_jesus_003": {
-    "question": "Điền vào chỗ trống: 'Đức Chúa Giê-xu nói với bà: \"Ta là sự sống lại và sự sống. Người nào tin Ta thì dù có _____, cũng sẽ sống.\"'",
+    "question": "Điền vào chỗ trống: 'Đức Chúa Jêsus phán rằng: Ta là sự sống lại và sự sống; kẻ nào tin ta thì sẽ sống, mặc dầu đã _____ rồi.'",
     "correct": "chết",
-    "wrong": ["ngã", "thất bại", "phạm tội"],
+    "wrong": [
+      "ngã",
+      "thất bại",
+      "phạm tội"
+    ],
     "hint": "Cái chết thể xác không thể ngăn cản tín hữu",
     "explanation": "Chúa Giê-xu tuyên bố rằng Ngài là nguồn của sự sống lại cho tất cả những ai tin.",
-    "full_verse": "Đức Chúa Giê-xu nói với bà: 'Ta là sự sống lại và sự sống. Người nào tin Ta thì dù có chết, cũng sẽ sống.'",
-    "verse_ref": "Giăng 11:25"
+    "full_verse": "Đức Chúa Jêsus phán rằng: Ta là sự sống lại và sự sống; kẻ nào tin ta thì sẽ sống, mặc dầu đã chết rồi.",
+    "verse_ref": "Giăng 11:25",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_jesus_004": {
-    "question": "Điền vào chỗ trống: 'Hỡi những ai mệt mỏi và gánh nặng, hãy đến với Ta, Ta sẽ cho các ngươi được _____.'",
-    "correct": "nghỉ ngơi",
-    "wrong": ["bình an", "hy vọng", "sức mạnh"],
+    "question": "Điền vào chỗ trống: 'Hỡi những kẻ mệt mỏi và gánh nặng, hãy đến cùng ta, ta sẽ cho các ngươi được _____.'",
+    "correct": "yên nghỉ",
+    "wrong": [
+      "bình an",
+      "vui mừng",
+      "no đủ"
+    ],
     "hint": "Sự giải thoát khỏi kiệt sức",
     "explanation": "Chúa Giê-xu mời gọi tất cả những ai mệt mỏi và quá tải đến tìm sự nghỉ ngơi nơi Ngài.",
-    "full_verse": "Hỡi những ai mệt mỏi và gánh nặng, hãy đến với Ta, Ta sẽ cho các ngươi được nghỉ ngơi.",
-    "verse_ref": "Ma-thi-ơ 11:28"
+    "full_verse": "Hỡi những kẻ mệt mỏi và gánh nặng, hãy đến cùng ta, ta sẽ cho các ngươi được yên nghỉ.",
+    "verse_ref": "Ma-thi-ơ 11:28",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_jesus_005": {
-    "question": "Điền vào chỗ trống: 'Khi Đức Chúa Giê-xu lại nói với dân chúng, Ngài phán: \"Ta là ánh sáng của thế gian. Ai theo Ta sẽ không bước đi trong _____.\"'",
-    "correct": "bóng tối",
-    "wrong": ["sợ hãi", "tội lỗi", "xấu hổ"],
+    "question": "Điền vào chỗ trống: 'Ta là sự sáng của thế gian; người nào theo ta, chẳng đi trong nơi _____, nhưng có ánh sáng của sự sống.'",
+    "correct": "tối tăm",
+    "wrong": [
+      "sợ hãi",
+      "tội lỗi",
+      "xấu hổ"
+    ],
     "hint": "Điều ngược lại với ánh sáng",
     "explanation": "Chúa Giê-xu tuyên bố chính Ngài là ánh sáng hướng dẫn các tín hữu ra khỏi bóng tối thuộc linh.",
-    "full_verse": "Khi Đức Chúa Giê-xu lại nói với dân chúng, Ngài phán: 'Ta là ánh sáng của thế gian. Ai theo Ta sẽ không bước đi trong bóng tối, nhưng sẽ có ánh sáng của sự sống.'",
-    "verse_ref": "Giăng 8:12"
+    "full_verse": "Đức Chúa Jêsus lại cất tiếng phán cùng chúng rằng: Ta là sự sáng của thế gian; người nào theo ta, chẳng đi trong nơi tối tăm, nhưng có ánh sáng của sự sống.",
+    "verse_ref": "Giăng 8:12",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_jesus_006": {
-    "question": "Điền vào chỗ trống: 'Ta là người chăn hiền lành. Người chăn hiền lành hy sinh _____ mình vì bầy chiên.'",
-    "correct": "mạng sống",
-    "wrong": ["cây gậy", "cây trượng", "tấm lòng"],
+    "question": "Điền vào chỗ trống: 'Ta là người chăn hiền lành; người chăn hiền lành vì chiên mình phó _____ mình.'",
+    "correct": "sự sống",
+    "wrong": [
+      "cây gậy",
+      "cây trượng",
+      "tấm lòng"
+    ],
     "hint": "Sự hy sinh tối thượng",
     "explanation": "Chúa Giê-xu mô tả chính Ngài như người chăn hy sinh mạng sống vì bầy chiên.",
-    "full_verse": "Ta là người chăn hiền lành. Người chăn hiền lành hy sinh mạng sống mình vì bầy chiên.",
-    "verse_ref": "Giăng 10:11"
+    "full_verse": "Ta là người chăn hiền lành; người chăn hiền lành vì chiên mình phó sự sống mình.",
+    "verse_ref": "Giăng 10:11",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_jesus_007": {
-    "question": "Điền vào chỗ trống: 'Ta là cây nho, các ngươi là nhánh. Nếu ai cứ ở trong Ta và Ta trong người ấy, thì sinh nhiều _____.'",
+    "question": "Điền vào chỗ trống: 'Ai cứ ở trong ta và ta trong họ thì sinh ra lắm _____; vì ngoài ta, các ngươi chẳng làm chi được.'",
     "correct": "trái",
-    "wrong": ["vui mừng", "tình yêu", "hy vọng"],
+    "wrong": [
+      "vui mừng",
+      "tình yêu",
+      "hy vọng"
+    ],
     "hint": "Điều mọc trên nhánh cây",
     "explanation": "Chúa Giê-xu sử dụng hình ảnh cây nho để dạy về việc ở trong Ngài để sinh trái thuộc linh.",
-    "full_verse": "Ta là cây nho, các ngươi là nhánh. Nếu ai cứ ở trong Ta và Ta trong người ấy, thì sinh nhiều trái; vì ngoài Ta, các ngươi không làm chi được.",
-    "verse_ref": "Giăng 15:5"
+    "full_verse": "Ta là gốc nho, các ngươi là nhánh. Ai cứ ở trong ta và ta trong họ thì sinh ra lắm trái; vì ngoài ta, các ngươi chẳng làm chi được.",
+    "verse_ref": "Giăng 15:5",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_jesus_008": {
-    "question": "Điền vào chỗ trống: 'Và dạy họ giữ tất cả những điều Ta đã truyền cho các ngươi. Và nầy, Ta ở với các ngươi luôn cho đến tận thế _____.'",
-    "correct": "này",
-    "wrong": ["gian", "đời", "kỳ"],
+    "question": "Điền vào chỗ trống: 'và dạy họ giữ hết cả mọi điều mà ta đã truyền cho các ngươi. Và nầy, ta thường ở cùng các ngươi luôn cho đến _____.'",
+    "correct": "tận thế",
+    "wrong": [
+      "trọn đời",
+      "cuối năm",
+      "sáng mai"
+    ],
     "hint": "Cho đến hết thời đại này",
     "explanation": "Chúa Giê-xu hứa sự hiện diện liên tục với các môn đồ cho đến tận thế.",
-    "full_verse": "Và dạy họ giữ tất cả những điều Ta đã truyền cho các ngươi. Và nầy, Ta ở với các ngươi luôn cho đến tận thế này.",
-    "verse_ref": "Ma-thi-ơ 28:20"
+    "full_verse": "và dạy họ giữ hết cả mọi điều mà ta đã truyền cho các ngươi. Và nầy, ta thường ở cùng các ngươi luôn cho đến tận thế.",
+    "verse_ref": "Ma-thi-ơ 28:20",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_jesus_009": {
-    "question": "Điền vào chỗ trống: 'Ngôi Lời đã trở nên xác thịt, ở giữa chúng ta. Chúng ta đã ngắm xem vinh hiển của Ngài, thật như vinh hiển của Con Một đến từ _____.'",
+    "question": "Điền vào chỗ trống: 'Ngôi Lời đã trở nên xác thịt, ở giữa chúng ta, đầy ơn và lẽ thật; chúng ta đã ngắm xem sự vinh hiển của Ngài, thật như vinh hiển của Con một đến từ nơi _____.'",
     "correct": "Cha",
-    "wrong": ["thiên đàng", "Đức Chúa Trời", "trên cao"],
+    "wrong": [
+      "thiên đàng",
+      "Đức Chúa Trời",
+      "trên cao"
+    ],
     "hint": "Chúa Giê-xu đến từ Ngài",
     "explanation": "Giăng tuyên bố rằng Chúa Giê-xu, Ngôi Lời, đã trở nên người và bày tỏ vinh hiển của Cha.",
-    "full_verse": "Ngôi Lời đã trở nên xác thịt, ở giữa chúng ta, đầy ơn và lẽ thật. Chúng ta đã ngắm xem vinh hiển của Ngài, thật như vinh hiển của Con Một đến từ Cha.",
-    "verse_ref": "Giăng 1:14"
+    "full_verse": "Ngôi Lời đã trở nên xác thịt, ở giữa chúng ta, đầy ơn và lẽ thật; chúng ta đã ngắm xem sự vinh hiển của Ngài, thật như vinh hiển của Con một đến từ nơi Cha.",
+    "verse_ref": "Giăng 1:14",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_jesus_010": {
     "question": "Điền vào chỗ trống: 'Ta với Cha là _____.'",
     "correct": "một",
-    "wrong": ["hiệp nhất", "cùng nhau", "bằng nhau"],
+    "wrong": [
+      "hiệp nhất",
+      "cùng nhau",
+      "bằng nhau"
+    ],
     "hint": "Sự hiệp nhất của Chúa Giê-xu và Cha",
     "explanation": "Chúa Giê-xu tuyên bố sự hiệp nhất với Đức Chúa Trời Cha, khẳng định thần tính của Ngài.",
     "full_verse": "Ta với Cha là một.",
-    "verse_ref": "Giăng 10:30"
+    "verse_ref": "Giăng 10:30",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_jesus_011": {
-    "question": "Điền vào chỗ trống: 'Si-môn Phi-e-rơ thưa: \"Thầy là Đấng Christ, Con Đức Chúa Trời _____.'\"",
+    "question": "Điền vào chỗ trống: 'Si-môn Phi-e-rơ thưa rằng: Chúa là Đấng Christ, con Đức Chúa Trời _____.'",
     "correct": "hằng sống",
-    "wrong": ["Chúa", "Cha", "Vua"],
+    "wrong": [
+      "Chúa",
+      "Cha",
+      "Vua"
+    ],
     "hint": "Phi-e-rơ xưng nhận danh tính thiêng liêng của Chúa Giê-xu",
     "explanation": "Lời xưng nhận của Phi-e-rơ thừa nhận Chúa Giê-xu vừa là Đấng Mê-si vừa là Con Đức Chúa Trời.",
-    "full_verse": "Si-môn Phi-e-rơ thưa: 'Thầy là Đấng Christ, Con Đức Chúa Trời hằng sống.'",
-    "verse_ref": "Ma-thi-ơ 16:16"
+    "full_verse": "Si-môn Phi-e-rơ thưa rằng: Chúa là Đấng Christ, con Đức Chúa Trời hằng sống.",
+    "verse_ref": "Ma-thi-ơ 16:16",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_jesus_012": {
-    "question": "Điền vào chỗ trống: 'Con là hình ảnh của Đức Chúa Trời không thấy được, là Đấng sinh ra đầu tiên trên toàn thể _____.'",
-    "correct": "tạo vật",
-    "wrong": ["muôn vật", "tạo hóa", "sinh vật"],
-    "hint": "Mọi thứ được tạo dựng",
+    "question": "Điền vào chỗ trống: 'Ấy chính Ngài là _____ của Đức Chúa Trời không thấy được, là Đấng sanh ra đầu hết thảy mọi vật dựng nên.'",
+    "correct": "hình ảnh",
+    "wrong": [
+      "tôi tớ",
+      "sứ giả",
+      "tiếng nói"
+    ],
+    "hint": "Ngài phản chiếu Đức Chúa Trời vô hình",
     "explanation": "Phao-lô tuyên bố rằng Chúa Giê-xu là hình ảnh hữu hình của Đức Chúa Trời vô hình.",
-    "full_verse": "Con là hình ảnh của Đức Chúa Trời không thấy được, là Đấng sinh ra đầu tiên trên toàn thể tạo vật.",
-    "verse_ref": "Cô-lô-se 1:15"
+    "full_verse": "Ấy chính Ngài là hình ảnh của Đức Chúa Trời không thấy được, là Đấng sanh ra đầu hết thảy mọi vật dựng nên.",
+    "verse_ref": "Cô-lô-se 1:15",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_jesus_013": {
-    "question": "Điền vào chỗ trống: 'Ngài vốn có hình Đức Chúa Trời, song chẳng coi sự bình đẳng với Đức Chúa Trời là điều phải nắm giữ; nhưng đã tự làm trống mình đi, lấy hình của một _____ mà ra.'",
+    "question": "Điền vào chỗ trống: 'Ngài vốn có hình Đức Chúa Trời, song chẳng coi sự bình đẳng mình với Đức Chúa Trời là sự nên nắm giữ; chính Ngài đã tự bỏ mình đi, lấy hình _____ và trở nên giống như loài người;'",
     "correct": "tôi tớ",
-    "wrong": ["người", "con người", "nô lệ"],
+    "wrong": [
+      "người",
+      "con người",
+      "nô lệ"
+    ],
     "hint": "Chúa Giê-xu hạ mình xuống vai trò này",
     "explanation": "Phao-lô mô tả sự khiêm nhường của Chúa Giê-xu khi rời bỏ vinh hiển thiêng liêng để trở thành tôi tớ.",
-    "full_verse": "Ngài vốn có hình Đức Chúa Trời, song chẳng coi sự bình đẳng với Đức Chúa Trời là điều phải nắm giữ; nhưng đã tự làm trống mình đi, lấy hình của một tôi tớ mà ra, trở nên giống như loài người.",
-    "verse_ref": "Phi-líp 2:6-7"
+    "full_verse": "Ngài vốn có hình Đức Chúa Trời, song chẳng coi sự bình đẳng mình với Đức Chúa Trời là sự nên nắm giữ; chính Ngài đã tự bỏ mình đi, lấy hình tôi tớ và trở nên giống như loài người;",
+    "verse_ref": "Phi-líp 2:6-7",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_jesus_014": {
-    "question": "Điền vào chỗ trống: 'Con là phản ảnh vinh hiển của Đức Chúa Trời và là hình ảnh trung thực của bản thể Ngài, nâng đỡ muôn vật bằng _____ quyền năng của Ngài.'",
+    "question": "Điền vào chỗ trống: 'Con là sự chói sáng của sự vinh hiển Đức Chúa Trời và hình bóng của bản thể Ngài, lấy _____ có quyền phép Ngài nâng đỡ muôn vật; sau khi Con làm xong sự sạch tội, bèn ngồi bên hữu Đấng tôn nghiêm ở trong nơi rất cao,'",
     "correct": "lời",
-    "wrong": ["tay", "ý muốn", "sức mạnh"],
+    "wrong": [
+      "tay",
+      "ý muốn",
+      "sức mạnh"
+    ],
     "hint": "Cách Chúa Giê-xu nâng đỡ muôn vật",
     "explanation": "Tác giả Hê-bơ-rơ mô tả Chúa Giê-xu là sự mặc khải hoàn hảo của Đức Chúa Trời.",
-    "full_verse": "Con là phản ảnh vinh hiển của Đức Chúa Trời và là hình ảnh trung thực của bản thể Ngài, nâng đỡ muôn vật bằng lời quyền năng của Ngài.",
-    "verse_ref": "Hê-bơ-rơ 1:3"
+    "full_verse": "Con là sự chói sáng của sự vinh hiển Đức Chúa Trời và hình bóng của bản thể Ngài, lấy lời có quyền phép Ngài nâng đỡ muôn vật; sau khi Con làm xong sự sạch tội, bèn ngồi bên hữu Đấng tôn nghiêm ở trong nơi rất cao,",
+    "verse_ref": "Hê-bơ-rơ 1:3",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_jesus_015": {
-    "question": "Điền vào chỗ trống: 'Vì trong Đấng Christ, tất cả sự đầy trọn của thần _____ ngự trong thân thể.'",
-    "correct": "tính",
-    "wrong": ["Đức Chúa Trời", "Thánh Linh", "Cha"],
+    "question": "Điền vào chỗ trống: 'Vì sự đầy dẫy của _____ Đức Chúa Trời thảy đều ở trong Đấng ấy như có hình.'",
+    "correct": "bản tánh",
+    "wrong": [
+      "quyền phép",
+      "vinh hiển",
+      "ân điển"
+    ],
     "hint": "Bản chất thiêng liêng trọn vẹn",
     "explanation": "Phao-lô tuyên bố rằng bản chất trọn vẹn của Đức Chúa Trời ngự trong thân thể vật lý của Đấng Christ.",
-    "full_verse": "Vì trong Đấng Christ, tất cả sự đầy trọn của thần tính ngự trong thân thể.",
-    "verse_ref": "Cô-lô-se 2:9"
+    "full_verse": "Vì sự đầy dẫy của bản tánh Đức Chúa Trời thảy đều ở trong Đấng ấy như có hình.",
+    "verse_ref": "Cô-lô-se 2:9",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_jesus_016": {
-    "question": "Điền vào chỗ trống: 'Ban đầu có Ngôi Lời, Ngôi Lời ở với Đức Chúa Trời, và Ngôi Lời là _____.'",
+    "question": "Điền vào chỗ trống: 'Ban đầu có Ngôi Lời, Ngôi Lời ở cùng Đức Chúa Trời, và Ngôi Lời là _____.'",
     "correct": "Đức Chúa Trời",
-    "wrong": ["thiêng liêng", "thánh", "đời đời"],
+    "wrong": [
+      "thiêng liêng",
+      "thánh",
+      "đời đời"
+    ],
     "hint": "Danh tính của Ngôi Lời",
     "explanation": "Giăng tuyên bố rằng Chúa Giê-xu, Ngôi Lời, vừa ở với Đức Chúa Trời vừa là Đức Chúa Trời từ ban đầu.",
-    "full_verse": "Ban đầu có Ngôi Lời, Ngôi Lời ở với Đức Chúa Trời, và Ngôi Lời là Đức Chúa Trời.",
-    "verse_ref": "Giăng 1:1"
+    "full_verse": "Ban đầu có Ngôi Lời, Ngôi Lời ở cùng Đức Chúa Trời, và Ngôi Lời là Đức Chúa Trời.",
+    "verse_ref": "Giăng 1:1",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_jesus_017": {
-    "question": "Điền vào chỗ trống: 'Đức Chúa Giê-xu tuyên bố: \"Ta là bánh của sự sống. Ai đến với Ta sẽ không hề đói, và ai tin Ta sẽ không hề _____.\"'",
+    "question": "Điền vào chỗ trống: 'Đức Chúa Jêsus phán rằng: Ta là bánh của sự sống; ai đến cùng ta chẳng hề đói, và ai tin ta chẳng hề _____.'",
     "correct": "khát",
-    "wrong": ["trống rỗng", "thiếu thốn", "cần"],
+    "wrong": [
+      "trống rỗng",
+      "thiếu thốn",
+      "cần"
+    ],
     "hint": "Điều ngược lại với đói",
     "explanation": "Chúa Giê-xu tuyên bố chính Ngài là bánh thuộc linh thỏa mãn mọi đói khát.",
-    "full_verse": "Đức Chúa Giê-xu tuyên bố: 'Ta là bánh của sự sống. Ai đến với Ta sẽ không hề đói, và ai tin Ta sẽ không hề khát.'",
-    "verse_ref": "Giăng 6:35"
+    "full_verse": "Đức Chúa Jêsus phán rằng: Ta là bánh của sự sống; ai đến cùng ta chẳng hề đói, và ai tin ta chẳng hề khát.",
+    "verse_ref": "Giăng 6:35",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_jesus_018": {
-    "question": "Điền vào chỗ trống: 'Ta là cửa; ai qua Ta mà vào sẽ được cứu. Người ấy sẽ vào ra và tìm được _____.'",
+    "question": "Điền vào chỗ trống: 'Ta là cái cửa: nếu ai bởi ta mà vào, thì sẽ được cứu rỗi; họ sẽ vào ra và gặp _____.'",
     "correct": "đồng cỏ",
-    "wrong": ["nghỉ ngơi", "bình an", "sự sống"],
+    "wrong": [
+      "nghỉ ngơi",
+      "bình an",
+      "sự sống"
+    ],
     "hint": "Điều chiên tìm thấy trên đồng",
     "explanation": "Chúa Giê-xu mô tả chính Ngài là cửa mà qua đó người ta tìm được sự cứu rỗi và sự chu cấp.",
-    "full_verse": "Ta là cửa; ai qua Ta mà vào sẽ được cứu. Người ấy sẽ vào ra và tìm được đồng cỏ.",
-    "verse_ref": "Giăng 10:9"
+    "full_verse": "Ta là cái cửa: nếu ai bởi ta mà vào, thì sẽ được cứu rỗi; họ sẽ vào ra và gặp đồng cỏ.",
+    "verse_ref": "Giăng 10:9",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_jesus_019": {
-    "question": "Điền vào chỗ trống: 'Đức Chúa Giê-xu đáp: \"Phi-líp ơi, Ta ở với các ngươi bấy lâu mà ngươi không biết Ta sao? Ai đã thấy Ta tức là đã thấy _____.\"'",
+    "question": "Điền vào chỗ trống: 'Đức Chúa Jêsus đáp rằng: Hỡi Phi-líp, ta ở cùng các ngươi đã lâu thay, mà ngươi chưa biết ta! Ai đã thấy ta, tức là đã thấy _____. Sao ngươi lại nói rằng: Xin chỉ Cha cho chúng tôi?'",
     "correct": "Cha",
-    "wrong": ["Đức Chúa Trời", "lẽ thật", "ánh sáng"],
+    "wrong": [
+      "Đức Chúa Trời",
+      "lẽ thật",
+      "ánh sáng"
+    ],
     "hint": "Chúa Giê-xu bày tỏ người này",
     "explanation": "Chúa Giê-xu nói với Phi-líp rằng thấy Ngài tức là thấy Đức Chúa Trời Cha.",
-    "full_verse": "Đức Chúa Giê-xu đáp: 'Phi-líp ơi, Ta ở với các ngươi bấy lâu mà ngươi không biết Ta sao? Ai đã thấy Ta tức là đã thấy Cha. Sao ngươi lại nói: \"Xin chỉ Cha cho chúng con\"?'",
-    "verse_ref": "Giăng 14:9"
+    "full_verse": "Đức Chúa Jêsus đáp rằng: Hỡi Phi-líp, ta ở cùng các ngươi đã lâu thay, mà ngươi chưa biết ta! Ai đã thấy ta, tức là đã thấy Cha. Sao ngươi lại nói rằng: Xin chỉ Cha cho chúng tôi?",
+    "verse_ref": "Giăng 14:9",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_jesus_020": {
-    "question": "Điền vào chỗ trống: 'Vì Con Người đã đến để tìm và cứu kẻ _____.'",
-    "correct": "hư mất",
-    "wrong": ["thế gian", "tội nhân", "tan vỡ"],
+    "question": "Điền vào chỗ trống: 'Bởi Con người đã đến tìm và cứu kẻ _____.'",
+    "correct": "bị mất",
+    "wrong": [
+      "nghèo khó",
+      "bịnh hoạn",
+      "yếu đuối"
+    ],
     "hint": "Những người đã đi lạc",
     "explanation": "Chúa Giê-xu tóm tắt sứ mạng của Ngài là tìm và cứu những người hư mất.",
-    "full_verse": "Vì Con Người đã đến để tìm và cứu kẻ hư mất.",
-    "verse_ref": "Lu-ca 19:10"
+    "full_verse": "Bởi Con người đã đến tìm và cứu kẻ bị mất.",
+    "verse_ref": "Lu-ca 19:10",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_jesus_021": {
-    "question": "Điền vào chỗ trống: 'Ma-ri sẽ sinh một con trai, ngươi phải đặt tên là Giê-xu, vì chính con ấy sẽ cứu dân mình khỏi _____ họ.'",
+    "question": "Điền vào chỗ trống: 'Người sẽ sanh một trai, ngươi khá đặt tên là Jêsus, vì chính con trai ấy sẽ cứu dân mình ra khỏi _____.'",
     "correct": "tội",
-    "wrong": ["kẻ thù", "khó khăn", "nỗi sợ"],
+    "wrong": [
+      "kẻ thù",
+      "khó khăn",
+      "nỗi sợ"
+    ],
     "hint": "Điều Chúa Giê-xu cứu chúng ta khỏi",
     "explanation": "Thiên sứ giải thích rằng tên Giê-xu phản ánh sứ mạng cứu khỏi tội lỗi của Ngài.",
-    "full_verse": "Ma-ri sẽ sinh một con trai, ngươi phải đặt tên là Giê-xu, vì chính con ấy sẽ cứu dân mình khỏi tội họ.",
-    "verse_ref": "Ma-thi-ơ 1:21"
+    "full_verse": "Người sẽ sanh một trai, ngươi khá đặt tên là Jêsus, vì chính con trai ấy sẽ cứu dân mình ra khỏi tội.",
+    "verse_ref": "Ma-thi-ơ 1:21",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_jesus_022": {
-    "question": "Điền vào chỗ trống: 'Vì hôm nay trong thành Đa-vít, một Đấng Cứu Thế đã sinh ra cho các ngươi; Ngài là Đấng Christ, là _____.'",
+    "question": "Điền vào chỗ trống: 'ấy là hôm nay tại thành Đa-vít đã sanh cho các ngươi một Đấng Cứu thế, là Christ, là _____.'",
     "correct": "Chúa",
-    "wrong": ["Vua", "Đấng Christ", "Con"],
+    "wrong": [
+      "Vua",
+      "Đấng Christ",
+      "Con"
+    ],
     "hint": "Một danh xưng quyền bính",
     "explanation": "Thiên sứ công bố sự ra đời của Chúa Giê-xu với ba danh xưng: Cứu Chúa, Đấng Christ, và Chúa.",
-    "full_verse": "Vì hôm nay trong thành Đa-vít, một Đấng Cứu Thế đã sinh ra cho các ngươi; Ngài là Đấng Christ, là Chúa.",
-    "verse_ref": "Lu-ca 2:11"
+    "full_verse": "ấy là hôm nay tại thành Đa-vít đã sanh cho các ngươi một Đấng Cứu thế, là Christ, là Chúa.",
+    "verse_ref": "Lu-ca 2:11",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_jesus_023": {
-    "question": "Điền vào chỗ trống: 'Nhưng các việc này được ghi chép để anh chị em tin rằng Đức Chúa Giê-xu là Đấng Christ, Con Đức Chúa Trời, và để khi tin, anh chị em có _____ trong danh Ngài.'",
+    "question": "Điền vào chỗ trống: 'Nhưng các việc nầy đã chép, để cho các ngươi tin rằng Đức Chúa Jêsus là Đấng Christ, tức là Con Đức Chúa Trời, và để khi các ngươi tin, thì nhờ danh Ngài mà được _____.'",
     "correct": "sự sống",
-    "wrong": ["hy vọng", "đức tin", "vui mừng"],
+    "wrong": [
+      "hy vọng",
+      "đức tin",
+      "vui mừng"
+    ],
     "hint": "Mục đích của Tin Lành Giăng",
     "explanation": "Giăng nói mục đích của ông: để người đọc tin vào Chúa Giê-xu và có sự sống.",
-    "full_verse": "Nhưng các việc này được ghi chép để anh chị em tin rằng Đức Chúa Giê-xu là Đấng Christ, Con Đức Chúa Trời, và để khi tin, anh chị em có sự sống trong danh Ngài.",
-    "verse_ref": "Giăng 20:31"
+    "full_verse": "Nhưng các việc nầy đã chép, để cho các ngươi tin rằng Đức Chúa Jêsus là Đấng Christ, tức là Con Đức Chúa Trời, và để khi các ngươi tin, thì nhờ danh Ngài mà được sự sống.",
+    "verse_ref": "Giăng 20:31",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_jesus_024": {
-    "question": "Điền vào chỗ trống: 'Chẳng có sự cứu rỗi trong đấng nào khác, vì dưới trời không có danh nào khác ban cho loài người để chúng ta phải nhờ đó mà được _____.'",
+    "question": "Điền vào chỗ trống: 'Chẳng có sự cứu rỗi trong đấng nào khác; vì ở dưới trời, chẳng có danh nào khác ban cho loài người, để chúng ta phải nhờ đó mà được _____.'",
     "correct": "cứu",
-    "wrong": ["chữa lành", "ban phước", "tha thứ"],
+    "wrong": [
+      "chữa lành",
+      "ban phước",
+      "tha thứ"
+    ],
     "hint": "Điều danh Chúa Giê-xu mang lại",
     "explanation": "Phi-e-rơ tuyên bố rằng sự cứu rỗi chỉ có qua danh Chúa Giê-xu.",
-    "full_verse": "Chẳng có sự cứu rỗi trong đấng nào khác, vì dưới trời không có danh nào khác ban cho loài người để chúng ta phải nhờ đó mà được cứu.",
-    "verse_ref": "Công Vụ 4:12"
+    "full_verse": "Chẳng có sự cứu rỗi trong đấng nào khác; vì ở dưới trời, chẳng có danh nào khác ban cho loài người, để chúng ta phải nhờ đó mà được cứu.",
+    "verse_ref": "Công Vụ 4:12",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_jesus_025": {
-    "question": "Điền vào chỗ trống: 'Nhưng Đức Chúa Trời bày tỏ tình yêu của Ngài đối với chúng ta trong điều này: Khi chúng ta còn là tội nhân, Đấng Christ đã _____ vì chúng ta.'",
+    "question": "Điền vào chỗ trống: 'Nhưng Đức Chúa Trời tỏ lòng yêu thương Ngài đối với chúng ta, khi chúng ta còn là người có tội, thì Đấng Christ vì chúng ta chịu _____.'",
     "correct": "chết",
-    "wrong": ["đến", "sống", "chịu khổ"],
+    "wrong": [
+      "đến",
+      "sống",
+      "chịu khổ"
+    ],
     "hint": "Sự hy sinh tối thượng của Đấng Christ",
     "explanation": "Phao-lô nhấn mạnh rằng Đấng Christ đã chết vì chúng ta khi chúng ta còn trong tội lỗi.",
-    "full_verse": "Nhưng Đức Chúa Trời bày tỏ tình yêu của Ngài đối với chúng ta trong điều này: Khi chúng ta còn là tội nhân, Đấng Christ đã chết vì chúng ta.",
-    "verse_ref": "Rô-ma 5:8"
+    "full_verse": "Nhưng Đức Chúa Trời tỏ lòng yêu thương Ngài đối với chúng ta, khi chúng ta còn là người có tội, thì Đấng Christ vì chúng ta chịu chết.",
+    "verse_ref": "Rô-ma 5:8",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_jesus_026": {
-    "question": "Điền vào chỗ trống: 'Vì chỉ có một Đức Chúa Trời và một Đấng Trung Bảo giữa Đức Chúa Trời và loài người, là Đức Chúa Giê-xu _____.'",
+    "question": "Điền vào chỗ trống: 'Vì chỉ có một Đức Chúa Trời, và chỉ có một Đấng Trung bảo ở giữa Đức Chúa Trời và loài người, tức là Đức Chúa Jêsus _____, là người;'",
     "correct": "Christ",
-    "wrong": ["Chúa", "Cứu Chúa", "Mê-si-a"],
+    "wrong": [
+      "Chúa",
+      "Cứu Chúa",
+      "Mê-si-a"
+    ],
     "hint": "Tên của Đấng Trung Bảo",
     "explanation": "Phao-lô tuyên bố rằng Chúa Giê-xu là Đấng Trung Bảo duy nhất giữa Đức Chúa Trời và loài người.",
-    "full_verse": "Vì chỉ có một Đức Chúa Trời và một Đấng Trung Bảo giữa Đức Chúa Trời và loài người, là Đức Chúa Giê-xu Christ.",
-    "verse_ref": "1 Ti-mô-thê 2:5"
+    "full_verse": "Vì chỉ có một Đức Chúa Trời, và chỉ có một Đấng Trung bảo ở giữa Đức Chúa Trời và loài người, tức là Đức Chúa Jêsus Christ, là người;",
+    "verse_ref": "1 Ti-mô-thê 2:5",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_jesus_027": {
-    "question": "Điền vào chỗ trống: 'Vì chúng ta không có một thầy tế lễ thượng phẩm không thể cảm thông sự yếu đuối của chúng ta, nhưng có một vị đã bị cám dỗ đủ mọi cách như chúng ta, song không hề phạm _____.'",
+    "question": "Điền vào chỗ trống: 'Vì chúng ta không có thầy tế lễ thượng phẩm chẳng có thể cảm thương sự yếu đuối chúng ta, bèn có một thầy tế lễ bị thử thách trong mọi việc cũng như chúng ta, song chẳng phạm _____.'",
     "correct": "tội",
-    "wrong": ["ngã", "thất bại", "nhượng bộ"],
+    "wrong": [
+      "ngã",
+      "thất bại",
+      "nhượng bộ"
+    ],
     "hint": "Chúa Giê-xu vẫn không có điều này",
     "explanation": "Tác giả Hê-bơ-rơ giải thích rằng Chúa Giê-xu bị cám dỗ nhưng vẫn không phạm tội.",
-    "full_verse": "Vì chúng ta không có một thầy tế lễ thượng phẩm không thể cảm thông sự yếu đuối của chúng ta, nhưng có một vị đã bị cám dỗ đủ mọi cách như chúng ta, song không hề phạm tội.",
-    "verse_ref": "Hê-bơ-rơ 4:15"
+    "full_verse": "Vì chúng ta không có thầy tế lễ thượng phẩm chẳng có thể cảm thương sự yếu đuối chúng ta, bèn có một thầy tế lễ bị thử thách trong mọi việc cũng như chúng ta, song chẳng phạm tội.",
+    "verse_ref": "Hê-bơ-rơ 4:15",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_jesus_028": {
-    "question": "Điền vào chỗ trống: 'Hãy nhìn xem Đức Chúa Giê-xu, Đấng khởi đầu và hoàn tất đức tin. Vì niềm vui đặt trước mặt Ngài, Ngài đã chịu thập tự giá, coi thường sự sỉ nhục, và ngồi bên phải _____ của Đức Chúa Trời.'",
+    "question": "Điền vào chỗ trống: 'nhìn xem Đức Chúa Jêsus, là cội rễ và cuối cùng của đức tin, tức là Đấng vì sự vui mừng đã đặt trước mặt mình, chịu lấy thập tự giá, khinh điều sỉ nhục, và hiện nay ngồi bên hữu _____ Đức Chúa Trời.'",
     "correct": "ngai",
-    "wrong": ["vinh hiển", "sự hiện diện", "uy nghi"],
+    "wrong": [
+      "vinh hiển",
+      "sự hiện diện",
+      "uy nghi"
+    ],
     "hint": "Nơi Chúa Giê-xu hiện đang ngồi",
     "explanation": "Chúa Giê-xu chịu đựng thập tự giá và hiện đang ngồi bên phải ngai Đức Chúa Trời trong vinh hiển.",
-    "full_verse": "Hãy nhìn xem Đức Chúa Giê-xu, Đấng khởi đầu và hoàn tất đức tin. Vì niềm vui đặt trước mặt Ngài, Ngài đã chịu thập tự giá, coi thường sự sỉ nhục, và ngồi bên phải ngai của Đức Chúa Trời.",
-    "verse_ref": "Hê-bơ-rơ 12:2"
+    "full_verse": "nhìn xem Đức Chúa Jêsus, là cội rễ và cuối cùng của đức tin, tức là Đấng vì sự vui mừng đã đặt trước mặt mình, chịu lấy thập tự giá, khinh điều sỉ nhục, và hiện nay ngồi bên hữu ngai Đức Chúa Trời.",
+    "verse_ref": "Hê-bơ-rơ 12:2",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_jesus_029": {
-    "question": "Điền vào chỗ trống: '\"Ta là An-pha và Ô-mê-ga,\" Chúa là Đức Chúa Trời phán, \"Đấng hiện có, đã có và còn đến, là Đấng Toàn _____.\"'",
-    "correct": "Năng",
-    "wrong": ["Thánh", "Cao", "Vô Hạn"],
+    "question": "Điền vào chỗ trống: 'Chúa là Đức Chúa Trời, Đấng Hiện Có, Đã Có, Và Còn Đến, là Đấng Toàn _____, phán rằng: Ta là An-pha và Ô-mê-ga.'",
+    "correct": "năng",
+    "wrong": [
+      "Thánh",
+      "Cao",
+      "Vô Hạn"
+    ],
     "hint": "Một danh xưng nhấn mạnh quyền năng của Đức Chúa Trời",
     "explanation": "Đức Chúa Trời tuyên bố chính Ngài là khởi đầu và kết thúc, Đấng Toàn Năng.",
-    "full_verse": "'Ta là An-pha và Ô-mê-ga,' Chúa là Đức Chúa Trời phán, 'Đấng hiện có, đã có và còn đến, là Đấng Toàn Năng.'",
-    "verse_ref": "Khải Huyền 1:8"
+    "full_verse": "Chúa là Đức Chúa Trời, Đấng Hiện Có, Đã Có, Và Còn Đến, là Đấng Toàn năng, phán rằng: Ta là An-pha và Ô-mê-ga.",
+    "verse_ref": "Khải Huyền 1:8",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_jesus_030": {
-    "question": "Điền vào chỗ trống: 'Ta là An-pha và Ô-mê-ga, Đầu Tiên và Cuối Cùng, Khởi Đầu và _____ Cùng.'",
-    "correct": "Cuối",
-    "wrong": ["Hoàn Tất", "Kết Thúc", "Chung"],
-    "hint": "Điều ngược lại với khởi đầu",
+    "question": "Điền vào chỗ trống: 'Ta là An-pha và Ô-mê-ga, là thứ nhất và là _____, là đầu và là rốt.'",
+    "correct": "sau chót",
+    "wrong": [
+      "trọn vẹn",
+      "ở giữa",
+      "thánh khiết"
+    ],
+    "hint": "Điều ngược lại với thứ nhất",
     "explanation": "Chúa Giê-xu sử dụng ba cặp từ song song để tuyên bố bản tính đời đời của Ngài.",
-    "full_verse": "Ta là An-pha và Ô-mê-ga, Đầu Tiên và Cuối Cùng, Khởi Đầu và Cuối Cùng.",
-    "verse_ref": "Khải Huyền 22:13"
+    "full_verse": "Ta là An-pha và Ô-mê-ga, là thứ nhất và là sau chót, là đầu và là rốt.",
+    "verse_ref": "Khải Huyền 22:13",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_jesus_031": {
-    "question": "Điền vào chỗ trống: '\"Thật vậy, thật vậy, Ta nói cùng các ngươi,\" Đức Chúa Giê-xu đáp, \"trước khi Áp-ra-ham sinh ra, Ta _____!\"'",
-    "correct": "hiện hữu",
-    "wrong": ["đã có", "tồn tại", "sống"],
-    "hint": "Chúa Giê-xu sử dụng danh giao ước của Đức Chúa Trời",
+    "question": "Điền vào chỗ trống: 'Đức Chúa Jêsus đáp rằng: Quả thật, quả thật, ta nói cùng các ngươi, trước khi chưa có Áp-ra-ham, _____.'",
+    "correct": "đã có ta",
+    "wrong": [
+      "chưa có ta",
+      "sẽ có ta",
+      "không có ta"
+    ],
+    "hint": "Chúa Giê-xu tuyên bố sự hiện hữu đời đời",
     "explanation": "Chúa Giê-xu tuyên bố sự tồn tại đời đời của Ngài bằng danh thiêng liêng 'Ta hiện hữu.'",
-    "full_verse": "'Thật vậy, thật vậy, Ta nói cùng các ngươi,' Đức Chúa Giê-xu đáp, 'trước khi Áp-ra-ham sinh ra, Ta hiện hữu!'",
-    "verse_ref": "Giăng 8:58"
+    "full_verse": "Đức Chúa Jêsus đáp rằng: Quả thật, quả thật, ta nói cùng các ngươi, trước khi chưa có Áp-ra-ham, đã có ta.",
+    "verse_ref": "Giăng 8:58",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_jesus_032": {
-    "question": "Điền vào chỗ trống: 'Đức Chúa Giê-xu đến gần và phán với họ: \"Tất cả quyền năng trên trời dưới đất đã giao cho _____.'\"",
-    "correct": "Ta",
-    "wrong": ["các ngươi", "chúng ta", "họ"],
+    "question": "Điền vào chỗ trống: 'Đức Chúa Jêsus đến gần, phán cùng môn đồ như vầy: Hết cả quyền phép ở trên trời và dưới đất đã giao cho _____.'",
+    "correct": "ta",
+    "wrong": [
+      "các ngươi",
+      "chúng ta",
+      "họ"
+    ],
     "hint": "Chúa Giê-xu nói về chính Ngài",
     "explanation": "Chúa Giê-xu phục sinh tuyên bố rằng Ngài đã nhận tất cả quyền năng trên trời và dưới đất.",
-    "full_verse": "Đức Chúa Giê-xu đến gần và phán với họ: 'Tất cả quyền năng trên trời dưới đất đã giao cho Ta.'",
-    "verse_ref": "Ma-thi-ơ 28:18"
+    "full_verse": "Đức Chúa Jêsus đến gần, phán cùng môn đồ như vầy: Hết cả quyền phép ở trên trời và dưới đất đã giao cho ta.",
+    "verse_ref": "Ma-thi-ơ 28:18",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_jesus_033": {
-    "question": "Điền vào chỗ trống: 'Vả, sự sống đời đời là nhìn biết Cha, tức là Đức Chúa Trời có một và thật, cùng Đức Chúa Giê-xu Christ mà Cha đã _____.'",
+    "question": "Điền vào chỗ trống: 'Vả, sự sống đời đời là nhìn biết Cha, tức là Đức Chúa Trời có một và thật, cùng Jêsus Christ, là Đấng Cha đã _____.'",
     "correct": "sai đến",
-    "wrong": ["ban cho", "bày tỏ", "hứa"],
+    "wrong": [
+      "ban cho",
+      "bày tỏ",
+      "hứa"
+    ],
     "hint": "Hành động của Cha đối với Chúa Giê-xu",
     "explanation": "Chúa Giê-xu định nghĩa sự sống đời đời là biết Đức Chúa Trời và Đấng Ngài đã sai đến—Chúa Giê-xu Christ.",
-    "full_verse": "Vả, sự sống đời đời là nhìn biết Cha, tức là Đức Chúa Trời có một và thật, cùng Đức Chúa Giê-xu Christ mà Cha đã sai đến.",
-    "verse_ref": "Giăng 17:3"
+    "full_verse": "Vả, sự sống đời đời là nhìn biết Cha, tức là Đức Chúa Trời có một và thật, cùng Jêsus Christ, là Đấng Cha đã sai đến.",
+    "verse_ref": "Giăng 17:3",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_jesus_034": {
-    "question": "Điền vào chỗ trống: 'Vì tôi đã truyền cho anh chị em điều quan trọng nhất mà tôi đã nhận: Đấng Christ đã chết vì tội chúng ta theo lời Kinh Thánh, Ngài được chôn, đến ngày thứ _____ Ngài sống lại.'",
+    "question": "Điền vào chỗ trống: 'Vả trước hết tôi đã dạy dỗ anh em điều mà chính tôi đã nhận lãnh, ấy là Đấng Christ chịu chết vì tội chúng ta theo lời Kinh Thánh; Ngài đã bị chôn, đến ngày thứ _____, Ngài sống lại, theo lời Kinh Thánh;'",
     "correct": "ba",
-    "wrong": ["nhất", "hai", "bốn"],
+    "wrong": [
+      "nhất",
+      "hai",
+      "bốn"
+    ],
     "hint": "Ngày phục sinh",
     "explanation": "Phao-lô tóm tắt Tin Lành: Đấng Christ đã chết, được chôn, và sống lại vào ngày thứ ba.",
-    "full_verse": "Vì tôi đã truyền cho anh chị em điều quan trọng nhất mà tôi đã nhận: Đấng Christ đã chết vì tội chúng ta theo lời Kinh Thánh, Ngài được chôn, đến ngày thứ ba Ngài sống lại theo lời Kinh Thánh.",
-    "verse_ref": "1 Cô-rinh-tô 15:3-4"
+    "full_verse": "Vả trước hết tôi đã dạy dỗ anh em điều mà chính tôi đã nhận lãnh, ấy là Đấng Christ chịu chết vì tội chúng ta theo lời Kinh Thánh; Ngài đã bị chôn, đến ngày thứ ba, Ngài sống lại, theo lời Kinh Thánh;",
+    "verse_ref": "1 Cô-rinh-tô 15:3-4",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_jesus_035": {
-    "question": "Điền vào chỗ trống: 'Đức Chúa Trời đã khiến Đấng không biết tội lỗi trở nên tội lỗi vì chúng ta, hầu cho trong Ngài chúng ta trở nên sự công chính của _____.'",
+    "question": "Điền vào chỗ trống: 'Đức Chúa Trời đã làm cho Đấng vốn chẳng biết tội lỗi trở nên tội lỗi vì chúng ta, hầu cho chúng ta nhờ Đấng đó mà được trở nên sự công bình của _____.'",
     "correct": "Đức Chúa Trời",
-    "wrong": ["Đấng Christ", "thiên đàng", "Ngài"],
+    "wrong": [
+      "Đấng Christ",
+      "thiên đàng",
+      "Ngài"
+    ],
     "hint": "Chúng ta nhận sự công chính của ai",
     "explanation": "Phao-lô giải thích sự trao đổi vĩ đại: Đấng Christ mang tội chúng ta để chúng ta nhận sự công chính của Đức Chúa Trời.",
-    "full_verse": "Đức Chúa Trời đã khiến Đấng không biết tội lỗi trở nên tội lỗi vì chúng ta, hầu cho trong Ngài chúng ta trở nên sự công chính của Đức Chúa Trời.",
-    "verse_ref": "2 Cô-rinh-tô 5:21"
+    "full_verse": "Đức Chúa Trời đã làm cho Đấng vốn chẳng biết tội lỗi trở nên tội lỗi vì chúng ta, hầu cho chúng ta nhờ Đấng đó mà được trở nên sự công bình của Đức Chúa Trời.",
+    "verse_ref": "2 Cô-rinh-tô 5:21",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_jesus_036": {
-    "question": "Điền vào chỗ trống: 'Nhưng khi kỳ hạn đã đến, Đức Chúa Trời sai Con Ngài, sinh bởi một người nữ, sinh dưới luật pháp, để chuộc những người dưới luật pháp, hầu cho chúng ta được làm con _____.'",
+    "question": "Điền vào chỗ trống: 'Nhưng khi k” hạn đã được trọn, Đức Chúa Trời bèn sai Con Ngài bởi một người nữ sanh ra, sanh ra dưới luật pháp, để chuộc những kẻ ở dưới luật pháp, và cho chúng ta được làm con _____ Ngài.'",
     "correct": "nuôi",
-    "wrong": ["vinh hiển", "thiên đàng", "ân điển"],
+    "wrong": [
+      "vinh hiển",
+      "thiên đàng",
+      "ân điển"
+    ],
     "hint": "Trở nên con cái của Đức Chúa Trời",
     "explanation": "Phao-lô giải thích rằng Chúa Giê-xu đến để chuộc chúng ta và ban cho chúng ta quyền làm con nuôi của Đức Chúa Trời.",
-    "full_verse": "Nhưng khi kỳ hạn đã đến, Đức Chúa Trời sai Con Ngài, sinh bởi một người nữ, sinh dưới luật pháp, để chuộc những người dưới luật pháp, hầu cho chúng ta được làm con nuôi.",
-    "verse_ref": "Ga-la-ti 4:4-5"
+    "full_verse": "Nhưng khi k” hạn đã được trọn, Đức Chúa Trời bèn sai Con Ngài bởi một người nữ sanh ra, sanh ra dưới luật pháp, để chuộc những kẻ ở dưới luật pháp, và cho chúng ta được làm con nuôi Ngài.",
+    "verse_ref": "Ga-la-ti 4:4-5",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_jesus_037": {
-    "question": "Điền vào chỗ trống: 'Ngài đã khiến Đấng Christ từ cõi chết sống lại và cho ngồi bên phải Ngài trên các tầng trời, cao hơn tất cả các chính quyền, quyền lực, thế lực và _____, và mọi danh được nêu lên.'",
-    "correct": "chủ quyền",
-    "wrong": ["vinh hiển", "sức mạnh", "ngai"],
+    "question": "Điền vào chỗ trống: 'mà Ngài đã tỏ ra trong Đấng Christ, khi khiến Đấng Christ từ kẻ chết sống lại và làm cho ngồi bên hữu mình tại các nơi trên trời, cao hơn hết mọi quyền, mọi phép, mọi thế lực, mọi _____ cùng mọi danh vang ra, không những trong đời nầy, mà cũng trong đời hầu đến nữa.'",
+    "correct": "quân chủ",
+    "wrong": [
+      "vinh hiển",
+      "sức mạnh",
+      "ngai"
+    ],
     "hint": "Một loại quyền bính",
     "explanation": "Phao-lô mô tả sự tôn cao của Đấng Christ trên tất cả các quyền lực và quyền bính.",
-    "full_verse": "Ngài đã khiến Đấng Christ từ cõi chết sống lại và cho ngồi bên phải Ngài trên các tầng trời, cao hơn tất cả các chính quyền, quyền lực, thế lực và chủ quyền, và mọi danh được nêu lên.",
-    "verse_ref": "Ê-phê-sô 1:20-21"
+    "full_verse": "mà Ngài đã tỏ ra trong Đấng Christ, khi khiến Đấng Christ từ kẻ chết sống lại và làm cho ngồi bên hữu mình tại các nơi trên trời, cao hơn hết mọi quyền, mọi phép, mọi thế lực, mọi quân chủ cùng mọi danh vang ra, không những trong đời nầy, mà cũng trong đời hầu đến nữa.",
+    "verse_ref": "Ê-phê-sô 1:20-21",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_jesus_038": {
-    "question": "Điền vào chỗ trống: 'Vì vậy, Đức Chúa Trời đã tôn Ngài lên cao nhất và ban cho Ngài danh trên hết mọi danh, hầu cho khi nghe danh Đức Chúa Giê-xu, mọi _____ đều quỳ xuống.'",
+    "question": "Điền vào chỗ trống: 'Cũng vì đó nên Đức Chúa Trời đã đem Ngài lên rất cao, và ban cho Ngài danh trên hết mọi danh, hầu cho nghe đến danh Đức Chúa Jêsus, mọi _____ trên trời, dưới đất, bên dưới đất, thảy đều quì xuống, và mọi lưỡi thảy đều xưng Jêsus Christ là Chúa, mà tôn vinh Đức Chúa Trời, là Đức Chúa Cha.'",
     "correct": "đầu gối",
-    "wrong": ["đầu", "lòng", "linh hồn"],
+    "wrong": [
+      "đầu",
+      "lòng",
+      "linh hồn"
+    ],
     "hint": "Bộ phận cơ thể cong xuống khi thờ phượng",
     "explanation": "Phao-lô tuyên bố rằng Đức Chúa Trời đã tôn cao Chúa Giê-xu và ban cho Ngài danh tối cao.",
-    "full_verse": "Vì vậy, Đức Chúa Trời đã tôn Ngài lên cao nhất và ban cho Ngài danh trên hết mọi danh, hầu cho khi nghe danh Đức Chúa Giê-xu, mọi đầu gối đều quỳ xuống, ở trên trời, dưới đất và bên dưới đất.",
-    "verse_ref": "Phi-líp 2:9-11"
+    "full_verse": "Cũng vì đó nên Đức Chúa Trời đã đem Ngài lên rất cao, và ban cho Ngài danh trên hết mọi danh, hầu cho nghe đến danh Đức Chúa Jêsus, mọi đầu gối trên trời, dưới đất, bên dưới đất, thảy đều quì xuống, và mọi lưỡi thảy đều xưng Jêsus Christ là Chúa, mà tôn vinh Đức Chúa Trời, là Đức Chúa Cha.",
+    "verse_ref": "Phi-líp 2:9-11",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_jesus_039": {
-    "question": "Điền vào chỗ trống: 'Vì trong Ngài muôn vật được tạo nên: trên trời, dưới đất, hữu hình, vô hình, bất kể là ngôi vua, hay quyền cai trị, hay các lãnh đạo, hay các quyền bính; muôn vật được tạo nên bởi Ngài và vì _____.'",
+    "question": "Điền vào chỗ trống: 'Vì muôn vật đã được dựng nên trong Ngài, bất luận trên trời, dưới đất, vật thấy được, vật không thấy được, hoặc ngôi vua, hoặc quyền cai trị, hoặc chấp chánh, hoặc cầm quyền, đều là bởi Ngài và vì Ngài mà được dựng nên cả. Ngài có trước muôn vật, và muôn vật đứng vững trong _____.'",
     "correct": "Ngài",
-    "wrong": ["Đức Chúa Trời", "chúng ta", "vinh hiển"],
+    "wrong": [
+      "Đức Chúa Trời",
+      "chúng ta",
+      "vinh hiển"
+    ],
     "hint": "Mọi tạo vật là vì Đấng Christ",
     "explanation": "Phao-lô tuyên bố rằng muôn vật được tạo nên bởi Đấng Christ và vì Đấng Christ.",
-    "full_verse": "Vì trong Ngài muôn vật được tạo nên: trên trời, dưới đất, hữu hình, vô hình, bất kể là ngôi vua, hay quyền cai trị, hay các lãnh đạo, hay các quyền bính; muôn vật được tạo nên bởi Ngài và vì Ngài.",
-    "verse_ref": "Cô-lô-se 1:16-17"
+    "full_verse": "Vì muôn vật đã được dựng nên trong Ngài, bất luận trên trời, dưới đất, vật thấy được, vật không thấy được, hoặc ngôi vua, hoặc quyền cai trị, hoặc chấp chánh, hoặc cầm quyền, đều là bởi Ngài và vì Ngài mà được dựng nên cả. Ngài có trước muôn vật, và muôn vật đứng vững trong Ngài.",
+    "verse_ref": "Cô-lô-se 1:16-17",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_jesus_040": {
-    "question": "Điền vào chỗ trống: 'Chính Ngài đã mang tội lỗi chúng ta trong thân thể Ngài trên cây gỗ, hầu cho chúng ta chết với tội lỗi và sống vì sự công chính; nhờ vết thương của Ngài mà anh chị em được _____.'",
-    "correct": "chữa lành",
-    "wrong": ["cứu", "tha thứ", "giải thoát"],
-    "hint": "Được làm lành qua sự chịu khổ của Ngài",
+    "question": "Điền vào chỗ trống: 'Ngài gánh tội lỗi chúng ta trong thân thể Ngài trên cây gỗ, hầu cho chúng ta là kẻ đã chết về tội lỗi, được sống cho sự công bình; lại nhân những lằn đòn của Ngài mà anh em đã được _____.'",
+    "correct": "lành bịnh",
+    "wrong": [
+      "tha tội",
+      "giải cứu",
+      "thánh hóa"
+    ],
+    "hint": "Nhờ lằn đòn Ngài mà ta khỏi bệnh",
     "explanation": "Phi-e-rơ mô tả cách sự hy sinh của Đấng Christ trên thập tự giá mang lại sự chữa lành cho chúng ta.",
-    "full_verse": "Chính Ngài đã mang tội lỗi chúng ta trong thân thể Ngài trên cây gỗ, hầu cho chúng ta chết với tội lỗi và sống vì sự công chính; nhờ vết thương của Ngài mà anh chị em được chữa lành.",
-    "verse_ref": "1 Phi-e-rơ 2:24"
+    "full_verse": "Ngài gánh tội lỗi chúng ta trong thân thể Ngài trên cây gỗ, hầu cho chúng ta là kẻ đã chết về tội lỗi, được sống cho sự công bình; lại nhân những lằn đòn của Ngài mà anh em đã được lành bịnh.",
+    "verse_ref": "1 Phi-e-rơ 2:24",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_jesus_041": {
-    "question": "Điền vào chỗ trống: 'Hỡi các con nhỏ, tôi viết điều này cho các con để các con không phạm tội. Nhưng nếu ai phạm tội, chúng ta có một Đấng Biện Hộ với Cha—Đức Chúa Giê-xu Christ, Đấng Công _____.'",
-    "correct": "Chính",
-    "wrong": ["Thánh", "Thành Tín", "Hằng Sống"],
+    "question": "Điền vào chỗ trống: 'Hỡi con cái bé mọn ta, ta viết cho các con những điều nầy, hầu cho các con khỏi phạm tội. Nếu có ai phạm tội, thì chúng ta có Đấng cầu thay ở nơi Đức Chúa Cha, là Đức Chúa Jêsus Christ, tức là Đấng _____.'",
+    "correct": "công bình",
+    "wrong": [
+      "thánh khiết",
+      "thành tín",
+      "hằng sống"
+    ],
     "hint": "Tính cách đạo đức của Chúa Giê-xu",
     "explanation": "Giăng đảm bảo với các tín hữu rằng Chúa Giê-xu biện hộ cho chúng ta khi chúng ta phạm tội.",
-    "full_verse": "Hỡi các con nhỏ, tôi viết điều này cho các con để các con không phạm tội. Nhưng nếu ai phạm tội, chúng ta có một Đấng Biện Hộ với Cha—Đức Chúa Giê-xu Christ, Đấng Công Chính.",
-    "verse_ref": "1 Giăng 2:1"
+    "full_verse": "Hỡi con cái bé mọn ta, ta viết cho các con những điều nầy, hầu cho các con khỏi phạm tội. Nếu có ai phạm tội, thì chúng ta có Đấng cầu thay ở nơi Đức Chúa Cha, là Đức Chúa Jêsus Christ, tức là Đấng công bình.",
+    "verse_ref": "1 Giăng 2:1",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_jesus_042": {
-    "question": "Điền vào chỗ trống: 'Vì có một con trẻ sinh cho chúng ta, một con trai ban cho chúng ta, quyền cai trị sẽ trên vai Ngài. Ngài sẽ được gọi là Đấng Mưu Luận Lạ Lùng, Đức Chúa Trời Quyền Năng, Cha Đời Đời, Chúa Bình _____.'",
-    "correct": "An",
-    "wrong": ["Vinh Hiển", "Sự Sống", "Các Vua"],
+    "question": "Điền vào chỗ trống: 'Vì có một con trẻ sanh cho chúng ta, tức là một con trai ban cho chúng ta; quyền cai trị sẽ nấy trên vai Ngài. Ngài sẽ được xưng là Đấng Lạ lùng, là Đấng Mưu luận, là Đức Chúa Trời Quyền năng, là Cha Đời đời, là Chúa Bình _____.'",
+    "correct": "an",
+    "wrong": [
+      "Vinh Hiển",
+      "Sự Sống",
+      "Các Vua"
+    ],
     "hint": "Điều ngược lại với chiến tranh",
     "explanation": "Ê-sai tiên tri về Đấng Mê-si với bốn danh xưng vinh hiển.",
-    "full_verse": "Vì có một con trẻ sinh cho chúng ta, một con trai ban cho chúng ta, quyền cai trị sẽ trên vai Ngài. Ngài sẽ được gọi là Đấng Mưu Luận Lạ Lùng, Đức Chúa Trời Quyền Năng, Cha Đời Đời, Chúa Bình An.",
-    "verse_ref": "Ê-sai 9:6"
+    "full_verse": "Vì có một con trẻ sanh cho chúng ta, tức là một con trai ban cho chúng ta; quyền cai trị sẽ nấy trên vai Ngài. Ngài sẽ được xưng là Đấng Lạ lùng, là Đấng Mưu luận, là Đức Chúa Trời Quyền năng, là Cha Đời đời, là Chúa Bình an.",
+    "verse_ref": "Ê-sai 9:6",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_jesus_043": {
-    "question": "Điền vào chỗ trống: 'Nhưng Ngài đã vì vi phạm chúng ta mà bị đâm, vì gian ác chúng ta mà bị giập; hình phạt mang lại bình an cho chúng ta ở trên Ngài, và nhờ vết _____ Ngài mà chúng ta được chữa lành.'",
+    "question": "Điền vào chỗ trống: 'Nhưng người đã vì tội lỗi chúng ta mà bị vết, vì sự gian ác chúng ta mà bị _____. Bởi sự sửa phạt người chịu chúng ta được bình an, bởi lằn roi người chúng ta được lành bịnh.'",
     "correct": "thương",
-    "wrong": ["huyết", "sự chết", "sọc"],
+    "wrong": [
+      "huyết",
+      "sự chết",
+      "sọc"
+    ],
     "hint": "Những vết thương thể xác",
     "explanation": "Ê-sai tiên tri về người tôi tớ chịu khổ, Đấng mang lại sự chữa lành qua vết thương của Ngài.",
-    "full_verse": "Nhưng Ngài đã vì vi phạm chúng ta mà bị đâm, vì gian ác chúng ta mà bị giập; hình phạt mang lại bình an cho chúng ta ở trên Ngài, và nhờ vết thương Ngài mà chúng ta được chữa lành.",
-    "verse_ref": "Ê-sai 53:5"
+    "full_verse": "Nhưng người đã vì tội lỗi chúng ta mà bị vết, vì sự gian ác chúng ta mà bị thương. Bởi sự sửa phạt người chịu chúng ta được bình an, bởi lằn roi người chúng ta được lành bịnh.",
+    "verse_ref": "Ê-sai 53:5",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_jesus_044": {
-    "question": "Điền vào chỗ trống: 'Nhưng ngươi, Bết-lê-hem Ép-ra-ta, dù ngươi nhỏ trong các chi tộc Giu-đa, từ ngươi sẽ ra một Đấng sẽ cai trị Y-sơ-ra-ên, nguồn gốc từ ngày xưa, từ thời _____.'",
-    "correct": "đời đời",
-    "wrong": ["xưa", "cổ", "xa xưa"],
-    "hint": "Từ lâu đời",
+    "question": "Điền vào chỗ trống: 'Hỡi Bết-lê-hem Ép-ra-ta, ngươi ở trong hàng ngàn Giu-đa là nhỏ lắm, song từ nơi ngươi sẽ ra cho ta một Đấng cai trị trong Y-sơ-ra-ên; gốc tích của Ngài bởi từ _____, từ trước vô cùng.'",
+    "correct": "đời xưa",
+    "wrong": [
+      "ngày nay",
+      "đời sau",
+      "buổi chiều"
+    ],
+    "hint": "Gốc tích Ngài từ rất lâu",
     "explanation": "Mi-chê tiên tri rằng Đấng Mê-si sẽ đến từ Bết-lê-hem với nguồn gốc đời đời.",
-    "full_verse": "Nhưng ngươi, Bết-lê-hem Ép-ra-ta, dù ngươi nhỏ trong các chi tộc Giu-đa, từ ngươi sẽ ra một Đấng sẽ cai trị Y-sơ-ra-ên, nguồn gốc từ ngày xưa, từ thời đời đời.",
-    "verse_ref": "Mi-chê 5:2"
+    "full_verse": "Hỡi Bết-lê-hem Ép-ra-ta, ngươi ở trong hàng ngàn Giu-đa là nhỏ lắm, song từ nơi ngươi sẽ ra cho ta một Đấng cai trị trong Y-sơ-ra-ên; gốc tích của Ngài bởi từ đời xưa, từ trước vô cùng.",
+    "verse_ref": "Mi-chê 5:2",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_jesus_045": {
-    "question": "Điền vào chỗ trống: 'Từ lúc ấy, Đức Chúa Giê-xu bắt đầu giảng dạy: \"Hãy ăn năn, vì nước _____ đã đến gần.\"'",
-    "correct": "Thiên Đàng",
-    "wrong": ["Đức Chúa Trời", "vinh hiển", "bình an"],
+    "question": "Điền vào chỗ trống: 'Từ lúc đó, Đức Chúa Jêsus khởi giảng dạy rằng: Các ngươi hãy ăn năn, vì nước _____ đã đến gần.'",
+    "correct": "thiên đàng",
+    "wrong": [
+      "Đức Chúa Trời",
+      "vinh hiển",
+      "bình an"
+    ],
     "hint": "Nơi Đức Chúa Trời ngự",
     "explanation": "Chúa Giê-xu bắt đầu chức vụ kêu gọi người ta ăn năn khi nước Đức Chúa Trời đến gần.",
-    "full_verse": "Từ lúc ấy, Đức Chúa Giê-xu bắt đầu giảng dạy: 'Hãy ăn năn, vì nước Thiên Đàng đã đến gần.'",
-    "verse_ref": "Ma-thi-ơ 4:17"
+    "full_verse": "Từ lúc đó, Đức Chúa Jêsus khởi giảng dạy rằng: Các ngươi hãy ăn năn, vì nước thiên đàng đã đến gần.",
+    "verse_ref": "Ma-thi-ơ 4:17",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_jesus_046": {
-    "question": "Điền vào chỗ trống: 'Vì Con Người không đến để được phục vụ, nhưng để phục vụ và hiến mạng sống mình làm giá chuộc cho _____.'",
+    "question": "Điền vào chỗ trống: 'Vì Con người đã đến không phải để người ta hầu việc mình, song để hầu việc người ta, và phó sự sống mình làm giá chuộc cho _____.'",
     "correct": "nhiều người",
-    "wrong": ["tất cả", "chúng ta", "tội nhân"],
+    "wrong": [
+      "tất cả",
+      "chúng ta",
+      "tội nhân"
+    ],
     "hint": "Một số lượng lớn người",
     "explanation": "Chúa Giê-xu mô tả sứ mạng của Ngài là phục vụ và hiến mạng sống làm giá chuộc.",
-    "full_verse": "Vì Con Người không đến để được phục vụ, nhưng để phục vụ và hiến mạng sống mình làm giá chuộc cho nhiều người.",
-    "verse_ref": "Mác 10:45"
+    "full_verse": "Vì Con người đã đến không phải để người ta hầu việc mình, song để hầu việc người ta, và phó sự sống mình làm giá chuộc cho nhiều người.",
+    "verse_ref": "Mác 10:45",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_jesus_047": {
-    "question": "Điền vào chỗ trống: 'Ngài nói với họ: \"Có lời chép rằng: Đấng Mê-si phải chịu khổ và ngày thứ ba từ cõi chết sống lại, và sự ăn năn để được tha tội sẽ được rao giảng trong danh Ngài cho mọi _____.\"'",
-    "correct": "dân tộc",
-    "wrong": ["người", "dân", "xứ"],
+    "question": "Điền vào chỗ trống: 'Ngài phán: Có lời chép rằng Đấng Christ phải chịu đau đớn dường ấy, ngày thứ ba sẽ từ kẻ chết sống lại, và người ta sẽ nhân danh Ngài mà rao giảng cho dân _____ sự ăn năn để được tha tội, bắt đầu từ thành Giê-ru-sa-lem.'",
+    "correct": "các nước",
+    "wrong": [
+      "các thành",
+      "các nhà",
+      "các đảo"
+    ],
     "hint": "Tất cả các nhóm dân tộc",
     "explanation": "Chúa Giê-xu phục sinh giải thích rằng Tin Lành sẽ được rao giảng cho mọi dân tộc.",
-    "full_verse": "Ngài nói với họ: 'Có lời chép rằng: Đấng Mê-si phải chịu khổ và ngày thứ ba từ cõi chết sống lại, và sự ăn năn để được tha tội sẽ được rao giảng trong danh Ngài cho mọi dân tộc, bắt đầu từ Giê-ru-sa-lem.'",
-    "verse_ref": "Lu-ca 24:46-47"
+    "full_verse": "Ngài phán: Có lời chép rằng Đấng Christ phải chịu đau đớn dường ấy, ngày thứ ba sẽ từ kẻ chết sống lại, và người ta sẽ nhân danh Ngài mà rao giảng cho dân các nước sự ăn năn để được tha tội, bắt đầu từ thành Giê-ru-sa-lem.",
+    "verse_ref": "Lu-ca 24:46-47",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_jesus_048": {
-    "question": "Điền vào chỗ trống: 'Thật vậy, thật vậy, Ta nói cùng các ngươi, ai nghe lời Ta và tin Đấng đã sai Ta thì có sự sống đời đời và không bị phán xét, nhưng đã vượt qua từ sự chết đến sự _____.'",
+    "question": "Điền vào chỗ trống: 'Quả thật, quả thật, ta nói cùng các ngươi, ai nghe lời ta mà tin Đấng đã sai ta, thì được sự sống đời đời, và không đến sự phán xét, song vượt khỏi sự chết mà đến sự _____.'",
     "correct": "sống",
-    "wrong": ["vinh hiển", "thiên đàng", "bình an"],
+    "wrong": [
+      "vinh hiển",
+      "thiên đàng",
+      "bình an"
+    ],
     "hint": "Điều ngược lại với sự chết",
     "explanation": "Chúa Giê-xu hứa sự sống đời đời cho những ai tin, vượt qua từ sự chết đến sự sống.",
-    "full_verse": "Thật vậy, thật vậy, Ta nói cùng các ngươi, ai nghe lời Ta và tin Đấng đã sai Ta thì có sự sống đời đời và không bị phán xét, nhưng đã vượt qua từ sự chết đến sự sống.",
-    "verse_ref": "Giăng 5:24"
+    "full_verse": "Quả thật, quả thật, ta nói cùng các ngươi, ai nghe lời ta mà tin Đấng đã sai ta, thì được sự sống đời đời, và không đến sự phán xét, song vượt khỏi sự chết mà đến sự sống.",
+    "verse_ref": "Giăng 5:24",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_jesus_049": {
-    "question": "Điền vào chỗ trống: 'Lòng các ngươi chớ bối rối. Hãy tin Đức Chúa Trời, cũng hãy tin Ta. Trong nhà Cha Ta có nhiều chỗ ở. Nếu không có, Ta đã nói với các ngươi rồi. Ta đi để sửa soạn một _____ cho các ngươi.'",
+    "question": "Điền vào chỗ trống: 'Lòng các ngươi chớ hề bối rối; hãy tin Đức Chúa Trời, cũng hãy tin ta nữa. Trong nhà Cha ta có nhiều chỗ ở; bằng chẳng vậy, ta đã nói cho các ngươi rồi. Ta đi sắm sẵn cho các ngươi một _____. Khi ta đã đi, và đã sắm sẵn cho các ngươi một chỗ rồi, ta sẽ trở lại đem các ngươi đi với ta, hầu cho ta ở đâu thì các ngươi cũng ở đó.'",
     "correct": "chỗ",
-    "wrong": ["phòng", "nhà", "dinh thự"],
+    "wrong": [
+      "phòng",
+      "nhà",
+      "dinh thự"
+    ],
     "hint": "Một vị trí được chuẩn bị cho chúng ta",
     "explanation": "Chúa Giê-xu an ủi các môn đồ với lời hứa chuẩn bị một chỗ cho họ.",
-    "full_verse": "Lòng các ngươi chớ bối rối. Hãy tin Đức Chúa Trời, cũng hãy tin Ta. Trong nhà Cha Ta có nhiều chỗ ở. Nếu không có, Ta đã nói với các ngươi rồi. Ta đi để sửa soạn một chỗ cho các ngươi.",
-    "verse_ref": "Giăng 14:1-3"
+    "full_verse": "Lòng các ngươi chớ hề bối rối; hãy tin Đức Chúa Trời, cũng hãy tin ta nữa. Trong nhà Cha ta có nhiều chỗ ở; bằng chẳng vậy, ta đã nói cho các ngươi rồi. Ta đi sắm sẵn cho các ngươi một chỗ. Khi ta đã đi, và đã sắm sẵn cho các ngươi một chỗ rồi, ta sẽ trở lại đem các ngươi đi với ta, hầu cho ta ở đâu thì các ngươi cũng ở đó.",
+    "verse_ref": "Giăng 14:1-3",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_jesus_050": {
-    "question": "Điền vào chỗ trống: 'Nầy, Ta đứng ngoài cửa và gõ. Nếu ai nghe tiếng Ta mà mở cửa, thì Ta sẽ vào và ăn với người ấy, và người ấy với _____.'",
-    "correct": "Ta",
-    "wrong": ["chúng ta", "họ", "Đức Chúa Trời"],
+    "question": "Điền vào chỗ trống: 'Nầy, ta đứng ngoài cửa mà gõ; nếu ai nghe tiếng ta mà mở cửa cho, thì ta sẽ vào cùng người ấy, ăn bữa tối với người, và người với _____.'",
+    "correct": "ta",
+    "wrong": [
+      "chúng ta",
+      "họ",
+      "Đức Chúa Trời"
+    ],
     "hint": "Chúa Giê-xu mời gọi sự thông công",
     "explanation": "Chúa Giê-xu mời gọi sự thông công mật thiết với bất kỳ ai mở cửa cho Ngài.",
-    "full_verse": "Nầy, Ta đứng ngoài cửa và gõ. Nếu ai nghe tiếng Ta mà mở cửa, thì Ta sẽ vào và ăn với người ấy, và người ấy với Ta.",
-    "verse_ref": "Khải Huyền 3:20"
+    "full_verse": "Nầy, ta đứng ngoài cửa mà gõ; nếu ai nghe tiếng ta mà mở cửa cho, thì ta sẽ vào cùng người ấy, ăn bữa tối với người, và người với ta.",
+    "verse_ref": "Khải Huyền 3:20",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   }
 }

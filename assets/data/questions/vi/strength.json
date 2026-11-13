@@ -1,16 +1,17 @@
 {
   "q_strength_001": {
-    "question": "Điền vào chỗ trống: 'Tôi làm được mọi sự nhờ Đấng ban _____ cho tôi.'",
-    "correct": "sức lực",
+    "question": "Điền vào chỗ trống: 'Tôi làm được mọi sự nhờ Đấng ban thêm _____ cho tôi.'",
+    "correct": "sức",
     "wrong": [
-      "quyền năng",
-      "can đảm",
-      "hy vọng"
+      "lời",
+      "ơn",
+      "phước"
     ],
-    "hint": "Đây là khả năng vượt qua thử thách",
+    "hint": "Khả năng vượt qua thử thách",
     "explanation": "Đấng Christ ban cho chúng ta sức lực để đối mặt với mọi hoàn cảnh.",
-    "full_verse": "Tôi làm được mọi sự nhờ Đấng ban sức lực cho tôi.",
-    "verse_ref": "Phi-líp 4:13"
+    "full_verse": "Tôi làm được mọi sự nhờ Đấng ban thêm sức cho tôi.",
+    "verse_ref": "Phi-líp 4:13",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_strength_002": {
     "question": "Điền vào chỗ trống: 'Nhưng ai trông đợi Đức Giê-hô-va thì chắc được sức mới, cất cánh bay cao như _____; chạy mà không mệt nhọc, đi mà không mòn mỏi.'",
@@ -23,20 +24,22 @@
     "hint": "Đây là loài chim mạnh mẽ bay cao",
     "explanation": "Những ai tin cậy Đức Chúa Trời sẽ nhận được sức mới để vượt qua khó khăn.",
     "full_verse": "Nhưng ai trông đợi Đức Giê-hô-va thì chắc được sức mới, cất cánh bay cao như chim ưng; chạy mà không mệt nhọc, đi mà không mòn mỏi.",
-    "verse_ref": "Ê-sai 40:31"
+    "verse_ref": "Ê-sai 40:31",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_strength_003": {
-    "question": "Điền vào chỗ trống: 'Đức Chúa Trời là nơi nương náu và sức lực của chúng tôi, Ngài sẵn giúp đỡ trong cơn _____.'",
-    "correct": "hoạn nạn",
+    "question": "Điền vào chỗ trống: 'Đức Chúa Trời là nơi nương náu và _____ của chúng tôi, Ngài sẵn giúp đỡ trong cơn gian truân.'",
+    "correct": "sức lực",
     "wrong": [
-      "cần thiết",
-      "nguy hiểm",
-      "khốn khổ"
+      "quyền năng",
+      "can đảm",
+      "hy vọng"
     ],
-    "hint": "Từ này có nghĩa là khó khăn hoặc gian khổ",
+    "hint": "Đức Chúa Trời ban cho ta sức mạnh",
     "explanation": "Đức Chúa Trời luôn sẵn sàng là nguồn sức lực và giúp đỡ cho chúng ta.",
-    "full_verse": "Đức Chúa Trời là nơi nương náu và sức lực của chúng tôi, Ngài sẵn giúp đỡ trong cơn hoạn nạn.",
-    "verse_ref": "Thi Thiên 46:1"
+    "full_verse": "Đức Chúa Trời là nơi nương náu và sức lực của chúng tôi, Ngài sẵn giúp đỡ trong cơn gian truân.",
+    "verse_ref": "Thi Thiên 46:1",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_strength_004": {
     "question": "Điền vào chỗ trống: 'Nhưng Chúa phán rằng: Ân điển ta đủ cho ngươi rồi, vì sức mạnh của ta nên trọn vẹn trong sự _____. Vậy, tôi sẽ rất vui lòng khoe mình về sự yếu đuối tôi, hầu cho sức mạnh của Đấng Christ ở trong tôi.'",
@@ -49,10 +52,11 @@
     "hint": "Đây là điều trái ngược với sức mạnh",
     "explanation": "Quyền năng của Đức Chúa Trời được thể hiện rõ nhất khi chúng ta nhận biết giới hạn của mình.",
     "full_verse": "Nhưng Chúa phán rằng: Ân điển ta đủ cho ngươi rồi, vì sức mạnh của ta nên trọn vẹn trong sự yếu đuối. Vậy, tôi sẽ rất vui lòng khoe mình về sự yếu đuối tôi, hầu cho sức mạnh của Đấng Christ ở trong tôi.",
-    "verse_ref": "2 Cô-rinh-tô 12:9"
+    "verse_ref": "2 Cô-rinh-tô 12:9",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_strength_005": {
-    "question": "Điền vào chỗ trống: 'Chớ buồn thảm, vì sự vui vẻ của Đức Giê-hô-va là _____ của các ngươi.'",
+    "question": "Điền vào chỗ trống: 'Nê-hê-mi nói với chúng rằng: Hãy đi ăn vật gì béo, uống đồ gì ngọt, và hãy gởi phần cho những người không có sắm sửa gì hết; vì ngày nay là thánh, biệt riêng ra cho Chúa của chúng ta. Chớ buồn thảm, vì sự vui vẻ của Đức Giê-hô-va là _____ của các ngươi.'",
     "correct": "sức lực",
     "wrong": [
       "hy vọng",
@@ -61,11 +65,12 @@
     ],
     "hint": "Đây là điều mà sự vui vẻ của Đức Giê-hô-va cung cấp",
     "explanation": "Tìm thấy niềm vui trong Chúa ban cho chúng ta sức lực để kiên trì.",
-    "full_verse": "Chớ buồn thảm, vì sự vui vẻ của Đức Giê-hô-va là sức lực của các ngươi.",
-    "verse_ref": "Nê-hê-mi 8:10"
+    "full_verse": "Nê-hê-mi nói với chúng rằng: Hãy đi ăn vật gì béo, uống đồ gì ngọt, và hãy gởi phần cho những người không có sắm sửa gì hết; vì ngày nay là thánh, biệt riêng ra cho Chúa của chúng ta. Chớ buồn thảm, vì sự vui vẻ của Đức Giê-hô-va là sức lực của các ngươi.",
+    "verse_ref": "Nê-hê-mi 8:10",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_strength_006": {
-    "question": "Điền vào chỗ trống: 'Đức Giê-hô-va là sức lực và cái khiên của tôi; Lòng tôi đã nhờ cậy nơi Ngài, và tôi được cứu giúp; Bởi cớ ấy lòng tôi rất mừng rỡ, Tôi sẽ lấy _____ mà ngợi khen Ngài.'",
+    "question": "Điền vào chỗ trống: 'Đức Giê-hô-va là sức mạnh và là cái khiên của tôi; Lòng tôi đã nhờ cậy nơi Ngài, và tôi được cứu tiếp; Vì vậy, lòng tôi rất mừng rỡ, Tôi sẽ lấy _____ mà ngợi khen Ngài.'",
     "correct": "bài ca",
     "wrong": [
       "tiếng",
@@ -74,11 +79,12 @@
     ],
     "hint": "Đây là cách diễn đạt ngợi khen bằng âm nhạc",
     "explanation": "Khi Đức Chúa Trời ban sức lực cho chúng ta, phản ứng của chúng ta là ngợi khen vui mừng.",
-    "full_verse": "Đức Giê-hô-va là sức lực và cái khiên của tôi; Lòng tôi đã nhờ cậy nơi Ngài, và tôi được cứu giúp; Bởi cớ ấy lòng tôi rất mừng rỡ, Tôi sẽ lấy bài ca mà ngợi khen Ngài.",
-    "verse_ref": "Thi Thiên 28:7"
+    "full_verse": "Đức Giê-hô-va là sức mạnh và là cái khiên của tôi; Lòng tôi đã nhờ cậy nơi Ngài, và tôi được cứu tiếp; Vì vậy, lòng tôi rất mừng rỡ, Tôi sẽ lấy bài ca mà ngợi khen Ngài.",
+    "verse_ref": "Thi Thiên 28:7",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_strength_007": {
-    "question": "Điền vào chỗ trống: 'Đừng sợ, vì ta ở với ngươi; chớ kinh khiếp, vì ta là Đức Chúa Trời ngươi! Ta sẽ bổ sức cho ngươi; phải, ta sẽ giúp đỡ ngươi; ta sẽ lấy tay hữu công bình ta mà nâng đỡ _____.'",
+    "question": "Điền vào chỗ trống: 'Đừng sợ, vì ta ở với ngươi; chớ kinh khiếp, vì ta là Đức Chúa Trời ngươi! Ta sẽ bổ sức cho ngươi; phải, ta sẽ giúp đỡ ngươi, lấy tay hữu công bình ta mà nâng đỡ _____.'",
     "correct": "ngươi",
     "wrong": [
       "cánh tay",
@@ -87,8 +93,9 @@
     ],
     "hint": "Đức Chúa Trời đang nói với người Ngài sẽ nâng đỡ",
     "explanation": "Đức Chúa Trời hứa sự hiện diện, sức lực và hỗ trợ cho những ai tin cậy Ngài.",
-    "full_verse": "Đừng sợ, vì ta ở với ngươi; chớ kinh khiếp, vì ta là Đức Chúa Trời ngươi! Ta sẽ bổ sức cho ngươi; phải, ta sẽ giúp đỡ ngươi; ta sẽ lấy tay hữu công bình ta mà nâng đỡ ngươi.",
-    "verse_ref": "Ê-sai 41:10"
+    "full_verse": "Đừng sợ, vì ta ở với ngươi; chớ kinh khiếp, vì ta là Đức Chúa Trời ngươi! Ta sẽ bổ sức cho ngươi; phải, ta sẽ giúp đỡ ngươi, lấy tay hữu công bình ta mà nâng đỡ ngươi.",
+    "verse_ref": "Ê-sai 41:10",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_strength_008": {
     "question": "Điền vào chỗ trống: 'Vả lại, anh em phải làm mạnh dạn trong Chúa, nhờ sức toàn _____ của Ngài.'",
@@ -101,10 +108,11 @@
     "hint": "Đây là khả năng hành động của Đức Chúa Trời",
     "explanation": "Sức mạnh của chúng ta đến từ quyền năng vô hạn của Chúa.",
     "full_verse": "Vả lại, anh em phải làm mạnh dạn trong Chúa, nhờ sức toàn năng của Ngài.",
-    "verse_ref": "Ê-phê-sô 6:10"
+    "verse_ref": "Ê-phê-sô 6:10",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_strength_009": {
-    "question": "Điền vào chỗ trống: 'Ấy là Đức Chúa Trời lấy sức lực mà thắt lưng tôi, Ngài ban bằng con đường _____.'",
+    "question": "Điền vào chỗ trống: 'Đức Chúa Trời thắt lưng tôi bằng năng lực, Và ban bằng đường _____.'",
     "correct": "tôi",
     "wrong": [
       "an toàn",
@@ -113,11 +121,12 @@
     ],
     "hint": "Đức Chúa Trời ban bằng con đường của ai",
     "explanation": "Đức Chúa Trời cung cấp sức lực và giữ chúng ta trên con đường an toàn.",
-    "full_verse": "Ấy là Đức Chúa Trời lấy sức lực mà thắt lưng tôi, Ngài ban bằng con đường tôi.",
-    "verse_ref": "Thi Thiên 18:32"
+    "full_verse": "Đức Chúa Trời thắt lưng tôi bằng năng lực, Và ban bằng đường tôi.",
+    "verse_ref": "Thi Thiên 18:32",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_strength_010": {
-    "question": "Điền vào chỗ trống: 'Thịt và lòng tôi bị tiêu hao; Nhưng Đức Chúa Trời là sức lực của lòng tôi, Và là _____ tôi đến đời đời.'",
+    "question": "Điền vào chỗ trống: 'Thịt và lòng tôi bị tiêu hao; Nhưng Đức Chúa Trời là sức lực của lòng tôi, và là _____ tôi đến đời đời.'",
     "correct": "phần",
     "wrong": [
       "hy vọng",
@@ -126,11 +135,12 @@
     ],
     "hint": "Điều này có nghĩa là phần được chia của một người",
     "explanation": "Ngay cả khi thân xác chúng ta suy yếu, Đức Chúa Trời vẫn là nguồn sức lực đời đời của chúng ta.",
-    "full_verse": "Thịt và lòng tôi bị tiêu hao; Nhưng Đức Chúa Trời là sức lực của lòng tôi, Và là phần tôi đến đời đời.",
-    "verse_ref": "Thi Thiên 73:26"
+    "full_verse": "Thịt và lòng tôi bị tiêu hao; Nhưng Đức Chúa Trời là sức lực của lòng tôi, và là phần tôi đến đời đời.",
+    "verse_ref": "Thi Thiên 73:26",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_strength_011": {
-    "question": "Điền vào chỗ trống: 'Hãy mạnh mẽ và can đảm; chớ sợ chi, và đừng kinh khiếp trước mặt các dân tộc đó, vì Giê-hô-va Đức Chúa Trời ngươi đi cùng ngươi; Ngài chẳng lìa khỏi ngươi, chẳng _____ ngươi đâu.'",
+    "question": "Điền vào chỗ trống: 'Hãy vững lòng bền chí; chớ sợ chi và chớ kinh khủng trước mặt các dân đó; vì Giê-hô-va Đức Chúa Trời ngươi đi cùng ngươi; Ngài chẳng lìa khỏi ngươi, chẳng từ _____ ngươi đâu.'",
     "correct": "bỏ",
     "wrong": [
       "từ bỏ",
@@ -139,24 +149,26 @@
     ],
     "hint": "Điều này có nghĩa là rời bỏ hoặc từ bỏ",
     "explanation": "Sự hiện diện liên tục của Đức Chúa Trời ban cho chúng ta sức mạnh và can đảm.",
-    "full_verse": "Hãy mạnh mẽ và can đảm; chớ sợ chi, và đừng kinh khiếp trước mặt các dân tộc đó, vì Giê-hô-va Đức Chúa Trời ngươi đi cùng ngươi; Ngài chẳng lìa khỏi ngươi, chẳng bỏ ngươi đâu.",
-    "verse_ref": "Phục Truyền 31:6"
+    "full_verse": "Hãy vững lòng bền chí; chớ sợ chi và chớ kinh khủng trước mặt các dân đó; vì Giê-hô-va Đức Chúa Trời ngươi đi cùng ngươi; Ngài chẳng lìa khỏi ngươi, chẳng từ bỏ ngươi đâu.",
+    "verse_ref": "Phục Truyền 31:6",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_strength_012": {
-    "question": "Điền vào chỗ trống: 'Ta há chẳng có phán dặn ngươi sao? Hãy mạnh dạn và _____; chớ run sợ, chớ kinh khiếp; vì Giê-hô-va Đức Chúa Trời ngươi vẫn ở cùng ngươi trong mọi nơi ngươi đi.'",
-    "correct": "can đảm",
+    "question": "Điền vào chỗ trống: 'Ta há không có phán dặn ngươi sao? Hãy vững lòng _____, chớ run sợ, chớ kinh khủng; vì Giê-hô-va Đức Chúa Trời ngươi vẫn ở cùng ngươi trong mọi nơi ngươi đi.'",
+    "correct": "bền chí",
     "wrong": [
-      "dũng cảm",
-      "trung tín",
-      "mạnh bạo"
+      "khiêm nhường",
+      "nhịn nhục",
+      "yên lặng"
     ],
-    "hint": "Điều này có nghĩa là có lòng dũng cảm",
+    "hint": "Có lòng dũng cảm",
     "explanation": "Đức Chúa Trời truyền lệnh cho chúng ta mạnh mẽ vì Ngài luôn ở cùng chúng ta.",
-    "full_verse": "Ta há chẳng có phán dặn ngươi sao? Hãy mạnh dạn và can đảm; chớ run sợ, chớ kinh khiếp; vì Giê-hô-va Đức Chúa Trời ngươi vẫn ở cùng ngươi trong mọi nơi ngươi đi.",
-    "verse_ref": "Giô-suê 1:9"
+    "full_verse": "Ta há không có phán dặn ngươi sao? Hãy vững lòng bền chí, chớ run sợ, chớ kinh khủng; vì Giê-hô-va Đức Chúa Trời ngươi vẫn ở cùng ngươi trong mọi nơi ngươi đi.",
+    "verse_ref": "Giô-suê 1:9",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_strength_013": {
-    "question": "Điền vào chỗ trống: 'Hãy tìm cầu Đức Giê-hô-va và sức mạnh Ngài; Hãy tìm kiếm _____ Ngài luôn luôn.'",
+    "question": "Điền vào chỗ trống: 'Phải tìm cầu Đức Giê-hô-va và sức mạnh Ngài, Phải tìm _____ Ngài luôn luôn.'",
     "correct": "mặt",
     "wrong": [
       "sự hiện diện",
@@ -165,11 +177,12 @@
     ],
     "hint": "Điều này đại diện cho sự hiện diện của Đức Chúa Trời",
     "explanation": "Chúng ta nên liên tục tìm kiếm sức lực và sự hiện diện của Đức Chúa Trời.",
-    "full_verse": "Hãy tìm cầu Đức Giê-hô-va và sức mạnh Ngài; Hãy tìm kiếm mặt Ngài luôn luôn.",
-    "verse_ref": "1 Sử Ký 16:11"
+    "full_verse": "Phải tìm cầu Đức Giê-hô-va và sức mạnh Ngài, Phải tìm mặt Ngài luôn luôn.",
+    "verse_ref": "1 Sử Ký 16:11",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_strength_014": {
-    "question": "Điền vào chỗ trống: 'Hỡi Đức Giê-hô-va là sức lực tôi, tôi yêu mến Ngài! Đức Giê-hô-va là hòn đá tôi, đồn lũy tôi, Đấng giải cứu tôi; Đức Chúa Trời là hòn đá tôi, tôi nương náu mình nơi _____.'",
+    "question": "Điền vào chỗ trống: 'Hỡi Đức Giê-hô-va, Ngài là năng lực tôi, tôi yêu mến Ngài. Đức Giê-hô-va là hòn đá tôi, đồn lũy tôi, Đấng giải cứu tôi; Đức Chúa Trời là hòn đá tôi, nơi Ngài tôi sẽ nương náu mình; _____ cũng là cái khiên tôi, sừng cứu rỗi tôi, và là nơi náu ẩn cao của tôi.'",
     "correct": "Ngài",
     "wrong": [
       "nơi ẩn náu",
@@ -178,8 +191,9 @@
     ],
     "hint": "Người mà tác giả nương náu",
     "explanation": "Đức Chúa Trời là nguồn sức lực và sự bảo vệ tối thượng của chúng ta.",
-    "full_verse": "Hỡi Đức Giê-hô-va là sức lực tôi, tôi yêu mến Ngài! Đức Giê-hô-va là hòn đá tôi, đồn lũy tôi, Đấng giải cứu tôi; Đức Chúa Trời là hòn đá tôi, tôi nương náu mình nơi Ngài.",
-    "verse_ref": "Thi Thiên 18:1-2"
+    "full_verse": "Hỡi Đức Giê-hô-va, Ngài là năng lực tôi, tôi yêu mến Ngài. Đức Giê-hô-va là hòn đá tôi, đồn lũy tôi, Đấng giải cứu tôi; Đức Chúa Trời là hòn đá tôi, nơi Ngài tôi sẽ nương náu mình; Ngài cũng là cái khiên tôi, sừng cứu rỗi tôi, và là nơi náu ẩn cao của tôi.",
+    "verse_ref": "Thi Thiên 18:1-2",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_strength_015": {
     "question": "Điền vào chỗ trống: 'Đức Giê-hô-va là ánh sáng và là sự cứu rỗi tôi: Tôi sẽ sợ ai? Đức Giê-hô-va là đồn lũy của mạng sống tôi: Tôi sẽ hãi _____?'",
@@ -192,10 +206,11 @@
     "hint": "Đây là cảm xúc của sự sợ hãi",
     "explanation": "Với Đức Chúa Trời là sức lực của chúng ta, chúng ta không có lý do gì để sợ hãi.",
     "full_verse": "Đức Giê-hô-va là ánh sáng và là sự cứu rỗi tôi: Tôi sẽ sợ ai? Đức Giê-hô-va là đồn lũy của mạng sống tôi: Tôi sẽ hãi hùng ai?",
-    "verse_ref": "Thi Thiên 27:1"
+    "verse_ref": "Thi Thiên 27:1",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_strength_016": {
-    "question": "Điền vào chỗ trống: 'Đức Giê-hô-va ban sức lực cho dân sự Ngài; Đức Giê-hô-va ban phước _____ cho dân sự Ngài.'",
+    "question": "Điền vào chỗ trống: 'Đức Giê-hô-va sẽ ban sức mạnh cho dân sự Ngài; Đức Giê-hô-va sẽ chúc phước _____ cho dân sự Ngài.'",
     "correct": "bình an",
     "wrong": [
       "vui mừng",
@@ -204,11 +219,12 @@
     ],
     "hint": "Đây là trạng thái yên tĩnh và thanh bình",
     "explanation": "Đức Chúa Trời ban cho dân sự Ngài cả sức lực và bình an.",
-    "full_verse": "Đức Giê-hô-va ban sức lực cho dân sự Ngài; Đức Giê-hô-va ban phước bình an cho dân sự Ngài.",
-    "verse_ref": "Thi Thiên 29:11"
+    "full_verse": "Đức Giê-hô-va sẽ ban sức mạnh cho dân sự Ngài; Đức Giê-hô-va sẽ chúc phước bình an cho dân sự Ngài.",
+    "verse_ref": "Thi Thiên 29:11",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_strength_017": {
-    "question": "Điền vào chỗ trống: 'Hỡi các ngươi hết thảy, là kẻ _____ nơi Đức Giê-hô-va, Hãy mạnh mẽ, lòng các ngươi hãy vững bền!'",
+    "question": "Điền vào chỗ trống: 'Hỡi các người _____ nơi Đức Giê-hô-va, Hãy vững lòng bền chí.'",
     "correct": "trông cậy",
     "wrong": [
       "tin cậy",
@@ -217,24 +233,26 @@
     ],
     "hint": "Đây là sự mong đợi tin chắc",
     "explanation": "Những ai trông cậy nơi Đức Chúa Trời sẽ tìm thấy sức mạnh và can đảm.",
-    "full_verse": "Hỡi các ngươi hết thảy, là kẻ trông cậy nơi Đức Giê-hô-va, Hãy mạnh mẽ, lòng các ngươi hãy vững bền!",
-    "verse_ref": "Thi Thiên 31:24"
+    "full_verse": "Hỡi các người trông cậy nơi Đức Giê-hô-va, Hãy vững lòng bền chí.",
+    "verse_ref": "Thi Thiên 31:24",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_strength_018": {
-    "question": "Điền vào chỗ trống: 'Sự cứu rỗi người công bình đến từ Đức Giê-hô-va; Ngài là đồn lũy họ trong thời gian _____.'",
-    "correct": "hoạn nạn",
+    "question": "Điền vào chỗ trống: 'Nhưng sự cứu rỗi người công bình do Đức Giê-hô-va mà đến; Ngài là đồn lũy của họ trong thì _____.'",
+    "correct": "gian truân",
     "wrong": [
-      "cần thiết",
       "nguy hiểm",
-      "thử thách"
+      "thử thách",
+      "khốn khổ"
     ],
-    "hint": "Điều này đề cập đến những lúc khó khăn",
+    "hint": "Những lúc khó khăn",
     "explanation": "Đức Chúa Trời là thành trì của chúng ta khi khó khăn xảy ra.",
-    "full_verse": "Sự cứu rỗi người công bình đến từ Đức Giê-hô-va; Ngài là đồn lũy họ trong thời gian hoạn nạn.",
-    "verse_ref": "Thi Thiên 37:39"
+    "full_verse": "Nhưng sự cứu rỗi người công bình do Đức Giê-hô-va mà đến; Ngài là đồn lũy của họ trong thì gian truân.",
+    "verse_ref": "Thi Thiên 37:39",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_strength_019": {
-    "question": "Điền vào chỗ trống: 'Nhưng tôi sẽ hát xướng về sức lực Chúa, Buổi sáng tôi ca ngợi sự nhân từ Chúa cách vui vẻ; Vì Chúa là đồn lũy tôi, Và là nơi nương náu tôi trong ngày gian _____ tôi.'",
+    "question": "Điền vào chỗ trống: 'Nhưng tôi sẽ ca hát về sức lực Chúa; Phải, buổi sáng tôi sẽ hát lớn tiếng về sự nhân từ Chúa; Vì Chúa là nơi ẩn náu cao của tôi, Một nơi nương náu mình trong ngày gian _____.'",
     "correct": "truân",
     "wrong": [
       "khó",
@@ -243,37 +261,40 @@
     ],
     "hint": "Điều này mô tả thời gian khó khăn",
     "explanation": "Chúng ta ngợi khen sức lực của Đức Chúa Trời vì Ngài là nơi nương náu của chúng ta.",
-    "full_verse": "Nhưng tôi sẽ hát xướng về sức lực Chúa, Buổi sáng tôi ca ngợi sự nhân từ Chúa cách vui vẻ; Vì Chúa là đồn lũy tôi, Và là nơi nương náu tôi trong ngày gian truân tôi.",
-    "verse_ref": "Thi Thiên 59:16"
+    "full_verse": "Nhưng tôi sẽ ca hát về sức lực Chúa; Phải, buổi sáng tôi sẽ hát lớn tiếng về sự nhân từ Chúa; Vì Chúa là nơi ẩn náu cao của tôi, Một nơi nương náu mình trong ngày gian truân.",
+    "verse_ref": "Thi Thiên 59:16",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_strength_020": {
-    "question": "Điền vào chỗ trống: 'Hỡi Đức Chúa Trời, Ngài thật đáng sợ trong nơi thánh Ngài: Đức Chúa Trời của Y-sơ-ra-ên ban năng lực và _____ cho dân sự Ngài. Đáng ngợi khen Đức Chúa Trời!'",
-    "correct": "sức mạnh",
+    "question": "Điền vào chỗ trống: 'Hỡi Đức Chúa Trời, Chúa thật đáng sợ trong nơi thánh Chúa: Chính Đức Chúa Trời của Y-sơ-ra-ên ban _____ và quyền năng cho dân sự Ngài. Đáng ngợi khen Đức Chúa Trời thay!'",
+    "correct": "sức lực",
     "wrong": [
       "uy quyền",
       "can đảm",
       "chiến thắng"
     ],
-    "hint": "Đây là khả năng vượt qua thử thách",
+    "hint": "Khả năng vượt qua thử thách",
     "explanation": "Đức Chúa Trời ban cho dân sự Ngài năng lực và sức mạnh.",
-    "full_verse": "Hỡi Đức Chúa Trời, Ngài thật đáng sợ trong nơi thánh Ngài: Đức Chúa Trời của Y-sơ-ra-ên ban năng lực và sức mạnh cho dân sự Ngài. Đáng ngợi khen Đức Chúa Trời!",
-    "verse_ref": "Thi Thiên 68:35"
+    "full_verse": "Hỡi Đức Chúa Trời, Chúa thật đáng sợ trong nơi thánh Chúa: Chính Đức Chúa Trời của Y-sơ-ra-ên ban sức lực và quyền năng cho dân sự Ngài. Đáng ngợi khen Đức Chúa Trời thay!",
+    "verse_ref": "Thi Thiên 68:35",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_strength_021": {
-    "question": "Điền vào chỗ trống: 'Phước cho người nào được sức lực trong Chúa! Trong lòng họ có những con đường _____.'",
-    "correct": "hành hương",
+    "question": "Điền vào chỗ trống: 'Phước cho người nào được sức lực trong Chúa, Và có lòng hướng về đường dẫn đến _____!'",
+    "correct": "Si-ôn",
     "wrong": [
-      "thiên đàng",
-      "thờ phượng",
-      "Đức Chúa Trời"
+      "Ai Cập",
+      "Ba-by-lôn",
+      "Giê-ri-cô"
     ],
-    "hint": "Đây là cuộc hành trình thuộc linh",
+    "hint": "Nơi cuộc hành hương hướng đến",
     "explanation": "Những ai tìm thấy sức lực trong Đức Chúa Trời và theo đuổi Ngài được ban phước.",
-    "full_verse": "Phước cho người nào được sức lực trong Chúa! Trong lòng họ có những con đường hành hương.",
-    "verse_ref": "Thi Thiên 84:5"
+    "full_verse": "Phước cho người nào được sức lực trong Chúa, Và có lòng hướng về đường dẫn đến Si-ôn!",
+    "verse_ref": "Thi Thiên 84:5",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_strength_022": {
-    "question": "Điền vào chỗ trống: 'Đức Giê-hô-va là sức mạnh tôi và bài ca tôi; Ngài trở nên sự _____ tôi.'",
+    "question": "Điền vào chỗ trống: 'Đức Giê-hô-va là sức lực và là bài ca của ta; Ngài trở nên sự _____ ta.'",
     "correct": "cứu rỗi",
     "wrong": [
       "thuẫn",
@@ -282,11 +303,12 @@
     ],
     "hint": "Đây là sự giải cứu khỏi nguy hiểm",
     "explanation": "Đức Chúa Trời là sức lực, sự bảo vệ và nguồn cứu rỗi của chúng ta.",
-    "full_verse": "Đức Giê-hô-va là sức mạnh tôi và bài ca tôi; Ngài trở nên sự cứu rỗi tôi.",
-    "verse_ref": "Thi Thiên 118:14"
+    "full_verse": "Đức Giê-hô-va là sức lực và là bài ca của ta; Ngài trở nên sự cứu rỗi ta.",
+    "verse_ref": "Thi Thiên 118:14",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_strength_023": {
-    "question": "Điền vào chỗ trống: 'Trong ngày tôi kêu cầu, Chúa đáp lời tôi, Khiến cho linh hồn tôi được sức _____.'",
+    "question": "Điền vào chỗ trống: 'Trong ngày tôi kêu cầu, Chúa đáp lại, Giục lòng tôi _____ mẽ.'",
     "correct": "mạnh",
     "wrong": [
       "lực",
@@ -295,11 +317,12 @@
     ],
     "hint": "Điều này có nghĩa là ban cho can đảm",
     "explanation": "Đức Chúa Trời đáp lời cầu nguyện của chúng ta và ban cho chúng ta sức mạnh can đảm.",
-    "full_verse": "Trong ngày tôi kêu cầu, Chúa đáp lời tôi, Khiến cho linh hồn tôi được sức mạnh.",
-    "verse_ref": "Thi Thiên 138:3"
+    "full_verse": "Trong ngày tôi kêu cầu, Chúa đáp lại, Giục lòng tôi mạnh mẽ.",
+    "verse_ref": "Thi Thiên 138:3",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_strength_024": {
-    "question": "Điền vào chỗ trống: 'Nầy, Đức Chúa Trời là sự cứu rỗi tôi; tôi sẽ tin cậy và không sợ hãi. Vì Đức Giê-hô-va, chính Đức Giê-hô-va, là sức mạnh tôi và bài hát _____; Ngài đã nên sự cứu rỗi tôi.'",
+    "question": "Điền vào chỗ trống: 'Nầy, Đức Chúa Trời là sự cứu rỗi tôi; tôi sẽ tin cậy và không sợ hãi. Vì Đức Giê-hô-va, chính Đức Giê-hô-va, là sức mạnh của tôi, lời ca tụng của _____; Ngài đã nên sự cứu rỗi tôi.'",
     "correct": "tôi",
     "wrong": [
       "thuẫn",
@@ -308,8 +331,9 @@
     ],
     "hint": "Đức Giê-hô-va là bài hát của ai",
     "explanation": "Đức Chúa Trời là cả sức lực và sự bảo vệ của chúng ta.",
-    "full_verse": "Nầy, Đức Chúa Trời là sự cứu rỗi tôi; tôi sẽ tin cậy và không sợ hãi. Vì Đức Giê-hô-va, chính Đức Giê-hô-va, là sức mạnh tôi và bài hát tôi; Ngài đã nên sự cứu rỗi tôi.",
-    "verse_ref": "Ê-sai 12:2"
+    "full_verse": "Nầy, Đức Chúa Trời là sự cứu rỗi tôi; tôi sẽ tin cậy và không sợ hãi. Vì Đức Giê-hô-va, chính Đức Giê-hô-va, là sức mạnh của tôi, lời ca tụng của tôi; Ngài đã nên sự cứu rỗi tôi.",
+    "verse_ref": "Ê-sai 12:2",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_strength_025": {
     "question": "Điền vào chỗ trống: 'Ngài ban sức mạnh cho kẻ nhọc nhằn, thêm lực _____ cho kẻ chẳng có sức.'",
@@ -322,10 +346,11 @@
     "hint": "Đây là khả năng hành động",
     "explanation": "Đức Chúa Trời ban sức cho những ai mệt mỏi và yếu đuối.",
     "full_verse": "Ngài ban sức mạnh cho kẻ nhọc nhằn, thêm lực lượng cho kẻ chẳng có sức.",
-    "verse_ref": "Ê-sai 40:29"
+    "verse_ref": "Ê-sai 40:29",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_strength_026": {
-    "question": "Điền vào chỗ trống: 'Vì ta, là Giê-hô-va Đức Chúa Trời ngươi, sẽ nắm tay hữu ngươi, và phán cùng ngươi rằng: Đừng sợ, ta sẽ _____ ngươi.'",
+    "question": "Điền vào chỗ trống: 'Vì ta, là Giê-hô-va Đức Chúa Trời ngươi, sẽ nắm tay hữu ngươi, và phán cùng ngươi rằng: Đừng sợ, ta sẽ _____ ngươi;'",
     "correct": "giúp đỡ",
     "wrong": [
       "cứu",
@@ -334,11 +359,12 @@
     ],
     "hint": "Điều này có nghĩa là hỗ trợ hoặc giúp sức",
     "explanation": "Đức Chúa Trời đích thân nắm tay chúng ta và hứa giúp đỡ chúng ta.",
-    "full_verse": "Vì ta, là Giê-hô-va Đức Chúa Trời ngươi, sẽ nắm tay hữu ngươi, và phán cùng ngươi rằng: Đừng sợ, ta sẽ giúp đỡ ngươi.",
-    "verse_ref": "Ê-sai 41:13"
+    "full_verse": "Vì ta, là Giê-hô-va Đức Chúa Trời ngươi, sẽ nắm tay hữu ngươi, và phán cùng ngươi rằng: Đừng sợ, ta sẽ giúp đỡ ngươi;",
+    "verse_ref": "Ê-sai 41:13",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_strength_027": {
-    "question": "Điền vào chỗ trống: 'Hỡi Đức Giê-hô-va, sức mạnh tôi, đồn lũy tôi, nơi nương náu tôi trong ngày hoạn nạn! Các nước từ đầu cùng _____ sẽ đến cùng Ngài.'",
+    "question": "Điền vào chỗ trống: 'Hỡi Đức Giê-hô-va, Ngài là sức mạnh tôi, đồn lũy tôi, và là nơi ẩn náu của tôi trong ngày khốn nạn! Các nước sẽ từ nơi đầu cùng _____ mà đến cùng Ngài, và nói rằng: Tổ phụ chúng tôi chỉ hưởng những lời giả dối, là sự hư không, và vật chẳng có ích gì.'",
     "correct": "đất",
     "wrong": [
       "thế gian",
@@ -347,11 +373,12 @@
     ],
     "hint": "Đây là hành tinh của chúng ta",
     "explanation": "Đức Chúa Trời là sức lực và nơi nương náu của chúng ta, và tất cả các nước sẽ đến cùng Ngài.",
-    "full_verse": "Hỡi Đức Giê-hô-va, sức mạnh tôi, đồn lũy tôi, nơi nương náu tôi trong ngày hoạn nạn! Các nước từ đầu cùng đất sẽ đến cùng Ngài.",
-    "verse_ref": "Giê-rê-mi 16:19"
+    "full_verse": "Hỡi Đức Giê-hô-va, Ngài là sức mạnh tôi, đồn lũy tôi, và là nơi ẩn náu của tôi trong ngày khốn nạn! Các nước sẽ từ nơi đầu cùng đất mà đến cùng Ngài, và nói rằng: Tổ phụ chúng tôi chỉ hưởng những lời giả dối, là sự hư không, và vật chẳng có ích gì.",
+    "verse_ref": "Giê-rê-mi 16:19",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_strength_028": {
-    "question": "Điền vào chỗ trống: 'Chúa Giê-hô-va là sức mạnh của tôi; Ngài làm cho chân tôi giống như chân hươu, Và khiến tôi bước đi trên những nơi cao _____.'",
+    "question": "Điền vào chỗ trống: 'Đức Giê-hô-va là Chúa, là sức mạnh của tôi, Ngài làm cho chân tôi giống như chân con hươu, Khiến tôi đi trên các nơi cao của _____. (Phó cho quản phường nhạc, khảy đàn mà hát bài nầy).'",
     "correct": "mình",
     "wrong": [
       "núi",
@@ -360,11 +387,12 @@
     ],
     "hint": "Điều này đề cập đến những nơi cao của tác giả",
     "explanation": "Đức Chúa Trời ban cho chúng ta sức lực để vượt qua chướng ngại và đạt đến những nơi cao mới.",
-    "full_verse": "Chúa Giê-hô-va là sức mạnh của tôi; Ngài làm cho chân tôi giống như chân hươu, Và khiến tôi bước đi trên những nơi cao mình.",
-    "verse_ref": "Ha-ba-cúc 3:19"
+    "full_verse": "Đức Giê-hô-va là Chúa, là sức mạnh của tôi, Ngài làm cho chân tôi giống như chân con hươu, Khiến tôi đi trên các nơi cao của mình. (Phó cho quản phường nhạc, khảy đàn mà hát bài nầy).",
+    "verse_ref": "Ha-ba-cúc 3:19",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_strength_029": {
-    "question": "Điền vào chỗ trống: 'Ấy chẳng phải bởi quyền thế, cũng chẳng phải bởi năng lực, bèn là bởi _____ ta, Đức Giê-hô-va vạn quân phán vậy.'",
+    "question": "Điền vào chỗ trống: 'Người đáp lại rằng: Đây là lời của Đức Giê-hô-va phán cho Xô-rô-ba-bên rằng: Ấy chẳng phải là bởi quyền thế, cũng chẳng phải là bởi năng lực, bèn là bởi _____ ta, Đức Giê-hô-va vạn quân phán vậy.'",
     "correct": "Thần",
     "wrong": [
       "lời",
@@ -373,8 +401,9 @@
     ],
     "hint": "Đây là ngôi thứ ba của Ba Ngôi",
     "explanation": "Sức lực thật không đến từ nỗ lực con người mà từ Thần của Đức Chúa Trời.",
-    "full_verse": "Ấy chẳng phải bởi quyền thế, cũng chẳng phải bởi năng lực, bèn là bởi Thần ta, Đức Giê-hô-va vạn quân phán vậy.",
-    "verse_ref": "Xa-cha-ri 4:6"
+    "full_verse": "Người đáp lại rằng: Đây là lời của Đức Giê-hô-va phán cho Xô-rô-ba-bên rằng: Ấy chẳng phải là bởi quyền thế, cũng chẳng phải là bởi năng lực, bèn là bởi Thần ta, Đức Giê-hô-va vạn quân phán vậy.",
+    "verse_ref": "Xa-cha-ri 4:6",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_strength_030": {
     "question": "Điền vào chỗ trống: 'Trái lại, trong mọi sự đó, chúng ta nhờ Đấng yêu thương mình mà thắng hơn bội _____.'",
@@ -387,10 +416,11 @@
     "hint": "Điều này mô tả những người vượt qua và chiến thắng",
     "explanation": "Nhờ tình yêu của Đấng Christ, chúng ta có chiến thắng áp đảo.",
     "full_verse": "Trái lại, trong mọi sự đó, chúng ta nhờ Đấng yêu thương mình mà thắng hơn bội phần.",
-    "verse_ref": "Rô-ma 8:37"
+    "verse_ref": "Rô-ma 8:37",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_strength_031": {
-    "question": "Điền vào chỗ trống: 'Bởi vì sự dại của Đức Chúa Trời còn khôn hơn người ta, và sự _____ của Đức Chúa Trời còn mạnh hơn người ta.'",
+    "question": "Điền vào chỗ trống: 'Bởi vì sự dồ dại của Đức Chúa Trời là khôn sáng hơn người ta, và sự _____ đuối của Đức Chúa Trời là mạnh hơn người ta.'",
     "correct": "yếu",
     "wrong": [
       "quyền năng",
@@ -399,8 +429,9 @@
     ],
     "hint": "Đây là điều trái ngược với sức mạnh",
     "explanation": "Ngay cả 'sự yếu' của Đức Chúa Trời cũng vượt qua tất cả sức mạnh của con người.",
-    "full_verse": "Bởi vì sự dại của Đức Chúa Trời còn khôn hơn người ta, và sự yếu của Đức Chúa Trời còn mạnh hơn người ta.",
-    "verse_ref": "1 Cô-rinh-tô 1:25"
+    "full_verse": "Bởi vì sự dồ dại của Đức Chúa Trời là khôn sáng hơn người ta, và sự yếu đuối của Đức Chúa Trời là mạnh hơn người ta.",
+    "verse_ref": "1 Cô-rinh-tô 1:25",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_strength_032": {
     "question": "Điền vào chỗ trống: 'Những sự cám dỗ đến cho anh em, chẳng có sự nào quá sức loài người. Đức Chúa Trời là thành tín, Ngài chẳng hề cho anh em bị cám dỗ quá sức mình đâu; nhưng trong sự cám dỗ, Ngài cũng mở đàng cho ra khỏi, để anh em có thể _____ được.'",
@@ -413,10 +444,11 @@
     "hint": "Điều này có nghĩa là kiên trì vượt qua khó khăn",
     "explanation": "Đức Chúa Trời ban cho chúng ta sức lực để chịu đựng mọi cám dỗ.",
     "full_verse": "Những sự cám dỗ đến cho anh em, chẳng có sự nào quá sức loài người. Đức Chúa Trời là thành tín, Ngài chẳng hề cho anh em bị cám dỗ quá sức mình đâu; nhưng trong sự cám dỗ, Ngài cũng mở đàng cho ra khỏi, để anh em có thể chịu được.",
-    "verse_ref": "1 Cô-rinh-tô 10:13"
+    "verse_ref": "1 Cô-rinh-tô 10:13",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_strength_033": {
-    "question": "Điền vào chỗ trống: 'Hãy tỉnh thức, đứng vững trong đức tin, hãy can đảm, hãy _____.'",
+    "question": "Điền vào chỗ trống: 'Anh em hãy tỉnh thức, hãy vững vàng trong đức tin, hãy dốc chí trượng phu và _____.'",
     "correct": "mạnh mẽ",
     "wrong": [
       "dũng cảm",
@@ -425,11 +457,12 @@
     ],
     "hint": "Đây là khả năng vượt qua thử thách",
     "explanation": "Chúng ta được kêu gọi phải tỉnh thức, trung tín, can đảm và mạnh mẽ.",
-    "full_verse": "Hãy tỉnh thức, đứng vững trong đức tin, hãy can đảm, hãy mạnh mẽ.",
-    "verse_ref": "1 Cô-rinh-tô 16:13"
+    "full_verse": "Anh em hãy tỉnh thức, hãy vững vàng trong đức tin, hãy dốc chí trượng phu và mạnh mẽ.",
+    "verse_ref": "1 Cô-rinh-tô 16:13",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_strength_034": {
-    "question": "Điền vào chỗ trống: 'Cho nên tôi vì Đấng Christ mà vui lòng chịu sự yếu đuối, nhuốc nha, thiếu thốn, bắt bớ, khốn khổ; vì khi tôi yếu đuối, ấy là lúc tôi _____.'",
+    "question": "Điền vào chỗ trống: 'Cho nên tôi vì Đấng Christ mà đành chịu trong sự yếu đuối, nhuốc nhơ, túng ngặt, bắt bớ, khốn khó; vì khi tôi yếu đuối, ấy là lúc tôi _____.'",
     "correct": "mạnh mẽ",
     "wrong": [
       "dũng cảm",
@@ -438,24 +471,26 @@
     ],
     "hint": "Đây là điều trái ngược với yếu đuối",
     "explanation": "Quyền năng của Đức Chúa Trời được làm trọn vẹn trong sự yếu đuối của chúng ta.",
-    "full_verse": "Cho nên tôi vì Đấng Christ mà vui lòng chịu sự yếu đuối, nhuốc nha, thiếu thốn, bắt bớ, khốn khổ; vì khi tôi yếu đuối, ấy là lúc tôi mạnh mẽ.",
-    "verse_ref": "2 Cô-rinh-tô 12:10"
+    "full_verse": "Cho nên tôi vì Đấng Christ mà đành chịu trong sự yếu đuối, nhuốc nhơ, túng ngặt, bắt bớ, khốn khó; vì khi tôi yếu đuối, ấy là lúc tôi mạnh mẽ.",
+    "verse_ref": "2 Cô-rinh-tô 12:10",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_strength_035": {
-    "question": "Điền vào chỗ trống: 'Tôi cầu xin Ngài tùy sự giàu có vinh hiển Ngài khiến anh em được nên mạnh mẽ bởi Thánh Linh Ngài trong _____ bề trong.'",
-    "correct": "người",
+    "question": "Điền vào chỗ trống: 'tôi cầu xin Ngài tùy sự giàu có vinh hiển Ngài khiến anh em được quyền phép bởi Thánh Linh mà nên mạnh mẽ trong _____;'",
+    "correct": "lòng",
     "wrong": [
-      "bản thân",
-      "linh hồn",
-      "tấm lòng"
+      "thân",
+      "trí",
+      "nhà"
     ],
-    "hint": "Đây là cốt lõi của con người bạn",
+    "hint": "Cốt lõi bên trong con người",
     "explanation": "Đức Chúa Trời củng cố chúng ta về mặt thuộc linh từ bên trong.",
-    "full_verse": "Tôi cầu xin Ngài tùy sự giàu có vinh hiển Ngài khiến anh em được nên mạnh mẽ bởi Thánh Linh Ngài trong người bề trong.",
-    "verse_ref": "Ê-phê-sô 3:16"
+    "full_verse": "tôi cầu xin Ngài tùy sự giàu có vinh hiển Ngài khiến anh em được quyền phép bởi Thánh Linh mà nên mạnh mẽ trong lòng;",
+    "verse_ref": "Ê-phê-sô 3:16",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_strength_036": {
-    "question": "Điền vào chỗ trống: 'Nhờ quyền năng vinh hiển Ngài, được có sức mạnh mọi bề, để nhịn nhục vui vẻ mà _____ mọi sự.'",
+    "question": "Điền vào chỗ trống: 'nhờ quyền phép vinh hiển Ngài, được có sức mạnh mọi bề, để nhịn nhục vui vẻ mà _____ mọi sự.'",
     "correct": "chịu",
     "wrong": [
       "đức tin",
@@ -464,8 +499,9 @@
     ],
     "hint": "Đây là khả năng chờ đợi bình tĩnh",
     "explanation": "Quyền năng của Đức Chúa Trời giúp chúng ta chịu đựng với sự nhẫn nại.",
-    "full_verse": "Nhờ quyền năng vinh hiển Ngài, được có sức mạnh mọi bề, để nhịn nhục vui vẻ mà chịu mọi sự.",
-    "verse_ref": "Cô-lô-se 1:11"
+    "full_verse": "nhờ quyền phép vinh hiển Ngài, được có sức mạnh mọi bề, để nhịn nhục vui vẻ mà chịu mọi sự.",
+    "verse_ref": "Cô-lô-se 1:11",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_strength_037": {
     "question": "Điền vào chỗ trống: 'Vì Đức Chúa Trời chẳng ban cho chúng ta tâm thần nhút nhát, bèn là tâm thần mạnh mẽ, có tình thương yêu và dè _____.'",
@@ -478,10 +514,11 @@
     "hint": "Đây là sự tự kiềm chế",
     "explanation": "Thánh Linh của Đức Chúa Trời ban cho chúng ta sức mạnh, tình yêu và sự tự kiềm chế.",
     "full_verse": "Vì Đức Chúa Trời chẳng ban cho chúng ta tâm thần nhút nhát, bèn là tâm thần mạnh mẽ, có tình thương yêu và dè giữ.",
-    "verse_ref": "2 Ti-mô-thê 1:7"
+    "verse_ref": "2 Ti-mô-thê 1:7",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_strength_038": {
-    "question": "Điền vào chỗ trống: 'Vậy, hỡi con, hãy làm cho mình mạnh dạn trong _____ nơi Đức Chúa Giê-xu Christ.'",
+    "question": "Điền vào chỗ trống: 'Vậy, hỡi con, hãy cậy _____ trong Đức Chúa Jêsus Christ mà làm cho mình mạnh mẽ.'",
     "correct": "ân điển",
     "wrong": [
       "đức tin",
@@ -490,11 +527,12 @@
     ],
     "hint": "Đây là ân huệ không đáng được từ Đức Chúa Trời",
     "explanation": "Sức lực của chúng ta đến từ ân điển được tìm thấy trong Đấng Christ.",
-    "full_verse": "Vậy, hỡi con, hãy làm cho mình mạnh dạn trong ân điển nơi Đức Chúa Giê-xu Christ.",
-    "verse_ref": "2 Ti-mô-thê 2:1"
+    "full_verse": "Vậy, hỡi con, hãy cậy ân điển trong Đức Chúa Jêsus Christ mà làm cho mình mạnh mẽ.",
+    "verse_ref": "2 Ti-mô-thê 2:1",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_strength_039": {
-    "question": "Điền vào chỗ trống: 'Nhưng Chúa đã giúp đỡ tôi, và thêm sức cho tôi, hầu cho đạo được rao truyền trọn vẹn bởi tôi, và mọi dân ngoại đều được _____.'",
+    "question": "Điền vào chỗ trống: 'Nhưng Chúa đã giúp đỡ ta và thêm sức cho ta, hầu cho Tin Lành bởi ta được rao truyền đầy dẫy, để hết thảy dân ngoại đều _____; ta lại đã được cứu khỏi hàm sư tử.'",
     "correct": "nghe",
     "wrong": [
       "các nước",
@@ -503,24 +541,26 @@
     ],
     "hint": "Điều này đề cập đến những người không phải Do Thái",
     "explanation": "Đức Chúa Trời ban sức cho chúng ta để hoàn thành mục đích của Ngài.",
-    "full_verse": "Nhưng Chúa đã giúp đỡ tôi, và thêm sức cho tôi, hầu cho đạo được rao truyền trọn vẹn bởi tôi, và mọi dân ngoại đều được nghe.",
-    "verse_ref": "2 Ti-mô-thê 4:17"
+    "full_verse": "Nhưng Chúa đã giúp đỡ ta và thêm sức cho ta, hầu cho Tin Lành bởi ta được rao truyền đầy dẫy, để hết thảy dân ngoại đều nghe; ta lại đã được cứu khỏi hàm sư tử.",
+    "verse_ref": "2 Ti-mô-thê 4:17",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_strength_040": {
-    "question": "Điền vào chỗ trống: 'Tắt ngọn lửa hừng, lánh khỏi lưỡi gươm, sự yếu đổi ra sức mạnh, tỏ mạnh dạn trong chiến tranh, đuổi _____ nước thù nghịch chạy.'",
-    "correct": "đạo quân",
+    "question": "Điền vào chỗ trống: 'tắt ngọn lửa hừng, lánh khỏi lưỡi gươm, thắng bịnh tật, tỏ sự bạo dạn nơi chiến tranh, khiến _____ nước thù chạy trốn.'",
+    "correct": "đạo binh",
     "wrong": [
       "kẻ thù",
       "các nước",
       "lực lượng"
     ],
-    "hint": "Đây là lực lượng quân sự",
+    "hint": "Lực lượng quân sự",
     "explanation": "Đức tin có thể biến sự yếu đuối thành sức mạnh để chiến thắng.",
-    "full_verse": "Tắt ngọn lửa hừng, lánh khỏi lưỡi gươm, sự yếu đổi ra sức mạnh, tỏ mạnh dạn trong chiến tranh, đuổi đạo quân nước thù nghịch chạy.",
-    "verse_ref": "Hê-bơ-rơ 11:34"
+    "full_verse": "tắt ngọn lửa hừng, lánh khỏi lưỡi gươm, thắng bịnh tật, tỏ sự bạo dạn nơi chiến tranh, khiến đạo binh nước thù chạy trốn.",
+    "verse_ref": "Hê-bơ-rơ 11:34",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_strength_041": {
-    "question": "Điền vào chỗ trống: 'Đức Chúa Trời ban mọi ơn đã gọi anh em đến sự vinh hiển đời đời của Ngài trong Đấng Christ, thì sau khi anh em tạm chịu khổ, chính Ngài sẽ làm cho anh em trọn vẹn, vững _____, và cường lực.'",
+    "question": "Điền vào chỗ trống: 'Đức Chúa Trời ban mọi ơn đã gọi anh em đến sự vinh hiển đời đời của Ngài trong Đấng Christ, thì sau khi anh em tạm chịu khổ, chính Ngài sẽ làm cho anh em trọn vẹn, vững _____, và thêm sức cho.'",
     "correct": "vàng",
     "wrong": [
       "ổn",
@@ -529,8 +569,9 @@
     ],
     "hint": "Điều này có nghĩa là được thiết lập vững chắc",
     "explanation": "Đức Chúa Trời sẽ củng cố và thiết lập chúng ta sau khi chúng ta chịu đựng thử thách.",
-    "full_verse": "Đức Chúa Trời ban mọi ơn đã gọi anh em đến sự vinh hiển đời đời của Ngài trong Đấng Christ, thì sau khi anh em tạm chịu khổ, chính Ngài sẽ làm cho anh em trọn vẹn, vững vàng, và cường lực.",
-    "verse_ref": "1 Phi-e-rơ 5:10"
+    "full_verse": "Đức Chúa Trời ban mọi ơn đã gọi anh em đến sự vinh hiển đời đời của Ngài trong Đấng Christ, thì sau khi anh em tạm chịu khổ, chính Ngài sẽ làm cho anh em trọn vẹn, vững vàng, và thêm sức cho.",
+    "verse_ref": "1 Phi-e-rơ 5:10",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_strength_042": {
     "question": "Điền vào chỗ trống: 'Hỡi các con cái bé mọn, phần các con, là thuộc về Đức Chúa Trời, đã thắng được họ rồi, vì Đấng ở trong các con là lớn hơn kẻ ở trong thế _____.'",
@@ -543,10 +584,11 @@
     "hint": "Đây là nơi điều ác hoạt động",
     "explanation": "Đức Chúa Trời ở trong chúng ta lớn hơn bất kỳ thế lực nào trên thế gian.",
     "full_verse": "Hỡi các con cái bé mọn, phần các con, là thuộc về Đức Chúa Trời, đã thắng được họ rồi, vì Đấng ở trong các con là lớn hơn kẻ ở trong thế gian.",
-    "verse_ref": "1 Giăng 4:4"
+    "verse_ref": "1 Giăng 4:4",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_strength_043": {
-    "question": "Điền vào chỗ trống: 'Đức Giê-hô-va là sức mạnh tôi và bài _____ tôi, Ngài đã nên sự cứu rỗi tôi. Ngài là Đức Chúa Trời tôi, tôi sẽ ngợi khen Ngài; Ngài là Đức Chúa Trời của tổ tiên tôi, tôi sẽ tôn cao Ngài.'",
+    "question": "Điền vào chỗ trống: 'Đức Giê-hô-va là sức mạnh và sự _____ tụng của tôi: Ngài đã trở nên Đấng cứu tôi. Ngài là Đức Chúa Trời tôi, tôi ngợi khen Ngài; Đức Chúa Trời của tổ phụ tôi, tôi tôn kính Ngài.'",
     "correct": "ca",
     "wrong": [
       "thuẫn",
@@ -555,11 +597,12 @@
     ],
     "hint": "Đây là sự bảo vệ chống lại sự tấn công",
     "explanation": "Đức Chúa Trời là sức lực, sự bảo vệ và sự cứu rỗi của chúng ta.",
-    "full_verse": "Đức Giê-hô-va là sức mạnh tôi và bài ca tôi, Ngài đã nên sự cứu rỗi tôi. Ngài là Đức Chúa Trời tôi, tôi sẽ ngợi khen Ngài; Ngài là Đức Chúa Trời của tổ tiên tôi, tôi sẽ tôn cao Ngài.",
-    "verse_ref": "Xuất Ê-díp-tô Ký 15:2"
+    "full_verse": "Đức Giê-hô-va là sức mạnh và sự ca tụng của tôi: Ngài đã trở nên Đấng cứu tôi. Ngài là Đức Chúa Trời tôi, tôi ngợi khen Ngài; Đức Chúa Trời của tổ phụ tôi, tôi tôn kính Ngài.",
+    "verse_ref": "Xuất Ê-díp-tô Ký 15:2",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_strength_044": {
-    "question": "Điền vào chỗ trống: 'Ấy là Đức Chúa Trời thắt lưng tôi bằng sức mạnh, Và ban cho đường lối tôi được trọn _____.'",
+    "question": "Điền vào chỗ trống: 'Đức Chúa Trời là đồn lũy vững chắc của tôi, Ngài dắt người trọn _____ vào đường chánh đáng.'",
     "correct": "vẹn",
     "wrong": [
       "an toàn",
@@ -568,11 +611,12 @@
     ],
     "hint": "Điều này có nghĩa là được bảo vệ hoặc ổn định",
     "explanation": "Đức Chúa Trời cung cấp sức lực và dẫn dắt chúng ta một cách an toàn.",
-    "full_verse": "Ấy là Đức Chúa Trời thắt lưng tôi bằng sức mạnh, Và ban cho đường lối tôi được trọn vẹn.",
-    "verse_ref": "2 Sa-mu-ên 22:33"
+    "full_verse": "Đức Chúa Trời là đồn lũy vững chắc của tôi, Ngài dắt người trọn vẹn vào đường chánh đáng.",
+    "verse_ref": "2 Sa-mu-ên 22:33",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_strength_045": {
-    "question": "Điền vào chỗ trống: 'Nhân miệng trẻ thơ và kẻ bú mớm, Chúa đã lập nên sức mạnh, Để làm câm kẻ thù nghịch và kẻ báo _____.'",
+    "question": "Điền vào chỗ trống: 'Nhân vì các cừu địch Chúa, Chúa do miệng trẻ thơ và những con đang bú, Mà lập nên năng lực Ngài, Đặng làm cho người thù nghịch và kẻ báo _____ phải nín lặng.'",
     "correct": "thù",
     "wrong": [
       "kẻ thù",
@@ -581,11 +625,12 @@
     ],
     "hint": "Đây là người tìm cách trả thù",
     "explanation": "Sức lực của Đức Chúa Trời được thể hiện ngay cả qua sự ngợi khen của trẻ nhỏ.",
-    "full_verse": "Nhân miệng trẻ thơ và kẻ bú mớm, Chúa đã lập nên sức mạnh, Để làm câm kẻ thù nghịch và kẻ báo thù.",
-    "verse_ref": "Thi Thiên 8:2"
+    "full_verse": "Nhân vì các cừu địch Chúa, Chúa do miệng trẻ thơ và những con đang bú, Mà lập nên năng lực Ngài, Đặng làm cho người thù nghịch và kẻ báo thù phải nín lặng.",
+    "verse_ref": "Thi Thiên 8:2",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_strength_046": {
-    "question": "Điền vào chỗ trống: 'Nguyện những lời nói của miệng tôi, Và sự suy gẫm của lòng tôi Được đẹp ý Ngài, Hỡi Đức Giê-hô-va, là hòn đá tôi, và Đấng cứu chuộc _____!'",
+    "question": "Điền vào chỗ trống: 'Hỡi Đức Giê-hô-va là hòn đá tôi, và là Đấng cứu chuộc _____, Nguyện lời nói của miệng tôi, Sự suy gẫm của lòng tôi được đẹp ý Ngài!'",
     "correct": "tôi",
     "wrong": [
       "Đấng Cứu Thế",
@@ -594,11 +639,12 @@
     ],
     "hint": "Đây là người cứu chuộc bằng cách trả giá",
     "explanation": "Đức Chúa Trời là sức lực (Hòn Đá) và Đấng Cứu Chuộc của chúng ta.",
-    "full_verse": "Nguyện những lời nói của miệng tôi, Và sự suy gẫm của lòng tôi Được đẹp ý Ngài, Hỡi Đức Giê-hô-va, là hòn đá tôi, và Đấng cứu chuộc tôi!",
-    "verse_ref": "Thi Thiên 19:14"
+    "full_verse": "Hỡi Đức Giê-hô-va là hòn đá tôi, và là Đấng cứu chuộc tôi, Nguyện lời nói của miệng tôi, Sự suy gẫm của lòng tôi được đẹp ý Ngài!",
+    "verse_ref": "Thi Thiên 19:14",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_strength_047": {
-    "question": "Điền vào chỗ trống: 'Tay ta sẽ nâng đỡ người, _____ ta cũng sẽ làm cho người mạnh thêm.'",
+    "question": "Điền vào chỗ trống: 'Tay ta sẽ nâng đỡ người, _____ ta sẽ làm cho người mạnh mẽ.'",
     "correct": "Cánh tay",
     "wrong": [
       "Bàn tay",
@@ -607,11 +653,12 @@
     ],
     "hint": "Bộ phận cơ thể này tượng trưng cho sức mạnh",
     "explanation": "Cánh tay của Đức Chúa Trời đại diện cho quyền năng Ngài để củng cố và nâng đỡ.",
-    "full_verse": "Tay ta sẽ nâng đỡ người, Cánh tay ta cũng sẽ làm cho người mạnh thêm.",
-    "verse_ref": "Thi Thiên 89:21"
+    "full_verse": "Tay ta sẽ nâng đỡ người, Cánh tay ta sẽ làm cho người mạnh mẽ.",
+    "verse_ref": "Thi Thiên 89:21",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_strength_048": {
-    "question": "Điền vào chỗ trống: 'Hãy tìm cầu Đức Giê-hô-va và sức mạnh Ngài; Hãy tìm kiếm mặt Ngài luôn _____.'",
+    "question": "Điền vào chỗ trống: 'Hãy cầu Đức Giê-hô-va và quyền phép Ngài, Hãy tìm kiếm mặt Ngài luôn _____.'",
     "correct": "luôn",
     "wrong": [
       "liên tục",
@@ -620,24 +667,26 @@
     ],
     "hint": "Điều này có nghĩa là mọi lúc",
     "explanation": "Chúng ta nên liên tục tìm kiếm sức lực và sự hiện diện của Đức Chúa Trời.",
-    "full_verse": "Hãy tìm cầu Đức Giê-hô-va và sức mạnh Ngài; Hãy tìm kiếm mặt Ngài luôn luôn.",
-    "verse_ref": "Thi Thiên 105:4"
+    "full_verse": "Hãy cầu Đức Giê-hô-va và quyền phép Ngài, Hãy tìm kiếm mặt Ngài luôn luôn.",
+    "verse_ref": "Thi Thiên 105:4",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_strength_049": {
-    "question": "Điền vào chỗ trống: 'Đáng ngợi khen Đức Giê-hô-va, là hòn đá tôi! Ngài dạy tay tôi đánh giặc, Và ngón tay tôi tranh _____.'",
-    "correct": "chiến",
+    "question": "Điền vào chỗ trống: 'Đáng ngợi khen Đức Giê-hô-va thay, là hòn đá tôi! Ngài dạy tay tôi đánh _____, Tập ngón tay tôi tranh đấu.'",
+    "correct": "giặc",
     "wrong": [
-      "giặc",
-      "đánh",
-      "đấu"
+      "đàn",
+      "bút",
+      "cày"
     ],
-    "hint": "Đây là xung đột quân sự",
+    "hint": "Xung đột quân sự",
     "explanation": "Đức Chúa Trời trang bị và củng cố chúng ta cho các trận chiến thuộc linh.",
-    "full_verse": "Đáng ngợi khen Đức Giê-hô-va, là hòn đá tôi! Ngài dạy tay tôi đánh giặc, Và ngón tay tôi tranh chiến.",
-    "verse_ref": "Thi Thiên 144:1"
+    "full_verse": "Đáng ngợi khen Đức Giê-hô-va thay, là hòn đá tôi! Ngài dạy tay tôi đánh giặc, Tập ngón tay tôi tranh đấu.",
+    "verse_ref": "Thi Thiên 144:1",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_strength_050": {
-    "question": "Điền vào chỗ trống: 'Người khôn ngoan có sức mạnh; Và người có tri thức thêm _____ lực.'",
+    "question": "Điền vào chỗ trống: 'Người khôn ngoan có sức mạnh, Và người tri thức gia thêm _____ lực.'",
     "correct": "năng",
     "wrong": [
       "uy",
@@ -646,7 +695,8 @@
     ],
     "hint": "Đây là khả năng vượt qua thử thách",
     "explanation": "Sự khôn ngoan và tri thức làm tăng thêm sức lực của chúng ta.",
-    "full_verse": "Người khôn ngoan có sức mạnh; Và người có tri thức thêm năng lực.",
-    "verse_ref": "Châm Ngôn 24:5"
+    "full_verse": "Người khôn ngoan có sức mạnh, Và người tri thức gia thêm năng lực.",
+    "verse_ref": "Châm Ngôn 24:5",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   }
 }

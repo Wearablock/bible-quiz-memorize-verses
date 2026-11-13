@@ -1,6 +1,6 @@
 {
   "q_salvation_001": {
-    "question": "Complete o espaço em branco: 'Porque Deus amou o mundo de tal maneira que deu o seu Filho unigênito, para que todo aquele que nele crê não pereça, mas tenha a _____ eterna.'",
+    "question": "Complete o espaço em branco: 'Porque Deus amou ao mundo de tal maneira, que deu o seu Filho unigênito; para que todo aquele que nele crê não pereça, mas tenha a _____ eterna.'",
     "correct": "vida",
     "wrong": [
       "paz",
@@ -9,11 +9,12 @@
     ],
     "hint": "Isto é o que dura para sempre",
     "explanation": "O amor de Deus providenciou o dom da vida eterna através da fé em Jesus.",
-    "full_verse": "Porque Deus amou o mundo de tal maneira que deu o seu Filho unigênito, para que todo aquele que nele crê não pereça, mas tenha a vida eterna.",
-    "verse_ref": "João 3:16"
+    "full_verse": "Porque Deus amou ao mundo de tal maneira, que deu o seu Filho unigênito; para que todo aquele que nele crê não pereça, mas tenha a vida eterna.",
+    "verse_ref": "João 3:16",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_salvation_002": {
-    "question": "Complete o espaço em branco: 'Se, com a tua boca, confessares ao Senhor Jesus e, em teu coração, creres que Deus o ressuscitou dos mortos, serás _____.'",
+    "question": "Complete o espaço em branco: 'Pois, se com a tua boca declarares que Jesus é Senhor, e em teu coração creres que Deus o ressuscitou dos mortos, serás _____.'",
     "correct": "salvo",
     "wrong": [
       "abençoado",
@@ -22,11 +23,12 @@
     ],
     "hint": "Isto significa resgatado do pecado",
     "explanation": "A salvação vem através da confissão de Jesus como Senhor e crença em Sua ressurreição.",
-    "full_verse": "Se, com a tua boca, confessares ao Senhor Jesus e, em teu coração, creres que Deus o ressuscitou dos mortos, serás salvo.",
-    "verse_ref": "Romanos 10:9"
+    "full_verse": "Pois, se com a tua boca declarares que Jesus é Senhor, e em teu coração creres que Deus o ressuscitou dos mortos, serás salvo.",
+    "verse_ref": "Romanos 10:9",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_salvation_003": {
-    "question": "Complete o espaço em branco: 'Porque pela graça sois salvos, por meio da fé; e isso não vem de vós; é dom de Deus. Não vem das _____, para que ninguém se glorie.'",
+    "question": "Complete o espaço em branco: 'Porque pela graça sois salvos, por meio da fé; e isto não vem de vós; é dom de Deus; não por _____, para que ninguém tenha orgulho de si mesmo.'",
     "correct": "obras",
     "wrong": [
       "ações",
@@ -35,11 +37,12 @@
     ],
     "hint": "Estas são ações ou feitos que fazemos",
     "explanation": "A salvação é um dom gratuito de Deus, não conquistado por nossos próprios esforços.",
-    "full_verse": "Porque pela graça sois salvos, por meio da fé; e isso não vem de vós; é dom de Deus. Não vem das obras, para que ninguém se glorie.",
-    "verse_ref": "Efésios 2:8-9"
+    "full_verse": "Porque pela graça sois salvos, por meio da fé; e isto não vem de vós; é dom de Deus; não por obras, para que ninguém tenha orgulho de si mesmo.",
+    "verse_ref": "Efésios 2:8-9",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_salvation_004": {
-    "question": "Complete o espaço em branco: 'E em nenhum outro há salvação, porque também debaixo do céu nenhum outro _____ há, dado entre os homens, pelo qual devamos ser salvos.'",
+    "question": "Complete o espaço em branco: 'E em nenhum outro há salvação; porque nenhum outro _____ há abaixo do céu, dado entre os seres humanos, em quem devemos ser salvos.'",
     "correct": "nome",
     "wrong": [
       "caminho",
@@ -48,11 +51,12 @@
     ],
     "hint": "Isto representa a identidade de uma pessoa",
     "explanation": "Jesus Cristo é a única fonte de salvação para a humanidade.",
-    "full_verse": "E em nenhum outro há salvação, porque também debaixo do céu nenhum outro nome há, dado entre os homens, pelo qual devamos ser salvos.",
-    "verse_ref": "Atos 4:12"
+    "full_verse": "E em nenhum outro há salvação; porque nenhum outro nome há abaixo do céu, dado entre os seres humanos, em quem devemos ser salvos.",
+    "verse_ref": "Atos 4:12",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_salvation_005": {
-    "question": "Complete o espaço em branco: 'Disse-lhe Jesus: Eu sou o caminho, e a verdade, e a vida. Ninguém vem ao Pai senão por _____.'",
+    "question": "Complete o espaço em branco: 'Jesus lhe disse: Eu sou o caminho, e a verdade, e a vida. Ninguém vem ao Pai, a não ser por _____.'",
     "correct": "mim",
     "wrong": [
       "fé",
@@ -61,11 +65,12 @@
     ],
     "hint": "Jesus está se referindo a Si mesmo",
     "explanation": "Jesus é o caminho exclusivo para Deus Pai.",
-    "full_verse": "Disse-lhe Jesus: Eu sou o caminho, e a verdade, e a vida. Ninguém vem ao Pai senão por mim.",
-    "verse_ref": "João 14:6"
+    "full_verse": "Jesus lhe disse: Eu sou o caminho, e a verdade, e a vida. Ninguém vem ao Pai, a não ser por mim.",
+    "verse_ref": "João 14:6",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_salvation_006": {
-    "question": "Complete o espaço em branco: 'Porque o salário do pecado é a morte, mas o dom gratuito de Deus é a vida eterna, por Cristo Jesus, nosso _____.'",
+    "question": "Complete o espaço em branco: 'porque o salário do pecado é a morte, mas o dom gratuito de Deus é a vida eterna em Cristo Jesus nosso _____.'",
     "correct": "Senhor",
     "wrong": [
       "Salvador",
@@ -74,11 +79,12 @@
     ],
     "hint": "Este título mostra a autoridade de Jesus",
     "explanation": "O pecado leva à morte, mas Deus oferece vida eterna através de Jesus.",
-    "full_verse": "Porque o salário do pecado é a morte, mas o dom gratuito de Deus é a vida eterna, por Cristo Jesus, nosso Senhor.",
-    "verse_ref": "Romanos 6:23"
+    "full_verse": "porque o salário do pecado é a morte, mas o dom gratuito de Deus é a vida eterna em Cristo Jesus nosso Senhor.",
+    "verse_ref": "Romanos 6:23",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_salvation_007": {
-    "question": "Complete o espaço em branco: 'E eles disseram: Crê no Senhor Jesus Cristo e serás salvo, tu e a tua _____.'",
+    "question": "Complete o espaço em branco: 'E eles lhe disseram: Crê no Senhor Jesus Cristo, e serás salvo, tu e a tua _____.'",
     "correct": "casa",
     "wrong": [
       "família",
@@ -87,11 +93,12 @@
     ],
     "hint": "Isto se refere a todos que vivem em seu lar",
     "explanation": "A fé em Jesus traz salvação que pode impactar famílias inteiras.",
-    "full_verse": "E eles disseram: Crê no Senhor Jesus Cristo e serás salvo, tu e a tua casa.",
-    "verse_ref": "Atos 16:31"
+    "full_verse": "E eles lhe disseram: Crê no Senhor Jesus Cristo, e serás salvo, tu e a tua casa.",
+    "verse_ref": "Atos 16:31",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_salvation_008": {
-    "question": "Complete o espaço em branco: 'Não pelas obras de justiça que houvéssemos feito, mas, segundo a sua _____, nos salvou pela lavagem da regeneração e da renovação do Espírito Santo.'",
+    "question": "Complete o espaço em branco: 'Não pelas obras de justiça que nós tivéssemos feito, mas sim segundo sua _____, ele nos salvou pelo banho do novo nascimento, e da renovação do Espírito Santo;'",
     "correct": "misericórdia",
     "wrong": [
       "graça",
@@ -100,11 +107,12 @@
     ],
     "hint": "Esta é a compaixão mostrada a quem não merece",
     "explanation": "Nossa salvação é baseada na misericórdia de Deus, não em nossa própria justiça.",
-    "full_verse": "Não pelas obras de justiça que houvéssemos feito, mas, segundo a sua misericórdia, nos salvou pela lavagem da regeneração e da renovação do Espírito Santo.",
-    "verse_ref": "Tito 3:5"
+    "full_verse": "Não pelas obras de justiça que nós tivéssemos feito, mas sim segundo sua misericórdia, ele nos salvou pelo banho do novo nascimento, e da renovação do Espírito Santo;",
+    "verse_ref": "Tito 3:5",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_salvation_009": {
-    "question": "Complete o espaço em branco: 'Mas a todos quantos o receberam deu-lhes o poder de serem feitos _____ de Deus: aos que creem no seu nome.'",
+    "question": "Complete o espaço em branco: 'Mas a todos quantos o receberam, deu-lhes poder de serem feitos _____ de Deus: aos que creem em seu nome.'",
     "correct": "filhos",
     "wrong": [
       "servos",
@@ -113,11 +121,12 @@
     ],
     "hint": "Isto descreve um relacionamento familiar",
     "explanation": "Crer em Jesus nos dá o direito de nos tornarmos parte da família de Deus.",
-    "full_verse": "Mas a todos quantos o receberam deu-lhes o poder de serem feitos filhos de Deus: aos que creem no seu nome.",
-    "verse_ref": "João 1:12"
+    "full_verse": "Mas a todos quantos o receberam, deu-lhes poder de serem feitos filhos de Deus: aos que creem em seu nome.",
+    "verse_ref": "João 1:12",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_salvation_010": {
-    "question": "Complete o espaço em branco: 'Mas Deus prova o seu amor para conosco em que Cristo morreu por nós, sendo nós ainda _____.'",
+    "question": "Complete o espaço em branco: 'Mas Deus prova o seu amor por nós através de Cristo haver morrido por nós, quando ainda éramos _____.'",
     "correct": "pecadores",
     "wrong": [
       "perdidos",
@@ -126,11 +135,12 @@
     ],
     "hint": "Isto descreve pessoas que fizeram errado",
     "explanation": "O amor de Deus é mostrado em que Cristo morreu por nós apesar de nossa pecaminosidade.",
-    "full_verse": "Mas Deus prova o seu amor para conosco em que Cristo morreu por nós, sendo nós ainda pecadores.",
-    "verse_ref": "Romanos 5:8"
+    "full_verse": "Mas Deus prova o seu amor por nós através de Cristo haver morrido por nós, quando ainda éramos pecadores.",
+    "verse_ref": "Romanos 5:8",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_salvation_011": {
-    "question": "Complete o espaço em branco: 'Porque Deus enviou o seu Filho ao mundo não para que condenasse o mundo, mas para que o mundo fosse _____ por ele.'",
+    "question": "Complete o espaço em branco: 'Porque Deus não mandou seu Filho ao mundo para que condenasse ao mundo; mas sim para que o mundo por ele fosse _____;'",
     "correct": "salvo",
     "wrong": [
       "julgado",
@@ -139,11 +149,12 @@
     ],
     "hint": "Este é o propósito da vinda de Jesus",
     "explanation": "Jesus veio não para condenar, mas para resgatar o mundo.",
-    "full_verse": "Porque Deus enviou o seu Filho ao mundo não para que condenasse o mundo, mas para que o mundo fosse salvo por ele.",
-    "verse_ref": "João 3:17"
+    "full_verse": "Porque Deus não mandou seu Filho ao mundo para que condenasse ao mundo; mas sim para que o mundo por ele fosse salvo;",
+    "verse_ref": "João 3:17",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_salvation_012": {
-    "question": "Complete o espaço em branco: 'Na verdade, na verdade vos digo que quem ouve a minha palavra e crê naquele que me enviou tem a vida eterna e não entrará em condenação, mas passou da morte para a _____.'",
+    "question": "Complete o espaço em branco: 'Em verdade, em verdade vos digo, que quem ouve minha palavra, e crê ao que me enviou, tem vida eterna, e não virá em condenação, mas passou da morte para a _____.'",
     "correct": "vida",
     "wrong": [
       "glória",
@@ -152,11 +163,12 @@
     ],
     "hint": "Este é o oposto da morte",
     "explanation": "Crer em Jesus significa passar da morte espiritual para a vida eterna.",
-    "full_verse": "Na verdade, na verdade vos digo que quem ouve a minha palavra e crê naquele que me enviou tem a vida eterna e não entrará em condenação, mas passou da morte para a vida.",
-    "verse_ref": "João 5:24"
+    "full_verse": "Em verdade, em verdade vos digo, que quem ouve minha palavra, e crê ao que me enviou, tem vida eterna, e não virá em condenação, mas passou da morte para a vida.",
+    "verse_ref": "João 5:24",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_salvation_013": {
-    "question": "Complete o espaço em branco: 'Na verdade, na verdade vos digo que aquele que _____ em mim tem a vida eterna.'",
+    "question": "Complete o espaço em branco: 'Em verdade, em verdade vos digo, que aquele que _____ em mim tem vida eterna.'",
     "correct": "crê",
     "wrong": [
       "obedece",
@@ -165,37 +177,40 @@
     ],
     "hint": "Isto significa ter fé",
     "explanation": "A vida eterna vem através da crença em Jesus.",
-    "full_verse": "Na verdade, na verdade vos digo que aquele que crê em mim tem a vida eterna.",
-    "verse_ref": "João 6:47"
+    "full_verse": "Em verdade, em verdade vos digo, que aquele que crê em mim tem vida eterna.",
+    "verse_ref": "João 6:47",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_salvation_014": {
-    "question": "Complete o espaço em branco: 'Eu sou a porta; se alguém entrar por mim, salvar-se-á, e entrará, e sairá, e achará _____.'",
-    "correct": "pastagens",
+    "question": "Complete o espaço em branco: 'Eu sou a porta; se alguém entrar por mim, será salvo; e entrará, e sairá, e achará _____.'",
+    "correct": "pasto",
     "wrong": [
       "descanso",
-      "paz",
-      "vida"
+      "abrigo",
+      "ouro"
     ],
-    "hint": "Este é o lugar onde as ovelhas pastam",
+    "hint": "Este é o lugar onde as ovelhas comem",
     "explanation": "Jesus é a entrada para a salvação e o alimento espiritual.",
-    "full_verse": "Eu sou a porta; se alguém entrar por mim, salvar-se-á, e entrará, e sairá, e achará pastagens.",
-    "verse_ref": "João 10:9"
+    "full_verse": "Eu sou a porta; se alguém entrar por mim, será salvo; e entrará, e sairá, e achará pasto.",
+    "verse_ref": "João 10:9",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_salvation_015": {
-    "question": "Complete o espaço em branco: 'E dou-lhes a vida eterna, e nunca hão de _____; e ninguém as arrebatará das minhas mãos.'",
-    "correct": "perecer",
+    "question": "Complete o espaço em branco: 'E eu lhes dou a vida eterna, e para sempre não _____, e ninguém as arrancará de minha mão.'",
+    "correct": "perecerão",
     "wrong": [
-      "morrer",
-      "cair",
-      "falhar"
+      "cantarão",
+      "voltarão",
+      "dormirão"
     ],
     "hint": "Isto significa ser destruído",
     "explanation": "Jesus garante segurança eterna para Seus seguidores.",
-    "full_verse": "E dou-lhes a vida eterna, e nunca hão de perecer; e ninguém as arrebatará das minhas mãos.",
-    "verse_ref": "João 10:28"
+    "full_verse": "E eu lhes dou a vida eterna, e para sempre não perecerão, e ninguém as arrancará de minha mão.",
+    "verse_ref": "João 10:28",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_salvation_016": {
-    "question": "Complete o espaço em branco: 'E acontecerá que todo aquele que invocar o nome do Senhor será _____.'",
+    "question": "Complete o espaço em branco: 'E será que todo aquele que chamar ao nome do Senhor será _____.'",
     "correct": "salvo",
     "wrong": [
       "abençoado",
@@ -204,11 +219,12 @@
     ],
     "hint": "Isto significa resgatado do pecado",
     "explanation": "A salvação está disponível a todos que invocam o Senhor.",
-    "full_verse": "E acontecerá que todo aquele que invocar o nome do Senhor será salvo.",
-    "verse_ref": "Atos 2:21"
+    "full_verse": "E será que todo aquele que chamar ao nome do Senhor será salvo.",
+    "verse_ref": "Atos 2:21",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_salvation_017": {
-    "question": "Complete o espaço em branco: 'Porque não me envergonho do evangelho de Cristo, pois é o poder de Deus para salvação de todo aquele que _____; primeiro do judeu e também do grego.'",
+    "question": "Complete o espaço em branco: 'Porque não me envergonho do Evangelho de Cristo, pois é o poder de Deus para a salvação de todo aquele que _____, primeiramente do judeu, e também do grego.'",
     "correct": "crê",
     "wrong": [
       "obedece",
@@ -217,11 +233,12 @@
     ],
     "hint": "Isto significa ter fé",
     "explanation": "O evangelho é a mensagem poderosa de Deus de salvação através da fé.",
-    "full_verse": "Porque não me envergonho do evangelho de Cristo, pois é o poder de Deus para salvação de todo aquele que crê; primeiro do judeu e também do grego.",
-    "verse_ref": "Romanos 1:16"
+    "full_verse": "Porque não me envergonho do Evangelho de Cristo, pois é o poder de Deus para a salvação de todo aquele que crê, primeiramente do judeu, e também do grego.",
+    "verse_ref": "Romanos 1:16",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_salvation_018": {
-    "question": "Complete o espaço em branco: 'Porque todos pecaram e destituídos estão da glória de Deus, sendo justificados gratuitamente pela sua _____, pela redenção que há em Cristo Jesus.'",
+    "question": "Complete o espaço em branco: 'porque todos pecaram, e estão destituídos da glória de Deus; e são justificados gratuitamente pela sua _____, por meio da redenção que há em Cristo Jesus.'",
     "correct": "graça",
     "wrong": [
       "misericórdia",
@@ -230,11 +247,12 @@
     ],
     "hint": "Este é o favor imerecido",
     "explanation": "Todos pecaram, mas a justificação é dada gratuitamente pela graça de Deus.",
-    "full_verse": "Porque todos pecaram e destituídos estão da glória de Deus, sendo justificados gratuitamente pela sua graça, pela redenção que há em Cristo Jesus.",
-    "verse_ref": "Romanos 3:23-24"
+    "full_verse": "porque todos pecaram, e estão destituídos da glória de Deus; e são justificados gratuitamente pela sua graça, por meio da redenção que há em Cristo Jesus.",
+    "verse_ref": "Romanos 3:23-24",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_salvation_019": {
-    "question": "Complete o espaço em branco: 'Logo, muito mais agora, sendo justificados pelo seu sangue, seremos por ele salvos da _____.'",
+    "question": "Complete o espaço em branco: 'Por isso, muito mais agora, que já somos justificados por seu sangue, seremos por ele salvos da _____.'",
     "correct": "ira",
     "wrong": [
       "condenação",
@@ -243,11 +261,12 @@
     ],
     "hint": "Esta é a justa indignação de Deus contra o pecado",
     "explanation": "O sangue de Cristo nos salva da ira que merecemos.",
-    "full_verse": "Logo, muito mais agora, sendo justificados pelo seu sangue, seremos por ele salvos da ira.",
-    "verse_ref": "Romanos 5:9"
+    "full_verse": "Por isso, muito mais agora, que já somos justificados por seu sangue, seremos por ele salvos da ira.",
+    "verse_ref": "Romanos 5:9",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_salvation_020": {
-    "question": "Complete o espaço em branco: 'Portanto, agora, nenhuma _____ há para os que estão em Cristo Jesus.'",
+    "question": "Complete o espaço em branco: 'Portanto, agora, nenhuma _____ há para os que estão em Cristo Jesus, que não andam segundo a carne, mas sim segundo o Espírito.'",
     "correct": "condenação",
     "wrong": [
       "juízo",
@@ -256,11 +275,12 @@
     ],
     "hint": "Isto significa uma declaração de culpa",
     "explanation": "Aqueles em Cristo estão livres da sentença do pecado.",
-    "full_verse": "Portanto, agora, nenhuma condenação há para os que estão em Cristo Jesus.",
-    "verse_ref": "Romanos 8:1"
+    "full_verse": "Portanto, agora, nenhuma condenação há para os que estão em Cristo Jesus, que não andam segundo a carne, mas sim segundo o Espírito.",
+    "verse_ref": "Romanos 8:1",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_salvation_021": {
-    "question": "Complete o espaço em branco: 'Porque todo aquele que invocar o _____ do Senhor será salvo.'",
+    "question": "Complete o espaço em branco: 'Pois: “Todo aquele que invocar o _____ do Senhor será salvo.”'",
     "correct": "nome",
     "wrong": [
       "poder",
@@ -269,11 +289,12 @@
     ],
     "hint": "Isto representa a identidade de Deus",
     "explanation": "Invocar o nome do Senhor traz salvação.",
-    "full_verse": "Porque todo aquele que invocar o nome do Senhor será salvo.",
-    "verse_ref": "Romanos 10:13"
+    "full_verse": "Pois: “Todo aquele que invocar o nome do Senhor será salvo.”",
+    "verse_ref": "Romanos 10:13",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_salvation_022": {
-    "question": "Complete o espaço em branco: 'Assim que, se alguém está em Cristo, nova criatura é: as coisas velhas já passaram; eis que tudo se fez _____.'",
+    "question": "Complete o espaço em branco: 'Portanto, se alguém está em Cristo, uma nova criatura é ; as coisas velhas já passaram, eis que tudo se fez _____.'",
     "correct": "novo",
     "wrong": [
       "vida",
@@ -282,11 +303,12 @@
     ],
     "hint": "Este é o oposto de velho",
     "explanation": "Em Cristo, nos tornamos criaturas completamente novas.",
-    "full_verse": "Assim que, se alguém está em Cristo, nova criatura é: as coisas velhas já passaram; eis que tudo se fez novo.",
-    "verse_ref": "2 Coríntios 5:17"
+    "full_verse": "Portanto, se alguém está em Cristo, uma nova criatura é ; as coisas velhas já passaram, eis que tudo se fez novo.",
+    "verse_ref": "2 Coríntios 5:17",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_salvation_023": {
-    "question": "Complete o espaço em branco: 'Sabendo que o homem não é justificado pelas obras da lei, mas pela fé em Jesus Cristo, temos também crido em Jesus Cristo, para sermos justificados pela _____ em Cristo e não pelas obras da lei.'",
+    "question": "Complete o espaço em branco: 'sabemos que o ser humano não é justificado pelas obras da Lei, mas sim pela fé em Jesus Cristo. Também nós temos crido em Cristo Jesus, para que fôssemos justificados pela _____ em Cristo, e não pelas obras da Lei; pois ninguém se justificará pelas obras da Lei.'",
     "correct": "fé",
     "wrong": [
       "confiança",
@@ -295,11 +317,12 @@
     ],
     "hint": "Esta é a crença confiante",
     "explanation": "A justificação vem pela fé em Cristo, não pelo cumprimento da lei.",
-    "full_verse": "Sabendo que o homem não é justificado pelas obras da lei, mas pela fé em Jesus Cristo, temos também crido em Jesus Cristo, para sermos justificados pela fé em Cristo e não pelas obras da lei.",
-    "verse_ref": "Gálatas 2:16"
+    "full_verse": "sabemos que o ser humano não é justificado pelas obras da Lei, mas sim pela fé em Jesus Cristo. Também nós temos crido em Cristo Jesus, para que fôssemos justificados pela fé em Cristo, e não pelas obras da Lei; pois ninguém se justificará pelas obras da Lei.",
+    "verse_ref": "Gálatas 2:16",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_salvation_024": {
-    "question": "Complete o espaço em branco: 'Em quem temos a redenção pelo seu sangue, a remissão das ofensas, segundo as riquezas da sua _____.'",
+    "question": "Complete o espaço em branco: 'Nele temos a libertação pelo seu sangue, o perdão dos pecados, conforme as riquezas da sua _____,'",
     "correct": "graça",
     "wrong": [
       "misericórdia",
@@ -308,11 +331,12 @@
     ],
     "hint": "Este é o favor imerecido de Deus",
     "explanation": "A redenção e o perdão vêm através do sangue de Cristo e da abundante graça de Deus.",
-    "full_verse": "Em quem temos a redenção pelo seu sangue, a remissão das ofensas, segundo as riquezas da sua graça.",
-    "verse_ref": "Efésios 1:7"
+    "full_verse": "Nele temos a libertação pelo seu sangue, o perdão dos pecados, conforme as riquezas da sua graça,",
+    "verse_ref": "Efésios 1:7",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_salvation_025": {
-    "question": "Complete o espaço em branco: 'O qual nos tirou da potestade das _____ e nos transportou para o Reino do Filho do seu amor, em quem temos a redenção pelo seu sangue, a saber, a remissão dos pecados.'",
+    "question": "Complete o espaço em branco: 'Ele nos tirou do domínio das _____, e nos transportou para o reino do seu amado Filho, em quem temos a libertação pelo seu sangue: o perdão dos pecados.'",
     "correct": "trevas",
     "wrong": [
       "pecado",
@@ -321,8 +345,9 @@
     ],
     "hint": "Este é o oposto da luz",
     "explanation": "Deus nos resgata do poder das trevas e nos traz para o reino de Cristo.",
-    "full_verse": "O qual nos tirou da potestade das trevas e nos transportou para o Reino do Filho do seu amor, em quem temos a redenção pelo seu sangue, a saber, a remissão dos pecados.",
-    "verse_ref": "Colossenses 1:13-14"
+    "full_verse": "Ele nos tirou do domínio das trevas, e nos transportou para o reino do seu amado Filho, em quem temos a libertação pelo seu sangue: o perdão dos pecados.",
+    "verse_ref": "Colossenses 1:13-14",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_salvation_026": {
     "question": "Complete o espaço em branco: 'Esta é uma palavra fiel e digna de toda aceitação: que Cristo Jesus veio ao mundo para salvar os _____, dos quais eu sou o principal.'",
@@ -335,10 +360,11 @@
     "hint": "Estas são pessoas que fizeram errado",
     "explanation": "Jesus veio especificamente para salvar aqueles que pecaram.",
     "full_verse": "Esta é uma palavra fiel e digna de toda aceitação: que Cristo Jesus veio ao mundo para salvar os pecadores, dos quais eu sou o principal.",
-    "verse_ref": "1 Timóteo 1:15"
+    "verse_ref": "1 Timóteo 1:15",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_salvation_027": {
-    "question": "Complete o espaço em branco: 'Que quer que todos os homens se salvem e venham ao conhecimento da _____.'",
+    "question": "Complete o espaço em branco: 'que quer que todas as pessoas se salvem e venham ao conhecimento da _____.'",
     "correct": "verdade",
     "wrong": [
       "evangelho",
@@ -347,11 +373,12 @@
     ],
     "hint": "Isto é o que é real e correto",
     "explanation": "Deus deseja que todos sejam salvos e conheçam a verdade.",
-    "full_verse": "Que quer que todos os homens se salvem e venham ao conhecimento da verdade.",
-    "verse_ref": "1 Timóteo 2:4"
+    "full_verse": "que quer que todas as pessoas se salvem e venham ao conhecimento da verdade.",
+    "verse_ref": "1 Timóteo 2:4",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_salvation_028": {
-    "question": "Complete o espaço em branco: 'Que nos salvou e chamou com uma santa vocação; não segundo as nossas obras, mas segundo o seu próprio propósito e _____.'",
+    "question": "Complete o espaço em branco: 'Ele nos salvou, e chamou com um chamado santo; não conforme as nossas obras, mas sim, conforme a sua própria intenção, e a _____ que nos foi dada em Cristo Jesus antes dos princípios dos tempos;'",
     "correct": "graça",
     "wrong": [
       "vontade",
@@ -360,11 +387,12 @@
     ],
     "hint": "Este é o favor imerecido",
     "explanation": "A salvação é baseada na graça e propósito de Deus, não em nossas obras.",
-    "full_verse": "Que nos salvou e chamou com uma santa vocação; não segundo as nossas obras, mas segundo o seu próprio propósito e graça.",
-    "verse_ref": "2 Timóteo 1:9"
+    "full_verse": "Ele nos salvou, e chamou com um chamado santo; não conforme as nossas obras, mas sim, conforme a sua própria intenção, e a graça que nos foi dada em Cristo Jesus antes dos princípios dos tempos;",
+    "verse_ref": "2 Timóteo 1:9",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_salvation_029": {
-    "question": "Complete o espaço em branco: 'E, sendo ele consumado, veio a ser a causa de eterna salvação para todos os que lhe _____.'",
+    "question": "Complete o espaço em branco: 'E, depois de ter sido consumado, ele foi feito autor da eterna salvação a todos os que lhe _____;'",
     "correct": "obedecem",
     "wrong": [
       "seguem",
@@ -373,11 +401,12 @@
     ],
     "hint": "Isto significa seguir comandos",
     "explanation": "Jesus é a fonte de salvação para aqueles que Lhe obedecem.",
-    "full_verse": "E, sendo ele consumado, veio a ser a causa de eterna salvação para todos os que lhe obedecem.",
-    "verse_ref": "Hebreus 5:9"
+    "full_verse": "E, depois de ter sido consumado, ele foi feito autor da eterna salvação a todos os que lhe obedecem;",
+    "verse_ref": "Hebreus 5:9",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_salvation_030": {
-    "question": "Complete o espaço em branco: 'Portanto, pode também salvar perfeitamente os que por ele se chegam a Deus, vivendo sempre para _____ por eles.'",
+    "question": "Complete o espaço em branco: 'Portanto, ele também pode salvar de maneira completa os que se aproximam de Deus por meio dele, visto que ele vive para sempre para _____ por eles.'",
     "correct": "interceder",
     "wrong": [
       "orar",
@@ -386,11 +415,12 @@
     ],
     "hint": "Isto significa orar em favor de outros",
     "explanation": "Jesus continuamente intercede pelos crentes perante Deus.",
-    "full_verse": "Portanto, pode também salvar perfeitamente os que por ele se chegam a Deus, vivendo sempre para interceder por eles.",
-    "verse_ref": "Hebreus 7:25"
+    "full_verse": "Portanto, ele também pode salvar de maneira completa os que se aproximam de Deus por meio dele, visto que ele vive para sempre para interceder por eles.",
+    "verse_ref": "Hebreus 7:25",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_salvation_031": {
-    "question": "Complete o espaço em branco: 'Assim também Cristo, oferecendo-se uma vez, para tirar os pecados de muitos, aparecerá segunda vez, sem pecado, aos que o esperam, para a _____.'",
+    "question": "Complete o espaço em branco: 'assim também Cristo, que se ofereceu uma vez para tirar os pecados de muitos, aparecerá pela segunda vez, sem pecado, aos que o esperam, para a _____.'",
     "correct": "salvação",
     "wrong": [
       "paz",
@@ -399,50 +429,54 @@
     ],
     "hint": "Esta é a libertação do pecado",
     "explanation": "A segunda vinda de Cristo trará salvação final ao Seu povo.",
-    "full_verse": "Assim também Cristo, oferecendo-se uma vez, para tirar os pecados de muitos, aparecerá segunda vez, sem pecado, aos que o esperam, para a salvação.",
-    "verse_ref": "Hebreus 9:28"
+    "full_verse": "assim também Cristo, que se ofereceu uma vez para tirar os pecados de muitos, aparecerá pela segunda vez, sem pecado, aos que o esperam, para a salvação.",
+    "verse_ref": "Hebreus 9:28",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_salvation_032": {
-    "question": "Complete o espaço em branco: 'Bendito seja o Deus e Pai de nosso Senhor Jesus Cristo, que, segundo a sua grande misericórdia, nos gerou de novo para uma viva esperança, pela ressurreição de Jesus Cristo dentre os mortos, para uma herança incorruptível, incontaminável, e que se não pode _____.'",
-    "correct": "murchar",
+    "question": "Complete o espaço em branco: 'Bendito seja o Deus e Pai de nosso Senhor Jesus Cristo. Segundo sua grande misericórdia, ele nos regenerou para uma esperança viva, por meio da ressurreição de Jesus Cristo dentre os mortos. E o resultado disso é uma herança incorruptível, incontaminável, e que não pode ser _____. Ela está guardada nos céus para vós,'",
+    "correct": "enfraquecida",
     "wrong": [
-      "acabar",
-      "corromper",
-      "diminuir"
+      "comprada",
+      "vendida",
+      "encontrada"
     ],
-    "hint": "Isto significa perder a cor ou desaparecer",
+    "hint": "Isto significa perder o vigor",
     "explanation": "Nossa herança celestial é eterna e imutável.",
-    "full_verse": "Bendito seja o Deus e Pai de nosso Senhor Jesus Cristo, que, segundo a sua grande misericórdia, nos gerou de novo para uma viva esperança, pela ressurreição de Jesus Cristo dentre os mortos, para uma herança incorruptível, incontaminável, e que se não pode murchar.",
-    "verse_ref": "1 Pedro 1:3-4"
+    "full_verse": "Bendito seja o Deus e Pai de nosso Senhor Jesus Cristo. Segundo sua grande misericórdia, ele nos regenerou para uma esperança viva, por meio da ressurreição de Jesus Cristo dentre os mortos. E o resultado disso é uma herança incorruptível, incontaminável, e que não pode ser enfraquecida. Ela está guardada nos céus para vós,",
+    "verse_ref": "1 Pedro 1:3-4",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_salvation_033": {
-    "question": "Complete o espaço em branco: 'Alcançando o fim da vossa fé, a salvação da vossa _____.'",
-    "correct": "alma",
+    "question": "Complete o espaço em branco: 'Assim estais alcançando o resultado da vossa fé: a salvação das vossas _____.'",
+    "correct": "almas",
     "wrong": [
-      "vida",
-      "coração",
-      "espírito"
+      "vidas",
+      "casas",
+      "obras"
     ],
     "hint": "Esta é a parte espiritual de uma pessoa",
     "explanation": "O objetivo final da fé é a salvação de nossas almas.",
-    "full_verse": "Alcançando o fim da vossa fé, a salvação da vossa alma.",
-    "verse_ref": "1 Pedro 1:9"
+    "full_verse": "Assim estais alcançando o resultado da vossa fé: a salvação das vossas almas.",
+    "verse_ref": "1 Pedro 1:9",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_salvation_034": {
-    "question": "Complete o espaço em branco: 'Levando ele mesmo em seu corpo os nossos pecados sobre o madeiro, para que, mortos para os pecados, pudéssemos viver para a justiça; e pelas suas _____ fostes sarados.'",
-    "correct": "feridas",
+    "question": "Complete o espaço em branco: 'Ele levou nossos pecados em seu próprio corpo sobre o madeiro; para que nós, estando mortos para os pecados, vivamos para a justiça. Pela _____ dele fostes sarados.'",
+    "correct": "ferida",
     "wrong": [
-      "sangue",
-      "morte",
-      "sacrifício"
+      "força",
+      "glória",
+      "mão"
     ],
-    "hint": "Estas são lesões no corpo",
+    "hint": "Esta é uma lesão no corpo",
     "explanation": "O sofrimento de Cristo na cruz traz nossa cura espiritual.",
-    "full_verse": "Levando ele mesmo em seu corpo os nossos pecados sobre o madeiro, para que, mortos para os pecados, pudéssemos viver para a justiça; e pelas suas feridas fostes sarados.",
-    "verse_ref": "1 Pedro 2:24"
+    "full_verse": "Ele levou nossos pecados em seu próprio corpo sobre o madeiro; para que nós, estando mortos para os pecados, vivamos para a justiça. Pela ferida dele fostes sarados.",
+    "verse_ref": "1 Pedro 2:24",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_salvation_035": {
-    "question": "Complete o espaço em branco: 'Porque também Cristo padeceu uma vez pelos pecados, o justo pelos injustos, para levar-nos a _____.'",
+    "question": "Complete o espaço em branco: 'Porque também Cristo sofreu uma vez pelos pecados, o justo pelos injustos; para que nos levasse a _____. Ele estava, de fato, morto na carne, mas vivificado pelo Espírito,'",
     "correct": "Deus",
     "wrong": [
       "céu",
@@ -451,24 +485,26 @@
     ],
     "hint": "Este é a quem Cristo nos leva",
     "explanation": "O sofrimento de Cristo foi para nos reconciliar com Deus.",
-    "full_verse": "Porque também Cristo padeceu uma vez pelos pecados, o justo pelos injustos, para levar-nos a Deus.",
-    "verse_ref": "1 Pedro 3:18"
+    "full_verse": "Porque também Cristo sofreu uma vez pelos pecados, o justo pelos injustos; para que nos levasse a Deus. Ele estava, de fato, morto na carne, mas vivificado pelo Espírito,",
+    "verse_ref": "1 Pedro 3:18",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_salvation_036": {
-    "question": "Complete o espaço em branco: 'O Senhor não retarda a sua promessa, ainda que alguns a têm por tardia; mas é longânimo para convosco, não querendo que alguns se percam, senão que todos venham a _____.'",
-    "correct": "arrepender-se",
+    "question": "Complete o espaço em branco: 'O Senhor não é tardio em sua promessa (como alguns a consideram tardia); mas ele é paciente para conosco, não querendo que alguns pereçam, mas sim que todos venham ao _____.'",
+    "correct": "arrependimento",
     "wrong": [
-      "salvar-se",
-      "crer",
-      "converter-se"
+      "julgamento",
+      "silêncio",
+      "fim"
     ],
     "hint": "Isto significa mudar de ideia sobre o pecado",
     "explanation": "Deus pacientemente espera que todos se arrependam e sejam salvos.",
-    "full_verse": "O Senhor não retarda a sua promessa, ainda que alguns a têm por tardia; mas é longânimo para convosco, não querendo que alguns se percam, senão que todos venham a arrepender-se.",
-    "verse_ref": "2 Pedro 3:9"
+    "full_verse": "O Senhor não é tardio em sua promessa (como alguns a consideram tardia); mas ele é paciente para conosco, não querendo que alguns pereçam, mas sim que todos venham ao arrependimento.",
+    "verse_ref": "2 Pedro 3:9",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_salvation_037": {
-    "question": "Complete o espaço em branco: 'Mas, se andarmos na luz, como ele na luz está, temos comunhão uns com os outros, e o sangue de Jesus Cristo, seu Filho, nos purifica de todo o _____.'",
+    "question": "Complete o espaço em branco: 'Porém, se andamos na luz, como ele está na luz, temos comunhão uns com os outros, e o sangue de Jesus Cristo, seu Filho, nos purifica de todo _____.'",
     "correct": "pecado",
     "wrong": [
       "culpa",
@@ -477,11 +513,12 @@
     ],
     "hint": "Isto é transgressão contra Deus",
     "explanation": "O sangue de Jesus purifica os crentes de todo pecado.",
-    "full_verse": "Mas, se andarmos na luz, como ele na luz está, temos comunhão uns com os outros, e o sangue de Jesus Cristo, seu Filho, nos purifica de todo o pecado.",
-    "verse_ref": "1 João 1:7"
+    "full_verse": "Porém, se andamos na luz, como ele está na luz, temos comunhão uns com os outros, e o sangue de Jesus Cristo, seu Filho, nos purifica de todo pecado.",
+    "verse_ref": "1 João 1:7",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_salvation_038": {
-    "question": "Complete o espaço em branco: 'E vimos, e testificamos que o Pai enviou seu Filho para Salvador do _____.'",
+    "question": "Complete o espaço em branco: 'E vimos e damos testemunho de que o Pai enviou o Filho para ser Salvador do _____.'",
     "correct": "mundo",
     "wrong": [
       "igreja",
@@ -490,11 +527,12 @@
     ],
     "hint": "Isto inclui toda a humanidade",
     "explanation": "Jesus foi enviado para salvar o mundo inteiro.",
-    "full_verse": "E vimos, e testificamos que o Pai enviou seu Filho para Salvador do mundo.",
-    "verse_ref": "1 João 4:14"
+    "full_verse": "E vimos e damos testemunho de que o Pai enviou o Filho para ser Salvador do mundo.",
+    "verse_ref": "1 João 4:14",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_salvation_039": {
-    "question": "Complete o espaço em branco: 'E o testemunho é este: que Deus nos deu a vida eterna; e esta vida está em seu _____. Quem tem o Filho tem a vida; quem não tem o Filho de Deus não tem a vida.'",
+    "question": "Complete o espaço em branco: 'E este é o testemunho: que Deus nos deu a vida eterna; e essa vida está no seu _____. Quem tem o Filho tem a vida; quem não tem o Filho de Deus não tem a vida.'",
     "correct": "Filho",
     "wrong": [
       "palavra",
@@ -503,11 +541,12 @@
     ],
     "hint": "Isto se refere a Jesus",
     "explanation": "A vida eterna é encontrada somente em Jesus Cristo.",
-    "full_verse": "E o testemunho é este: que Deus nos deu a vida eterna; e esta vida está em seu Filho. Quem tem o Filho tem a vida; quem não tem o Filho de Deus não tem a vida.",
-    "verse_ref": "1 João 5:11-12"
+    "full_verse": "E este é o testemunho: que Deus nos deu a vida eterna; e essa vida está no seu Filho. Quem tem o Filho tem a vida; quem não tem o Filho de Deus não tem a vida.",
+    "verse_ref": "1 João 5:11-12",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_salvation_040": {
-    "question": "Complete o espaço em branco: 'Eis que estou à porta e bato; se alguém ouvir a minha voz e abrir a porta, entrarei em sua casa e com ele cearei, e ele _____.'",
+    "question": "Complete o espaço em branco: 'Eis que eu estou à porta, e bato; se alguém ouvir a minha voz, e abrir a porta, entrarei até ele, e cearei com ele, e ele _____.'",
     "correct": "comigo",
     "wrong": [
       "com Deus",
@@ -516,37 +555,40 @@
     ],
     "hint": "Jesus está se referindo a Si mesmo",
     "explanation": "Jesus nos convida a abrir nossos corações e ter comunhão com Ele.",
-    "full_verse": "Eis que estou à porta e bato; se alguém ouvir a minha voz e abrir a porta, entrarei em sua casa e com ele cearei, e ele comigo.",
-    "verse_ref": "Apocalipse 3:20"
+    "full_verse": "Eis que eu estou à porta, e bato; se alguém ouvir a minha voz, e abrir a porta, entrarei até ele, e cearei com ele, e ele comigo.",
+    "verse_ref": "Apocalipse 3:20",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_salvation_041": {
-    "question": "Complete o espaço em branco: 'Mas ele foi ferido pelas nossas transgressões e moído pelas nossas iniquidades; o castigo que nos traz a paz estava sobre ele, e, pelas suas _____, fomos sarados.'",
-    "correct": "pisaduras",
+    "question": "Complete o espaço em branco: 'Porém ele foi ferido por nossas transgressões, e esmagado por nossas perversidades; o castigo que nos traz a paz estava sobre ele, e por suas _____ fomos curados.'",
+    "correct": "feridas",
     "wrong": [
-      "sangue",
-      "morte",
-      "sofrimento"
+      "lágrimas",
+      "obras",
+      "palavras"
     ],
     "hint": "Estas são lesões no corpo",
     "explanation": "O sofrimento e as feridas de Cristo nos trazem cura e paz com Deus.",
-    "full_verse": "Mas ele foi ferido pelas nossas transgressões e moído pelas nossas iniquidades; o castigo que nos traz a paz estava sobre ele, e, pelas suas pisaduras, fomos sarados.",
-    "verse_ref": "Isaías 53:5"
+    "full_verse": "Porém ele foi ferido por nossas transgressões, e esmagado por nossas perversidades; o castigo que nos traz a paz estava sobre ele, e por suas feridas fomos curados.",
+    "verse_ref": "Isaías 53:5",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_salvation_042": {
-    "question": "Complete o espaço em branco: 'Todos nós andamos desgarrados como ovelhas; cada um se desviava pelo seu caminho, mas o SENHOR fez cair sobre ele a _____ de todos nós.'",
-    "correct": "iniquidade",
+    "question": "Complete o espaço em branco: 'Todos nós andávamos sem rumo como ovelhas; cada um se desviava por seu caminho; porém o SENHOR fez vir sobre ele a _____ de todos nós.'",
+    "correct": "perversidade",
     "wrong": [
-      "pecado",
-      "culpa",
-      "carga"
+      "bondade",
+      "fé",
+      "alegria"
     ],
     "hint": "Esta é outra palavra para pecado ou maldade",
     "explanation": "Cristo carregou os pecados de toda a humanidade sobre Si mesmo.",
-    "full_verse": "Todos nós andamos desgarrados como ovelhas; cada um se desviava pelo seu caminho, mas o SENHOR fez cair sobre ele a iniquidade de todos nós.",
-    "verse_ref": "Isaías 53:6"
+    "full_verse": "Todos nós andávamos sem rumo como ovelhas; cada um se desviava por seu caminho; porém o SENHOR fez vir sobre ele a perversidade de todos nós.",
+    "verse_ref": "Isaías 53:6",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_salvation_043": {
-    "question": "Complete o espaço em branco: 'Eis que a mão do SENHOR não está encolhida, para que não possa salvar; nem o seu _____ agravado, para não poder ouvir.'",
+    "question": "Complete o espaço em branco: 'Eis que a mão do SENHOR não está encolhida, para que não possa salvar; nem seu _____ surdo, para não poder ouvir.'",
     "correct": "ouvido",
     "wrong": [
       "olho",
@@ -555,11 +597,12 @@
     ],
     "hint": "Esta parte do corpo é usada para escutar",
     "explanation": "Deus é plenamente capaz de salvar e ouvir nossas orações.",
-    "full_verse": "Eis que a mão do SENHOR não está encolhida, para que não possa salvar; nem o seu ouvido agravado, para não poder ouvir.",
-    "verse_ref": "Isaías 59:1"
+    "full_verse": "Eis que a mão do SENHOR não está encolhida, para que não possa salvar; nem seu ouvido surdo, para não poder ouvir.",
+    "verse_ref": "Isaías 59:1",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_salvation_044": {
-    "question": "Complete o espaço em branco: 'O SENHOR é a minha luz e a minha salvação; a quem temerei? O SENHOR é a _____ da minha vida; de quem me recearei?'",
+    "question": "Complete o espaço em branco: 'O SENHOR é minha luz e minha salvação; a quem temerei? O SENHOR é a _____ da minha vida; de quem terei medo?'",
     "correct": "força",
     "wrong": [
       "fortaleza",
@@ -568,11 +611,12 @@
     ],
     "hint": "Este é um lugar fortificado de proteção",
     "explanation": "Deus é nossa luz, salvação e fortaleza segura.",
-    "full_verse": "O SENHOR é a minha luz e a minha salvação; a quem temerei? O SENHOR é a força da minha vida; de quem me recearei?",
-    "verse_ref": "Salmo 27:1"
+    "full_verse": "O SENHOR é minha luz e minha salvação; a quem temerei? O SENHOR é a força da minha vida; de quem terei medo?",
+    "verse_ref": "Salmo 27:1",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_salvation_045": {
-    "question": "Complete o espaço em branco: 'Só em Deus, ó minha alma, espera silenciosa; dele vem a minha _____.'",
+    "question": "Complete o espaço em branco: 'Certamente minha alma se aquieta por causa de Deus; dele vem minha _____.'",
     "correct": "salvação",
     "wrong": [
       "paz",
@@ -581,11 +625,12 @@
     ],
     "hint": "Esta é a libertação do perigo ou pecado",
     "explanation": "Nossas almas encontram verdadeiro descanso somente em Deus, nossa fonte de salvação.",
-    "full_verse": "Só em Deus, ó minha alma, espera silenciosa; dele vem a minha salvação.",
-    "verse_ref": "Salmo 62:1"
+    "full_verse": "Certamente minha alma se aquieta por causa de Deus; dele vem minha salvação.",
+    "verse_ref": "Salmo 62:1",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_salvation_046": {
-    "question": "Complete o espaço em branco: 'Deus é para nós o Deus de salvação; e ao SENHOR Deus pertencem os livramentos da _____.'",
+    "question": "Complete o espaço em branco: 'Nosso Deus é um Deus de salvação; e com o Senhor DEUS há livramento para a _____;'",
     "correct": "morte",
     "wrong": [
       "pecado",
@@ -594,11 +639,12 @@
     ],
     "hint": "Este é o fim da vida",
     "explanation": "Deus tem poder sobre a morte e provê libertação dela.",
-    "full_verse": "Deus é para nós o Deus de salvação; e ao SENHOR Deus pertencem os livramentos da morte.",
-    "verse_ref": "Salmo 68:20"
+    "full_verse": "Nosso Deus é um Deus de salvação; e com o Senhor DEUS há livramento para a morte;",
+    "verse_ref": "Salmo 68:20",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_salvation_047": {
-    "question": "Complete o espaço em branco: 'O SENHOR é a minha força e o meu cântico; ele me foi por _____.'",
+    "question": "Complete o espaço em branco: 'O SENHOR é minha força e minha canção, porque ele tem sido minha _____.'",
     "correct": "salvação",
     "wrong": [
       "escudo",
@@ -607,11 +653,12 @@
     ],
     "hint": "Esta é a libertação do perigo ou pecado",
     "explanation": "O próprio Deus é nossa salvação e defesa.",
-    "full_verse": "O SENHOR é a minha força e o meu cântico; ele me foi por salvação.",
-    "verse_ref": "Salmo 118:14"
+    "full_verse": "O SENHOR é minha força e minha canção, porque ele tem sido minha salvação.",
+    "verse_ref": "Salmo 118:14",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_salvation_048": {
-    "question": "Complete o espaço em branco: 'Porque o Filho do Homem veio buscar e salvar o que se havia _____.'",
+    "question": "Complete o espaço em branco: 'Porque o Filho do homem veio para buscar, e para salvar o que tinha se _____.'",
     "correct": "perdido",
     "wrong": [
       "desviado",
@@ -620,11 +667,12 @@
     ],
     "hint": "Isto descreve pessoas que estão espiritualmente desgarradas",
     "explanation": "A missão de Jesus foi encontrar e resgatar aqueles que estão espiritualmente perdidos.",
-    "full_verse": "Porque o Filho do Homem veio buscar e salvar o que se havia perdido.",
-    "verse_ref": "Lucas 19:10"
+    "full_verse": "Porque o Filho do homem veio para buscar, e para salvar o que tinha se perdido.",
+    "verse_ref": "Lucas 19:10",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_salvation_049": {
-    "question": "Complete o espaço em branco: 'E ela dará à luz um filho, e lhe porás o nome de Jesus, porque ele salvará o seu _____ dos seus pecados.'",
+    "question": "Complete o espaço em branco: 'E ela dará à luz um filho, e tu chamarás seu nome Jesus; porque ele salvará seu _____ de seus pecados.'",
     "correct": "povo",
     "wrong": [
       "filhos",
@@ -633,8 +681,9 @@
     ],
     "hint": "Isto se refere àqueles que pertencem a Ele",
     "explanation": "O nome Jesus significa 'o Senhor salva' porque Ele salva Seu povo do pecado.",
-    "full_verse": "E ela dará à luz um filho, e lhe porás o nome de Jesus, porque ele salvará o seu povo dos seus pecados.",
-    "verse_ref": "Mateus 1:21"
+    "full_verse": "E ela dará à luz um filho, e tu chamarás seu nome Jesus; porque ele salvará seu povo de seus pecados.",
+    "verse_ref": "Mateus 1:21",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_salvation_050": {
     "question": "Complete o espaço em branco: 'Quem crer e for batizado será salvo; mas quem não crer será _____.'",
@@ -647,6 +696,7 @@
     "hint": "Isto significa declarado culpado",
     "explanation": "A fé leva à salvação, enquanto a incredulidade leva à condenação.",
     "full_verse": "Quem crer e for batizado será salvo; mas quem não crer será condenado.",
-    "verse_ref": "Marcos 16:16"
+    "verse_ref": "Marcos 16:16",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   }
 }

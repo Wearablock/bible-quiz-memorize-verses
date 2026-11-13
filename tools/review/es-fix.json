@@ -1,0 +1,513 @@
+{
+ "q_comfort_041": [
+  "vivas",
+  "puras",
+  "dulces",
+  "claras",
+  "Aguas que dan vida"
+ ],
+ "q_comfort_048": [
+  "alabar",
+  "adorar",
+  "bendecir",
+  "servir",
+  "El salmista anima a la adoración futura"
+ ],
+ "q_faith_001": [
+  "ven",
+  "saben",
+  "tienen",
+  "entienden",
+  "La fe se relaciona con lo invisible"
+ ],
+ "q_faith_028": [
+  "caridad",
+  "ley",
+  "gracia",
+  "justicia",
+  "La fe obra a través del amor"
+ ],
+ "q_faith_035": [
+  "sumergidos",
+  "destruidos",
+  "dispersados",
+  "perdidos",
+  "Los egipcios perecieron en el agua"
+ ],
+ "q_faith_037": [
+  "incrédulos",
+  "desobedientes",
+  "infieles",
+  "malvados",
+  "Aquellos que no creyeron"
+ ],
+ "q_forgiveness_020": [
+  "iniquidades",
+  "maldades",
+  "faltas",
+  "rebeliones",
+  "Dios elige olvidar"
+ ],
+ "q_forgiveness_022": [
+  "borrados",
+  "guardados",
+  "escritos",
+  "contados",
+  "Los pecados quedan eliminados"
+ ],
+ "q_forgiveness_027": [
+  "temido",
+  "amado",
+  "servido",
+  "adorado",
+  "Santo respeto por Dios"
+ ],
+ "q_forgiveness_050": [
+  "culpado",
+  "impío",
+  "pecador",
+  "malvado",
+  "El que ha cometido la falta"
+ ],
+ "q_hope_006": [
+  "alabar",
+  "adorar",
+  "bendecir",
+  "servir",
+  "Adoración futura a Dios"
+ ],
+ "q_hope_023": [
+  "doblado",
+  "todo",
+  "mucho",
+  "bien",
+  "Dos veces"
+ ],
+ "q_hope_025": [
+  "paciencia",
+  "fe",
+  "gozo",
+  "gracia",
+  "Con perseverancia"
+ ],
+ "q_hope_027": [
+  "permanecen",
+  "terminan",
+  "faltan",
+  "cambian",
+  "Siguen sin cesar"
+ ],
+ "q_hope_029": [
+  "vocación",
+  "elección",
+  "salvación",
+  "gracia",
+  "La invitación de Dios"
+ ],
+ "q_hope_037": [
+  "gocemos",
+  "tengamos",
+  "usemos",
+  "compartamos",
+  "Disfrutar de lo que Dios da"
+ ],
+ "q_hope_044": [
+  "ven",
+  "saben",
+  "tienen",
+  "entienden",
+  "La fe se relaciona con lo invisible"
+ ],
+ "q_hope_048": [
+  "limpio",
+  "santo",
+  "justo",
+  "bueno",
+  "Libre de impureza"
+ ],
+ "q_jesus_012": [
+  "criatura",
+  "cosa",
+  "nación",
+  "alma",
+  "Todo lo que fue hecho"
+ ],
+ "q_jesus_014": [
+  "potencia",
+  "mano",
+  "voluntad",
+  "fuerza",
+  "Cómo Jesús sostiene todas las cosas"
+ ],
+ "q_jesus_015": [
+  "divinidad",
+  "santidad",
+  "gloria",
+  "verdad",
+  "La naturaleza de Dios completa"
+ ],
+ "q_jesus_030": [
+  "postrero",
+  "final",
+  "eterno",
+  "mayor",
+  "Lo opuesto al primero"
+ ],
+ "q_jesus_044": [
+  "siglo",
+  "mundo",
+  "reino",
+  "pueblo",
+  "Desde tiempos muy antiguos"
+ ],
+ "q_love_002": [
+  "benigna",
+  "fuerte",
+  "sabia",
+  "pura",
+  "Esta cualidad involucra gentileza y consideración"
+ ],
+ "q_love_004": [
+  "mayor",
+  "menor",
+  "primera",
+  "última",
+  "Pablo declara su supremacía entre las tres"
+ ],
+ "q_love_020": [
+  "caridad",
+  "fe",
+  "paz",
+  "gozo",
+  "Esto debe motivar todas nuestras acciones"
+ ],
+ "q_love_028": [
+  "perfección",
+  "armonía",
+  "paz",
+  "verdad",
+  "El amor crea unidad completa"
+ ],
+ "q_love_036": [
+  "perfecto",
+  "completo",
+  "grande",
+  "firme",
+  "El amor de Dios alcanza su meta en nosotros"
+ ],
+ "q_love_040": [
+  "injuriosa",
+  "orgullosa",
+  "envidiosa",
+  "impaciente",
+  "El amor no hace daño a otros"
+ ],
+ "q_love_046": [
+  "irrita",
+  "cansa",
+  "rinde",
+  "jacta",
+  "El amor mantiene la compostura"
+ ],
+ "q_love_047": [
+  "caridad",
+  "ley",
+  "gracia",
+  "justicia",
+  "La fe debe demostrarse de esta manera"
+ ],
+ "q_prayer_015": [
+  "abierto",
+  "mostrado",
+  "revelado",
+  "concedido",
+  "Se concede acceso"
+ ],
+ "q_prayer_036": [
+  "sabes",
+  "ves",
+  "entiendes",
+  "tienes",
+  "Información oculta"
+ ],
+ "q_prayer_037": [
+  "miseraciones",
+  "gracias",
+  "bondades",
+  "promesas",
+  "La compasión de Dios"
+ ],
+ "q_prayer_039": [
+  "enferma",
+  "cansada",
+  "frágil",
+  "pecadora",
+  "Falta de fuerza"
+ ],
+ "q_prayer_047": [
+  "reverencial miedo",
+  "fe",
+  "oración",
+  "obediencia",
+  "Humilde sumisión a Dios"
+ ],
+ "q_proverbs_010": [
+  "engordada",
+  "bendecida",
+  "prosperada",
+  "enriquecida",
+  "Ser nutrido en abundancia"
+ ],
+ "q_proverbs_022": [
+  "bienaventurados",
+  "bendecidos",
+  "felices",
+  "prosperados",
+  "Esto significa dichosos"
+ ],
+ "q_proverbs_026": [
+  "levantar",
+  "parar",
+  "alzar",
+  "erguir",
+  "Esta palabra indica ponerse de pie después de caer"
+ ],
+ "q_proverbs_041": [
+  "desatino",
+  "enojo",
+  "orgullo",
+  "pecado",
+  "Esto es lo opuesto a la sabiduría"
+ ],
+ "q_proverbs_044": [
+  "disposición",
+  "medicina",
+  "cura",
+  "salud",
+  "Un buen estado de ánimo y cuerpo"
+ ],
+ "q_proverbs_045": [
+  "paga",
+  "deuda",
+  "bendición",
+  "herencia",
+  "Esto significa que Dios retribuirá"
+ ],
+ "q_psalms_035": [
+  "salud",
+  "refugio",
+  "escudo",
+  "fuerza",
+  "Esta es la liberación del peligro"
+ ],
+ "q_psalms_044": [
+  "delicioso",
+  "santo",
+  "justo",
+  "noble",
+  "Muy agradable y placentero"
+ ],
+ "q_salvation_014": [
+  "condene",
+  "juzgue",
+  "destruya",
+  "castigue",
+  "Declarar culpable"
+ ],
+ "q_salvation_021": [
+  "remisión",
+  "limpieza",
+  "purificación",
+  "expiación",
+  "Perdón de una ofensa"
+ ],
+ "q_salvation_034": [
+  "salud",
+  "vida",
+  "bendición",
+  "redención",
+  "Rescate del pecado y la muerte"
+ ],
+ "q_salvation_039": [
+  "salud",
+  "esperanza",
+  "vida",
+  "redención",
+  "Rescate del pecado y la muerte"
+ ],
+ "q_salvation_043": [
+  "glorificado",
+  "santificado",
+  "perfeccionado",
+  "bendecido",
+  "Lleno de esplendor divino"
+ ],
+ "q_salvation_044": [
+  "salud",
+  "redención",
+  "gloria",
+  "vida",
+  "Rescate eterno"
+ ],
+ "q_salvation_047": [
+  "otra vez",
+  "de arriba",
+  "del agua",
+  "en Dios",
+  "De nuevo, de manera diferente"
+ ],
+ "q_strength_004": [
+  "flaqueza",
+  "humildad",
+  "prueba",
+  "pobreza",
+  "Lo opuesto a la fuerza"
+ ],
+ "q_strength_005": [
+  "fortaleza",
+  "esperanza",
+  "paz",
+  "alegría",
+  "Capacidad para superar desafíos"
+ ],
+ "q_strength_006": [
+  "canción",
+  "voz",
+  "alma",
+  "boca",
+  "Expresión musical de alabanza"
+ ],
+ "q_strength_008": [
+  "fortaleza",
+  "gracia",
+  "gloria",
+  "verdad",
+  "Capacidad para actuar"
+ ],
+ "q_strength_022": [
+  "salud",
+  "escudo",
+  "refugio",
+  "esperanza",
+  "Liberación del peligro"
+ ],
+ "q_strength_023": [
+  "fortaleza",
+  "paz",
+  "gozo",
+  "gracia",
+  "Energía y vitalidad interior"
+ ],
+ "q_strength_026": [
+  "ayudé",
+  "salvé",
+  "protegí",
+  "guié",
+  "Dar asistencia o apoyo"
+ ],
+ "q_strength_030": [
+  "vencer",
+  "luchar",
+  "resistir",
+  "sufrir",
+  "Triunfar sobre los obstáculos"
+ ],
+ "q_strength_031": [
+  "flaco",
+  "humilde",
+  "sencillo",
+  "pequeño",
+  "Lo opuesto a fuerte"
+ ],
+ "q_strength_032": [
+  "aguantar",
+  "vencer",
+  "resistir",
+  "escapar",
+  "Soportar con paciencia"
+ ],
+ "q_strength_034": [
+  "flaco",
+  "humilde",
+  "pequeño",
+  "pobre",
+  "Lo opuesto a poderoso"
+ ],
+ "q_strength_037": [
+  "templanza",
+  "sabiduría",
+  "valor",
+  "fe",
+  "Autocontrol"
+ ],
+ "q_strength_040": [
+  "campos",
+  "ejércitos",
+  "pueblos",
+  "reinos",
+  "Campamentos de los enemigos"
+ ],
+ "q_strength_043": [
+  "salud",
+  "escudo",
+  "refugio",
+  "esperanza",
+  "Liberación del peligro"
+ ],
+ "q_strength_045": [
+  "chiquitos",
+  "ancianos",
+  "sabios",
+  "justos",
+  "Los más pequeños"
+ ],
+ "q_wisdom_001": [
+  "zahiere",
+  "condena",
+  "tarda",
+  "cobra",
+  "Significa reprochar o censurar"
+ ],
+ "q_wisdom_009": [
+  "principio",
+  "fin",
+  "fruto",
+  "camino",
+  "El comienzo de algo"
+ ],
+ "q_wisdom_010": [
+  "fingida",
+  "altiva",
+  "temerosa",
+  "cambiante",
+  "Sin hipocresía"
+ ],
+ "q_wisdom_032": [
+  "pequeño",
+  "humilde",
+  "joven",
+  "pobre",
+  "Persona sin experiencia o ingenua"
+ ],
+ "q_wisdom_033": [
+  "juicio",
+  "verdad",
+  "rectitud",
+  "bondad",
+  "Hacer lo correcto y equitativo"
+ ],
+ "q_wisdom_035": [
+  "eternos",
+  "cercanos",
+  "presentes",
+  "fieles",
+  "Para siempre"
+ ],
+ "q_wisdom_038": [
+  "peña",
+  "piedra",
+  "arena",
+  "tierra",
+  "Base sólida"
+ ]
+}

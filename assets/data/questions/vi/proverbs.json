@@ -1,6 +1,6 @@
 {
   "q_proverbs_001": {
-    "question": "Điền vào chỗ trống: 'Hãy hết lòng tin cậy Đức Giê-hô-va, chớ nương cậy nơi sự _____ của con; phàm trong các việc làm của con, khá nhận biết Ngài, thì Ngài sẽ chỉ dẫn các nẻo của con.'",
+    "question": "Điền vào chỗ trống: 'Hãy hết lòng tin cậy Đức Giê-hô-va, Chớ nương cậy nơi sự _____ của con; Phàm trong các việc làm của con, khá nhận biết Ngài, Thì Ngài sẽ chỉ dẫn các nẻo của con.'",
     "correct": "thông sáng",
     "wrong": [
       "khôn ngoan",
@@ -9,11 +9,12 @@
     ],
     "hint": "Từ này liên quan đến trí tuệ và lý luận của con người",
     "explanation": "Chúng ta được kêu gọi hoàn toàn tin cậy Đức Chúa Trời thay vì dựa vào sự hiểu biết hạn chế của con người.",
-    "full_verse": "Hãy hết lòng tin cậy Đức Giê-hô-va, chớ nương cậy nơi sự thông sáng của con; phàm trong các việc làm của con, khá nhận biết Ngài, thì Ngài sẽ chỉ dẫn các nẻo của con.",
-    "verse_ref": "Châm Ngôn 3:5-6"
+    "full_verse": "Hãy hết lòng tin cậy Đức Giê-hô-va, Chớ nương cậy nơi sự thông sáng của con; Phàm trong các việc làm của con, khá nhận biết Ngài, Thì Ngài sẽ chỉ dẫn các nẻo của con.",
+    "verse_ref": "Châm Ngôn 3:5-6",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_proverbs_002": {
-    "question": "Điền vào chỗ trống: 'Sự kính sợ Đức Giê-hô-va là khởi đầu sự _____; còn kẻ ngu muội khinh bỉ sự khôn ngoan và lời khuyên dạy.'",
+    "question": "Điền vào chỗ trống: 'Sự kính sợ Đức Giê-hô-va là khởi đầu sự _____; Còn kẻ ngu muội khinh bỉ sự khôn ngoan và lời khuyên dạy.'",
     "correct": "tri thức",
     "wrong": [
       "khôn ngoan",
@@ -22,11 +23,12 @@
     ],
     "hint": "Đây là điều kẻ ngu muội khinh bỉ cùng với lời khuyên dạy",
     "explanation": "Sự kính sợ Đức Chúa Trời là nền tảng của mọi tri thức thật.",
-    "full_verse": "Sự kính sợ Đức Giê-hô-va là khởi đầu sự tri thức; còn kẻ ngu muội khinh bỉ sự khôn ngoan và lời khuyên dạy.",
-    "verse_ref": "Châm Ngôn 1:7"
+    "full_verse": "Sự kính sợ Đức Giê-hô-va là khởi đầu sự tri thức; Còn kẻ ngu muội khinh bỉ sự khôn ngoan và lời khuyên dạy.",
+    "verse_ref": "Châm Ngôn 1:7",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_proverbs_003": {
-    "question": "Điền vào chỗ trống: 'Hãy dạy cho _____ con đường nó phải theo; dầu khi nó trở về già, cũng không hề lìa khỏi đó.'",
+    "question": "Điền vào chỗ trống: 'Hãy dạy cho _____ con đường nó phải theo; Dầu khi nó trở về già, cũng không hề lìa khỏi đó.'",
     "correct": "trẻ thơ",
     "wrong": [
       "thanh niên",
@@ -35,24 +37,26 @@
     ],
     "hint": "Đây là những người nhỏ tuổi được nuôi dạy",
     "explanation": "Sự dạy dỗ thuộc linh từ sớm có ảnh hưởng lâu dài suốt đời người.",
-    "full_verse": "Hãy dạy cho trẻ thơ con đường nó phải theo; dầu khi nó trở về già, cũng không hề lìa khỏi đó.",
-    "verse_ref": "Châm Ngôn 22:6"
+    "full_verse": "Hãy dạy cho trẻ thơ con đường nó phải theo; Dầu khi nó trở về già, cũng không hề lìa khỏi đó.",
+    "verse_ref": "Châm Ngôn 22:6",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_proverbs_004": {
-    "question": "Điền vào chỗ trống: 'Hãy phó thác công việc mình cho Đức Giê-hô-va, thì những _____ mình sẽ được thành.'",
-    "correct": "mưu định",
+    "question": "Điền vào chỗ trống: 'Hãy phó các việc mình cho Đức Giê-hô-va, Thì những _____ mình sẽ được thành công.'",
+    "correct": "mưu ý",
     "wrong": [
       "đường lối",
       "bước chân",
-      "việc làm"
+      "của cải"
     ],
-    "hint": "Từ này chỉ những ý định cho tương lai",
+    "hint": "Những ý định cho tương lai",
     "explanation": "Khi chúng ta dâng công việc cho Đức Chúa Trời, Ngài hướng dẫn và thiết lập những ý định của chúng ta.",
-    "full_verse": "Hãy phó thác công việc mình cho Đức Giê-hô-va, thì những mưu định mình sẽ được thành.",
-    "verse_ref": "Châm Ngôn 16:3"
+    "full_verse": "Hãy phó các việc mình cho Đức Giê-hô-va, Thì những mưu ý mình sẽ được thành công.",
+    "verse_ref": "Châm Ngôn 16:3",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_proverbs_005": {
-    "question": "Điền vào chỗ trống: 'Sự nhân từ và _____ chớ để lìa xa con; hãy đeo nó nơi cổ con, ghi nó trên bảng lòng con.'",
+    "question": "Điền vào chỗ trống: 'Sự nhân từ và sự _____, chớ để lìa bỏ con; Hãy đeo nó vào cổ, ghi nó nơi bia lòng con;'",
     "correct": "chân thật",
     "wrong": [
       "lẽ thật",
@@ -61,11 +65,12 @@
     ],
     "hint": "Đức tính này liên quan đến sự trung thành và đáng tin cậy",
     "explanation": "Sự nhân từ và chân thật nên là bạn đồng hành không đổi, định hình tính cách của chúng ta.",
-    "full_verse": "Sự nhân từ và chân thật chớ để lìa xa con; hãy đeo nó nơi cổ con, ghi nó trên bảng lòng con.",
-    "verse_ref": "Châm Ngôn 3:3"
+    "full_verse": "Sự nhân từ và sự chân thật, chớ để lìa bỏ con; Hãy đeo nó vào cổ, ghi nó nơi bia lòng con;",
+    "verse_ref": "Châm Ngôn 3:3",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_proverbs_006": {
-    "question": "Điền vào chỗ trống: 'Khá cẩn thận giữ tấm _____ của con hơn hết, vì các nguồn sự sống do nơi nó mà ra.'",
+    "question": "Điền vào chỗ trống: 'Khá cẩn thận giữ tấm _____ của con hơn hết, Vì các nguồn sự sống do nơi nó mà ra.'",
     "correct": "lòng",
     "wrong": [
       "trí",
@@ -74,11 +79,12 @@
     ],
     "hint": "Đây là trung tâm của bản thể và cảm xúc của bạn",
     "explanation": "Tấm lòng là nguồn sống, ảnh hưởng đến mọi suy nghĩ, lời nói và hành động của chúng ta.",
-    "full_verse": "Khá cẩn thận giữ tấm lòng của con hơn hết, vì các nguồn sự sống do nơi nó mà ra.",
-    "verse_ref": "Châm Ngôn 4:23"
+    "full_verse": "Khá cẩn thận giữ tấm lòng của con hơn hết, Vì các nguồn sự sống do nơi nó mà ra.",
+    "verse_ref": "Châm Ngôn 4:23",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_proverbs_007": {
-    "question": "Điền vào chỗ trống: 'Danh Đức Giê-hô-va là một _____ kiên cố; người công bình chạy đến đó, được yên ổn.'",
+    "question": "Điền vào chỗ trống: 'Danh Đức Giê-hô-va vốn một _____ kiên cố; Kẻ công bình chạy đến đó, gặp được nơi ẩn trú cao.'",
     "correct": "ngọn tháp",
     "wrong": [
       "thành",
@@ -87,11 +93,12 @@
     ],
     "hint": "Đây là một công trình cao dùng để phòng thủ",
     "explanation": "Danh Đức Chúa Trời đại diện cho tính cách và quyền năng của Ngài, bảo vệ những ai tin cậy Ngài.",
-    "full_verse": "Danh Đức Giê-hô-va là một ngọn tháp kiên cố; người công bình chạy đến đó, được yên ổn.",
-    "verse_ref": "Châm Ngôn 18:10"
+    "full_verse": "Danh Đức Giê-hô-va vốn một ngọn tháp kiên cố; Kẻ công bình chạy đến đó, gặp được nơi ẩn trú cao.",
+    "verse_ref": "Châm Ngôn 18:10",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_proverbs_008": {
-    "question": "Điền vào chỗ trống: 'Sắt mài nhọn sắt, cũng vậy người bổ dưỡng _____ mình.'",
+    "question": "Điền vào chỗ trống: 'Sắt mài nhọn sắt. Cũng vậy người bổ dưỡng diện mạo _____ mình.'",
     "correct": "bạn hữu",
     "wrong": [
       "chính mình",
@@ -100,11 +107,12 @@
     ],
     "hint": "Từ này chỉ một cá nhân khác",
     "explanation": "Các mối quan hệ lành mạnh giúp chúng ta phát triển và cải thiện qua sự khích lệ và thử thách lẫn nhau.",
-    "full_verse": "Sắt mài nhọn sắt, cũng vậy người bổ dưỡng bạn hữu mình.",
-    "verse_ref": "Châm Ngôn 27:17"
+    "full_verse": "Sắt mài nhọn sắt. Cũng vậy người bổ dưỡng diện mạo bạn hữu mình.",
+    "verse_ref": "Châm Ngôn 27:17",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_proverbs_009": {
-    "question": "Điền vào chỗ trống: 'Duyên là giả dối, sắc lại hư không; nhưng người nữ nào kính sợ Đức Giê-hô-va sẽ được _____.'",
+    "question": "Điền vào chỗ trống: 'Duyên là giả dối, sắc lại hư không; Nhưng người nữ nào kính sợ Đức Giê-hô-va sẽ được _____.'",
     "correct": "khen ngợi",
     "wrong": [
       "tôn kính",
@@ -113,11 +121,12 @@
     ],
     "hint": "Điều này có nghĩa là được ca ngợi hoặc tôn vinh",
     "explanation": "Giá trị thật được tìm thấy trong sự kính sợ Đức Chúa Trời, không phải vẻ bề ngoài.",
-    "full_verse": "Duyên là giả dối, sắc lại hư không; nhưng người nữ nào kính sợ Đức Giê-hô-va sẽ được khen ngợi.",
-    "verse_ref": "Châm Ngôn 31:30"
+    "full_verse": "Duyên là giả dối, sắc lại hư không; Nhưng người nữ nào kính sợ Đức Giê-hô-va sẽ được khen ngợi.",
+    "verse_ref": "Châm Ngôn 31:30",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_proverbs_010": {
-    "question": "Điền vào chỗ trống: 'Lòng rộng rãi sẽ được _____; ai nhuần gội, chính mình cũng sẽ được nhuần gội.'",
+    "question": "Điền vào chỗ trống: 'Lòng rộng rãi sẽ được _____; Còn ai nhuần gội, chính người sẽ được nhuần gội.'",
     "correct": "no nê",
     "wrong": [
       "thịnh vượng",
@@ -126,37 +135,40 @@
     ],
     "hint": "Điều này có nghĩa là làm tốt hoặc thành công",
     "explanation": "Sự rộng rãi mang lại phước lành cho người ban tặng.",
-    "full_verse": "Lòng rộng rãi sẽ được no nê; ai nhuần gội, chính mình cũng sẽ được nhuần gội.",
-    "verse_ref": "Châm Ngôn 11:25"
+    "full_verse": "Lòng rộng rãi sẽ được no nê; Còn ai nhuần gội, chính người sẽ được nhuần gội.",
+    "verse_ref": "Châm Ngôn 11:25",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_proverbs_011": {
-    "question": "Điền vào chỗ trống: 'Hãy lấy tài vật và _____ mùa màng của con mà tôn vinh Đức Giê-hô-va.'",
-    "correct": "hoa lợi đầu mùa",
+    "question": "Điền vào chỗ trống: 'Hãy lấy tài vật và _____ của con, Mà tôn vinh Đức Giê-hô-va;'",
+    "correct": "huê lợi đầu mùa",
     "wrong": [
       "phần tốt nhất",
       "một phần mười",
-      "thu hoạch"
+      "bầy chiên"
     ],
-    "hint": "Đây là phần đầu tiên của mùa thu hoạch",
+    "hint": "Phần đầu tiên của mùa thu hoạch",
     "explanation": "Dâng cho Đức Chúa Trời phần đầu tiên và tốt nhất của thu nhập thể hiện sự tin cậy và biết ơn.",
-    "full_verse": "Hãy lấy tài vật và hoa lợi đầu mùa mùa màng của con mà tôn vinh Đức Giê-hô-va.",
-    "verse_ref": "Châm Ngôn 3:9"
+    "full_verse": "Hãy lấy tài vật và huê lợi đầu mùa của con, Mà tôn vinh Đức Giê-hô-va;",
+    "verse_ref": "Châm Ngôn 3:9",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_proverbs_012": {
-    "question": "Điền vào chỗ trống: 'Sự ghen ghét sanh ra điều tranh cạnh; nhưng lòng thương yêu lấp hết các _____.'",
-    "correct": "tội lỗi",
+    "question": "Điền vào chỗ trống: 'Sự ghen ghét xui điều cãi lộn; Song lòng thương yêu lấp hết các _____.'",
+    "correct": "tội phạm",
     "wrong": [
       "lầm lỗi",
-      "lỗi lầm",
-      "xúc phạm"
+      "vết nhơ",
+      "khuyết điểm"
     ],
-    "hint": "Đây là những lỗi lầm hoặc xúc phạm",
+    "hint": "Lòng thương yêu che lấp những điều này",
     "explanation": "Tình yêu chọn tha thứ thay vì nuôi hận thù.",
-    "full_verse": "Sự ghen ghét sanh ra điều tranh cạnh; nhưng lòng thương yêu lấp hết các tội lỗi.",
-    "verse_ref": "Châm Ngôn 10:12"
+    "full_verse": "Sự ghen ghét xui điều cãi lộn; Song lòng thương yêu lấp hết các tội phạm.",
+    "verse_ref": "Châm Ngôn 10:12",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_proverbs_013": {
-    "question": "Điền vào chỗ trống: 'Sự kiêu ngạo đến, sự _____ cũng đến; nhưng sự khôn ngoan vẫn ở với người khiêm nhường.'",
+    "question": "Điền vào chỗ trống: 'Khi kiêu ngạo đến, _____ cũng đến nữa; Nhưng sự khôn ngoan vẫn ở với người khiêm nhượng.'",
     "correct": "sỉ nhục",
     "wrong": [
       "xấu hổ",
@@ -165,11 +177,12 @@
     ],
     "hint": "Đây là điều ngược lại với vinh dự",
     "explanation": "Kiêu ngạo dẫn đến xấu hổ, trong khi khiêm nhường dẫn đến khôn ngoan.",
-    "full_verse": "Sự kiêu ngạo đến, sự sỉ nhục cũng đến; nhưng sự khôn ngoan vẫn ở với người khiêm nhường.",
-    "verse_ref": "Châm Ngôn 11:2"
+    "full_verse": "Khi kiêu ngạo đến, sỉ nhục cũng đến nữa; Nhưng sự khôn ngoan vẫn ở với người khiêm nhượng.",
+    "verse_ref": "Châm Ngôn 11:2",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_proverbs_014": {
-    "question": "Điền vào chỗ trống: 'Sự buồn rầu ở nơi lòng người làm cho nao sờn; nhưng một lời lành khiến lòng vui _____.'",
+    "question": "Điền vào chỗ trống: 'Sự buồn rầu ở nơi lòng người làm cho nao sờn; Nhưng một lời lành khiến lòng vui _____.'",
     "correct": "vẻ",
     "wrong": [
       "mừng",
@@ -178,11 +191,12 @@
     ],
     "hint": "Từ nhỏ này chỉ sự vui lên",
     "explanation": "Lời khích lệ có sức mạnh nâng cao tinh thần đang bị lo lắng đè nặng.",
-    "full_verse": "Sự buồn rầu ở nơi lòng người làm cho nao sờn; nhưng một lời lành khiến lòng vui vẻ.",
-    "verse_ref": "Châm Ngôn 12:25"
+    "full_verse": "Sự buồn rầu ở nơi lòng người làm cho nao sờn; Nhưng một lời lành khiến lòng vui vẻ.",
+    "verse_ref": "Châm Ngôn 12:25",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_proverbs_015": {
-    "question": "Điền vào chỗ trống: 'Sự trông đợi lâu dài làm lòng ra ốm; nhưng sự ước ao được thành là một cây _____.'",
+    "question": "Điền vào chỗ trống: 'Sự trông cậy trì hoãn khiến lòng bị đau đớn; Nhưng khi sự ước ao được thành, thì giống như một cây _____.'",
     "correct": "sự sống",
     "wrong": [
       "vui mừng",
@@ -191,11 +205,12 @@
     ],
     "hint": "Đây là điều cây ban cho",
     "explanation": "Hy vọng bị trì hoãn có thể gây nản lòng, nhưng những ao ước được thành mang lại sức sống và niềm vui.",
-    "full_verse": "Sự trông đợi lâu dài làm lòng ra ốm; nhưng sự ước ao được thành là một cây sự sống.",
-    "verse_ref": "Châm Ngôn 13:12"
+    "full_verse": "Sự trông cậy trì hoãn khiến lòng bị đau đớn; Nhưng khi sự ước ao được thành, thì giống như một cây sự sống.",
+    "verse_ref": "Châm Ngôn 13:12",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_proverbs_016": {
-    "question": "Điền vào chỗ trống: 'Có một con đường coi dường chánh đáng cho loài người; nhưng cuối cùng nó thành ra nẻo sự _____.'",
+    "question": "Điền vào chỗ trống: 'Có một con đường coi dường chánh đáng cho loài người; Nhưng đến cuối cùng nó thành ra nẻo sự _____.'",
     "correct": "chết",
     "wrong": [
       "diệt vong",
@@ -204,24 +219,26 @@
     ],
     "hint": "Đây là hậu quả cuối cùng",
     "explanation": "Sự phán đoán của con người có thể bị lừa dối; điều có vẻ đúng có thể dẫn đến sự hủy diệt.",
-    "full_verse": "Có một con đường coi dường chánh đáng cho loài người; nhưng cuối cùng nó thành ra nẻo sự chết.",
-    "verse_ref": "Châm Ngôn 14:12"
+    "full_verse": "Có một con đường coi dường chánh đáng cho loài người; Nhưng đến cuối cùng nó thành ra nẻo sự chết.",
+    "verse_ref": "Châm Ngôn 14:12",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_proverbs_017": {
-    "question": "Điền vào chỗ trống: 'Lời đáp êm nhẹ làm nguôi cơn giận; còn lời xẳng xớm trêu thạnh nộ _____.'",
-    "correct": "nổi lên",
+    "question": "Điền vào chỗ trống: 'Lời đáp êm nhẹ làm nguôi cơn giận; Còn lời xẳng xớm trêu _____ thêm.'",
+    "correct": "thạnh nộ",
     "wrong": [
       "xung đột",
       "tranh cãi",
-      "giận dữ"
+      "buồn rầu"
     ],
-    "hint": "Cảm xúc này bị kích động bởi lời nặng nề",
+    "hint": "Cảm xúc bị kích động bởi lời nặng nề",
     "explanation": "Cách chúng ta đáp lời có thể xoa dịu hoặc leo thang xung đột.",
-    "full_verse": "Lời đáp êm nhẹ làm nguôi cơn giận; còn lời xẳng xớm trêu thạnh nộ nổi lên.",
-    "verse_ref": "Châm Ngôn 15:1"
+    "full_verse": "Lời đáp êm nhẹ làm nguôi cơn giận; Còn lời xẳng xớm trêu thạnh nộ thêm.",
+    "verse_ref": "Châm Ngôn 15:1",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_proverbs_018": {
-    "question": "Điền vào chỗ trống: 'Lòng người toan định đường lối mình; song Đức Giê-hô-va chỉ dẫn các _____ của người.'",
+    "question": "Điền vào chỗ trống: 'Lòng người toan định đường lối mình; Song Đức Giê-hô-va chỉ dẫn các _____ của người.'",
     "correct": "bước",
     "wrong": [
       "nẻo",
@@ -230,11 +247,12 @@
     ],
     "hint": "Đây là những bước đi riêng lẻ tiến về phía trước",
     "explanation": "Chúng ta có thể lập kế hoạch, nhưng Đức Chúa Trời cuối cùng hướng dẫn đường đi của chúng ta.",
-    "full_verse": "Lòng người toan định đường lối mình; song Đức Giê-hô-va chỉ dẫn các bước của người.",
-    "verse_ref": "Châm Ngôn 16:9"
+    "full_verse": "Lòng người toan định đường lối mình; Song Đức Giê-hô-va chỉ dẫn các bước của người.",
+    "verse_ref": "Châm Ngôn 16:9",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_proverbs_019": {
-    "question": "Điền vào chỗ trống: 'Bằng hữu thương mến nhau luôn luôn; còn anh em sanh ra để giúp trong lúc _____.'",
+    "question": "Điền vào chỗ trống: 'Bằng hữu thương mến nhau luôn luôn; Và anh em sanh ra để giúp đỡ trong lúc _____.'",
     "correct": "hoạn nạn",
     "wrong": [
       "khó khăn",
@@ -243,11 +261,12 @@
     ],
     "hint": "Từ này có nghĩa là hoàn cảnh khó khăn",
     "explanation": "Bạn bè thật và gia đình luôn ở bên trong những lúc khó khăn.",
-    "full_verse": "Bằng hữu thương mến nhau luôn luôn; còn anh em sanh ra để giúp trong lúc hoạn nạn.",
-    "verse_ref": "Châm Ngôn 17:17"
+    "full_verse": "Bằng hữu thương mến nhau luôn luôn; Và anh em sanh ra để giúp đỡ trong lúc hoạn nạn.",
+    "verse_ref": "Châm Ngôn 17:17",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_proverbs_020": {
-    "question": "Điền vào chỗ trống: 'Có nhiều bạn hữu làm cho mình bị hư đi; nhưng cũng có bạn tríu mến hơn anh _____.'",
+    "question": "Điền vào chỗ trống: 'Người nào được nhiều bằng hữu sẽ làm hại cho mình; Nhưng có một bạn tríu mến hơn anh _____.'",
     "correct": "em ruột",
     "wrong": [
       "cha",
@@ -256,11 +275,12 @@
     ],
     "hint": "Đây là thành viên nam trong gia đình",
     "explanation": "Tình bạn thật có thể còn gần gũi hơn cả mối quan hệ gia đình.",
-    "full_verse": "Có nhiều bạn hữu làm cho mình bị hư đi; nhưng cũng có bạn tríu mến hơn anh em ruột.",
-    "verse_ref": "Châm Ngôn 18:24"
+    "full_verse": "Người nào được nhiều bằng hữu sẽ làm hại cho mình; Nhưng có một bạn tríu mến hơn anh em ruột.",
+    "verse_ref": "Châm Ngôn 18:24",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_proverbs_021": {
-    "question": "Điền vào chỗ trống: 'Trong lòng loài người có nhiều mưu kế; song ý _____ của Đức Giê-hô-va được thành.'",
+    "question": "Điền vào chỗ trống: 'Trong lòng loài người có nhiều mưu kế; Song ý _____ của Đức Giê-hô-va sẽ thành được.'",
     "correct": "chỉ",
     "wrong": [
       "muốn",
@@ -269,12 +289,13 @@
     ],
     "hint": "Đây là ý định hoặc kế hoạch của Đức Chúa Trời",
     "explanation": "Kế hoạch của con người có nhiều, nhưng mục đích tể trị của Đức Chúa Trời cuối cùng sẽ được thực hiện.",
-    "full_verse": "Trong lòng loài người có nhiều mưu kế; song ý chỉ của Đức Giê-hô-va được thành.",
-    "verse_ref": "Châm Ngôn 19:21"
+    "full_verse": "Trong lòng loài người có nhiều mưu kế; Song ý chỉ của Đức Giê-hô-va sẽ thành được.",
+    "verse_ref": "Châm Ngôn 19:21",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_proverbs_022": {
-    "question": "Điền vào chỗ trống: 'Người công bình ăn ở cách thanh liêm; _____ cái người để lại sau mình lấy làm có phước thay!'",
-    "correct": "Con",
+    "question": "Điền vào chỗ trống: 'Người công bình ăn ở cách thanh liêm; Những _____ cháu người lấy làm có phước thay!'",
+    "correct": "con",
     "wrong": [
       "Gia đình",
       "Dòng dõi",
@@ -282,11 +303,12 @@
     ],
     "hint": "Đây là con trai và con gái",
     "explanation": "Đời sống công bình để lại di sản tích cực cho các thế hệ tương lai.",
-    "full_verse": "Người công bình ăn ở cách thanh liêm; Con cái người để lại sau mình lấy làm có phước thay!",
-    "verse_ref": "Châm Ngôn 20:7"
+    "full_verse": "Người công bình ăn ở cách thanh liêm; Những con cháu người lấy làm có phước thay!",
+    "verse_ref": "Châm Ngôn 20:7",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_proverbs_023": {
-    "question": "Điền vào chỗ trống: 'Ai theo đuổi sự công bình và nhân từ, sẽ tìm được sự sống, sự _____, và tôn trọng.'",
+    "question": "Điền vào chỗ trống: 'Người nào tìm cầu sự công bình và sự nhân từ sẽ tìm được sự sống, sự _____, và tôn trọng.'",
     "correct": "công bình",
     "wrong": [
       "bình an",
@@ -295,11 +317,12 @@
     ],
     "hint": "Từ này có nghĩa là thành công và thịnh vượng",
     "explanation": "Theo đuổi sự công bình và yêu thương dẫn đến cuộc sống trọn vẹn và được phước.",
-    "full_verse": "Ai theo đuổi sự công bình và nhân từ, sẽ tìm được sự sống, sự công bình, và tôn trọng.",
-    "verse_ref": "Châm Ngôn 21:21"
+    "full_verse": "Người nào tìm cầu sự công bình và sự nhân từ sẽ tìm được sự sống, sự công bình, và tôn trọng.",
+    "verse_ref": "Châm Ngôn 21:21",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_proverbs_024": {
-    "question": "Điền vào chỗ trống: 'Danh tiếng tốt còn hơn tiền _____ nhiều; và ơn nghĩa quí hơn bạc và vàng.'",
+    "question": "Điền vào chỗ trống: 'Danh tiếng tốt còn hơn tiền _____ nhiều; Và ơn nghĩa quí hơn bạc và vàng.'",
     "correct": "của",
     "wrong": [
       "bạc",
@@ -308,37 +331,40 @@
     ],
     "hint": "Từ này chỉ sự giàu có dư dật",
     "explanation": "Tính cách và danh tiếng quý giá hơn của cải vật chất.",
-    "full_verse": "Danh tiếng tốt còn hơn tiền của nhiều; và ơn nghĩa quí hơn bạc và vàng.",
-    "verse_ref": "Châm Ngôn 22:1"
+    "full_verse": "Danh tiếng tốt còn hơn tiền của nhiều; Và ơn nghĩa quí hơn bạc và vàng.",
+    "verse_ref": "Châm Ngôn 22:1",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_proverbs_025": {
-    "question": "Điền vào chỗ trống: 'Hãy chuyên lòng về sự khuyên dạy, và lắng tai nghe các lời _____ tri thức.'",
-    "correct": "của",
+    "question": "Điền vào chỗ trống: 'Hãy chuyên lòng về sự khuyên dạy, Và lắng tai nghe các lời _____.'",
+    "correct": "tri thức",
     "wrong": [
-      "khôn ngoan",
-      "thật",
-      "thông sáng"
+      "dối trá",
+      "nịnh hót",
+      "phù phiếm"
     ],
-    "hint": "Đây là điều sự khuyên dạy nhắm đến",
+    "hint": "Hiểu biết mà sự khuyên dạy mang lại",
     "explanation": "Chúng ta nên háo hức tiếp nhận cả sự khuyên dạy và tri thức.",
-    "full_verse": "Hãy chuyên lòng về sự khuyên dạy, và lắng tai nghe các lời của tri thức.",
-    "verse_ref": "Châm Ngôn 23:12"
+    "full_verse": "Hãy chuyên lòng về sự khuyên dạy, Và lắng tai nghe các lời tri thức.",
+    "verse_ref": "Châm Ngôn 23:12",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_proverbs_026": {
-    "question": "Điền vào chỗ trống: 'Vì người công bình dầu có ngã bảy lần, cũng _____ lên; nhưng kẻ gian ác bị hoạn nạn đánh đổ.'",
-    "correct": "chờ dậy",
+    "question": "Điền vào chỗ trống: 'Vì người công bình dầu sa ngã bảy lần, cũng _____; Còn kẻ hung ác bị tai vạ đánh đổ.'",
+    "correct": "chổi dậy",
     "wrong": [
-      "đứng",
-      "nhanh chóng",
-      "luôn luôn"
+      "nằm im",
+      "bỏ cuộc",
+      "than khóc"
     ],
-    "hint": "Từ này chỉ sự lặp lại sau khi ngã",
+    "hint": "Đứng lên lại sau khi ngã",
     "explanation": "Người công bình thể hiện sự kiên cường, đứng dậy sau những thất bại.",
-    "full_verse": "Vì người công bình dầu có ngã bảy lần, cũng chờ dậy lên; nhưng kẻ gian ác bị hoạn nạn đánh đổ.",
-    "verse_ref": "Châm Ngôn 24:16"
+    "full_verse": "Vì người công bình dầu sa ngã bảy lần, cũng chổi dậy; Còn kẻ hung ác bị tai vạ đánh đổ.",
+    "verse_ref": "Châm Ngôn 24:16",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_proverbs_027": {
-    "question": "Điền vào chỗ trống: 'Lời nói phải thì, giống như trái táo bằng vàng có cẩn _____.'",
+    "question": "Điền vào chỗ trống: 'Lời nói phải thì, Khác nào trái bình bát bằng vàng có cẩn _____.'",
     "correct": "bạc",
     "wrong": [
       "vàng",
@@ -347,24 +373,26 @@
     ],
     "hint": "Kim loại quý này làm nền",
     "explanation": "Những lời đúng lúc, thích hợp thật đẹp đẽ và quý giá.",
-    "full_verse": "Lời nói phải thì, giống như trái táo bằng vàng có cẩn bạc.",
-    "verse_ref": "Châm Ngôn 25:11"
+    "full_verse": "Lời nói phải thì, Khác nào trái bình bát bằng vàng có cẩn bạc.",
+    "verse_ref": "Châm Ngôn 25:11",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_proverbs_028": {
-    "question": "Điền vào chỗ trống: 'Không có củi, thì lửa phải tắt; không có kẻ thèo lẻo, thì sự tranh cạnh cũng _____ đi.'",
-    "correct": "yên lặng",
+    "question": "Điền vào chỗ trống: 'Lửa tắt tại thiếu củi; Khi chẳng có ai thèo lẻo cuộc tranh cạnh bèn _____.'",
+    "correct": "nguôi",
     "wrong": [
-      "dứt",
-      "chấm dứt",
-      "biến mất"
+      "bùng",
+      "lan",
+      "tăng"
     ],
-    "hint": "Đây chỉ người đi nói xấu",
+    "hint": "Tranh cạnh dịu xuống khi vắng kẻ nói xấu",
     "explanation": "Xung đột được duy trì bởi những người lan truyền lời nói tiêu cực về người khác.",
-    "full_verse": "Không có củi, thì lửa phải tắt; không có kẻ thèo lẻo, thì sự tranh cạnh cũng yên lặng đi.",
-    "verse_ref": "Châm Ngôn 26:20"
+    "full_verse": "Lửa tắt tại thiếu củi; Khi chẳng có ai thèo lẻo cuộc tranh cạnh bèn nguôi.",
+    "verse_ref": "Châm Ngôn 26:20",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_proverbs_029": {
-    "question": "Điền vào chỗ trống: 'Chớ khoe khoang về ngày _____; vì con chẳng biết ngày ấy sẽ sanh ra điều gì.'",
+    "question": "Điền vào chỗ trống: 'Chớ khoe khoang về ngày _____; Vì con chẳng biết ngày mai sẽ sanh ra điều gì.'",
     "correct": "mai",
     "wrong": [
       "bản thân",
@@ -373,11 +401,12 @@
     ],
     "hint": "Đây là ngày kế tiếp",
     "explanation": "Chúng ta không nên cho là đương nhiên về tương lai, vì nó không chắc chắn.",
-    "full_verse": "Chớ khoe khoang về ngày mai; vì con chẳng biết ngày ấy sẽ sanh ra điều gì.",
-    "verse_ref": "Châm Ngôn 27:1"
+    "full_verse": "Chớ khoe khoang về ngày mai; Vì con chẳng biết ngày mai sẽ sanh ra điều gì.",
+    "verse_ref": "Châm Ngôn 27:1",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_proverbs_030": {
-    "question": "Điền vào chỗ trống: 'Người nào giấu tội lỗi mình sẽ không được may mắn; nhưng ai xưng nó ra và lìa bỏ nó sẽ được thương _____.'",
+    "question": "Điền vào chỗ trống: 'Người nào giấu tội lỗi mình sẽ không được may mắn; Nhưng ai xưng nó ra và lìa bỏ nó sẽ được thương _____.'",
     "correct": "xót",
     "wrong": [
       "ân",
@@ -386,34 +415,37 @@
     ],
     "hint": "Đây là sự đối xử nhân từ",
     "explanation": "Sự xưng tội và ăn năn dẫn đến sự thương xót của Đức Chúa Trời.",
-    "full_verse": "Người nào giấu tội lỗi mình sẽ không được may mắn; nhưng ai xưng nó ra và lìa bỏ nó sẽ được thương xót.",
-    "verse_ref": "Châm Ngôn 28:13"
+    "full_verse": "Người nào giấu tội lỗi mình sẽ không được may mắn; Nhưng ai xưng nó ra và lìa bỏ nó sẽ được thương xót.",
+    "verse_ref": "Châm Ngôn 28:13",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_proverbs_031": {
-    "question": "Điền vào chỗ trống: 'Sự sợ loài người gài bẫy _____; nhưng ai tin cậy nơi Đức Giê-hô-va được yên ổn vô sự.'",
-    "correct": "cho người",
+    "question": "Điền vào chỗ trống: 'Sự sợ loài người _____; Nhưng ai nhờ cậy Đức Giê-hô-va được yên ổn vô sự.'",
+    "correct": "gài bẫy",
     "wrong": [
-      "bẫy sập",
-      "gánh nặng",
-      "rủa sả"
+      "ban phước",
+      "dẫn đường",
+      "đem vui"
     ],
-    "hint": "Đây là điều bắt và mắc bẫy",
+    "hint": "Sự sợ loài người bắt và trói ta",
     "explanation": "Bị kiểm soát bởi suy nghĩ của người khác có thể bẫy chúng ta, nhưng tin cậy Đức Chúa Trời mang lại sự an toàn.",
-    "full_verse": "Sự sợ loài người gài bẫy cho người; nhưng ai tin cậy nơi Đức Giê-hô-va được yên ổn vô sự.",
-    "verse_ref": "Châm Ngôn 29:25"
+    "full_verse": "Sự sợ loài người gài bẫy; Nhưng ai nhờ cậy Đức Giê-hô-va được yên ổn vô sự.",
+    "verse_ref": "Châm Ngôn 29:25",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_proverbs_032": {
-    "question": "Điền vào chỗ trống: 'Các lời của Đức Chúa Trời đều đã được _____ cả; Ngài là cái khiên cho những kẻ nương náu mình nơi Ngài.'",
-    "correct": "luyện lọc",
+    "question": "Điền vào chỗ trống: 'Các lời của Đức Chúa Trời đều đã _____: Ngài là cái thuẫn đỡ cho người nương cậy nơi Ngài.'",
+    "correct": "thét luyện",
     "wrong": [
-      "trong sạch",
-      "thật",
-      "hoàn hảo"
+      "giấu kín",
+      "thay đổi",
+      "phai mờ"
     ],
-    "hint": "Điều này có nghĩa là không có khuyết điểm",
+    "hint": "Đã được tinh lọc qua lửa",
     "explanation": "Lời Đức Chúa Trời hoàn toàn đáng tin cậy.",
-    "full_verse": "Các lời của Đức Chúa Trời đều đã được luyện lọc cả; Ngài là cái khiên cho những kẻ nương náu mình nơi Ngài.",
-    "verse_ref": "Châm Ngôn 30:5"
+    "full_verse": "Các lời của Đức Chúa Trời đều đã thét luyện: Ngài là cái thuẫn đỡ cho người nương cậy nơi Ngài.",
+    "verse_ref": "Châm Ngôn 30:5",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_proverbs_033": {
     "question": "Điền vào chỗ trống: 'Vì Đức Giê-hô-va ban cho sự khôn ngoan; từ miệng Ngài ra điều tri thức và _____.'",
@@ -426,10 +458,11 @@
     "hint": "Đây là khả năng hiểu biết",
     "explanation": "Sự khôn ngoan, tri thức và thông sáng thật đều đến từ Đức Chúa Trời.",
     "full_verse": "Vì Đức Giê-hô-va ban cho sự khôn ngoan; từ miệng Ngài ra điều tri thức và thông sáng.",
-    "verse_ref": "Châm Ngôn 2:6"
+    "verse_ref": "Châm Ngôn 2:6",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_proverbs_034": {
-    "question": "Điền vào chỗ trống: 'Hỡi con, chớ khinh điều sửa phạt của Đức Giê-hô-va, chớ hiềm lòng khi Ngài _____.'",
+    "question": "Điền vào chỗ trống: 'Hỡi con, chớ khinh điều sửa phạt của Đức Giê-hô-va, Chớ hiềm lòng khi Ngài _____; Vì Đức Giê-hô-va yêu thương ai thì trách phạt nấy. Như một người cha đối cùng con trai yêu dấu mình.'",
     "correct": "quở trách",
     "wrong": [
       "sửa chữa",
@@ -438,11 +471,12 @@
     ],
     "hint": "Đây là sự bày tỏ không hài lòng mạnh mẽ",
     "explanation": "Đức Chúa Trời sửa phạt những ai Ngài yêu thương, và chúng ta nên chấp nhận sự sửa dạy của Ngài.",
-    "full_verse": "Hỡi con, chớ khinh điều sửa phạt của Đức Giê-hô-va, chớ hiềm lòng khi Ngài quở trách.",
-    "verse_ref": "Châm Ngôn 3:11-12"
+    "full_verse": "Hỡi con, chớ khinh điều sửa phạt của Đức Giê-hô-va, Chớ hiềm lòng khi Ngài quở trách; Vì Đức Giê-hô-va yêu thương ai thì trách phạt nấy. Như một người cha đối cùng con trai yêu dấu mình.",
+    "verse_ref": "Châm Ngôn 3:11-12",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_proverbs_035": {
-    "question": "Điền vào chỗ trống: 'Sự khôn ngoan là điều cần nhất; vậy khá cầu lấy sự _____; hãy dùng hết của con đã được mà mua sự thông sáng.'",
+    "question": "Điền vào chỗ trống: 'Sự khôn ngoan là điều cần nhất; vậy, khá cầu lấy sự _____; Hãy dùng hết của con đã được mà mua sự thông sáng.'",
     "correct": "khôn ngoan",
     "wrong": [
       "tri thức",
@@ -451,11 +485,12 @@
     ],
     "hint": "Đây là điều câu này bảo phải đạt được",
     "explanation": "Sự khôn ngoan quý giá đến nỗi đáng theo đuổi bằng mọi giá.",
-    "full_verse": "Sự khôn ngoan là điều cần nhất; vậy khá cầu lấy sự khôn ngoan; hãy dùng hết của con đã được mà mua sự thông sáng.",
-    "verse_ref": "Châm Ngôn 4:7"
+    "full_verse": "Sự khôn ngoan là điều cần nhất; vậy, khá cầu lấy sự khôn ngoan; Hãy dùng hết của con đã được mà mua sự thông sáng.",
+    "verse_ref": "Châm Ngôn 4:7",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_proverbs_036": {
-    "question": "Điền vào chỗ trống: 'Có sáu điều Đức Giê-hô-va ghét, và bảy điều Ngài lấy làm gớm ghiếc: con mắt kiêu ngạo, lưỡi dối trá, tay đổ huyết vô tội, lòng bày mưu ác, chân vội vàng chạy đến sự _____, chứng dối nói điều dối, và người gây ra sự cãi lộn trong vòng anh em.'",
+    "question": "Điền vào chỗ trống: 'Có sáu điều Đức Giê-hô-va ghét, Và bảy điều Ngài lấy làm gớm ghiếc: Con mắt kiêu ngạo, lưỡi dối trá, Tay làm đổ huyết vô tội Lòng toan những mưu ác, Chân vội vàng chạy đến sự _____, Kẻ làm chứng gian và nói điều dối, Cùng kẻ gieo sự tranh cạnh trong vòng anh em.'",
     "correct": "dữ",
     "wrong": [
       "tội",
@@ -464,11 +499,12 @@
     ],
     "hint": "Đây là điều ngược lại với tốt",
     "explanation": "Đức Chúa Trời ghét nhiều hình thức gian ác, bao gồm những ai háo hức làm điều sai.",
-    "full_verse": "Có sáu điều Đức Giê-hô-va ghét, và bảy điều Ngài lấy làm gớm ghiếc: con mắt kiêu ngạo, lưỡi dối trá, tay đổ huyết vô tội, lòng bày mưu ác, chân vội vàng chạy đến sự dữ, chứng dối nói điều dối, và người gây ra sự cãi lộn trong vòng anh em.",
-    "verse_ref": "Châm Ngôn 6:16-19"
+    "full_verse": "Có sáu điều Đức Giê-hô-va ghét, Và bảy điều Ngài lấy làm gớm ghiếc: Con mắt kiêu ngạo, lưỡi dối trá, Tay làm đổ huyết vô tội Lòng toan những mưu ác, Chân vội vàng chạy đến sự dữ, Kẻ làm chứng gian và nói điều dối, Cùng kẻ gieo sự tranh cạnh trong vòng anh em.",
+    "verse_ref": "Châm Ngôn 6:16-19",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_proverbs_037": {
-    "question": "Điền vào chỗ trống: 'Sự kính sợ Đức Giê-hô-va, ấy là khởi đầu sự khôn ngoan; sự nhìn biết Đấng Thánh, đó là sự _____.'",
+    "question": "Điền vào chỗ trống: 'Kính sợ Đức Giê-hô-va, ấy là khởi đầu sự khôn ngoan; Sự nhìn biết Đấng Thánh, đó là sự _____.'",
     "correct": "thông sáng",
     "wrong": [
       "khôn ngoan",
@@ -477,11 +513,12 @@
     ],
     "hint": "Đây là khả năng hiểu biết sâu sắc",
     "explanation": "Sự khôn ngoan thật bắt đầu với sự kính sợ Đức Chúa Trời, và biết Ngài mang lại sự thông sáng.",
-    "full_verse": "Sự kính sợ Đức Giê-hô-va, ấy là khởi đầu sự khôn ngoan; sự nhìn biết Đấng Thánh, đó là sự thông sáng.",
-    "verse_ref": "Châm Ngôn 9:10"
+    "full_verse": "Kính sợ Đức Giê-hô-va, ấy là khởi đầu sự khôn ngoan; Sự nhìn biết Đấng Thánh, đó là sự thông sáng.",
+    "verse_ref": "Châm Ngôn 9:10",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_proverbs_038": {
-    "question": "Điền vào chỗ trống: 'Phước lành của Đức Giê-hô-va làm cho giàu có; Ngài chẳng thêm sự _____.'",
+    "question": "Điền vào chỗ trống: 'Phước lành của Đức Giê-hô-va làm cho giàu có; Ngài chẳng thêm sự _____ gì lẫn vào.'",
     "correct": "đau lòng",
     "wrong": [
       "lao động",
@@ -490,24 +527,26 @@
     ],
     "hint": "Đây là công việc vất vả, kiệt sức",
     "explanation": "Phước lành của Đức Chúa Trời mang lại sự thịnh vượng mà không có gánh nặng của sự lo lắng phấn đấu.",
-    "full_verse": "Phước lành của Đức Giê-hô-va làm cho giàu có; Ngài chẳng thêm sự đau lòng.",
-    "verse_ref": "Châm Ngôn 10:22"
+    "full_verse": "Phước lành của Đức Giê-hô-va làm cho giàu có; Ngài chẳng thêm sự đau lòng gì lẫn vào.",
+    "verse_ref": "Châm Ngôn 10:22",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_proverbs_039": {
-    "question": "Điền vào chỗ trống: 'Dân sự sa ngã tại nơi nào thiếu _____ khôn ngoan; nhưng nơi nào có nhiều mưu sĩ, nơi ấy có sự bình an.'",
-    "correct": "người",
+    "question": "Điền vào chỗ trống: 'Dân sự sa ngã tại không chánh trị; Song nếu có nhiều _____, bèn được yên ổn.'",
+    "correct": "mưu sĩ",
     "wrong": [
-      "cố vấn",
-      "lãnh đạo",
-      "trưởng lão"
+      "quân lính",
+      "của cải",
+      "đồng minh"
     ],
-    "hint": "Đây là những người đưa ra lời khuyên",
+    "hint": "Những người đưa ra lời khuyên",
     "explanation": "Sự khuyên bảo khôn ngoan từ nhiều nguồn dẫn đến thành công.",
-    "full_verse": "Dân sự sa ngã tại nơi nào thiếu người khôn ngoan; nhưng nơi nào có nhiều mưu sĩ, nơi ấy có sự bình an.",
-    "verse_ref": "Châm Ngôn 11:14"
+    "full_verse": "Dân sự sa ngã tại không chánh trị; Song nếu có nhiều mưu sĩ, bèn được yên ổn.",
+    "verse_ref": "Châm Ngôn 11:14",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_proverbs_040": {
-    "question": "Điền vào chỗ trống: 'Đường lối kẻ ngu muội vốn ngay thẳng theo mắt nó; còn người khôn ngoan nghe lời _____ bảo.'",
+    "question": "Điền vào chỗ trống: 'Đường lối của kẻ ngu muội vốn ngay thẳng theo mắt nó; Còn người khôn ngoan nghe lời _____ dạy.'",
     "correct": "khuyên",
     "wrong": [
       "cố vấn",
@@ -516,11 +555,12 @@
     ],
     "hint": "Đây là sự hướng dẫn hoặc đề nghị từ người khác",
     "explanation": "Kẻ ngu muội tin vào phán đoán của mình; người khôn ngoan tìm kiếm và lắng nghe lời khuyên.",
-    "full_verse": "Đường lối kẻ ngu muội vốn ngay thẳng theo mắt nó; còn người khôn ngoan nghe lời khuyên bảo.",
-    "verse_ref": "Châm Ngôn 12:15"
+    "full_verse": "Đường lối của kẻ ngu muội vốn ngay thẳng theo mắt nó; Còn người khôn ngoan nghe lời khuyên dạy.",
+    "verse_ref": "Châm Ngôn 12:15",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_proverbs_041": {
-    "question": "Điền vào chỗ trống: 'Kẻ chậm nóng giận có thông sáng lớn; nhưng ai hay nóng nảy tôn lên sự _____.'",
+    "question": "Điền vào chỗ trống: 'Kẻ nào chậm nóng giận có thông sáng lớn; Nhưng ai hay nóng nảy tôn lên sự _____.'",
     "correct": "điên cuồng",
     "wrong": [
       "giận dữ",
@@ -529,11 +569,12 @@
     ],
     "hint": "Đây là điều ngược lại với khôn ngoan",
     "explanation": "Kiên nhẫn phản ánh sự khôn ngoan, trong khi nóng nảy thể hiện sự ngu dại.",
-    "full_verse": "Kẻ chậm nóng giận có thông sáng lớn; nhưng ai hay nóng nảy tôn lên sự điên cuồng.",
-    "verse_ref": "Châm Ngôn 14:29"
+    "full_verse": "Kẻ nào chậm nóng giận có thông sáng lớn; Nhưng ai hay nóng nảy tôn lên sự điên cuồng.",
+    "verse_ref": "Châm Ngôn 14:29",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_proverbs_042": {
-    "question": "Điền vào chỗ trống: 'Mưu định bị hỏng, bởi thiếu bàn _____; nhưng nơi đâu có nhiều mưu sĩ, việc bèn thành được.'",
+    "question": "Điền vào chỗ trống: 'Đâu không có nghị _____, đó mưu định phải phế; Nhưng nhờ có nhiều mưu sĩ, mưu định bèn được thành.'",
     "correct": "luận",
     "wrong": [
       "khuyên",
@@ -542,24 +583,26 @@
     ],
     "hint": "Đây là lời khuyên hoặc hướng dẫn",
     "explanation": "Tìm kiếm sự khuyên bảo khôn ngoan giúp đảm bảo thành công trong kế hoạch của chúng ta.",
-    "full_verse": "Mưu định bị hỏng, bởi thiếu bàn luận; nhưng nơi đâu có nhiều mưu sĩ, việc bèn thành được.",
-    "verse_ref": "Châm Ngôn 15:22"
+    "full_verse": "Đâu không có nghị luận, đó mưu định phải phế; Nhưng nhờ có nhiều mưu sĩ, mưu định bèn được thành.",
+    "verse_ref": "Châm Ngôn 15:22",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_proverbs_043": {
-    "question": "Điền vào chỗ trống: 'Sự kiêu ngạo đi trước sự bại hoại, và tánh tự cao đi trước sự _____ ngã.'",
-    "correct": "té",
+    "question": "Điền vào chỗ trống: 'Sự kiêu ngạo đi trước, sự bại hoại theo sau, Và tánh tự cao đi trước sự _____.'",
+    "correct": "sa ngã",
     "wrong": [
-      "sụp",
-      "diệt vong",
-      "thất bại"
+      "thành công",
+      "vinh hiển",
+      "giàu có"
     ],
-    "hint": "Đây là sự ngã đột ngột",
+    "hint": "Sự ngã đột ngột",
     "explanation": "Kiêu ngạo dẫn đến sự hủy diệt và sụp đổ.",
-    "full_verse": "Sự kiêu ngạo đi trước sự bại hoại, và tánh tự cao đi trước sự té ngã.",
-    "verse_ref": "Châm Ngôn 16:18"
+    "full_verse": "Sự kiêu ngạo đi trước, sự bại hoại theo sau, Và tánh tự cao đi trước sự sa ngã.",
+    "verse_ref": "Châm Ngôn 16:18",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_proverbs_044": {
-    "question": "Điền vào chỗ trống: 'Lòng vui mừng vốn là phương _____ hay; còn trí nao sờn làm xương cốt khô héo.'",
+    "question": "Điền vào chỗ trống: 'Lòng vui mừng vốn một phương _____ hay; Còn trí nao sờn làm xương cốt khô héo.'",
     "correct": "thuốc",
     "wrong": [
       "chữa lành",
@@ -568,11 +611,12 @@
     ],
     "hint": "Đây là điều chữa lành",
     "explanation": "Niềm vui và sự vui vẻ có tác dụng chữa lành cho toàn bộ con người chúng ta.",
-    "full_verse": "Lòng vui mừng vốn là phương thuốc hay; còn trí nao sờn làm xương cốt khô héo.",
-    "verse_ref": "Châm Ngôn 17:22"
+    "full_verse": "Lòng vui mừng vốn một phương thuốc hay; Còn trí nao sờn làm xương cốt khô héo.",
+    "verse_ref": "Châm Ngôn 17:22",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_proverbs_045": {
-    "question": "Điền vào chỗ trống: 'Ai thương xót kẻ nghèo, tức cho Đức _____ vay mượn; Ngài sẽ báo lại việc ơn cho người.'",
+    "question": "Điền vào chỗ trống: 'Ai thương xót kẻ nghèo, tức cho Đức _____ vay mượn; Ngài sẽ báo lại việc ơn lành ấy cho người.'",
     "correct": "Giê-hô-va",
     "wrong": [
       "Chúa Trời",
@@ -581,11 +625,12 @@
     ],
     "hint": "Đây là danh giao ước của Đức Chúa Trời",
     "explanation": "Giúp đỡ người nghèo giống như cho Đức Chúa Trời vay, Ngài hứa sẽ đền đáp.",
-    "full_verse": "Ai thương xót kẻ nghèo, tức cho Đức Giê-hô-va vay mượn; Ngài sẽ báo lại việc ơn cho người.",
-    "verse_ref": "Châm Ngôn 19:17"
+    "full_verse": "Ai thương xót kẻ nghèo, tức cho Đức Giê-hô-va vay mượn; Ngài sẽ báo lại việc ơn lành ấy cho người.",
+    "verse_ref": "Châm Ngôn 19:17",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_proverbs_046": {
-    "question": "Điền vào chỗ trống: 'Chớ nói: Tôi sẽ báo ác; hãy chờ đợi Đức Giê-hô-va, Ngài sẽ giải _____.'",
+    "question": "Điền vào chỗ trống: 'Chớ nói: Ta sẽ trả ác. Hãy chờ đợi Đức Giê-hô-va, Ngài sẽ _____ rỗi con.'",
     "correct": "cứu",
     "wrong": [
       "giúp",
@@ -594,11 +639,12 @@
     ],
     "hint": "Điều này có nghĩa là trả thù thay cho ai đó",
     "explanation": "Thay vì tìm cách trả thù, chúng ta nên tin cậy Đức Chúa Trời để mang lại công lý.",
-    "full_verse": "Chớ nói: Tôi sẽ báo ác; hãy chờ đợi Đức Giê-hô-va, Ngài sẽ giải cứu.",
-    "verse_ref": "Châm Ngôn 20:22"
+    "full_verse": "Chớ nói: Ta sẽ trả ác. Hãy chờ đợi Đức Giê-hô-va, Ngài sẽ cứu rỗi con.",
+    "verse_ref": "Châm Ngôn 20:22",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_proverbs_047": {
-    "question": "Điền vào chỗ trống: 'Làm điều công bình và chánh trực Đức Giê-hô-va lấy làm tốt hơn của _____.'",
+    "question": "Điền vào chỗ trống: 'Làm theo sự công bình và ngay thẳng Được đẹp lòng Đức Giê-hô-va hơn của _____.'",
     "correct": "tế lễ",
     "wrong": [
       "lễ vật",
@@ -607,11 +653,12 @@
     ],
     "hint": "Đây là một lễ vật tôn giáo",
     "explanation": "Đức Chúa Trời quý trọng đời sống công bình hơn các nghi lễ tôn giáo.",
-    "full_verse": "Làm điều công bình và chánh trực Đức Giê-hô-va lấy làm tốt hơn của tế lễ.",
-    "verse_ref": "Châm Ngôn 21:3"
+    "full_verse": "Làm theo sự công bình và ngay thẳng Được đẹp lòng Đức Giê-hô-va hơn của tế lễ.",
+    "verse_ref": "Châm Ngôn 21:3",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_proverbs_048": {
-    "question": "Điền vào chỗ trống: 'Phần thưởng của sự khiêm nhượng và sự kính sợ Đức Giê-hô-va, ấy là sự giàu có, sự tôn trọng, và _____ sống.'",
+    "question": "Điền vào chỗ trống: 'Phần thưởng của sự khiêm nhượng và sự kính sợ Đức Giê-hô-va, Ấy là sự giàu có, sự tôn trọng, và _____ sống.'",
     "correct": "mạng",
     "wrong": [
       "vinh quang",
@@ -620,8 +667,9 @@
     ],
     "hint": "Đây là sự tôn kính hoặc kính trọng cao",
     "explanation": "Sự khiêm nhường và kính sợ Đức Chúa Trời dẫn đến những phần thưởng giàu có bao gồm sự tôn trọng và sự sống.",
-    "full_verse": "Phần thưởng của sự khiêm nhượng và sự kính sợ Đức Giê-hô-va, ấy là sự giàu có, sự tôn trọng, và mạng sống.",
-    "verse_ref": "Châm Ngôn 22:4"
+    "full_verse": "Phần thưởng của sự khiêm nhượng và sự kính sợ Đức Giê-hô-va, Ấy là sự giàu có, sự tôn trọng, và mạng sống.",
+    "verse_ref": "Châm Ngôn 22:4",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_proverbs_049": {
     "question": "Điền vào chỗ trống: 'Một người nữ tài đức ai sẽ tìm được? Giá trị nàng trổi hơn _____ ngọc.'",
@@ -634,19 +682,21 @@
     "hint": "Đây là những viên đá quý màu đỏ",
     "explanation": "Một người vợ đức hạnh quý giá hơn những viên ngọc quý.",
     "full_verse": "Một người nữ tài đức ai sẽ tìm được? Giá trị nàng trổi hơn châu ngọc.",
-    "verse_ref": "Châm Ngôn 31:10"
+    "verse_ref": "Châm Ngôn 31:10",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_proverbs_050": {
-    "question": "Điền vào chỗ trống: 'Chớ khôn ngoan theo mắt mình; hãy kính sợ Đức Giê-hô-va, và lìa khỏi sự _____.'",
-    "correct": "dữ",
+    "question": "Điền vào chỗ trống: 'Chớ khôn ngoan theo mắt mình; Hãy kính sợ Đức Giê-hô-va, và lìa khỏi _____:'",
+    "correct": "sự ác",
     "wrong": [
-      "tội",
-      "gian ác",
-      "sai trái"
+      "sự lành",
+      "sự thật",
+      "sự sáng"
     ],
-    "hint": "Đây là điều chúng ta nên tránh",
+    "hint": "Điều chúng ta nên tránh",
     "explanation": "Sự khôn ngoan thật bao gồm sự kính sợ Đức Chúa Trời và tránh xa sự dữ.",
-    "full_verse": "Chớ khôn ngoan theo mắt mình; hãy kính sợ Đức Giê-hô-va, và lìa khỏi sự dữ.",
-    "verse_ref": "Châm Ngôn 3:7"
+    "full_verse": "Chớ khôn ngoan theo mắt mình; Hãy kính sợ Đức Giê-hô-va, và lìa khỏi sự ác:",
+    "verse_ref": "Châm Ngôn 3:7",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   }
 }

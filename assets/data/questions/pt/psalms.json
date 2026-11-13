@@ -1,6 +1,6 @@
 {
   "q_psalms_001": {
-    "question": "Complete o espaço em branco: 'O SENHOR é o meu _____; nada me faltará.'",
+    "question": "Complete o espaço em branco: 'O SENHOR é meu _____, nada me faltará.'",
     "correct": "pastor",
     "wrong": [
       "guia",
@@ -9,11 +9,12 @@
     ],
     "hint": "Esta pessoa cuida de ovelhas",
     "explanation": "Deus é retratado como um pastor amoroso que provê todas as nossas necessidades.",
-    "full_verse": "O SENHOR é o meu pastor; nada me faltará.",
-    "verse_ref": "Salmo 23:1"
+    "full_verse": "O SENHOR é meu pastor, nada me faltará.",
+    "verse_ref": "Salmo 23:1",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_psalms_002": {
-    "question": "Complete o espaço em branco: 'Ainda que eu andasse pelo vale da sombra da morte, não temeria _____ algum, porque tu estás comigo; a tua vara e o teu cajado me consolam.'",
+    "question": "Complete o espaço em branco: 'Ainda que eu venha a andar pelo vale da sombra da morte, não temerei _____ algum, porque tu estás comigo; tua vara e teu cajado me consolam.'",
     "correct": "mal",
     "wrong": [
       "perigo",
@@ -22,24 +23,26 @@
     ],
     "hint": "Este é o oposto do bem",
     "explanation": "A presença de Deus nos dá coragem mesmo nas circunstâncias mais difíceis.",
-    "full_verse": "Ainda que eu andasse pelo vale da sombra da morte, não temeria mal algum, porque tu estás comigo; a tua vara e o teu cajado me consolam.",
-    "verse_ref": "Salmo 23:4"
+    "full_verse": "Ainda que eu venha a andar pelo vale da sombra da morte, não temerei mal algum, porque tu estás comigo; tua vara e teu cajado me consolam.",
+    "verse_ref": "Salmo 23:4",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_psalms_003": {
-    "question": "Complete o espaço em branco: 'Deus é o nosso refúgio e fortaleza, socorro bem presente na _____.'",
-    "correct": "angústia",
+    "question": "Complete o espaço em branco: 'Deus é nosso refúgio e força; socorro oportuno nas _____.'",
+    "correct": "angústias",
     "wrong": [
-      "necessidade",
-      "aflição",
-      "tribulação"
+      "aflições",
+      "perigos",
+      "riquezas"
     ],
     "hint": "Esta palavra significa dificuldade ou sofrimento",
     "explanation": "Deus está sempre disponível para nos ajudar em tempos de dificuldade.",
-    "full_verse": "Deus é o nosso refúgio e fortaleza, socorro bem presente na angústia.",
-    "verse_ref": "Salmo 46:1"
+    "full_verse": "Deus é nosso refúgio e força; socorro oportuno nas angústias.",
+    "verse_ref": "Salmo 46:1",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_psalms_004": {
-    "question": "Complete o espaço em branco: 'O SENHOR é a minha luz e a minha salvação; a quem _____? O SENHOR é a força da minha vida; de quem me recearei?'",
+    "question": "Complete o espaço em branco: 'O SENHOR é minha luz e minha salvação; a quem _____? O SENHOR é a força da minha vida; de quem terei medo?'",
     "correct": "temerei",
     "wrong": [
       "confiarei",
@@ -48,11 +51,12 @@
     ],
     "hint": "Isto é o que não precisamos sentir quando Deus está conosco",
     "explanation": "Com Deus como nossa luz e salvação, não temos razão para temer ninguém.",
-    "full_verse": "O SENHOR é a minha luz e a minha salvação; a quem temerei? O SENHOR é a força da minha vida; de quem me recearei?",
-    "verse_ref": "Salmo 27:1"
+    "full_verse": "O SENHOR é minha luz e minha salvação; a quem temerei? O SENHOR é a força da minha vida; de quem terei medo?",
+    "verse_ref": "Salmo 27:1",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_psalms_005": {
-    "question": "Complete o espaço em branco: 'Lâmpada para os meus pés é a tua palavra, e _____ para o meu caminho.'",
+    "question": "Complete o espaço em branco: 'Nun:Tua palavra é lâmpada para meus pés e _____ para meu caminho.'",
     "correct": "luz",
     "wrong": [
       "guia",
@@ -61,11 +65,12 @@
     ],
     "hint": "Isto ilumina o caminho à frente",
     "explanation": "A Palavra de Deus fornece orientação e direção para nossas vidas.",
-    "full_verse": "Lâmpada para os meus pés é a tua palavra, e luz para o meu caminho.",
-    "verse_ref": "Salmo 119:105"
+    "full_verse": "Nun:Tua palavra é lâmpada para meus pés e luz para meu caminho.",
+    "verse_ref": "Salmo 119:105",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_psalms_006": {
-    "question": "Complete o espaço em branco: 'Bem-aventurado o homem que não anda segundo o conselho dos ímpios, nem se detém no caminho dos pecadores, nem se assenta na roda dos _____.'",
+    "question": "Complete o espaço em branco: 'Bem-aventurado o homem que não anda no conselho dos maus, nem fica parado no caminho dos pecadores, nem se senta junto dos _____.'",
     "correct": "escarnecedores",
     "wrong": [
       "pecadores",
@@ -74,37 +79,40 @@
     ],
     "hint": "Estas pessoas ridicularizam outras",
     "explanation": "A verdadeira bem-aventurança vem de evitar a influência daqueles que zombam dos caminhos de Deus.",
-    "full_verse": "Bem-aventurado o homem que não anda segundo o conselho dos ímpios, nem se detém no caminho dos pecadores, nem se assenta na roda dos escarnecedores.",
-    "verse_ref": "Salmo 1:1"
+    "full_verse": "Bem-aventurado o homem que não anda no conselho dos maus, nem fica parado no caminho dos pecadores, nem se senta junto dos escarnecedores.",
+    "verse_ref": "Salmo 1:1",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_psalms_007": {
-    "question": "Complete o espaço em branco: 'Celebrai com _____ ao SENHOR, todos os habitantes da terra.'",
-    "correct": "júbilo",
+    "question": "Complete o espaço em branco: 'Gritai de _____ ao SENHOR toda a terra!'",
+    "correct": "alegria",
     "wrong": [
-      "louvor",
-      "glória",
-      "gratidão"
+      "medo",
+      "dor",
+      "raiva"
     ],
     "hint": "Esta é uma expressão de grande felicidade",
     "explanation": "Somos chamados a expressar nossa alegria a Deus com entusiasmo.",
-    "full_verse": "Celebrai com júbilo ao SENHOR, todos os habitantes da terra.",
-    "verse_ref": "Salmo 100:1"
+    "full_verse": "Gritai de alegria ao SENHOR toda a terra!",
+    "verse_ref": "Salmo 100:1",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_psalms_008": {
-    "question": "Complete o espaço em branco: 'Este é o dia que o SENHOR fez; regozijemo-nos e _____ nele.'",
-    "correct": "alegremo-nos",
+    "question": "Complete o espaço em branco: 'Este é o dia em que o SENHOR agiu; _____ e enchamos de alegria nele.'",
+    "correct": "alegremos",
     "wrong": [
-      "exultemos",
-      "festejemos",
-      "agradeçamos"
+      "choremos",
+      "calemos",
+      "durmamos"
     ],
     "hint": "Isto significa estar feliz",
     "explanation": "Cada dia é um presente de Deus, digno de celebração.",
-    "full_verse": "Este é o dia que o SENHOR fez; regozijemo-nos e alegremo-nos nele.",
-    "verse_ref": "Salmo 118:24"
+    "full_verse": "Este é o dia em que o SENHOR agiu; alegremos e enchamos de alegria nele.",
+    "verse_ref": "Salmo 118:24",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_psalms_009": {
-    "question": "Complete o espaço em branco: 'Tudo quanto tem _____ louve ao SENHOR. Aleluia!'",
+    "question": "Complete o espaço em branco: 'Tudo quanto tem _____, louve ao SENHOR! Aleluia!'",
     "correct": "fôlego",
     "wrong": [
       "vida",
@@ -113,11 +121,12 @@
     ],
     "hint": "Isto é o que todas as criaturas vivas têm",
     "explanation": "Todos os seres vivos são chamados a louvar a Deus.",
-    "full_verse": "Tudo quanto tem fôlego louve ao SENHOR. Aleluia!",
-    "verse_ref": "Salmo 150:6"
+    "full_verse": "Tudo quanto tem fôlego, louve ao SENHOR! Aleluia!",
+    "verse_ref": "Salmo 150:6",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_psalms_010": {
-    "question": "Complete o espaço em branco: 'Provai e vede que o SENHOR é _____; bem-aventurado o homem que nele confia.'",
+    "question": "Complete o espaço em branco: 'Experimentai, e vede que o SENHOR é _____; bem-aventurado é o homem que confia nele.'",
     "correct": "bom",
     "wrong": [
       "grande",
@@ -126,11 +135,12 @@
     ],
     "hint": "Este é o oposto de mau",
     "explanation": "Podemos experimentar a bondade de Deus pessoalmente quando confiamos Nele.",
-    "full_verse": "Provai e vede que o SENHOR é bom; bem-aventurado o homem que nele confia.",
-    "verse_ref": "Salmo 34:8"
+    "full_verse": "Experimentai, e vede que o SENHOR é bom; bem-aventurado é o homem que confia nele.",
+    "verse_ref": "Salmo 34:8",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_psalms_011": {
-    "question": "Complete o espaço em branco: 'Deleita-te também no SENHOR, e ele te concederá os desejos do teu _____.'",
+    "question": "Complete o espaço em branco: 'E agrada-te no SENHOR; e ele te dará os pedidos de teu _____.'",
     "correct": "coração",
     "wrong": [
       "alma",
@@ -139,11 +149,12 @@
     ],
     "hint": "Este é o centro de suas emoções e desejos",
     "explanation": "Quando encontramos alegria em Deus, Ele molda e realiza nossos desejos mais profundos.",
-    "full_verse": "Deleita-te também no SENHOR, e ele te concederá os desejos do teu coração.",
-    "verse_ref": "Salmo 37:4"
+    "full_verse": "E agrada-te no SENHOR; e ele te dará os pedidos de teu coração.",
+    "verse_ref": "Salmo 37:4",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_psalms_012": {
-    "question": "Complete o espaço em branco: 'Cria em mim, ó Deus, um coração puro e renova em mim um _____ reto.'",
+    "question": "Complete o espaço em branco: 'Cria em mim um coração puro, ó Deus; e renova um _____ firme em meu interior.'",
     "correct": "espírito",
     "wrong": [
       "alma",
@@ -152,11 +163,12 @@
     ],
     "hint": "Esta é a parte interior de uma pessoa",
     "explanation": "Davi pede a Deus transformação interior e compromisso renovado.",
-    "full_verse": "Cria em mim, ó Deus, um coração puro e renova em mim um espírito reto.",
-    "verse_ref": "Salmo 51:10"
+    "full_verse": "Cria em mim um coração puro, ó Deus; e renova um espírito firme em meu interior.",
+    "verse_ref": "Salmo 51:10",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_psalms_013": {
-    "question": "Complete o espaço em branco: 'Aquele que habita no esconderijo do Altíssimo, à _____ do Todo-Poderoso descansará.'",
+    "question": "Complete o espaço em branco: 'Aquele que mora no esconderijo do Altíssimo, à _____ do Todo-Poderoso habitará.'",
     "correct": "sombra",
     "wrong": [
       "presença",
@@ -165,11 +177,12 @@
     ],
     "hint": "Isto é projetado quando a luz é bloqueada",
     "explanation": "Deus fornece proteção e descanso para aqueles que habitam perto Dele.",
-    "full_verse": "Aquele que habita no esconderijo do Altíssimo, à sombra do Todo-Poderoso descansará.",
-    "verse_ref": "Salmo 91:1"
+    "full_verse": "Aquele que mora no esconderijo do Altíssimo, à sombra do Todo-Poderoso habitará.",
+    "verse_ref": "Salmo 91:1",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_psalms_014": {
-    "question": "Complete o espaço em branco: 'Bendize, ó minha alma, ao SENHOR, e tudo o que há em mim bendiga o seu santo _____.'",
+    "question": "Complete o espaço em branco: 'Louva ao SENHOR, ó minha alma; e que todo o meu interior louve ao seu santo _____.'",
     "correct": "nome",
     "wrong": [
       "palavra",
@@ -178,11 +191,12 @@
     ],
     "hint": "Isto representa a identidade e o caráter de Deus",
     "explanation": "Louvamos o nome de Deus porque representa quem Ele é.",
-    "full_verse": "Bendize, ó minha alma, ao SENHOR, e tudo o que há em mim bendiga o seu santo nome.",
-    "verse_ref": "Salmo 103:1"
+    "full_verse": "Louva ao SENHOR, ó minha alma; e que todo o meu interior louve ao seu santo nome.",
+    "verse_ref": "Salmo 103:1",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_psalms_015": {
-    "question": "Complete o espaço em branco: 'Eu te louvarei, porque de um modo assombroso e _____ fui formado; maravilhosas são as tuas obras, e a minha alma o sabe muito bem.'",
+    "question": "Complete o espaço em branco: 'Eu te louvarei porque de um jeito assombroso e _____ eu fui feito; maravilhosas são tuas obras; e minha alma sabe muito bem.'",
     "correct": "maravilhoso",
     "wrong": [
       "belo",
@@ -191,11 +205,12 @@
     ],
     "hint": "Isto significa de forma admirável",
     "explanation": "Fomos criados com grande cuidado e intenção por Deus.",
-    "full_verse": "Eu te louvarei, porque de um modo assombroso e maravilhoso fui formado; maravilhosas são as tuas obras, e a minha alma o sabe muito bem.",
-    "verse_ref": "Salmo 139:14"
+    "full_verse": "Eu te louvarei porque de um jeito assombroso e maravilhoso eu fui feito; maravilhosas são tuas obras; e minha alma sabe muito bem.",
+    "verse_ref": "Salmo 139:14",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_psalms_016": {
-    "question": "Complete o espaço em branco: 'Os céus declaram a glória de Deus e o firmamento anuncia a obra das suas _____.'",
+    "question": "Complete o espaço em branco: 'Os céus declaram a glória de Deus; e o firmamento anuncia a obra de suas _____.'",
     "correct": "mãos",
     "wrong": [
       "poder",
@@ -204,11 +219,12 @@
     ],
     "hint": "Estas são partes do corpo usadas para fazer coisas",
     "explanation": "A própria criação testemunha o poder criativo de Deus.",
-    "full_verse": "Os céus declaram a glória de Deus e o firmamento anuncia a obra das suas mãos.",
-    "verse_ref": "Salmo 19:1"
+    "full_verse": "Os céus declaram a glória de Deus; e o firmamento anuncia a obra de suas mãos.",
+    "verse_ref": "Salmo 19:1",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_psalms_017": {
-    "question": "Complete o espaço em branco: 'Aquietai-vos e sabei que eu sou _____; serei exaltado entre os gentios; serei exaltado sobre a terra.'",
+    "question": "Complete o espaço em branco: 'Ficai quietos, e sabei que eu sou _____; eu serei exaltado entre as nações; serei exaltado sobre a terra.'",
     "correct": "Deus",
     "wrong": [
       "Senhor",
@@ -217,11 +233,12 @@
     ],
     "hint": "Este é o ser divino",
     "explanation": "Somos chamados a nos aquietar e reconhecer a soberania de Deus.",
-    "full_verse": "Aquietai-vos e sabei que eu sou Deus; serei exaltado entre os gentios; serei exaltado sobre a terra.",
-    "verse_ref": "Salmo 46:10"
+    "full_verse": "Ficai quietos, e sabei que eu sou Deus; eu serei exaltado entre as nações; serei exaltado sobre a terra.",
+    "verse_ref": "Salmo 46:10",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_psalms_018": {
-    "question": "Complete o espaço em branco: 'Certamente que a bondade e a misericórdia me seguirão todos os dias da minha vida; e habitarei na casa do SENHOR por longos _____.'",
+    "question": "Complete o espaço em branco: 'Certamente o bem e a bondade me seguirão todos os dias de minha vida; e habitarei na casa do SENHOR por muitos e muitos _____.'",
     "correct": "dias",
     "wrong": [
       "tempos",
@@ -230,11 +247,12 @@
     ],
     "hint": "Esta é uma medida de tempo",
     "explanation": "A bondade de Deus nos acompanha durante toda a vida e pela eternidade.",
-    "full_verse": "Certamente que a bondade e a misericórdia me seguirão todos os dias da minha vida; e habitarei na casa do SENHOR por longos dias.",
-    "verse_ref": "Salmo 23:6"
+    "full_verse": "Certamente o bem e a bondade me seguirão todos os dias de minha vida; e habitarei na casa do SENHOR por muitos e muitos dias.",
+    "verse_ref": "Salmo 23:6",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_psalms_019": {
-    "question": "Complete o espaço em branco: 'Elevo os meus olhos para os montes: de onde me virá o socorro? O meu socorro vem do SENHOR, que fez o céu e a _____.'",
+    "question": "Complete o espaço em branco: 'Levanto meus olhos aos montes. De onde virá meu socorro? Meu socorro vem do SENHOR, que fez os céus e a _____.'",
     "correct": "terra",
     "wrong": [
       "mundo",
@@ -243,11 +261,12 @@
     ],
     "hint": "Este é o chão em que pisamos",
     "explanation": "Nossa ajuda vem do Criador de todas as coisas.",
-    "full_verse": "Elevo os meus olhos para os montes: de onde me virá o socorro? O meu socorro vem do SENHOR, que fez o céu e a terra.",
-    "verse_ref": "Salmo 121:1-2"
+    "full_verse": "Levanto meus olhos aos montes. De onde virá meu socorro? Meu socorro vem do SENHOR, que fez os céus e a terra.",
+    "verse_ref": "Salmo 121:1-2",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_psalms_020": {
-    "question": "Complete o espaço em branco: 'Perto está o SENHOR dos que têm o coração quebrantado e salva os contritos de _____.'",
+    "question": "Complete o espaço em branco: 'O SENHOR está perto daqueles que estão com o coração partido, e salva os aflitos de _____.'",
     "correct": "espírito",
     "wrong": [
       "alma",
@@ -256,50 +275,54 @@
     ],
     "hint": "Esta é a parte interior de uma pessoa",
     "explanation": "Deus está especialmente perto daqueles que experimentam dor emocional.",
-    "full_verse": "Perto está o SENHOR dos que têm o coração quebrantado e salva os contritos de espírito.",
-    "verse_ref": "Salmo 34:18"
+    "full_verse": "O SENHOR está perto daqueles que estão com o coração partido, e salva os aflitos de espírito.",
+    "verse_ref": "Salmo 34:18",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_psalms_021": {
-    "question": "Complete o espaço em branco: 'Assim como o cervo brama pelas correntes das águas, assim _____ a minha alma por ti, ó Deus.'",
-    "correct": "suspira",
+    "question": "Complete o espaço em branco: 'Assim como a _____ geme de desejo pelas correntes de águas, assim também minha alma geme de desejo por ti, Deus.'",
+    "correct": "corça",
     "wrong": [
-      "anseia",
-      "clama",
-      "deseja"
+      "ovelha",
+      "pomba",
+      "águia"
     ],
-    "hint": "Isto é o que um cervo sedento faz",
+    "hint": "Animal sedento junto às águas",
     "explanation": "Nossas almas devem ansiar por Deus como um animal sedento busca água.",
-    "full_verse": "Assim como o cervo brama pelas correntes das águas, assim suspira a minha alma por ti, ó Deus.",
-    "verse_ref": "Salmo 42:1"
+    "full_verse": "Assim como a corça geme de desejo pelas correntes de águas, assim também minha alma geme de desejo por ti, Deus.",
+    "verse_ref": "Salmo 42:1",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_psalms_022": {
-    "question": "Complete o espaço em branco: 'Lança o teu cuidado sobre o SENHOR, e ele te _____; nunca permitirá que o justo seja abalado.'",
-    "correct": "susterá",
+    "question": "Complete o espaço em branco: 'Entrega tuas preocupações ao SENHOR, e ele te _____; ele não permitirá que o justo fique caído para sempre.'",
+    "correct": "sustentará",
     "wrong": [
-      "apoiará",
-      "sustentará",
-      "carregará"
+      "esquecerá",
+      "julgará",
+      "deixará"
     ],
-    "hint": "Isto significa manter ou sustentar",
+    "hint": "Isto significa manter ou apoiar",
     "explanation": "Deus nos convida a entregar nossas preocupações a Ele e promete nos sustentar.",
-    "full_verse": "Lança o teu cuidado sobre o SENHOR, e ele te susterá; nunca permitirá que o justo seja abalado.",
-    "verse_ref": "Salmo 55:22"
+    "full_verse": "Entrega tuas preocupações ao SENHOR, e ele te sustentará; ele não permitirá que o justo fique caído para sempre.",
+    "verse_ref": "Salmo 55:22",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_psalms_023": {
-    "question": "Complete o espaço em branco: 'Porque o SENHOR Deus é um sol e escudo; o SENHOR dará graça e glória; não negará bem algum aos que andam na _____.'",
-    "correct": "retidão",
+    "question": "Complete o espaço em branco: 'Porque o SENHOR Deus é sol e escudo; o SENHOR concederá graça e honra; ele não negará o bem aos que andam em _____.'",
+    "correct": "integridade",
     "wrong": [
-      "justiça",
-      "fidelidade",
-      "santidade"
+      "trevas",
+      "pecado",
+      "segredo"
     ],
-    "hint": "Isto significa integridade",
+    "hint": "Isto significa retidão",
     "explanation": "Deus dá generosamente àqueles que vivem com integridade.",
-    "full_verse": "Porque o SENHOR Deus é um sol e escudo; o SENHOR dará graça e glória; não negará bem algum aos que andam na retidão.",
-    "verse_ref": "Salmo 84:11"
+    "full_verse": "Porque o SENHOR Deus é sol e escudo; o SENHOR concederá graça e honra; ele não negará o bem aos que andam em integridade.",
+    "verse_ref": "Salmo 84:11",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_psalms_024": {
-    "question": "Complete o espaço em branco: 'Porque aos seus anjos dará ordem a teu respeito, para te guardarem em todos os teus _____.'",
+    "question": "Complete o espaço em branco: 'Porque ele ordenou aos anjos quanto a ti, para que guardem todos os teus _____.'",
     "correct": "caminhos",
     "wrong": [
       "passos",
@@ -308,24 +331,26 @@
     ],
     "hint": "Isto se refere às suas direções ou atividades",
     "explanation": "Deus envia anjos para proteger Seu povo.",
-    "full_verse": "Porque aos seus anjos dará ordem a teu respeito, para te guardarem em todos os teus caminhos.",
-    "verse_ref": "Salmo 91:11"
+    "full_verse": "Porque ele ordenou aos anjos quanto a ti, para que guardem todos os teus caminhos.",
+    "verse_ref": "Salmo 91:11",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_psalms_025": {
-    "question": "Complete o espaço em branco: 'Perto está o SENHOR de todos os que o invocam, de todos os que o invocam em _____.'",
-    "correct": "verdade",
+    "question": "Complete o espaço em branco: 'O SENHOR está perto de todos os que o chamam; de todos os que clamam a ele _____.'",
+    "correct": "sinceramente",
     "wrong": [
-      "fé",
-      "espírito",
-      "sinceridade"
+      "raramente",
+      "baixinho",
+      "depressa"
     ],
     "hint": "Isto significa genuinidade ou honestidade",
     "explanation": "Deus se aproxima daqueles que O buscam sinceramente.",
-    "full_verse": "Perto está o SENHOR de todos os que o invocam, de todos os que o invocam em verdade.",
-    "verse_ref": "Salmo 145:18"
+    "full_verse": "O SENHOR está perto de todos os que o chamam; de todos os que clamam a ele sinceramente.",
+    "verse_ref": "Salmo 145:18",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_psalms_026": {
-    "question": "Complete o espaço em branco: 'Quando vejo os teus céus, obra dos teus dedos, a lua e as estrelas que preparaste; que é o homem mortal para que te _____ dele, e o filho do homem, para que o visites?'",
+    "question": "Complete o espaço em branco: 'Quando eu vejo teus céus, obra de teus dedos; a lua e as estrelas, que tu preparaste; O que é o homem, para que tu te _____ dele? E o que é o filho do homem, para que o visites?'",
     "correct": "lembres",
     "wrong": [
       "preocupes",
@@ -334,37 +359,40 @@
     ],
     "hint": "Isto significa estar ciente ou pensar sobre",
     "explanation": "Apesar da vastidão da criação, Deus se importa profundamente com a humanidade.",
-    "full_verse": "Quando vejo os teus céus, obra dos teus dedos, a lua e as estrelas que preparaste; que é o homem mortal para que te lembres dele, e o filho do homem, para que o visites?",
-    "verse_ref": "Salmo 8:3-4"
+    "full_verse": "Quando eu vejo teus céus, obra de teus dedos; a lua e as estrelas, que tu preparaste; O que é o homem, para que tu te lembres dele? E o que é o filho do homem, para que o visites?",
+    "verse_ref": "Salmo 8:3-4",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_psalms_027": {
-    "question": "Complete o espaço em branco: 'Far-me-ás ver a vereda da vida; na tua presença há plenitude de alegria; à tua _____ há delícias perpetuamente.'",
-    "correct": "destra",
+    "question": "Complete o espaço em branco: 'Tu me farás conhecer o caminho da vida; fartura de alegrias há em tua presença; agrados estão em tua mão _____ para sempre.'",
+    "correct": "direita",
     "wrong": [
-      "lado",
-      "trono",
-      "lugar"
+      "esquerda",
+      "fechada",
+      "vazia"
     ],
-    "hint": "Esta é uma parte do corpo simbolizando uma posição de honra",
+    "hint": "O lado que simboliza uma posição de honra",
     "explanation": "A presença de Deus traz alegria completa e bênçãos eternas.",
-    "full_verse": "Far-me-ás ver a vereda da vida; na tua presença há plenitude de alegria; à tua destra há delícias perpetuamente.",
-    "verse_ref": "Salmo 16:11"
+    "full_verse": "Tu me farás conhecer o caminho da vida; fartura de alegrias há em tua presença; agrados estão em tua mão direita para sempre.",
+    "verse_ref": "Salmo 16:11",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_psalms_028": {
-    "question": "Complete o espaço em branco: 'Sejam agradáveis as palavras da minha boca e a meditação do meu coração perante a tua face, SENHOR, Rocha minha e _____.'",
-    "correct": "Redentor",
+    "question": "Complete o espaço em branco: 'Sejam agradáveis as palavras de minha boca, e o pensamento do meu coração, diante de ti, ó SENHOR, minha rocha e meu _____.'",
+    "correct": "Libertador",
     "wrong": [
-      "Salvador",
-      "Libertador",
-      "Refúgio"
+      "Juiz",
+      "Mestre",
+      "Rei"
     ],
-    "hint": "Este é aquele que resgata pagando um preço",
+    "hint": "Este é aquele que resgata e solta",
     "explanation": "Desejamos que tanto nossas palavras quanto pensamentos honrem a Deus.",
-    "full_verse": "Sejam agradáveis as palavras da minha boca e a meditação do meu coração perante a tua face, SENHOR, Rocha minha e Redentor.",
-    "verse_ref": "Salmo 19:14"
+    "full_verse": "Sejam agradáveis as palavras de minha boca, e o pensamento do meu coração, diante de ti, ó SENHOR, minha rocha e meu Libertador.",
+    "verse_ref": "Salmo 19:14",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_psalms_029": {
-    "question": "Complete o espaço em branco: 'Do SENHOR é a terra e a sua plenitude, o mundo e aqueles que nele _____.'",
+    "question": "Complete o espaço em branco: 'Ao SENHOR pertence a terra, e sua plenitude; o mundo, e os que nele _____.'",
     "correct": "habitam",
     "wrong": [
       "vivem",
@@ -373,11 +401,12 @@
     ],
     "hint": "Isto significa residir ou existir",
     "explanation": "Deus é dono de tudo na criação, incluindo todas as pessoas.",
-    "full_verse": "Do SENHOR é a terra e a sua plenitude, o mundo e aqueles que nele habitam.",
-    "verse_ref": "Salmo 24:1"
+    "full_verse": "Ao SENHOR pertence a terra, e sua plenitude; o mundo, e os que nele habitam.",
+    "verse_ref": "Salmo 24:1",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_psalms_030": {
-    "question": "Complete o espaço em branco: 'Instruir-te-ei e ensinar-te-ei o caminho que deves seguir; guiar-te-ei com os meus _____.'",
+    "question": "Complete o espaço em branco: 'Eu te instruirei, e de ensinarei o caminho que deves seguir; eu te aconselharei, e porei meus _____ em ti.'",
     "correct": "olhos",
     "wrong": [
       "conselhos",
@@ -386,11 +415,12 @@
     ],
     "hint": "Estas são partes do corpo usadas para ver",
     "explanation": "Deus promete nos guiar e aconselhar pessoalmente.",
-    "full_verse": "Instruir-te-ei e ensinar-te-ei o caminho que deves seguir; guiar-te-ei com os meus olhos.",
-    "verse_ref": "Salmo 32:8"
+    "full_verse": "Eu te instruirei, e de ensinarei o caminho que deves seguir; eu te aconselharei, e porei meus olhos em ti.",
+    "verse_ref": "Salmo 32:8",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_psalms_031": {
-    "question": "Complete o espaço em branco: 'Os passos de um homem bom são confirmados pelo SENHOR, e ele se deleita no seu caminho. Ainda que caia, não ficará prostrado, pois o SENHOR o sustém com a sua _____.'",
+    "question": "Complete o espaço em branco: 'Os passos do homem justo são preparados pelo SENHOR; e ele tem prazer em seu caminho. Quando cai, ele não fica derrubado, pois o SENHOR sustenta a sua _____.'",
     "correct": "mão",
     "wrong": [
       "braço",
@@ -399,37 +429,40 @@
     ],
     "hint": "Esta parte do corpo é usada para segurar alguém",
     "explanation": "Deus firma aqueles que se deleitam Nele, mesmo quando tropeçam.",
-    "full_verse": "Os passos de um homem bom são confirmados pelo SENHOR, e ele se deleita no seu caminho. Ainda que caia, não ficará prostrado, pois o SENHOR o sustém com a sua mão.",
-    "verse_ref": "Salmo 37:23-24"
+    "full_verse": "Os passos do homem justo são preparados pelo SENHOR; e ele tem prazer em seu caminho. Quando cai, ele não fica derrubado, pois o SENHOR sustenta a sua mão.",
+    "verse_ref": "Salmo 37:23-24",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_psalms_032": {
-    "question": "Complete o espaço em branco: 'Esperei com paciência no SENHOR, e ele se inclinou para mim, e ouviu o meu clamor. Tirou-me de um poço de destruição, de um charco de _____; pôs os meus pés sobre uma rocha e firmou os meus passos.'",
-    "correct": "lama",
+    "question": "Complete o espaço em branco: 'Esperei com esperança no SENHOR, e ele se inclinou a mim, e ouviu o meu clamor. Ele me tirou de uma cova de tormento, de um _____ de barro; e pôs os meus pés sobre uma rocha; ele firmou meus passos.'",
+    "correct": "lamaceiro",
     "wrong": [
-      "barro",
-      "terra",
-      "pó"
+      "rio",
+      "campo",
+      "monte"
     ],
-    "hint": "Esta é lama profunda e molhada",
+    "hint": "Lugar de lama profunda",
     "explanation": "Deus nos resgata de situações desesperadoras e nos dá estabilidade.",
-    "full_verse": "Esperei com paciência no SENHOR, e ele se inclinou para mim, e ouviu o meu clamor. Tirou-me de um poço de destruição, de um charco de lama; pôs os meus pés sobre uma rocha e firmou os meus passos.",
-    "verse_ref": "Salmo 40:1-2"
+    "full_verse": "Esperei com esperança no SENHOR, e ele se inclinou a mim, e ouviu o meu clamor. Ele me tirou de uma cova de tormento, de um lamaceiro de barro; e pôs os meus pés sobre uma rocha; ele firmou meus passos.",
+    "verse_ref": "Salmo 40:1-2",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_psalms_033": {
-    "question": "Complete o espaço em branco: 'Os sacrifícios para Deus são o espírito quebrantado; a um coração quebrantado e _____, ó Deus, não desprezarás.'",
-    "correct": "contrito",
+    "question": "Complete o espaço em branco: 'Os sacrifícios a Deus são um espírito quebrado em _____ ; tu não desprezarás um coração quebrado e triste.'",
+    "correct": "arrependimento",
     "wrong": [
-      "humilde",
-      "arrependido",
-      "triste"
+      "orgulho",
+      "silêncio",
+      "alegria"
     ],
     "hint": "Isto significa sentir pesar por erros",
     "explanation": "Deus valoriza o arrependimento genuíno mais do que rituais religiosos externos.",
-    "full_verse": "Os sacrifícios para Deus são o espírito quebrantado; a um coração quebrantado e contrito, ó Deus, não desprezarás.",
-    "verse_ref": "Salmo 51:17"
+    "full_verse": "Os sacrifícios a Deus são um espírito quebrado em arrependimento ; tu não desprezarás um coração quebrado e triste.",
+    "verse_ref": "Salmo 51:17",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_psalms_034": {
-    "question": "Complete o espaço em branco: 'Quando eu tiver _____, confiarei em ti.'",
+    "question": "Complete o espaço em branco: 'No dia em que eu tiver _____, eu confiarei em ti.'",
     "correct": "medo",
     "wrong": [
       "fraqueza",
@@ -438,11 +471,12 @@
     ],
     "hint": "Esta é uma emoção sentida ao enfrentar perigo",
     "explanation": "O medo deve nos levar a confiar mais em Deus.",
-    "full_verse": "Quando eu tiver medo, confiarei em ti.",
-    "verse_ref": "Salmo 56:3"
+    "full_verse": "No dia em que eu tiver medo, eu confiarei em ti.",
+    "verse_ref": "Salmo 56:3",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_psalms_035": {
-    "question": "Complete o espaço em branco: 'Só em Deus, ó minha alma, espera silenciosa, porque dele vem a minha esperança. Só ele é a minha rocha e a minha _____; é o meu alto refúgio; não serei abalado.'",
+    "question": "Complete o espaço em branco: 'Tu, porém, ó minha alma, aquieta-te em Deus; porque ele é minha esperança. Certamente ele é minha rocha, minha _____ e meu refúgio; não me abalarei.'",
     "correct": "salvação",
     "wrong": [
       "refúgio",
@@ -451,11 +485,12 @@
     ],
     "hint": "Esta é a libertação do perigo",
     "explanation": "Somente Deus fornece verdadeiro descanso e segurança para nossas almas.",
-    "full_verse": "Só em Deus, ó minha alma, espera silenciosa, porque dele vem a minha esperança. Só ele é a minha rocha e a minha salvação; é o meu alto refúgio; não serei abalado.",
-    "verse_ref": "Salmo 62:5-6"
+    "full_verse": "Tu, porém, ó minha alma, aquieta-te em Deus; porque ele é minha esperança. Certamente ele é minha rocha, minha salvação e meu refúgio; não me abalarei.",
+    "verse_ref": "Salmo 62:5-6",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_psalms_036": {
-    "question": "Complete o espaço em branco: 'A minha carne e o meu coração desfalecem; mas Deus é a fortaleza do meu coração e a minha _____ para sempre.'",
+    "question": "Complete o espaço em branco: 'Minha carne e meu coração desfalecem; porém Deus será a rocha do meu coração e minha _____ para sempre.'",
     "correct": "porção",
     "wrong": [
       "esperança",
@@ -464,24 +499,26 @@
     ],
     "hint": "Isto significa a parte ou quinhão de alguém",
     "explanation": "Mesmo quando nossos corpos falham, Deus permanece nossa herança eterna.",
-    "full_verse": "A minha carne e o meu coração desfalecem; mas Deus é a fortaleza do meu coração e a minha porção para sempre.",
-    "verse_ref": "Salmo 73:26"
+    "full_verse": "Minha carne e meu coração desfalecem; porém Deus será a rocha do meu coração e minha porção para sempre.",
+    "verse_ref": "Salmo 73:26",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_psalms_037": {
-    "question": "Complete o espaço em branco: 'Pois tu, Senhor, és bom, e pronto a perdoar, e abundante em benignidade para com todos os que te _____.'",
-    "correct": "invocam",
+    "question": "Complete o espaço em branco: 'Pois tu, Senhor, és bom, perdoador, e grande em bondade para todos os que _____ a ti.'",
+    "correct": "clamam",
     "wrong": [
-      "buscam",
-      "oram",
-      "servem"
+      "fogem",
+      "esquecem",
+      "duvidam"
     ],
-    "hint": "Isto significa clamar ou apelar",
+    "hint": "Isto significa chamar ou apelar",
     "explanation": "O amor e o perdão de Deus estão disponíveis para todos que O buscam.",
-    "full_verse": "Pois tu, Senhor, és bom, e pronto a perdoar, e abundante em benignidade para com todos os que te invocam.",
-    "verse_ref": "Salmo 86:5"
+    "full_verse": "Pois tu, Senhor, és bom, perdoador, e grande em bondade para todos os que clamam a ti.",
+    "verse_ref": "Salmo 86:5",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_psalms_038": {
-    "question": "Complete o espaço em branco: 'Ensina-nos a contar os nossos dias, de tal maneira que alcancemos coração _____.'",
+    "question": "Complete o espaço em branco: 'Ensina -nos a contar nossos dias de tal maneira que alcancemos um coração _____.'",
     "correct": "sábio",
     "wrong": [
       "prudente",
@@ -490,11 +527,12 @@
     ],
     "hint": "Esta é a qualidade de ser sábio",
     "explanation": "Reconhecer a brevidade da vida nos ajuda a viver sabiamente.",
-    "full_verse": "Ensina-nos a contar os nossos dias, de tal maneira que alcancemos coração sábio.",
-    "verse_ref": "Salmo 90:12"
+    "full_verse": "Ensina -nos a contar nossos dias de tal maneira que alcancemos um coração sábio.",
+    "verse_ref": "Salmo 90:12",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_psalms_039": {
-    "question": "Complete o espaço em branco: 'Cantai ao SENHOR um cântico novo; cantai ao SENHOR, toda a _____.'",
+    "question": "Complete o espaço em branco: 'Cantai ao SENHOR uma nova canção; cantai ao SENHOR toda a _____.'",
     "correct": "terra",
     "wrong": [
       "nação",
@@ -503,11 +541,12 @@
     ],
     "hint": "Este é o planeta em que vivemos",
     "explanation": "Somos chamados a oferecer continuamente louvor renovado a Deus.",
-    "full_verse": "Cantai ao SENHOR um cântico novo; cantai ao SENHOR, toda a terra.",
-    "verse_ref": "Salmo 96:1"
+    "full_verse": "Cantai ao SENHOR uma nova canção; cantai ao SENHOR toda a terra.",
+    "verse_ref": "Salmo 96:1",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_psalms_040": {
-    "question": "Complete o espaço em branco: 'Assim como está longe o oriente do ocidente, assim afasta de nós as nossas _____.'",
+    "question": "Complete o espaço em branco: 'Assim como o oriente está longe do ocidente, assim também ele tira para longe de nós nossas _____.'",
     "correct": "transgressões",
     "wrong": [
       "pecados",
@@ -516,11 +555,12 @@
     ],
     "hint": "Esta é outra palavra para pecados ou violações",
     "explanation": "Deus remove completamente nossos pecados de nós.",
-    "full_verse": "Assim como está longe o oriente do ocidente, assim afasta de nós as nossas transgressões.",
-    "verse_ref": "Salmo 103:12"
+    "full_verse": "Assim como o oriente está longe do ocidente, assim também ele tira para longe de nós nossas transgressões.",
+    "verse_ref": "Salmo 103:12",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_psalms_041": {
-    "question": "Complete o espaço em branco: 'Louvai ao SENHOR, porque ele é bom, porque a sua benignidade dura para _____.'",
+    "question": "Complete o espaço em branco: 'Agradecei ao SENHOR, porque ele é bom; porque sua bondade dura para _____.'",
     "correct": "sempre",
     "wrong": [
       "eternidade",
@@ -529,11 +569,12 @@
     ],
     "hint": "Isto significa por todo o tempo sem fim",
     "explanation": "O amor de Deus é eterno e imutável.",
-    "full_verse": "Louvai ao SENHOR, porque ele é bom, porque a sua benignidade dura para sempre.",
-    "verse_ref": "Salmo 107:1"
+    "full_verse": "Agradecei ao SENHOR, porque ele é bom; porque sua bondade dura para sempre.",
+    "verse_ref": "Salmo 107:1",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_psalms_042": {
-    "question": "Complete o espaço em branco: 'Escondi a tua palavra no meu coração, para eu não _____ contra ti.'",
+    "question": "Complete o espaço em branco: 'Guardei a tua palavra em meu coração, para eu não _____ contra ti.'",
     "correct": "pecar",
     "wrong": [
       "rebelar",
@@ -542,24 +583,26 @@
     ],
     "hint": "Isto é cometer erros contra Deus",
     "explanation": "Memorizar as Escrituras nos ajuda a resistir à tentação.",
-    "full_verse": "Escondi a tua palavra no meu coração, para eu não pecar contra ti.",
-    "verse_ref": "Salmo 119:11"
+    "full_verse": "Guardei a tua palavra em meu coração, para eu não pecar contra ti.",
+    "verse_ref": "Salmo 119:11",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_psalms_043": {
-    "question": "Complete o espaço em branco: 'Eis que os filhos são herança do SENHOR, e o fruto do ventre, o seu _____.'",
-    "correct": "galardão",
+    "question": "Complete o espaço em branco: 'Eis que os filhos são um presente do SENHOR; o fruto do ventre é uma _____.'",
+    "correct": "recompensa",
     "wrong": [
-      "presente",
-      "bênção",
-      "tesouro"
+      "castigo",
+      "dívida",
+      "carga"
     ],
-    "hint": "Isto é algo recebido como recompensa",
+    "hint": "Isto é algo recebido como galardão",
     "explanation": "Os filhos são um presente precioso e uma bênção de Deus.",
-    "full_verse": "Eis que os filhos são herança do SENHOR, e o fruto do ventre, o seu galardão.",
-    "verse_ref": "Salmo 127:3"
+    "full_verse": "Eis que os filhos são um presente do SENHOR; o fruto do ventre é uma recompensa.",
+    "verse_ref": "Salmo 127:3",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_psalms_044": {
-    "question": "Complete o espaço em branco: 'Oh! Quão bom e quão suave é que os irmãos vivam em _____!'",
+    "question": "Complete o espaço em branco: 'Vede como é bom e agradável que irmãos convivam em _____!'",
     "correct": "união",
     "wrong": [
       "paz",
@@ -568,11 +611,12 @@
     ],
     "hint": "Isto significa estar junto ou em unidade",
     "explanation": "A unidade entre os crentes é agradável a Deus.",
-    "full_verse": "Oh! Quão bom e quão suave é que os irmãos vivam em união!",
-    "verse_ref": "Salmo 133:1"
+    "full_verse": "Vede como é bom e agradável que irmãos convivam em união!",
+    "verse_ref": "Salmo 133:1",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_psalms_045": {
-    "question": "Complete o espaço em branco: 'Sonda-me, ó Deus, e conhece o meu coração; prova-me e conhece os meus pensamentos. E vê se há em mim algum caminho mau e guia-me pelo caminho _____.'",
+    "question": "Complete o espaço em branco: 'Examina-me, Deus, e conhece meu coração; prova-me, e conhece meus pensamentos. E vê se em mim há algum mau caminho; e guia-me pelo caminho _____.'",
     "correct": "eterno",
     "wrong": [
       "reto",
@@ -581,11 +625,12 @@
     ],
     "hint": "Isto significa que dura para sempre",
     "explanation": "Convidamos Deus a nos examinar e nos guiar para a vida eterna.",
-    "full_verse": "Sonda-me, ó Deus, e conhece o meu coração; prova-me e conhece os meus pensamentos. E vê se há em mim algum caminho mau e guia-me pelo caminho eterno.",
-    "verse_ref": "Salmo 139:23-24"
+    "full_verse": "Examina-me, Deus, e conhece meu coração; prova-me, e conhece meus pensamentos. E vê se em mim há algum mau caminho; e guia-me pelo caminho eterno.",
+    "verse_ref": "Salmo 139:23-24",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_psalms_046": {
-    "question": "Complete o espaço em branco: 'Faze-me ouvir pela manhã a tua benignidade, porque em ti _____ ; faze-me saber o caminho que devo seguir, porque a ti levanto a minha alma.'",
+    "question": "Complete o espaço em branco: 'De madrugada faze com que eu ouça tua bondade, porque em ti _____; faze-me saber o caminho que devo seguir, porque a ti levanto minha alma.'",
     "correct": "confio",
     "wrong": [
       "espero",
@@ -594,24 +639,26 @@
     ],
     "hint": "Esta é a confiança em alguém",
     "explanation": "Buscamos a orientação e o amor de Deus a cada manhã.",
-    "full_verse": "Faze-me ouvir pela manhã a tua benignidade, porque em ti confio; faze-me saber o caminho que devo seguir, porque a ti levanto a minha alma.",
-    "verse_ref": "Salmo 143:8"
+    "full_verse": "De madrugada faze com que eu ouça tua bondade, porque em ti confio; faze-me saber o caminho que devo seguir, porque a ti levanto minha alma.",
+    "verse_ref": "Salmo 143:8",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_psalms_047": {
-    "question": "Complete o espaço em branco: 'Sara os quebrantados de coração e liga-lhes as _____.'",
-    "correct": "feridas",
+    "question": "Complete o espaço em branco: 'Ele sara aos de coração partido, e os cura de suas _____.'",
+    "correct": "dores",
     "wrong": [
-      "dores",
-      "mágoas",
-      "tristezas"
+      "riquezas",
+      "culpas",
+      "obras"
     ],
     "hint": "Estas são lesões que precisam de cura",
     "explanation": "Deus traz cura para aqueles que estão emocionalmente feridos.",
-    "full_verse": "Sara os quebrantados de coração e liga-lhes as feridas.",
-    "verse_ref": "Salmo 147:3"
+    "full_verse": "Ele sara aos de coração partido, e os cura de suas dores.",
+    "verse_ref": "Salmo 147:3",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_psalms_048": {
-    "question": "Complete o espaço em branco: 'Deitar-me faz em verdes pastos, guia-me mansamente a águas tranquilas. Refrigera a minha _____.'",
+    "question": "Complete o espaço em branco: 'Ele me faz deitar em pastos verdes, e me leva a águas quietas. Ele restaura minha _____, e me guia pelos caminhos da justiça por seu nome.'",
     "correct": "alma",
     "wrong": [
       "espírito",
@@ -620,11 +667,12 @@
     ],
     "hint": "Esta é a parte espiritual de uma pessoa",
     "explanation": "Deus provê descanso e renovação para nosso ser mais íntimo.",
-    "full_verse": "Deitar-me faz em verdes pastos, guia-me mansamente a águas tranquilas. Refrigera a minha alma.",
-    "verse_ref": "Salmo 23:2-3"
+    "full_verse": "Ele me faz deitar em pastos verdes, e me leva a águas quietas. Ele restaura minha alma, e me guia pelos caminhos da justiça por seu nome.",
+    "verse_ref": "Salmo 23:2-3",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_psalms_049": {
-    "question": "Complete o espaço em branco: 'Porque a sua ira dura só um momento; no seu favor está a vida. O choro pode durar uma noite, mas a alegria vem pela _____.'",
+    "question": "Complete o espaço em branco: 'Porque sua ira dura por um momento; mas seu favor dura por toda a vida; o choro fica pela noite, mas a alegria vem pela _____.'",
     "correct": "manhã",
     "wrong": [
       "aurora",
@@ -633,11 +681,12 @@
     ],
     "hint": "Este é o início de um novo dia",
     "explanation": "O favor de Deus supera em muito Sua disciplina, e a alegria segue a tristeza.",
-    "full_verse": "Porque a sua ira dura só um momento; no seu favor está a vida. O choro pode durar uma noite, mas a alegria vem pela manhã.",
-    "verse_ref": "Salmo 30:5"
+    "full_verse": "Porque sua ira dura por um momento; mas seu favor dura por toda a vida; o choro fica pela noite, mas a alegria vem pela manhã.",
+    "verse_ref": "Salmo 30:5",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_psalms_050": {
-    "question": "Complete o espaço em branco: 'Porque o SENHOR é bom; a sua benignidade dura para sempre, e a sua fidelidade, de geração em _____.'",
+    "question": "Complete o espaço em branco: 'Porque o SENHOR é bom, sua bondade dura para sempre; e a fidelidade dele continua de geração após _____.'",
     "correct": "geração",
     "wrong": [
       "eternidade",
@@ -646,7 +695,8 @@
     ],
     "hint": "Isto se refere a grupos sucessivos de pessoas ao longo do tempo",
     "explanation": "A fidelidade de Deus se estende a cada geração.",
-    "full_verse": "Porque o SENHOR é bom; a sua benignidade dura para sempre, e a sua fidelidade, de geração em geração.",
-    "verse_ref": "Salmo 100:5"
+    "full_verse": "Porque o SENHOR é bom, sua bondade dura para sempre; e a fidelidade dele continua de geração após geração.",
+    "verse_ref": "Salmo 100:5",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   }
 }

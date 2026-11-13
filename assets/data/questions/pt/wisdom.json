@@ -1,32 +1,34 @@
 {
   "q_wisdom_001": {
-    "question": "Complete o espaço em branco: 'E, se algum de vós tem falta de sabedoria, peça-a a Deus, que a todos dá liberalmente e não o _____, e ser-lhe-á dada.'",
-    "correct": "lança em rosto",
+    "question": "Complete o espaço em branco: 'Se algum de vós tem falta de sabedoria, peça a Deus, que concede generosamente a todos sem _____, e lhe será dada.'",
+    "correct": "repreender",
     "wrong": [
-      "culpa",
-      "condena",
-      "repreende"
+      "medir",
+      "cobrar",
+      "escolher"
     ],
     "hint": "Isto significa criticar ou censurar",
     "explanation": "Deus generosamente dá sabedoria a qualquer um que peça sem censura.",
-    "full_verse": "E, se algum de vós tem falta de sabedoria, peça-a a Deus, que a todos dá liberalmente e não o lança em rosto, e ser-lhe-á dada.",
-    "verse_ref": "Tiago 1:5"
+    "full_verse": "Se algum de vós tem falta de sabedoria, peça a Deus, que concede generosamente a todos sem repreender, e lhe será dada.",
+    "verse_ref": "Tiago 1:5",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_wisdom_002": {
-    "question": "Complete o espaço em branco: 'O temor do SENHOR é o princípio da ciência; os _____ desprezam a sabedoria e a instrução.'",
-    "correct": "loucos",
+    "question": "Complete o espaço em branco: 'O temor ao SENHOR é o principio do conhecimento; os _____ desprezam a sabedoria e a instrução.'",
+    "correct": "tolos",
     "wrong": [
-      "ímpios",
-      "tolos",
-      "insensatos"
+      "sábios",
+      "justos",
+      "mansos"
     ],
     "hint": "Estes são os que desprezam a sabedoria junto com a instrução",
     "explanation": "A reverência a Deus é o fundamento de todo verdadeiro conhecimento.",
-    "full_verse": "O temor do SENHOR é o princípio da ciência; os loucos desprezam a sabedoria e a instrução.",
-    "verse_ref": "Provérbios 1:7"
+    "full_verse": "O temor ao SENHOR é o principio do conhecimento; os tolos desprezam a sabedoria e a instrução.",
+    "verse_ref": "Provérbios 1:7",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_wisdom_003": {
-    "question": "Complete o espaço em branco: 'Confia no SENHOR de todo o teu coração e não te estribes no teu próprio _____; reconhece-o em todos os teus caminhos, e ele endireitará as tuas veredas.'",
+    "question": "Complete o espaço em branco: 'Confia no SENHOR com todo o teu coração; e não te apoies em teu próprio _____. Dá reconhecimento a ele em todas os teus caminhos; e ele endireitará tuas veredas.'",
     "correct": "entendimento",
     "wrong": [
       "sabedoria",
@@ -35,24 +37,26 @@
     ],
     "hint": "Isto se refere ao intelecto e raciocínio humano",
     "explanation": "Devemos confiar em Deus completamente em vez de depender de nosso entendimento limitado.",
-    "full_verse": "Confia no SENHOR de todo o teu coração e não te estribes no teu próprio entendimento; reconhece-o em todos os teus caminhos, e ele endireitará as tuas veredas.",
-    "verse_ref": "Provérbios 3:5-6"
+    "full_verse": "Confia no SENHOR com todo o teu coração; e não te apoies em teu próprio entendimento. Dá reconhecimento a ele em todas os teus caminhos; e ele endireitará tuas veredas.",
+    "verse_ref": "Provérbios 3:5-6",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_wisdom_004": {
-    "question": "Complete o espaço em branco: 'O temor do SENHOR é o princípio da sabedoria, e o conhecimento do Santo é o _____.'",
-    "correct": "entendimento",
+    "question": "Complete o espaço em branco: 'O temor ao SENHOR é o princípio da sabedoria; e o conhecimento dos santos é a _____.'",
+    "correct": "prudência",
     "wrong": [
-      "sabedoria",
-      "discernimento",
-      "prudência"
+      "riqueza",
+      "força",
+      "vaidade"
     ],
-    "hint": "Esta é a capacidade de compreender profundamente",
+    "hint": "Capacidade de agir com juízo",
     "explanation": "A verdadeira sabedoria começa com a reverência a Deus, e conhecê-Lo traz entendimento.",
-    "full_verse": "O temor do SENHOR é o princípio da sabedoria, e o conhecimento do Santo é o entendimento.",
-    "verse_ref": "Provérbios 9:10"
+    "full_verse": "O temor ao SENHOR é o princípio da sabedoria; e o conhecimento dos santos é a prudência.",
+    "verse_ref": "Provérbios 9:10",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_wisdom_005": {
-    "question": "Complete o espaço em branco: 'A palavra de Cristo habite em vós abundantemente, em toda a sabedoria, ensinando-vos e admoestando-vos uns aos outros, com salmos, hinos e cânticos espirituais; cantando ao Senhor com _____ em vosso coração.'",
+    "question": "Complete o espaço em branco: 'A palavra de Cristo habite abundantemente em vós com toda sabedoria, ensinando-vos e advertindo-vos uns aos outros; e cantai ao Senhor com salmos, hinos, e cânticos espirituais, com _____ no vosso coração.'",
     "correct": "graça",
     "wrong": [
       "alegria",
@@ -61,11 +65,12 @@
     ],
     "hint": "Esta é a gratidão ou favor",
     "explanation": "A palavra de Cristo deve nos encher de sabedoria e adoração grata.",
-    "full_verse": "A palavra de Cristo habite em vós abundantemente, em toda a sabedoria, ensinando-vos e admoestando-vos uns aos outros, com salmos, hinos e cânticos espirituais; cantando ao Senhor com graça em vosso coração.",
-    "verse_ref": "Colossenses 3:16"
+    "full_verse": "A palavra de Cristo habite abundantemente em vós com toda sabedoria, ensinando-vos e advertindo-vos uns aos outros; e cantai ao Senhor com salmos, hinos, e cânticos espirituais, com graça no vosso coração.",
+    "verse_ref": "Colossenses 3:16",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_wisdom_006": {
-    "question": "Complete o espaço em branco: 'Porque o SENHOR dá a sabedoria, e da sua boca vem o conhecimento e o _____.'",
+    "question": "Complete o espaço em branco: 'Porque o SENHOR dá sabedoria; de sua boca vem o conhecimento e o _____.'",
     "correct": "entendimento",
     "wrong": [
       "verdade",
@@ -74,11 +79,12 @@
     ],
     "hint": "Esta é a capacidade de compreender",
     "explanation": "Verdadeira sabedoria, conhecimento e entendimento vêm de Deus.",
-    "full_verse": "Porque o SENHOR dá a sabedoria, e da sua boca vem o conhecimento e o entendimento.",
-    "verse_ref": "Provérbios 2:6"
+    "full_verse": "Porque o SENHOR dá sabedoria; de sua boca vem o conhecimento e o entendimento.",
+    "verse_ref": "Provérbios 2:6",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_wisdom_007": {
-    "question": "Complete o espaço em branco: 'O principal é a sabedoria; adquire, pois, a _____; e com tudo o que possuis, adquire o entendimento.'",
+    "question": "Complete o espaço em branco: 'O principal é a sabedoria; adquire _____, e acima de tudo o que adquirires, adquire entendimento.'",
     "correct": "sabedoria",
     "wrong": [
       "conhecimento",
@@ -87,24 +93,26 @@
     ],
     "hint": "Isto é o que o versículo diz para adquirir",
     "explanation": "A sabedoria é tão valiosa que vale a pena buscá-la a qualquer custo.",
-    "full_verse": "O principal é a sabedoria; adquire, pois, a sabedoria; e com tudo o que possuis, adquire o entendimento.",
-    "verse_ref": "Provérbios 4:7"
+    "full_verse": "O principal é a sabedoria; adquire sabedoria, e acima de tudo o que adquirires, adquire entendimento.",
+    "verse_ref": "Provérbios 4:7",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_wisdom_008": {
-    "question": "Complete o espaço em branco: 'Porque a sabedoria serve de defesa, como de defesa serve o dinheiro; mas a excelência do conhecimento é que a sabedoria dá vida ao seu _____.'",
-    "correct": "possuidor",
+    "question": "Complete o espaço em branco: 'porque a sabedoria serve de proteção, assim como o dinheiro serve de proteção; mas a vantagem do conhecimento é que a sabedoria dá vida ao seu _____.'",
+    "correct": "dono",
     "wrong": [
-      "dono",
       "herdeiro",
-      "seguidor"
+      "inimigo",
+      "vizinho"
     ],
     "hint": "Este é quem possui algo",
     "explanation": "A sabedoria protege e preserva aqueles que a possuem.",
-    "full_verse": "Porque a sabedoria serve de defesa, como de defesa serve o dinheiro; mas a excelência do conhecimento é que a sabedoria dá vida ao seu possuidor.",
-    "verse_ref": "Eclesiastes 7:12"
+    "full_verse": "porque a sabedoria serve de proteção, assim como o dinheiro serve de proteção; mas a vantagem do conhecimento é que a sabedoria dá vida ao seu dono.",
+    "verse_ref": "Eclesiastes 7:12",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_wisdom_009": {
-    "question": "Complete o espaço em branco: 'O temor do SENHOR é o princípio da sabedoria; bom entendimento têm todos os que cumprem os seus mandamentos; o seu louvor permanece para _____.'",
+    "question": "Complete o espaço em branco: 'O temor ao SENHOR é o princípio da sabedoria; inteligentes são todos o que isto praticam. O louvor a ele dura para _____.'",
     "correct": "sempre",
     "wrong": [
       "eternidade",
@@ -113,11 +121,12 @@
     ],
     "hint": "Isto significa por todo o tempo",
     "explanation": "Obedecer aos mandamentos de Deus leva ao verdadeiro entendimento.",
-    "full_verse": "O temor do SENHOR é o princípio da sabedoria; bom entendimento têm todos os que cumprem os seus mandamentos; o seu louvor permanece para sempre.",
-    "verse_ref": "Salmo 111:10"
+    "full_verse": "O temor ao SENHOR é o princípio da sabedoria; inteligentes são todos o que isto praticam. O louvor a ele dura para sempre.",
+    "verse_ref": "Salmo 111:10",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_wisdom_010": {
-    "question": "Complete o espaço em branco: 'Mas a sabedoria que vem do alto é, primeiramente, pura, depois, pacífica, moderada, tratável, cheia de misericórdia e de bons frutos, sem parcialidade e sem _____.'",
+    "question": "Complete o espaço em branco: 'Mas a sabedoria do alto é primeiramente pura, depois pacífica, moderada, tratável, cheia de misericórdia e de bons frutos, imparcial e sem _____.'",
     "correct": "hipocrisia",
     "wrong": [
       "engano",
@@ -126,11 +135,12 @@
     ],
     "hint": "Isto significa fingimento",
     "explanation": "A sabedoria celestial tem muitas características, incluindo pureza e sinceridade.",
-    "full_verse": "Mas a sabedoria que vem do alto é, primeiramente, pura, depois, pacífica, moderada, tratável, cheia de misericórdia e de bons frutos, sem parcialidade e sem hipocrisia.",
-    "verse_ref": "Tiago 3:17"
+    "full_verse": "Mas a sabedoria do alto é primeiramente pura, depois pacífica, moderada, tratável, cheia de misericórdia e de bons frutos, imparcial e sem hipocrisia.",
+    "verse_ref": "Tiago 3:17",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_wisdom_011": {
-    "question": "Complete o espaço em branco: 'Bem-aventurado o homem que acha sabedoria, e o homem que adquire _____.'",
+    "question": "Complete o espaço em branco: 'Bem-aventurado o homem que encontra sabedoria, e o homem que ganha _____.'",
     "correct": "conhecimento",
     "wrong": [
       "entendimento",
@@ -139,24 +149,26 @@
     ],
     "hint": "Esta é a capacidade de compreender",
     "explanation": "Encontrar sabedoria e entendimento traz bênção.",
-    "full_verse": "Bem-aventurado o homem que acha sabedoria, e o homem que adquire conhecimento.",
-    "verse_ref": "Provérbios 3:13"
+    "full_verse": "Bem-aventurado o homem que encontra sabedoria, e o homem que ganha conhecimento.",
+    "verse_ref": "Provérbios 3:13",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_wisdom_012": {
-    "question": "Complete o espaço em branco: 'Filho meu, não se apartem estas coisas dos teus olhos; guarda a verdadeira sabedoria e o bom _____.'",
-    "correct": "siso",
+    "question": "Complete o espaço em branco: 'Filho meu, que estes não se afastem de teus olhos; guarda a sabedoria e o _____.'",
+    "correct": "bom-senso",
     "wrong": [
-      "juízo",
-      "senso",
-      "discernimento"
+      "dinheiro",
+      "descanso",
+      "silêncio"
     ],
     "hint": "Este é o julgamento cuidadoso em fala e ação",
     "explanation": "Devemos guardar a sabedoria e o bom juízo.",
-    "full_verse": "Filho meu, não se apartem estas coisas dos teus olhos; guarda a verdadeira sabedoria e o bom siso.",
-    "verse_ref": "Provérbios 3:21"
+    "full_verse": "Filho meu, que estes não se afastem de teus olhos; guarda a sabedoria e o bom-senso.",
+    "verse_ref": "Provérbios 3:21",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_wisdom_013": {
-    "question": "Complete o espaço em branco: 'Adquire a sabedoria, adquire a inteligência e não te esqueças nem te apartes das palavras da minha _____.'",
+    "question": "Complete o espaço em branco: 'Adquire sabedoria, adquire entendimento; e não te esqueças nem te desvies das palavras de minha _____.'",
     "correct": "boca",
     "wrong": [
       "lei",
@@ -165,11 +177,12 @@
     ],
     "hint": "Esta é a parte do corpo usada para falar",
     "explanation": "Devemos buscar sabedoria e não abandonar seus ensinamentos.",
-    "full_verse": "Adquire a sabedoria, adquire a inteligência e não te esqueças nem te apartes das palavras da minha boca.",
-    "verse_ref": "Provérbios 4:5"
+    "full_verse": "Adquire sabedoria, adquire entendimento; e não te esqueças nem te desvies das palavras de minha boca.",
+    "verse_ref": "Provérbios 4:5",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_wisdom_014": {
-    "question": "Complete o espaço em branco: 'Porque melhor é a sabedoria do que os rubis; e tudo o que mais se deseja não se pode comparar com _____.'",
+    "question": "Complete o espaço em branco: 'Porque a sabedoria é melhor do que rubis; e todas as coisas desejáveis nem sequer podem ser comparadas a _____.'",
     "correct": "ela",
     "wrong": [
       "isso",
@@ -178,24 +191,26 @@
     ],
     "hint": "A sabedoria é personificada como feminina",
     "explanation": "A sabedoria é mais valiosa do que qualquer tesouro terreno.",
-    "full_verse": "Porque melhor é a sabedoria do que os rubis; e tudo o que mais se deseja não se pode comparar com ela.",
-    "verse_ref": "Provérbios 8:11"
+    "full_verse": "Porque a sabedoria é melhor do que rubis; e todas as coisas desejáveis nem sequer podem ser comparadas a ela.",
+    "verse_ref": "Provérbios 8:11",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_wisdom_015": {
-    "question": "Complete o espaço em branco: 'Fazer o mal é como um folguedo para o tolo, como também o é a sabedoria para o homem de _____.'",
-    "correct": "entendimento",
+    "question": "Complete o espaço em branco: 'Para o tolo, fazer o mal é uma diversão; mas para o homem bom _____, divertida é a sabedoria.'",
+    "correct": "entendedor",
     "wrong": [
-      "conhecimento",
-      "verdade",
-      "justiça"
+      "trabalhador",
+      "pagador",
+      "sonhador"
     ],
-    "hint": "Isto é o que o sábio tem",
+    "hint": "Isto descreve quem compreende",
     "explanation": "Aqueles com entendimento encontram alegria na sabedoria, não na maldade.",
-    "full_verse": "Fazer o mal é como um folguedo para o tolo, como também o é a sabedoria para o homem de entendimento.",
-    "verse_ref": "Provérbios 10:23"
+    "full_verse": "Para o tolo, fazer o mal é uma diversão; mas para o homem bom entendedor, divertida é a sabedoria.",
+    "verse_ref": "Provérbios 10:23",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_wisdom_016": {
-    "question": "Complete o espaço em branco: 'Vindo a soberba, virá também a afronta; mas com os humildes está a _____.'",
+    "question": "Complete o espaço em branco: 'Quando vem a arrogância, vem também a desonra; mas com os humildes está a _____.'",
     "correct": "sabedoria",
     "wrong": [
       "honra",
@@ -204,24 +219,26 @@
     ],
     "hint": "Isto é o que vem com a humildade",
     "explanation": "O orgulho leva à vergonha, enquanto a humildade leva à sabedoria.",
-    "full_verse": "Vindo a soberba, virá também a afronta; mas com os humildes está a sabedoria.",
-    "verse_ref": "Provérbios 11:2"
+    "full_verse": "Quando vem a arrogância, vem também a desonra; mas com os humildes está a sabedoria.",
+    "verse_ref": "Provérbios 11:2",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_wisdom_017": {
-    "question": "Complete o espaço em branco: 'O caminho do tolo parece-lhe direito, mas o sábio dá ouvidos aos _____.'",
-    "correct": "conselhos",
+    "question": "Complete o espaço em branco: 'O caminho do tolo é correto aos seus próprios olhos; mas aquele que ouve o bom _____ é sábio.'",
+    "correct": "conselho",
     "wrong": [
-      "sábios",
-      "outros",
-      "mestres"
+      "elogio",
+      "boato",
+      "insulto"
     ],
     "hint": "Esta é orientação de outros",
     "explanation": "Os tolos confiam em seu próprio julgamento; os sábios buscam conselho.",
-    "full_verse": "O caminho do tolo parece-lhe direito, mas o sábio dá ouvidos aos conselhos.",
-    "verse_ref": "Provérbios 12:15"
+    "full_verse": "O caminho do tolo é correto aos seus próprios olhos; mas aquele que ouve o bom conselho é sábio.",
+    "verse_ref": "Provérbios 12:15",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_wisdom_018": {
-    "question": "Complete o espaço em branco: 'Da soberba só provém a contenda, mas com os que se aconselham se acha a _____.'",
+    "question": "Complete o espaço em branco: 'A arrogância só produz brigas; mas com os que aceitam conselhos está a _____.'",
     "correct": "sabedoria",
     "wrong": [
       "paz",
@@ -230,11 +247,12 @@
     ],
     "hint": "Esta é o que vem com bom conselho",
     "explanation": "O orgulho causa conflito, mas os sábios aceitam conselho.",
-    "full_verse": "Da soberba só provém a contenda, mas com os que se aconselham se acha a sabedoria.",
-    "verse_ref": "Provérbios 13:10"
+    "full_verse": "A arrogância só produz brigas; mas com os que aceitam conselhos está a sabedoria.",
+    "verse_ref": "Provérbios 13:10",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_wisdom_019": {
-    "question": "Complete o espaço em branco: 'Toda mulher sábia edifica a sua casa, mas a tola a derruba com as suas próprias _____.'",
+    "question": "Complete o espaço em branco: 'Toda mulher sábia edifica sua casa; porém a tola a derruba com suas _____.'",
     "correct": "mãos",
     "wrong": [
       "palavras",
@@ -243,11 +261,12 @@
     ],
     "hint": "Estas são partes do corpo usadas para construir ou destruir",
     "explanation": "A sabedoria constrói enquanto a tolice destrói.",
-    "full_verse": "Toda mulher sábia edifica a sua casa, mas a tola a derruba com as suas próprias mãos.",
-    "verse_ref": "Provérbios 14:1"
+    "full_verse": "Toda mulher sábia edifica sua casa; porém a tola a derruba com suas mãos.",
+    "verse_ref": "Provérbios 14:1",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_wisdom_020": {
-    "question": "Complete o espaço em branco: 'O temor do SENHOR é a instrução da sabedoria, e diante da honra vai a _____.'",
+    "question": "Complete o espaço em branco: 'O temor ao SENHOR corrige sabiamente; e antes da honra vem a _____.'",
     "correct": "humildade",
     "wrong": [
       "glória",
@@ -256,11 +275,12 @@
     ],
     "hint": "Esta é a modéstia ou ausência de orgulho",
     "explanation": "Temer a Deus e ser humilde leva à honra.",
-    "full_verse": "O temor do SENHOR é a instrução da sabedoria, e diante da honra vai a humildade.",
-    "verse_ref": "Provérbios 15:33"
+    "full_verse": "O temor ao SENHOR corrige sabiamente; e antes da honra vem a humildade.",
+    "verse_ref": "Provérbios 15:33",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_wisdom_021": {
-    "question": "Complete o espaço em branco: 'Quanto melhor é adquirir a sabedoria do que o ouro! E quanto mais excelente, adquirir a prudência do que a _____!'",
+    "question": "Complete o espaço em branco: 'Obter sabedoria é tão melhor do que o ouro! E obter sabedoria é mais excelente do que a _____.'",
     "correct": "prata",
     "wrong": [
       "ouro",
@@ -269,37 +289,40 @@
     ],
     "hint": "Este é um metal precioso",
     "explanation": "Sabedoria e prudência são mais valiosas do que metais preciosos.",
-    "full_verse": "Quanto melhor é adquirir a sabedoria do que o ouro! E quanto mais excelente, adquirir a prudência do que a prata!",
-    "verse_ref": "Provérbios 16:16"
+    "full_verse": "Obter sabedoria é tão melhor do que o ouro! E obter sabedoria é mais excelente do que a prata.",
+    "verse_ref": "Provérbios 16:16",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_wisdom_022": {
-    "question": "Complete o espaço em branco: 'Até o tolo, quando se cala, é reputado por sábio; e o que cerra os seus lábios é tido por _____.'",
-    "correct": "entendido",
+    "question": "Complete o espaço em branco: 'Até o tolo, quando está _____, é considerado como sábio; e quem fecha seus lábios, como de bom senso.'",
+    "correct": "calado",
     "wrong": [
-      "prudente",
-      "sábio",
-      "inteligente"
+      "bravo",
+      "alegre",
+      "acordado"
     ],
-    "hint": "Este é alguém com discernimento",
+    "hint": "Quando não fala",
     "explanation": "O silêncio pode ser uma marca de sabedoria.",
-    "full_verse": "Até o tolo, quando se cala, é reputado por sábio; e o que cerra os seus lábios é tido por entendido.",
-    "verse_ref": "Provérbios 17:28"
+    "full_verse": "Até o tolo, quando está calado, é considerado como sábio; e quem fecha seus lábios, como de bom senso.",
+    "verse_ref": "Provérbios 17:28",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_wisdom_023": {
-    "question": "Complete o espaço em branco: 'O coração do entendido adquire o conhecimento, e o ouvido dos sábios busca a _____.'",
-    "correct": "ciência",
+    "question": "Complete o espaço em branco: 'O coração do _____ adquire conhecimento; e o ouvido dos sábios busca conhecimento.'",
+    "correct": "prudente",
     "wrong": [
-      "sabedoria",
-      "verdade",
-      "instrução"
+      "tolo",
+      "ímpio",
+      "preguiçoso"
     ],
-    "hint": "Esta é o conhecimento adquirido",
+    "hint": "Este é alguém sensato",
     "explanation": "Pessoas sábias buscam ativamente o conhecimento.",
-    "full_verse": "O coração do entendido adquire o conhecimento, e o ouvido dos sábios busca a ciência.",
-    "verse_ref": "Provérbios 18:15"
+    "full_verse": "O coração do prudente adquire conhecimento; e o ouvido dos sábios busca conhecimento.",
+    "verse_ref": "Provérbios 18:15",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_wisdom_024": {
-    "question": "Complete o espaço em branco: 'O que adquire sabedoria ama a sua alma; o que conserva a inteligência achará o _____.'",
+    "question": "Complete o espaço em branco: 'Quem adquire entendimento ama sua alma; quem guarda a prudência encontrará o _____.'",
     "correct": "bem",
     "wrong": [
       "sucesso",
@@ -308,24 +331,26 @@
     ],
     "hint": "Isto é o que é bom ou benéfico",
     "explanation": "Amar a sabedoria leva a uma vida próspera.",
-    "full_verse": "O que adquire sabedoria ama a sua alma; o que conserva a inteligência achará o bem.",
-    "verse_ref": "Provérbios 19:8"
+    "full_verse": "Quem adquire entendimento ama sua alma; quem guarda a prudência encontrará o bem.",
+    "verse_ref": "Provérbios 19:8",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_wisdom_025": {
-    "question": "Complete o espaço em branco: 'Com sabedoria se edifica a casa, e com a inteligência ela se _____.'",
-    "correct": "firma",
+    "question": "Complete o espaço em branco: 'Pela sabedoria a casa é edificada, e pelo entendimento ela fica _____;'",
+    "correct": "firme",
     "wrong": [
-      "estabelece",
-      "completa",
-      "fortalece"
+      "vazia",
+      "fraca",
+      "sozinha"
     ],
     "hint": "Isto significa tornar estável",
     "explanation": "A sabedoria constrói e o entendimento estabelece.",
-    "full_verse": "Com sabedoria se edifica a casa, e com a inteligência ela se firma.",
-    "verse_ref": "Provérbios 24:3"
+    "full_verse": "Pela sabedoria a casa é edificada, e pelo entendimento ela fica firme;",
+    "verse_ref": "Provérbios 24:3",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_wisdom_026": {
-    "question": "Complete o espaço em branco: 'Então, vi que a sabedoria é mais excelente do que a estultícia, assim como a luz é mais excelente do que as _____.'",
+    "question": "Complete o espaço em branco: 'Então eu vi que a sabedoria é melhor do que a tolice, assim como a luz é melhor do que as _____.'",
     "correct": "trevas",
     "wrong": [
       "noite",
@@ -334,37 +359,40 @@
     ],
     "hint": "Este é o oposto da luz",
     "explanation": "A sabedoria ilumina como a luz comparada às trevas da tolice.",
-    "full_verse": "Então, vi que a sabedoria é mais excelente do que a estultícia, assim como a luz é mais excelente do que as trevas.",
-    "verse_ref": "Eclesiastes 2:13"
+    "full_verse": "Então eu vi que a sabedoria é melhor do que a tolice, assim como a luz é melhor do que as trevas.",
+    "verse_ref": "Eclesiastes 2:13",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_wisdom_027": {
-    "question": "Complete o espaço em branco: 'A sabedoria fortalece ao sábio, mais do que dez _____ que haja na cidade.'",
-    "correct": "poderosos",
+    "question": "Complete o espaço em branco: 'A sabedoria fortalece ao sábio, mais do que dez homens de _____ que estejam na cidade.'",
+    "correct": "autoridade",
     "wrong": [
-      "governantes",
-      "reis",
-      "príncipes"
+      "guerra",
+      "negócios",
+      "família"
     ],
-    "hint": "Estas são pessoas com autoridade",
+    "hint": "Estas são pessoas com poder",
     "explanation": "A sabedoria dá maior poder do que muitas autoridades combinadas.",
-    "full_verse": "A sabedoria fortalece ao sábio, mais do que dez poderosos que haja na cidade.",
-    "verse_ref": "Eclesiastes 7:19"
+    "full_verse": "A sabedoria fortalece ao sábio, mais do que dez homens de autoridade que estejam na cidade.",
+    "verse_ref": "Eclesiastes 7:19",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_wisdom_028": {
-    "question": "Complete o espaço em branco: 'Quem é como o sábio? E quem sabe a interpretação das coisas? A sabedoria do homem faz reluzir o seu rosto, e a dureza do seu rosto se _____.'",
-    "correct": "muda",
+    "question": "Complete o espaço em branco: 'Quem é semelhante ao sábio? E quem sabe a interpretação das coisas? A sabedoria do homem faz seu rosto _____, e a dureza de seu rosto é alterada.'",
+    "correct": "brilhar",
     "wrong": [
-      "transforma",
-      "abranda",
-      "suaviza"
+      "chorar",
+      "envelhecer",
+      "escurecer"
     ],
-    "hint": "Isto significa alterar ou transformar",
+    "hint": "A sabedoria ilumina a face",
     "explanation": "A sabedoria traz um semblante agradável e suavizado.",
-    "full_verse": "Quem é como o sábio? E quem sabe a interpretação das coisas? A sabedoria do homem faz reluzir o seu rosto, e a dureza do seu rosto se muda.",
-    "verse_ref": "Eclesiastes 8:1"
+    "full_verse": "Quem é semelhante ao sábio? E quem sabe a interpretação das coisas? A sabedoria do homem faz seu rosto brilhar, e a dureza de seu rosto é alterada.",
+    "verse_ref": "Eclesiastes 8:1",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_wisdom_029": {
-    "question": "Complete o espaço em branco: 'Então, disse eu: Melhor é a sabedoria do que a força; todavia, a sabedoria do pobre é desprezada, e as suas palavras não são _____.'",
+    "question": "Complete o espaço em branco: 'Então eu disse: Melhor é a sabedoria do que a força; ainda que a sabedoria do pobre tenha sido desprezada, e suas palavras não tenham sido _____.'",
     "correct": "ouvidas",
     "wrong": [
       "lembradas",
@@ -373,24 +401,26 @@
     ],
     "hint": "Isto significa prestar atenção",
     "explanation": "Embora a sabedoria supere a força, o mundo muitas vezes ignora o pobre sábio.",
-    "full_verse": "Então, disse eu: Melhor é a sabedoria do que a força; todavia, a sabedoria do pobre é desprezada, e as suas palavras não são ouvidas.",
-    "verse_ref": "Eclesiastes 9:16"
+    "full_verse": "Então eu disse: Melhor é a sabedoria do que a força; ainda que a sabedoria do pobre tenha sido desprezada, e suas palavras não tenham sido ouvidas.",
+    "verse_ref": "Eclesiastes 9:16",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_wisdom_030": {
-    "question": "Complete o espaço em branco: 'Se o ferro está embotado e não se lhe afia o gume, então, se deve usar de mais força; mas a sabedoria é excelente para _____.'",
-    "correct": "dirigir",
+    "question": "Complete o espaço em branco: 'Se o ferro está embotado, e não afiar o corte, então deve se pôr mais forças; mas a sabedoria é proveitosa para se ter _____.'",
+    "correct": "sucesso",
     "wrong": [
-      "vencer",
-      "ter sucesso",
-      "prosperar"
+      "ruína",
+      "fracasso",
+      "descanso"
     ],
-    "hint": "Isto significa orientar ou guiar",
+    "hint": "Isto significa êxito",
     "explanation": "A sabedoria e habilidade são mais eficazes do que força bruta.",
-    "full_verse": "Se o ferro está embotado e não se lhe afia o gume, então, se deve usar de mais força; mas a sabedoria é excelente para dirigir.",
-    "verse_ref": "Eclesiastes 10:10"
+    "full_verse": "Se o ferro está embotado, e não afiar o corte, então deve se pôr mais forças; mas a sabedoria é proveitosa para se ter sucesso.",
+    "verse_ref": "Eclesiastes 10:10",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_wisdom_031": {
-    "question": "Complete o espaço em branco: 'Porventura, não está a sabedoria com os velhos, e na longevidade, o _____?'",
+    "question": "Complete o espaço em branco: 'Nos velhos está o conhecimento, e na longa idade o _____.'",
     "correct": "entendimento",
     "wrong": [
       "sabedoria",
@@ -399,11 +429,12 @@
     ],
     "hint": "Esta é a capacidade de compreender",
     "explanation": "A idade e experiência frequentemente trazem sabedoria e entendimento.",
-    "full_verse": "Porventura, não está a sabedoria com os velhos, e na longevidade, o entendimento?",
-    "verse_ref": "Jó 12:12"
+    "full_verse": "Nos velhos está o conhecimento, e na longa idade o entendimento.",
+    "verse_ref": "Jó 12:12",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_wisdom_032": {
-    "question": "Complete o espaço em branco: 'E disse ao homem: Eis que o temor do Senhor é a sabedoria, e apartar-se do _____ é a inteligência.'",
+    "question": "Complete o espaço em branco: 'E disse ao homem: Eis que o temor ao Senhor é a sabedoria, e o desviar-se do _____ é a inteligência.'",
     "correct": "mal",
     "wrong": [
       "pecado",
@@ -412,12 +443,13 @@
     ],
     "hint": "Este é o oposto do bem",
     "explanation": "A verdadeira sabedoria teme a Deus e evita o mal.",
-    "full_verse": "E disse ao homem: Eis que o temor do Senhor é a sabedoria, e apartar-se do mal é a inteligência.",
-    "verse_ref": "Jó 28:28"
+    "full_verse": "E disse ao homem: Eis que o temor ao Senhor é a sabedoria, e o desviar-se do mal é a inteligência.",
+    "verse_ref": "Jó 28:28",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_wisdom_033": {
-    "question": "Complete o espaço em branco: 'A lei do SENHOR é perfeita e refrigera a alma; o testemunho do SENHOR é fiel e dá sabedoria aos _____.'",
-    "correct": "símplices",
+    "question": "Complete o espaço em branco: 'A lei do SENHOR é perfeita, e restaura a alma; o testemunho do SENHOR é fiel, e da sabedoria aos _____.'",
+    "correct": "simples",
     "wrong": [
       "humildes",
       "mansos",
@@ -425,11 +457,12 @@
     ],
     "hint": "Isto descreve alguém inexperiente ou ingênuo",
     "explanation": "A Palavra de Deus traz sabedoria até aos inexperientes.",
-    "full_verse": "A lei do SENHOR é perfeita e refrigera a alma; o testemunho do SENHOR é fiel e dá sabedoria aos símplices.",
-    "verse_ref": "Salmo 19:7"
+    "full_verse": "A lei do SENHOR é perfeita, e restaura a alma; o testemunho do SENHOR é fiel, e da sabedoria aos simples.",
+    "verse_ref": "Salmo 19:7",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_wisdom_034": {
-    "question": "Complete o espaço em branco: 'A boca do justo profere a sabedoria, e a sua língua fala do _____.'",
+    "question": "Complete o espaço em branco: 'A boca do justo fala de sabedoria, e sua língua fala do bom _____.'",
     "correct": "juízo",
     "wrong": [
       "verdade",
@@ -438,11 +471,12 @@
     ],
     "hint": "Isto significa o que é justo e reto",
     "explanation": "Pessoas justas falam sabedoria e justiça.",
-    "full_verse": "A boca do justo profere a sabedoria, e a sua língua fala do juízo.",
-    "verse_ref": "Salmo 37:30"
+    "full_verse": "A boca do justo fala de sabedoria, e sua língua fala do bom juízo.",
+    "verse_ref": "Salmo 37:30",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_wisdom_035": {
-    "question": "Complete o espaço em branco: 'Ensina-nos a contar os nossos dias, de tal maneira que alcancemos coração _____.'",
+    "question": "Complete o espaço em branco: 'Ensina -nos a contar nossos dias de tal maneira que alcancemos um coração _____.'",
     "correct": "sábio",
     "wrong": [
       "prudente",
@@ -451,11 +485,12 @@
     ],
     "hint": "Isto é o que ganhamos ao entender a brevidade da vida",
     "explanation": "Reconhecer a brevidade da vida nos ajuda a viver sabiamente.",
-    "full_verse": "Ensina-nos a contar os nossos dias, de tal maneira que alcancemos coração sábio.",
-    "verse_ref": "Salmo 90:12"
+    "full_verse": "Ensina -nos a contar nossos dias de tal maneira que alcancemos um coração sábio.",
+    "verse_ref": "Salmo 90:12",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_wisdom_036": {
-    "question": "Complete o espaço em branco: 'Tu, pelos teus mandamentos, me fizeste mais sábio do que os meus _____; pois eles estão sempre comigo.'",
+    "question": "Complete o espaço em branco: 'Ela me faz mais sábio do que meus _____ por meio de teus mandamentos, porque ela está sempre comigo.'",
     "correct": "inimigos",
     "wrong": [
       "mestres",
@@ -464,11 +499,12 @@
     ],
     "hint": "Estes são aqueles que se opõem a você",
     "explanation": "A Palavra de Deus dá sabedoria que supera nossos oponentes.",
-    "full_verse": "Tu, pelos teus mandamentos, me fizeste mais sábio do que os meus inimigos; pois eles estão sempre comigo.",
-    "verse_ref": "Salmo 119:98"
+    "full_verse": "Ela me faz mais sábio do que meus inimigos por meio de teus mandamentos, porque ela está sempre comigo.",
+    "verse_ref": "Salmo 119:98",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_wisdom_037": {
-    "question": "Complete o espaço em branco: 'E repousará sobre ele o Espírito do SENHOR, o espírito de sabedoria e de entendimento, o espírito de conselho e de fortaleza, o espírito de conhecimento e de temor do _____.'",
+    "question": "Complete o espaço em branco: 'E repousará sobre ele o Espírito do SENHOR: o Espírito de sabedoria e de entendimento, o Espírito de conselho e força, o Espírito de conhecimento e temor ao _____.'",
     "correct": "SENHOR",
     "wrong": [
       "Deus",
@@ -477,11 +513,12 @@
     ],
     "hint": "Este é o nome da aliança de Deus",
     "explanation": "O Messias seria cheio do Espírito de sabedoria.",
-    "full_verse": "E repousará sobre ele o Espírito do SENHOR, o espírito de sabedoria e de entendimento, o espírito de conselho e de fortaleza, o espírito de conhecimento e de temor do SENHOR.",
-    "verse_ref": "Isaías 11:2"
+    "full_verse": "E repousará sobre ele o Espírito do SENHOR: o Espírito de sabedoria e de entendimento, o Espírito de conselho e força, o Espírito de conhecimento e temor ao SENHOR.",
+    "verse_ref": "Isaías 11:2",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_wisdom_038": {
-    "question": "Complete o espaço em branco: 'Ele muda os tempos e as horas; ele remove os reis e estabelece os reis; ele dá sabedoria aos sábios e ciência aos _____.'",
+    "question": "Complete o espaço em branco: 'E ele é o que muda os tempos e as estações; ele tira os reis, e confirma os reis; ele é o que dá a sabedoria aos sábios, e a conhecimento aos _____;'",
     "correct": "entendidos",
     "wrong": [
       "humildes",
@@ -490,11 +527,12 @@
     ],
     "hint": "Estas são pessoas com bom julgamento",
     "explanation": "Deus é a fonte de toda sabedoria e conhecimento.",
-    "full_verse": "Ele muda os tempos e as horas; ele remove os reis e estabelece os reis; ele dá sabedoria aos sábios e ciência aos entendidos.",
-    "verse_ref": "Daniel 2:21"
+    "full_verse": "E ele é o que muda os tempos e as estações; ele tira os reis, e confirma os reis; ele é o que dá a sabedoria aos sábios, e a conhecimento aos entendidos;",
+    "verse_ref": "Daniel 2:21",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_wisdom_039": {
-    "question": "Complete o espaço em branco: 'Todo aquele, pois, que escuta estas minhas palavras e as pratica, assemelhá-lo-ei ao homem prudente, que edificou a sua casa sobre a _____.'",
+    "question": "Complete o espaço em branco: 'Portanto todo o que ouve estas minhas palavras e as pratica, eu o compararei ao homem prudente, que construiu sua casa sobre a _____.'",
     "correct": "rocha",
     "wrong": [
       "pedra",
@@ -503,11 +541,12 @@
     ],
     "hint": "Esta é uma base sólida",
     "explanation": "Pessoas sábias constroem suas vidas sobre os ensinamentos de Jesus.",
-    "full_verse": "Todo aquele, pois, que escuta estas minhas palavras e as pratica, assemelhá-lo-ei ao homem prudente, que edificou a sua casa sobre a rocha.",
-    "verse_ref": "Mateus 7:24"
+    "full_verse": "Portanto todo o que ouve estas minhas palavras e as pratica, eu o compararei ao homem prudente, que construiu sua casa sobre a rocha.",
+    "verse_ref": "Mateus 7:24",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_wisdom_040": {
-    "question": "Complete o espaço em branco: 'Ó profundidade das riquezas, tanto da sabedoria, como da ciência de Deus! Quão insondáveis são os seus juízos, e quão inescrutáveis, os seus _____!'",
+    "question": "Complete o espaço em branco: 'Ó profundidade das riquezas, tanto da sabedoria como do conhecimento de Deus! Quão incompreensíveis são os seus juízos, e inimagináveis os seus _____!'",
     "correct": "caminhos",
     "wrong": [
       "pensamentos",
@@ -516,37 +555,40 @@
     ],
     "hint": "Estes são as direções ou trilhas",
     "explanation": "A sabedoria de Deus é infinitamente profunda e além da compreensão humana.",
-    "full_verse": "Ó profundidade das riquezas, tanto da sabedoria, como da ciência de Deus! Quão insondáveis são os seus juízos, e quão inescrutáveis, os seus caminhos!",
-    "verse_ref": "Romanos 11:33"
+    "full_verse": "Ó profundidade das riquezas, tanto da sabedoria como do conhecimento de Deus! Quão incompreensíveis são os seus juízos, e inimagináveis os seus caminhos!",
+    "verse_ref": "Romanos 11:33",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_wisdom_041": {
-    "question": "Complete o espaço em branco: 'Porque a loucura de Deus é mais sábia do que os homens; e a fraqueza de Deus é mais forte do que os _____.'",
-    "correct": "homens",
+    "question": "Complete o espaço em branco: 'Porque a _____ de Deus é mais sábia que os seres humanos; e a fraqueza de Deus é mais forte que os seres humanos.'",
+    "correct": "loucura",
     "wrong": [
-      "poderosos",
-      "fortes",
-      "sábios"
+      "palavra",
+      "vontade",
+      "alegria"
     ],
-    "hint": "Isto se refere à humanidade",
+    "hint": "Isto parece tolice aos homens",
     "explanation": "Mesmo a 'fraqueza' de Deus supera toda força humana.",
-    "full_verse": "Porque a loucura de Deus é mais sábia do que os homens; e a fraqueza de Deus é mais forte do que os homens.",
-    "verse_ref": "1 Coríntios 1:25"
+    "full_verse": "Porque a loucura de Deus é mais sábia que os seres humanos; e a fraqueza de Deus é mais forte que os seres humanos.",
+    "verse_ref": "1 Coríntios 1:25",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_wisdom_042": {
-    "question": "Complete o espaço em branco: 'Mas vós sois dele, em Jesus Cristo, o qual para nós foi feito por Deus sabedoria, e justiça, e santificação, e _____.'",
-    "correct": "redenção",
+    "question": "Complete o espaço em branco: 'Mas vós sois dele em Cristo Jesus, o qual, por parte de Deus, tornou-se para nós sabedoria, justiça, santificação, e _____;'",
+    "correct": "resgate",
     "wrong": [
-      "salvação",
-      "libertação",
-      "liberdade"
+      "castigo",
+      "julgamento",
+      "pecado"
     ],
-    "hint": "Isto é ser resgatado ou comprado de volta",
+    "hint": "Isto é ser comprado de volta",
     "explanation": "Cristo personifica a sabedoria e provê nossa justiça e redenção.",
-    "full_verse": "Mas vós sois dele, em Jesus Cristo, o qual para nós foi feito por Deus sabedoria, e justiça, e santificação, e redenção.",
-    "verse_ref": "1 Coríntios 1:30"
+    "full_verse": "Mas vós sois dele em Cristo Jesus, o qual, por parte de Deus, tornou-se para nós sabedoria, justiça, santificação, e resgate;",
+    "verse_ref": "1 Coríntios 1:30",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_wisdom_043": {
-    "question": "Complete o espaço em branco: 'Todavia, falamos sabedoria entre os perfeitos; não, porém, a sabedoria deste mundo, nem dos príncipes deste mundo, que se aniquilam; mas falamos a sabedoria de Deus, oculta em _____.'",
+    "question": "Complete o espaço em branco: 'Contudo, falamos sabedoria entre os maduros, porém uma sabedoria não deste mundo, nem dos líderes deste mundo, que perecem. Mas falamos a sabedoria de Deus, oculta em _____, a qual Deus ordenou antes dos tempos para a nossa glória;'",
     "correct": "mistério",
     "wrong": [
       "segredo",
@@ -555,11 +597,12 @@
     ],
     "hint": "Isto é algo escondido ou não revelado",
     "explanation": "A sabedoria de Deus difere da sabedoria das autoridades mundanas.",
-    "full_verse": "Todavia, falamos sabedoria entre os perfeitos; não, porém, a sabedoria deste mundo, nem dos príncipes deste mundo, que se aniquilam; mas falamos a sabedoria de Deus, oculta em mistério.",
-    "verse_ref": "1 Coríntios 2:6-7"
+    "full_verse": "Contudo, falamos sabedoria entre os maduros, porém uma sabedoria não deste mundo, nem dos líderes deste mundo, que perecem. Mas falamos a sabedoria de Deus, oculta em mistério, a qual Deus ordenou antes dos tempos para a nossa glória;",
+    "verse_ref": "1 Coríntios 2:6-7",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_wisdom_044": {
-    "question": "Complete o espaço em branco: 'Porque a sabedoria deste mundo é loucura diante de Deus; pois está escrito: Ele apanha os sábios na sua própria _____.'",
+    "question": "Complete o espaço em branco: 'Pois a sabedoria deste mundo é loucura para Deus; porque está escrito: Ele toma aos sábios pela sua própria _____.'",
     "correct": "astúcia",
     "wrong": [
       "sabedoria",
@@ -568,11 +611,12 @@
     ],
     "hint": "Esta é a esperteza ou sagacidade enganosa",
     "explanation": "A sabedoria mundana é tolice comparada à sabedoria de Deus.",
-    "full_verse": "Porque a sabedoria deste mundo é loucura diante de Deus; pois está escrito: Ele apanha os sábios na sua própria astúcia.",
-    "verse_ref": "1 Coríntios 3:19"
+    "full_verse": "Pois a sabedoria deste mundo é loucura para Deus; porque está escrito: Ele toma aos sábios pela sua própria astúcia.",
+    "verse_ref": "1 Coríntios 3:19",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_wisdom_045": {
-    "question": "Complete o espaço em branco: 'Para que o Deus de nosso Senhor Jesus Cristo, o Pai da glória, vos dê em seu conhecimento o espírito de sabedoria e de _____.'",
+    "question": "Complete o espaço em branco: 'Oro para que o Deus de nosso Senhor Jesus Cristo, o Pai glorioso, vos dê o Espírito de sabedoria e de _____ no conhecimento dele;'",
     "correct": "revelação",
     "wrong": [
       "entendimento",
@@ -581,11 +625,12 @@
     ],
     "hint": "Esta é a divulgação divina da verdade",
     "explanation": "Precisamos do Espírito de Deus para nos dar sabedoria e revelar a verdade.",
-    "full_verse": "Para que o Deus de nosso Senhor Jesus Cristo, o Pai da glória, vos dê em seu conhecimento o espírito de sabedoria e de revelação.",
-    "verse_ref": "Efésios 1:17"
+    "full_verse": "Oro para que o Deus de nosso Senhor Jesus Cristo, o Pai glorioso, vos dê o Espírito de sabedoria e de revelação no conhecimento dele;",
+    "verse_ref": "Efésios 1:17",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_wisdom_046": {
-    "question": "Complete o espaço em branco: 'Portanto, vede prudentemente como andais, não como néscios, mas como _____.'",
+    "question": "Complete o espaço em branco: 'Portanto vede cuidadosamente como vos conduzis, não como tolos, mas sim como _____;'",
     "correct": "sábios",
     "wrong": [
       "prudentes",
@@ -594,11 +639,12 @@
     ],
     "hint": "Este é o oposto de néscios",
     "explanation": "Devemos viver cuidadosa e sabiamente.",
-    "full_verse": "Portanto, vede prudentemente como andais, não como néscios, mas como sábios.",
-    "verse_ref": "Efésios 5:15"
+    "full_verse": "Portanto vede cuidadosamente como vos conduzis, não como tolos, mas sim como sábios;",
+    "verse_ref": "Efésios 5:15",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_wisdom_047": {
-    "question": "Complete o espaço em branco: 'Por esta razão, nós também, desde o dia em que o ouvimos, não cessamos de orar por vós e de pedir que sejais cheios do conhecimento da sua vontade, em toda a sabedoria e inteligência _____.'",
+    "question": "Complete o espaço em branco: 'Por isso também, desde o dia que o ouvimos, não paramos de orar por vós, e de pedir que sejais cheios do conhecimento da sua vontade, em toda sabedoria e entendimento _____;'",
     "correct": "espiritual",
     "wrong": [
       "divina",
@@ -607,24 +653,26 @@
     ],
     "hint": "Isto se refere ao Espírito",
     "explanation": "O Espírito Santo dá sabedoria e entendimento da vontade de Deus.",
-    "full_verse": "Por esta razão, nós também, desde o dia em que o ouvimos, não cessamos de orar por vós e de pedir que sejais cheios do conhecimento da sua vontade, em toda a sabedoria e inteligência espiritual.",
-    "verse_ref": "Colossenses 1:9"
+    "full_verse": "Por isso também, desde o dia que o ouvimos, não paramos de orar por vós, e de pedir que sejais cheios do conhecimento da sua vontade, em toda sabedoria e entendimento espiritual;",
+    "verse_ref": "Colossenses 1:9",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_wisdom_048": {
-    "question": "Complete o espaço em branco: 'Em quem estão escondidos todos os tesouros da sabedoria e da _____.'",
-    "correct": "ciência",
+    "question": "Complete o espaço em branco: 'Nele estão ocultos todos os _____ da sabedoria e do conhecimento.'",
+    "correct": "tesouros",
     "wrong": [
-      "inteligência",
-      "verdade",
-      "prudência"
+      "pecados",
+      "limites",
+      "medos"
     ],
-    "hint": "Esta é a informação e entendimento",
+    "hint": "Riquezas escondidas",
     "explanation": "Toda sabedoria e conhecimento são encontrados em Cristo.",
-    "full_verse": "Em quem estão escondidos todos os tesouros da sabedoria e da ciência.",
-    "verse_ref": "Colossenses 2:3"
+    "full_verse": "Nele estão ocultos todos os tesouros da sabedoria e do conhecimento.",
+    "verse_ref": "Colossenses 2:3",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_wisdom_049": {
-    "question": "Complete o espaço em branco: 'Quem dentre vós é sábio e entendido? Mostre, pelo seu bom trato, as suas obras em mansidão de _____.'",
+    "question": "Complete o espaço em branco: 'Quem dentre vós for sábio e inteligente, que mostre pela boa conduta as suas obras em humildade de _____.'",
     "correct": "sabedoria",
     "wrong": [
       "Deus",
@@ -633,11 +681,12 @@
     ],
     "hint": "Isto é o que produz mansidão",
     "explanation": "A verdadeira sabedoria é demonstrada através de boas obras humildes.",
-    "full_verse": "Quem dentre vós é sábio e entendido? Mostre, pelo seu bom trato, as suas obras em mansidão de sabedoria.",
-    "verse_ref": "Tiago 3:13"
+    "full_verse": "Quem dentre vós for sábio e inteligente, que mostre pela boa conduta as suas obras em humildade de sabedoria.",
+    "verse_ref": "Tiago 3:13",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_wisdom_050": {
-    "question": "Complete o espaço em branco: 'E tende por salvação a longanimidade de nosso Senhor, como também o nosso amado irmão Paulo vos escreveu, segundo a _____ que lhe foi dada.'",
+    "question": "Complete o espaço em branco: 'E considerai como salvação a paciência de nosso Senhor; assim como também nosso irmão Paulo vos escreveu, segundo a _____ que lhe foi dada;'",
     "correct": "sabedoria",
     "wrong": [
       "conhecimento",
@@ -646,7 +695,8 @@
     ],
     "hint": "Isto é o que Deus deu a Paulo para escrever",
     "explanation": "Paulo escreveu as Escrituras com sabedoria dada por Deus.",
-    "full_verse": "E tende por salvação a longanimidade de nosso Senhor, como também o nosso amado irmão Paulo vos escreveu, segundo a sabedoria que lhe foi dada.",
-    "verse_ref": "2 Pedro 3:15"
+    "full_verse": "E considerai como salvação a paciência de nosso Senhor; assim como também nosso irmão Paulo vos escreveu, segundo a sabedoria que lhe foi dada;",
+    "verse_ref": "2 Pedro 3:15",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   }
 }

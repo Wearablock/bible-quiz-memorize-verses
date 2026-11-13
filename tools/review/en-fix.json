@@ -1,782 +1,912 @@
 {
-"q_comfort_006": [
-"broken",
-"weary",
-"humble",
-"lonely"
-],
-"q_comfort_015": [
-"delight",
-"calm",
-"strengthen",
-"guard"
-],
-"q_comfort_016": [
-"word",
-"law",
-"love",
-"hand"
-],
-"q_comfort_017": [
-"word",
-"law",
-"will",
-"way"
-],
-"q_comfort_020": [
-"comforted",
-"blessed",
-"saved",
-"loved"
-],
-"q_comfort_022": [
-"peace",
-"love",
-"grace",
-"life"
-],
-"q_comfort_023": [
-"humble",
-"rich",
-"proud",
-"wise"
-],
-"q_comfort_027": [
-"save",
-"fight",
-"judge",
-"rule"
-],
-"q_comfort_041": [
-"tear",
-"sorrow",
-"pain",
-"fear"
-],
-"q_faith_001": [
-"seen",
-"known",
-"heard",
-"touched"
-],
-"q_faith_002": [
-"hearing",
-"seeing",
-"reading",
-"praying"
-],
-"q_faith_009": [
-"faith",
-"love",
-"hope",
-"works"
-],
-"q_faith_011": [
-"doubting",
-"fear",
-"anger",
-"delay"
-],
-"q_faith_024": [
-"thanksgiving",
-"joy",
-"patience",
-"prayer"
-],
-"q_faith_030": [
-"ship",
-"altar",
-"tower",
-"tent"
-],
-"q_faith_034": [
-"daughter",
-"son",
-"servant",
-"wife"
-],
-"q_faith_035": [
-"swallowed",
-"drowned",
-"scattered",
-"defeated"
-],
-"q_faith_040": [
-"well",
-"whole",
-"free",
-"clean"
-],
-"q_faith_041": [
-"healed",
-"saved",
-"blessed",
-"freed"
-],
-"q_faith_044": [
-"strong",
-"whole",
-"free",
-"glad"
-],
-"q_faith_047": [
-"darts",
-"arrows",
-"swords",
-"spears"
-],
-"q_forgiveness_001": [
-"cleanse",
-"free",
-"save",
-"heal"
-],
-"q_forgiveness_003": [
-"Christ",
-"God",
-"Father",
-"Spirit"
-],
-"q_forgiveness_010": [
-"free",
-"loved",
-"blessed",
-"healed"
-],
-"q_forgiveness_023": [
-"iniquity",
-"sorrow",
-"burden",
-"shame"
-],
-"q_forgiveness_024": [
-"mercy",
-"grace",
-"rest",
-"peace"
-],
-"q_forgiveness_025": [
-"good",
-"great",
-"just",
-"near"
-],
-"q_forgiveness_027": [
-"feared",
-"loved",
-"praised",
-"known"
-],
-"q_forgiveness_029": [
-"remember",
-"count",
-"see",
-"keep"
-],
-"q_forgiveness_033": [
-"trespasses",
-"debts",
-"wrongs",
-"faults"
-],
-"q_forgiveness_039": [
-"much",
-"truly",
-"well",
-"deeply"
-],
-"q_forgiveness_046": [
-"trespasses",
-"debts",
-"sins",
-"faults"
-],
-"q_forgiveness_048": [
-"children",
-"brothers",
-"friends",
-"servants"
-],
-"q_hope_003": [
-"seen",
-"known",
-"heard",
-"found"
-],
-"q_hope_004": [
-"anchor",
-"shield",
-"rock",
-"light"
-],
-"q_hope_008": [
-"portion",
-"shepherd",
-"strength",
-"refuge"
-],
-"q_hope_021": [
-"save",
-"help",
-"bless",
-"heal"
-],
-"q_hope_023": [
-"double",
-"more",
-"all",
-"peace"
-],
-"q_hope_025": [
-"patience",
-"joy",
-"faith",
-"fear"
-],
-"q_hope_029": [
-"calling",
-"glory",
-"grace",
-"power"
-],
-"q_hope_031": [
-"heavens",
-"world",
-"church",
-"Spirit"
-],
-"q_hope_040": [
-"confidence",
-"faith",
-"love",
-"joy"
-],
-"q_hope_041": [
-"refuge",
-"shelter",
-"safety",
-"rest"
-],
-"q_hope_044": [
-"seen",
-"known",
-"heard",
-"touched"
-],
-"q_hope_045": [
-"revelation",
-"coming",
-"return",
-"glory"
-],
-"q_hope_047": [
-"answer",
-"example",
-"word",
-"gift"
-],
-"q_jesus_003": [
-"resurrection",
-"truth",
-"light",
-"way"
-],
-"q_jesus_036": [
-"Son",
-"Spirit",
-"Word",
-"Lamb"
-],
-"q_love_011": [
-"assembly",
-"world",
-"people",
-"nation"
-],
-"q_love_022": [
-"endures",
-"forgives",
-"overcomes",
-"remains"
-],
-"q_love_028": [
-"perfection",
-"peace",
-"unity",
-"grace"
-],
-"q_love_032": [
-"honor",
-"word",
-"deed",
-"truth"
-],
-"q_love_033": [
-"abound",
-"grow",
-"shine",
-"rest"
-],
-"q_love_036": [
-"perfected",
-"shown",
-"known",
-"given"
-],
-"q_love_037": [
-"commandments",
-"words",
-"ways",
-"promises"
-],
-"q_love_040": [
-"provoked",
-"offended",
-"troubled",
-"moved"
-],
-"q_love_045": [
-"hypocrisy",
-"fear",
-"pride",
-"envy"
-],
-"q_love_046": [
-"evil",
-"wrongs",
-"sins",
-"faults"
-],
-"q_love_048": [
-"childish",
-"foolish",
-"worldly",
-"youthful"
-],
-"q_prayer_007": [
-"listens",
-"answers",
-"helps",
-"comes"
-],
-"q_prayer_010": [
-"groanings",
-"prayers",
-"words",
-"songs"
-],
-"q_prayer_018": [
-"full",
-"great",
-"complete",
-"pure"
-],
-"q_prayer_019": [
-"thanksgiving",
-"patience",
-"gladness",
-"fasting"
-],
-"q_prayer_020": [
-"saints",
-"nations",
-"churches",
-"leaders"
-],
-"q_prayer_021": [
-"anger",
-"fear",
-"pride",
-"shame"
-],
-"q_prayer_023": [
-"reproach",
-"delay",
-"limit",
-"price"
-],
-"q_prayer_028": [
-"speech",
-"cry",
-"plea",
-"song"
-],
-"q_prayer_029": [
-"hear",
-"answer",
-"see",
-"know"
-],
-"q_prayer_031": [
-"petitions",
-"praises",
-"songs",
-"words"
-],
-"q_prayer_032": [
-"destitute",
-"righteous",
-"faithful",
-"humble"
-],
-"q_prayer_037": [
-"righteousness",
-"wisdom",
-"strength",
-"goodness"
-],
-"q_prayer_038": [
-"repetitions",
-"prayers",
-"offerings",
-"songs"
-],
-"q_prayer_046": [
-"men",
-"nations",
-"kings",
-"saints"
-],
-"q_prayer_047": [
-"tears",
-"joy",
-"songs",
-"silence"
-],
-"q_prayer_049": [
-"commandments",
-"promises",
-"words",
-"laws"
-],
-"q_proverbs_003": [
-"child",
-"son",
-"youth",
-"servant"
-],
-"q_proverbs_005": [
-"kindness",
-"wisdom",
-"mercy",
-"peace"
-],
-"q_proverbs_008": [
-"Iron",
-"Steel",
-"Stone",
-"Fire"
-],
-"q_proverbs_010": [
-"watered",
-"blessed",
-"rewarded",
-"filled"
-],
-"q_proverbs_011": [
-"substance",
-"heart",
-"time",
-"strength"
-],
-"q_proverbs_013": [
-"shame",
-"sorrow",
-"ruin",
-"loss"
-],
-"q_proverbs_014": [
-"glad",
-"strong",
-"light",
-"whole"
-],
-"q_proverbs_021": [
-"counsel",
-"word",
-"hand",
-"way"
-],
-"q_proverbs_023": [
-"life",
-"peace",
-"wealth",
-"rest"
-],
-"q_proverbs_034": [
-"discipline",
-"word",
-"law",
-"way"
-],
-"q_proverbs_036": [
-"abomination",
-"delight",
-"sorrow",
-"mystery"
-],
-"q_proverbs_038": [
-"trouble",
-"sorrow",
-"labor",
-"burden"
-],
-"q_proverbs_039": [
-"counselors",
-"soldiers",
-"leaders",
-"elders"
-],
-"q_proverbs_040": [
-"counsel",
-"wisdom",
-"reason",
-"others"
-],
-"q_proverbs_046": [
-"save",
-"bless",
-"reward",
-"guide"
-],
-"q_psalms_006": [
-"scoffers",
-"fools",
-"liars",
-"enemies"
-],
-"q_psalms_016": [
-"handiwork",
-"beauty",
-"power",
-"wisdom"
-],
-"q_psalms_023": [
-"shield",
-"rock",
-"light",
-"fortress"
-],
-"q_psalms_026": [
-"fingers",
-"hands",
-"words",
-"power"
-],
-"q_psalms_029": [
-"fullness",
-"beauty",
-"glory",
-"riches"
-],
-"q_psalms_031": [
-"established",
-"guided",
-"counted",
-"watched"
-],
-"q_psalms_032": [
-"patiently",
-"quietly",
-"eagerly",
-"faithfully"
-],
-"q_salvation_011": [
-"saved",
-"judged",
-"changed",
-"healed"
-],
-"q_salvation_030": [
-"intercession",
-"sacrifice",
-"atonement",
-"peace"
-],
-"q_salvation_031": [
-"once",
-"twice",
-"freely",
-"fully"
-],
-"q_salvation_044": [
-"light",
-"shield",
-"refuge",
-"song"
-],
-"q_salvation_045": [
-"rests",
-"waits",
-"hopes",
-"trusts"
-],
-"q_strength_001": [
-"strengthens",
-"guides",
-"saves",
-"loves"
-],
-"q_strength_008": [
-"might",
-"grace",
-"love",
-"name"
-],
-"q_strength_009": [
-"perfect",
-"straight",
-"safe",
-"clear"
-],
-"q_strength_023": [
-"encouraged",
-"comforted",
-"filled",
-"blessed"
-],
-"q_strength_024": [
-"song",
-"shield",
-"refuge",
-"light"
-],
-"q_strength_028": [
-"high",
-"holy",
-"green",
-"quiet"
-],
-"q_strength_035": [
-"inner",
-"whole",
-"new",
-"pure"
-],
-"q_strength_036": [
-"endurance",
-"faith",
-"hope",
-"peace"
-],
-"q_strength_037": [
-"self-control",
-"wisdom",
-"courage",
-"faith"
-],
-"q_strength_041": [
-"settle",
-"bless",
-"keep",
-"guide"
-],
-"q_strength_043": [
-"song",
-"shield",
-"refuge",
-"light"
-],
-"q_strength_044": [
-"perfect",
-"straight",
-"safe",
-"clear"
-],
-"q_strength_048": [
-"face",
-"word",
-"will",
-"way"
-],
-"q_wisdom_001": [
-"reproach",
-"delay",
-"limit",
-"price"
-],
-"q_wisdom_005": [
-"grace",
-"joy",
-"peace",
-"truth"
-],
-"q_wisdom_010": [
-"hypocrisy",
-"pride",
-"anger",
-"fear"
-],
-"q_wisdom_013": [
-"understanding",
-"riches",
-"honor",
-"peace"
-],
-"q_wisdom_014": [
-"rubies",
-"gold",
-"silver",
-"pearls"
-],
-"q_wisdom_017": [
-"counsel",
-"wisdom",
-"reason",
-"others"
-],
-"q_wisdom_022": [
-"silent",
-"still",
-"humble",
-"alone"
-],
-"q_wisdom_023": [
-"knowledge",
-"wealth",
-"honor",
-"praise"
-],
-"q_wisdom_024": [
-"good",
-"peace",
-"rest",
-"joy"
-],
-"q_wisdom_028": [
-"shine",
-"glad",
-"bright",
-"young"
-],
-"q_wisdom_029": [
-"despised",
-"praised",
-"honored",
-"remembered"
-],
-"q_wisdom_034": [
-"justice",
-"mercy",
-"truth",
-"peace"
-],
-"q_wisdom_038": [
-"understanding",
-"faith",
-"wealth",
-"courage"
-],
-"q_wisdom_041": [
-"stronger",
-"greater",
-"higher",
-"better"
-],
-"q_wisdom_047": [
-"will",
-"word",
-"way",
-"love"
-]
+ "q_comfort_006": [
+  "broken",
+  "weary",
+  "humble",
+  "lonely",
+  "God draws near to those with wounded hearts"
+ ],
+ "q_comfort_015": [
+  "delight",
+  "calm",
+  "strengthen",
+  "guard",
+  "God's comforts bring the soul this"
+ ],
+ "q_comfort_016": [
+  "word",
+  "law",
+  "love",
+  "hand",
+  "What God said revives the afflicted"
+ ],
+ "q_comfort_017": [
+  "word",
+  "law",
+  "will",
+  "way",
+  "The psalmist appeals to what God said"
+ ],
+ "q_comfort_020": [
+  "comforted",
+  "blessed",
+  "saved",
+  "loved",
+  "All creation celebrates God's consolation"
+ ],
+ "q_comfort_022": [
+  "peace",
+  "love",
+  "grace",
+  "life",
+  "A covenant of calm and well-being"
+ ],
+ "q_comfort_023": [
+  "humble",
+  "rich",
+  "proud",
+  "wise",
+  "Good news is preached to the lowly"
+ ],
+ "q_comfort_027": [
+  "save",
+  "fight",
+  "judge",
+  "rule",
+  "God as a warrior brings deliverance"
+ ],
+ "q_comfort_041": [
+  "tear",
+  "sorrow",
+  "pain",
+  "fear",
+  "A drop shed in sorrow"
+ ],
+ "q_faith_001": [
+  "seen",
+  "known",
+  "heard",
+  "touched",
+  "Faith relates to the invisible"
+ ],
+ "q_faith_002": [
+  "hearing",
+  "seeing",
+  "reading",
+  "praying",
+  "Faith comes through the ears"
+ ],
+ "q_faith_009": [
+  "faith",
+  "love",
+  "hope",
+  "works",
+  "Without it, pleasing God is impossible"
+ ],
+ "q_faith_011": [
+  "doubting",
+  "fear",
+  "anger",
+  "delay",
+  "The opposite of believing"
+ ],
+ "q_faith_024": [
+  "thanksgiving",
+  "joy",
+  "patience",
+  "prayer",
+  "Gratitude should overflow"
+ ],
+ "q_faith_030": [
+  "ship",
+  "altar",
+  "tower",
+  "tent",
+  "Noah built this vessel"
+ ],
+ "q_faith_034": [
+  "daughter",
+  "son",
+  "servant",
+  "wife",
+  "Pharaoh's female child"
+ ],
+ "q_faith_035": [
+  "swallowed",
+  "drowned",
+  "scattered",
+  "defeated",
+  "The sea engulfed the Egyptians"
+ ],
+ "q_faith_040": [
+  "well",
+  "whole",
+  "free",
+  "clean",
+  "Her faith restored her health"
+ ],
+ "q_faith_041": [
+  "healed",
+  "saved",
+  "blessed",
+  "freed",
+  "The child was cured that hour"
+ ],
+ "q_faith_044": [
+  "strong",
+  "whole",
+  "free",
+  "glad",
+  "Made firm and sound again"
+ ],
+ "q_faith_047": [
+  "darts",
+  "arrows",
+  "swords",
+  "spears",
+  "Satan's weapons are like these projectiles"
+ ],
+ "q_forgiveness_001": [
+  "cleanse",
+  "free",
+  "save",
+  "heal",
+  "God does more than just forgive"
+ ],
+ "q_forgiveness_003": [
+  "Christ",
+  "God",
+  "Father",
+  "Spirit",
+  "Our forgiveness should mirror His"
+ ],
+ "q_forgiveness_010": [
+  "free",
+  "loved",
+  "blessed",
+  "healed",
+  "Release others, and you'll be released"
+ ],
+ "q_forgiveness_023": [
+  "iniquity",
+  "sorrow",
+  "burden",
+  "shame",
+  "Another word for wickedness David didn't hide"
+ ],
+ "q_forgiveness_024": [
+  "mercy",
+  "grace",
+  "rest",
+  "peace",
+  "Asking God for compassion"
+ ],
+ "q_forgiveness_025": [
+  "good",
+  "great",
+  "just",
+  "near",
+  "God's kindly nature"
+ ],
+ "q_forgiveness_027": [
+  "feared",
+  "loved",
+  "praised",
+  "known",
+  "God is held in reverent awe"
+ ],
+ "q_forgiveness_029": [
+  "remember",
+  "count",
+  "see",
+  "keep",
+  "God will not recall our sins"
+ ],
+ "q_forgiveness_033": [
+  "trespasses",
+  "debts",
+  "wrongs",
+  "faults",
+  "What we need forgiven"
+ ],
+ "q_forgiveness_039": [
+  "much",
+  "truly",
+  "well",
+  "deeply",
+  "How greatly she loved"
+ ],
+ "q_forgiveness_046": [
+  "trespasses",
+  "debts",
+  "sins",
+  "faults",
+  "Everything we did wrong"
+ ],
+ "q_forgiveness_048": [
+  "children",
+  "brothers",
+  "friends",
+  "servants",
+  "John's tender name for his readers"
+ ],
+ "q_hope_003": [
+  "seen",
+  "known",
+  "heard",
+  "found",
+  "Already visible, so not hope"
+ ],
+ "q_hope_004": [
+  "anchor",
+  "shield",
+  "rock",
+  "light",
+  "It holds a ship steady"
+ ],
+ "q_hope_008": [
+  "portion",
+  "shepherd",
+  "strength",
+  "refuge",
+  "God is my share and inheritance"
+ ],
+ "q_hope_021": [
+  "save",
+  "help",
+  "bless",
+  "heal",
+  "God will deliver His people"
+ ],
+ "q_hope_023": [
+  "double",
+  "more",
+  "all",
+  "peace",
+  "Two times"
+ ],
+ "q_hope_025": [
+  "patience",
+  "joy",
+  "faith",
+  "fear",
+  "With endurance"
+ ],
+ "q_hope_029": [
+  "calling",
+  "glory",
+  "grace",
+  "power",
+  "God's invitation"
+ ],
+ "q_hope_031": [
+  "heavens",
+  "world",
+  "church",
+  "Spirit",
+  "Where God dwells"
+ ],
+ "q_hope_040": [
+  "confidence",
+  "faith",
+  "love",
+  "joy",
+  "Bold assurance we must hold fast"
+ ],
+ "q_hope_041": [
+  "refuge",
+  "shelter",
+  "safety",
+  "rest",
+  "A safe place we fled to"
+ ],
+ "q_hope_044": [
+  "seen",
+  "known",
+  "heard",
+  "touched",
+  "Faith relates to the invisible"
+ ],
+ "q_hope_045": [
+  "revelation",
+  "coming",
+  "return",
+  "glory",
+  "When Christ appears"
+ ],
+ "q_hope_047": [
+  "answer",
+  "example",
+  "word",
+  "gift",
+  "A reply ready for anyone asking"
+ ],
+ "q_jesus_003": [
+  "resurrection",
+  "truth",
+  "light",
+  "way",
+  "Rising from the dead"
+ ],
+ "q_jesus_036": [
+  "Son",
+  "Spirit",
+  "Word",
+  "Lamb",
+  "God sent this one, born to a woman"
+ ],
+ "q_love_011": [
+  "assembly",
+  "world",
+  "people",
+  "nation",
+  "Another word for the church"
+ ],
+ "q_love_022": [
+  "endures",
+  "forgives",
+  "overcomes",
+  "remains",
+  "Love continues despite difficulties"
+ ],
+ "q_love_028": [
+  "perfection",
+  "peace",
+  "unity",
+  "grace",
+  "Love binds everything into completeness"
+ ],
+ "q_love_032": [
+  "honor",
+  "word",
+  "deed",
+  "truth",
+  "Show others respect first"
+ ],
+ "q_love_033": [
+  "abound",
+  "grow",
+  "shine",
+  "rest",
+  "Love should spill over abundantly"
+ ],
+ "q_love_036": [
+  "perfected",
+  "shown",
+  "known",
+  "given",
+  "God's love reaches its goal in us"
+ ],
+ "q_love_037": [
+  "commandments",
+  "words",
+  "ways",
+  "promises",
+  "Love is demonstrated through following God's instructions"
+ ],
+ "q_love_040": [
+  "provoked",
+  "offended",
+  "troubled",
+  "moved",
+  "Love is not easily irritated"
+ ],
+ "q_love_045": [
+  "hypocrisy",
+  "fear",
+  "pride",
+  "envy",
+  "Love should be without pretense"
+ ],
+ "q_love_046": [
+  "evil",
+  "wrongs",
+  "sins",
+  "faults",
+  "Love keeps no record of wrongs"
+ ],
+ "q_love_048": [
+  "childish",
+  "foolish",
+  "worldly",
+  "youthful",
+  "Growing up means leaving this stage behind"
+ ],
+ "q_prayer_007": [
+  "listens",
+  "answers",
+  "helps",
+  "comes",
+  "God pays attention to our prayers"
+ ],
+ "q_prayer_010": [
+  "groanings",
+  "prayers",
+  "words",
+  "songs",
+  "Deep expressions beyond words"
+ ],
+ "q_prayer_018": [
+  "full",
+  "great",
+  "complete",
+  "pure",
+  "Joy brought to completion"
+ ],
+ "q_prayer_019": [
+  "thanksgiving",
+  "patience",
+  "gladness",
+  "fasting",
+  "Expressing gratitude"
+ ],
+ "q_prayer_020": [
+  "saints",
+  "nations",
+  "churches",
+  "leaders",
+  "Fellow believers"
+ ],
+ "q_prayer_021": [
+  "anger",
+  "fear",
+  "pride",
+  "shame",
+  "Lift holy hands without wrath"
+ ],
+ "q_prayer_023": [
+  "reproach",
+  "delay",
+  "limit",
+  "price",
+  "God doesn't criticize us for asking"
+ ],
+ "q_prayer_028": [
+  "speech",
+  "cry",
+  "plea",
+  "song",
+  "The words the psalmist speaks"
+ ],
+ "q_prayer_029": [
+  "hear",
+  "answer",
+  "see",
+  "know",
+  "God pays attention"
+ ],
+ "q_prayer_031": [
+  "petitions",
+  "praises",
+  "songs",
+  "words",
+  "Humble requests to God"
+ ],
+ "q_prayer_032": [
+  "destitute",
+  "righteous",
+  "faithful",
+  "humble",
+  "The very poor and needy"
+ ],
+ "q_prayer_037": [
+  "righteousness",
+  "wisdom",
+  "strength",
+  "goodness",
+  "Not our own good deeds"
+ ],
+ "q_prayer_038": [
+  "repetitions",
+  "prayers",
+  "offerings",
+  "songs",
+  "Saying the same things again and again"
+ ],
+ "q_prayer_046": [
+  "men",
+  "nations",
+  "kings",
+  "saints",
+  "Everyone"
+ ],
+ "q_prayer_047": [
+  "tears",
+  "joy",
+  "songs",
+  "silence",
+  "What flowed with his strong crying"
+ ],
+ "q_prayer_049": [
+  "commandments",
+  "promises",
+  "words",
+  "laws",
+  "We keep God's orders"
+ ],
+ "q_proverbs_003": [
+  "child",
+  "son",
+  "youth",
+  "servant",
+  "A young one being raised"
+ ],
+ "q_proverbs_005": [
+  "kindness",
+  "wisdom",
+  "mercy",
+  "peace",
+  "Loving loyalty paired with truth"
+ ],
+ "q_proverbs_008": [
+  "Iron",
+  "Steel",
+  "Stone",
+  "Fire",
+  "A metal that sharpens itself"
+ ],
+ "q_proverbs_010": [
+  "watered",
+  "blessed",
+  "rewarded",
+  "filled",
+  "The one who refreshes gets refreshed"
+ ],
+ "q_proverbs_011": [
+  "substance",
+  "heart",
+  "time",
+  "strength",
+  "Your wealth and possessions"
+ ],
+ "q_proverbs_013": [
+  "shame",
+  "sorrow",
+  "ruin",
+  "loss",
+  "This is the opposite of honor"
+ ],
+ "q_proverbs_014": [
+  "glad",
+  "strong",
+  "light",
+  "whole",
+  "A kind word makes the heart cheerful"
+ ],
+ "q_proverbs_021": [
+  "counsel",
+  "word",
+  "hand",
+  "way",
+  "This refers to God's intention or design"
+ ],
+ "q_proverbs_023": [
+  "life",
+  "peace",
+  "wealth",
+  "rest",
+  "The opposite of death"
+ ],
+ "q_proverbs_034": [
+  "discipline",
+  "word",
+  "law",
+  "way",
+  "The LORD's correction and training"
+ ],
+ "q_proverbs_036": [
+  "abomination",
+  "delight",
+  "sorrow",
+  "mystery",
+  "Something God finds detestable"
+ ],
+ "q_proverbs_038": [
+  "trouble",
+  "sorrow",
+  "labor",
+  "burden",
+  "God's blessing adds no sorrow"
+ ],
+ "q_proverbs_039": [
+  "counselors",
+  "soldiers",
+  "leaders",
+  "elders",
+  "These are people who give advice"
+ ],
+ "q_proverbs_040": [
+  "counsel",
+  "wisdom",
+  "reason",
+  "others",
+  "This is guidance or recommendations from others"
+ ],
+ "q_proverbs_046": [
+  "save",
+  "bless",
+  "reward",
+  "guide",
+  "God will rescue you instead"
+ ],
+ "q_psalms_006": [
+  "scoffers",
+  "fools",
+  "liars",
+  "enemies",
+  "These people ridicule others"
+ ],
+ "q_psalms_016": [
+  "handiwork",
+  "beauty",
+  "power",
+  "wisdom",
+  "What God's hands have made"
+ ],
+ "q_psalms_023": [
+  "shield",
+  "rock",
+  "light",
+  "fortress",
+  "Protection held up in battle"
+ ],
+ "q_psalms_026": [
+  "fingers",
+  "hands",
+  "words",
+  "power",
+  "Parts of the hand that made the heavens"
+ ],
+ "q_psalms_029": [
+  "fullness",
+  "beauty",
+  "glory",
+  "riches",
+  "Everything that fills the earth"
+ ],
+ "q_psalms_031": [
+  "established",
+  "guided",
+  "counted",
+  "watched",
+  "Made firm by the LORD"
+ ],
+ "q_psalms_032": [
+  "patiently",
+  "quietly",
+  "eagerly",
+  "faithfully",
+  "How he waited for the LORD"
+ ],
+ "q_salvation_011": [
+  "saved",
+  "judged",
+  "changed",
+  "healed",
+  "This is the purpose of Jesus coming"
+ ],
+ "q_salvation_030": [
+  "intercession",
+  "sacrifice",
+  "atonement",
+  "peace",
+  "This means to pray on behalf of others"
+ ],
+ "q_salvation_031": [
+  "once",
+  "twice",
+  "freely",
+  "fully",
+  "Christ offered just one time"
+ ],
+ "q_salvation_044": [
+  "light",
+  "shield",
+  "refuge",
+  "song",
+  "It drives away darkness"
+ ],
+ "q_salvation_045": [
+  "rests",
+  "waits",
+  "hopes",
+  "trusts",
+  "My soul is still and quiet"
+ ],
+ "q_strength_001": [
+  "strengthens",
+  "guides",
+  "saves",
+  "loves",
+  "Christ gives me power"
+ ],
+ "q_strength_008": [
+  "might",
+  "grace",
+  "love",
+  "name",
+  "God's great power"
+ ],
+ "q_strength_009": [
+  "perfect",
+  "straight",
+  "safe",
+  "clear",
+  "Without flaw or fault"
+ ],
+ "q_strength_023": [
+  "encouraged",
+  "comforted",
+  "filled",
+  "blessed",
+  "Made bold and heartened"
+ ],
+ "q_strength_024": [
+  "song",
+  "shield",
+  "refuge",
+  "light",
+  "Something sung in praise"
+ ],
+ "q_strength_028": [
+  "high",
+  "holy",
+  "green",
+  "quiet",
+  "Places up on the mountains"
+ ],
+ "q_strength_035": [
+  "inner",
+  "whole",
+  "new",
+  "pure",
+  "The hidden part of a person"
+ ],
+ "q_strength_036": [
+  "endurance",
+  "faith",
+  "hope",
+  "peace",
+  "Staying power under hardship"
+ ],
+ "q_strength_037": [
+  "self-control",
+  "wisdom",
+  "courage",
+  "faith",
+  "Mastery over oneself"
+ ],
+ "q_strength_041": [
+  "settle",
+  "bless",
+  "keep",
+  "guide",
+  "Make firm and stable"
+ ],
+ "q_strength_043": [
+  "song",
+  "shield",
+  "refuge",
+  "light",
+  "Something sung in praise"
+ ],
+ "q_strength_044": [
+  "perfect",
+  "straight",
+  "safe",
+  "clear",
+  "Without flaw or fault"
+ ],
+ "q_strength_048": [
+  "face",
+  "word",
+  "will",
+  "way",
+  "Seek God's presence forever"
+ ],
+ "q_wisdom_001": [
+  "reproach",
+  "delay",
+  "limit",
+  "price",
+  "This means criticizing or condemning"
+ ],
+ "q_wisdom_005": [
+  "grace",
+  "joy",
+  "peace",
+  "truth",
+  "God's favor in your heart"
+ ],
+ "q_wisdom_010": [
+  "hypocrisy",
+  "pride",
+  "anger",
+  "fear",
+  "Pretending to be what you're not"
+ ],
+ "q_wisdom_013": [
+  "understanding",
+  "riches",
+  "honor",
+  "peace",
+  "Insight, paired with wisdom"
+ ],
+ "q_wisdom_014": [
+  "rubies",
+  "gold",
+  "silver",
+  "pearls",
+  "Precious red gemstones"
+ ],
+ "q_wisdom_017": [
+  "counsel",
+  "wisdom",
+  "reason",
+  "others",
+  "This is guidance from others"
+ ],
+ "q_wisdom_022": [
+  "silent",
+  "still",
+  "humble",
+  "alone",
+  "Keeping quiet, saying nothing"
+ ],
+ "q_wisdom_023": [
+  "knowledge",
+  "wealth",
+  "honor",
+  "praise",
+  "What the discerning heart gets"
+ ],
+ "q_wisdom_024": [
+  "good",
+  "peace",
+  "rest",
+  "joy",
+  "Something beneficial and favorable"
+ ],
+ "q_wisdom_028": [
+  "shine",
+  "glad",
+  "bright",
+  "young",
+  "Wisdom makes the face glow"
+ ],
+ "q_wisdom_029": [
+  "despised",
+  "praised",
+  "honored",
+  "remembered",
+  "Looked down on and scorned"
+ ],
+ "q_wisdom_034": [
+  "justice",
+  "mercy",
+  "truth",
+  "peace",
+  "Fairness and what is right"
+ ],
+ "q_wisdom_038": [
+  "understanding",
+  "faith",
+  "wealth",
+  "courage",
+  "Insight and discernment"
+ ],
+ "q_wisdom_041": [
+  "stronger",
+  "greater",
+  "higher",
+  "better",
+  "More powerful than men"
+ ],
+ "q_wisdom_047": [
+  "will",
+  "word",
+  "way",
+  "love",
+  "What God desires and intends"
+ ]
 }

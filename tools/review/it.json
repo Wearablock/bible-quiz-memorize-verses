@@ -1,0 +1,2312 @@
+[
+ {
+  "id": "q_comfort_001",
+  "file": "comfort.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Salmo 23:4",
+  "correct": "me",
+  "wrong": [
+   "noi",
+   "loro",
+   "tutti"
+  ],
+  "hint": "La presenza di Dio è personale",
+  "old": "Anche se camminassi nella valle dell'ombra della morte, non temerei alcun male, perché tu sei con me; il tuo bastone e la tua verga mi danno sicurezza.",
+  "new": "Quand’anche camminassi nella valle dell’ombra della morte, io non temerei male alcuno, perché tu sei meco; il tuo bastone e la tua verga son quelli che mi consolano."
+ },
+ {
+  "id": "q_comfort_006",
+  "file": "comfort.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Salmo 34:18",
+  "correct": "spezzato",
+  "wrong": [
+   "giusto",
+   "fedele",
+   "umile"
+  ],
+  "hint": "Dio si avvicina a chi ha il cuore ferito",
+  "old": "Il SIGNORE è vicino a quelli che hanno il cuore spezzato e salva quelli che hanno lo spirito afflitto.",
+  "new": "L’Eterno e vicino a quelli che hanno il cuor rotto, e salva quelli che hanno lo spirito contrito."
+ },
+ {
+  "id": "q_comfort_009",
+  "file": "comfort.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Salmo 46:1",
+  "correct": "difficoltà",
+  "wrong": [
+   "necessità",
+   "angosce",
+   "pericoli"
+  ],
+  "hint": "Quando sorgono difficoltà, Dio è presente",
+  "old": "Dio è per noi un rifugio e una forza, un aiuto sempre pronto nelle difficoltà.",
+  "new": "Dio è per noi un rifugio ed una forza, un aiuto sempre pronto nelle distrette."
+ },
+ {
+  "id": "q_comfort_015",
+  "file": "comfort.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Salmo 94:19",
+  "correct": "gioia",
+  "wrong": [
+   "pace",
+   "riposo",
+   "speranza"
+  ],
+  "hint": "La consolazione di Dio produce questa emozione positiva",
+  "old": "Quando ero turbato da grandi preoccupazioni, il tuo conforto mi ha dato gioia.",
+  "new": "Quando sono stato in grandi pensieri dentro di me, le tue consolazioni han rallegrato l’anima mia."
+ },
+ {
+  "id": "q_comfort_017",
+  "file": "comfort.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Salmo 119:76",
+  "correct": "promessa",
+  "wrong": [
+   "parola",
+   "alleanza",
+   "misericordia"
+  ],
+  "hint": "Il salmista si appella a ciò che Dio ha detto",
+  "old": "Sia la tua bontà la mia consolazione, secondo la promessa data al tuo servo.",
+  "new": "Deh, sia la tua benignità il mio conforto, secondo la tua parola detta al tuo servitore."
+ },
+ {
+  "id": "q_comfort_018",
+  "file": "comfort.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Salmo 147:3",
+  "correct": "ferite",
+  "wrong": [
+   "cuori",
+   "dolori",
+   "sofferenze"
+  ],
+  "hint": "Dio provvede guarigione per le ferite emotive",
+  "old": "Egli guarisce chi ha il cuore spezzato e fascia le loro ferite.",
+  "new": "egli guarisce chi ha il cuor rotto, e fascia le loro piaghe."
+ },
+ {
+  "id": "q_comfort_022",
+  "file": "comfort.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Isaia 54:10",
+  "correct": "amore",
+  "wrong": [
+   "misericordia",
+   "grazia",
+   "promessa"
+  ],
+  "hint": "L'emozione di Dio verso di noi è incrollabile",
+  "old": "Anche se i monti fossero rimossi e i colli fossero scrollati, il mio amore per te non sarà rimosso, né il mio patto di pace sarà scrollato, dice il SIGNORE che ha pietà di te.",
+  "new": "Quand’anche i monti s’allontanassero e i colli fossero rimossi, l’amor mio non s’allontanerà da te, né il mio patto di pace sarà rimosso, dice l’Eterno, che ha pietà di te."
+ },
+ {
+  "id": "q_comfort_026",
+  "file": "comfort.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Naum 1:7",
+  "correct": "angoscia",
+  "wrong": [
+   "bisogno",
+   "afflizione",
+   "pericolo"
+  ],
+  "hint": "Dio è un luogo sicuro quando arrivano le difficoltà",
+  "old": "Il SIGNORE è buono; è un rifugio nel giorno dell'angoscia. Egli conosce quelli che confidano in lui.",
+  "new": "L’Eterno è buono; è una fortezza nel giorno della distretta, ed egli conosce quelli che si rifugiano in lui."
+ },
+ {
+  "id": "q_comfort_030",
+  "file": "comfort.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Giovanni 14:16",
+  "correct": "sempre",
+  "wrong": [
+   "eternamente",
+   "ogni giorno",
+   "tutti i tempi"
+  ],
+  "hint": "La presenza dell'Aiutante non ha fine",
+  "old": "E io pregherò il Padre, ed egli vi darà un altro Consolatore, perché stia con voi per sempre.",
+  "new": "E io pregherò il Padre, ed Egli vi darà un altro Consolatore, perché stia con voi in perpetuo,"
+ },
+ {
+  "id": "q_comfort_042",
+  "file": "comfort.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Apocalisse 21:4",
+  "correct": "lacrima",
+  "wrong": [
+   "dolore",
+   "sofferenza",
+   "tristezza"
+  ],
+  "hint": "Dio rimuove l'evidenza del pianto",
+  "old": "Egli asciugherà ogni lacrima dai loro occhi e non ci sarà più la morte, né cordoglio, né grido, né dolore, perché le cose di prima sono passate.",
+  "new": "e asciugherà ogni lagrima dagli occhi loro e la morte non sarà più; né ci saran più cordoglio, né grido, né dolore, poiché le cose di prima sono passate."
+ },
+ {
+  "id": "q_comfort_044",
+  "file": "comfort.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Giosuè 1:9",
+  "correct": "coraggioso",
+  "wrong": [
+   "fedele",
+   "valoroso",
+   "audace"
+  ],
+  "hint": "Dio comanda forza e questa qualità",
+  "old": "Non te l'ho io comandato? Sii forte e coraggioso. Non temere e non ti smarrire, perché il SIGNORE, il tuo Dio, sarà con te dovunque andrai.",
+  "new": "Non te l’ho io comandato? Sii forte e fatti animo; non ti spaventare e non ti sgomentare, perché l’Eterno, il tuo Dio, sarà teco dovunque andrai”."
+ },
+ {
+  "id": "q_comfort_045",
+  "file": "comfort.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Salmo 9:9",
+  "correct": "angoscia",
+  "wrong": [
+   "bisogno",
+   "pericolo",
+   "afflizione"
+  ],
+  "hint": "Dio protegge durante le stagioni difficili",
+  "old": "Il SIGNORE sarà un rifugio per l'oppresso, un rifugio in tempo di angoscia.",
+  "new": "E l’Eterno sarà un alto ricetto all’oppresso, un alto ricetto in tempi di distretta;"
+ },
+ {
+  "id": "q_comfort_047",
+  "file": "comfort.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Salmo 30:5",
+  "correct": "gioia",
+  "wrong": [
+   "luce",
+   "speranza",
+   "pace"
+  ],
+  "hint": "La gioia arriva dopo che l'oscurità passa",
+  "old": "Poiché la sua ira dura solo un momento, ma la sua benevolenza dura tutta una vita. La sera ci accompagna il pianto; ma la mattina viene la gioia.",
+  "new": "Poiché l’ira sua è sol per un momento, ma la sua benevolenza e per tutta una vita. La sera alberga da noi il pianto; ma la mattina viene il giubilo."
+ },
+ {
+  "id": "q_comfort_048",
+  "file": "comfort.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Salmo 42:5",
+  "correct": "salvatore",
+  "wrong": [
+   "Signore",
+   "rifugio",
+   "Dio"
+  ],
+  "hint": "Il salmista incoraggia l'adorazione futura",
+  "old": "Perché ti abbatti, anima mia? Perché ti agiti in me? Spera in Dio, perché lo celebrerò ancora; egli è il mio salvatore e il mio Dio.",
+  "new": "Perché t’abbatti anima mia? perché ti commuovi in me? Spera in Dio, perch’io lo celebrerò ancora; egli è la mia salvezza e il mio Dio."
+ },
+ {
+  "id": "q_comfort_050",
+  "file": "comfort.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Salmo 121:1-2",
+  "correct": "SIGNORE",
+  "wrong": [
+   "cielo",
+   "Altissimo",
+   "Onnipotente"
+  ],
+  "hint": "Il salmista identifica la fonte dell'aiuto",
+  "old": "Alzo gli occhi verso i monti: da dove mi verrà l'aiuto? Il mio aiuto viene dal SIGNORE, che ha fatto il cielo e la terra.",
+  "new": "Io alzo gli occhi ai monti… Donde mi verrà l’aiuto? Il mio aiuto vien dall’Eterno che ha fatto il cielo e la terra."
+ },
+ {
+  "id": "q_faith_006",
+  "file": "faith.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Matteo 17:20",
+  "correct": "senape",
+  "wrong": [
+   "grano",
+   "pianta",
+   "albero"
+  ],
+  "hint": "Questo è il più piccolo dei semi",
+  "old": "In verità io vi dico: se avete fede quanto un granello di senape, potrete dire a questo monte: \"Spostati da qui a là\", e si sposterà; e nulla vi sarà impossibile.",
+  "new": "E Gesù rispose loro: A cagion della vostra poca fede; perché in verità io vi dico: Se avete fede quanto un granel di senapa, potrete dire a questo monte: Passa di qua là, e passerà; e niente vi sarà impossibile."
+ },
+ {
+  "id": "q_faith_011",
+  "file": "faith.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Giacomo 1:6",
+  "correct": "dubitare",
+  "wrong": [
+   "temere",
+   "preoccuparsi",
+   "esitare"
+  ],
+  "hint": "L'opposto del credere",
+  "old": "Ma la chieda con fede, senza dubitare; perché chi dubita è simile a un'onda del mare, agitata dal vento e spinta qua e là.",
+  "new": "Ma chiegga con fede, senza star punto in dubbio; perché chi dubita è simile a un’onda di mare, agitata dal vento e spinta qua e là."
+ },
+ {
+  "id": "q_faith_019",
+  "file": "faith.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Ebrei 11:3",
+  "correct": "visibili",
+  "wrong": [
+   "esistenti",
+   "conosciute",
+   "create"
+  ],
+  "hint": "L'opposto di invisibile",
+  "old": "Per fede comprendiamo che i mondi sono stati formati dalla parola di Dio; così le cose che si vedono non sono state tratte da cose visibili.",
+  "new": "Per fede intendiamo che i mondi sono stati formati dalla parola di Dio; cosicché le cose che si vedono non sono state tratte da cose apparenti."
+ },
+ {
+  "id": "q_faith_022",
+  "file": "faith.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Ebrei 12:2",
+  "correct": "perfetta",
+  "wrong": [
+   "completa",
+   "forte",
+   "vera"
+  ],
+  "hint": "Gesù completa questo in noi",
+  "old": "Fissando lo sguardo su Gesù, colui che crea la fede e la rende perfetta. Per la gioia che gli era posta davanti egli sopportò la croce, disprezzando l'infamia, e si è seduto alla destra del trono di Dio.",
+  "new": "duce e perfetto esempio di fede, il quale per la gioia che gli era posta dinanzi sopportò la croce sprezzando il vituperio, e s’è posto a sedere alla destra del trono di Dio."
+ },
+ {
+  "id": "q_faith_025",
+  "file": "faith.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "1 Corinzi 16:13",
+  "correct": "forti",
+  "wrong": [
+   "audaci",
+   "coraggiosi",
+   "fedeli"
+  ],
+  "hint": "L'opposto di deboli",
+  "old": "Vegliate, state fermi nella fede, comportatevi da uomini, siate forti.",
+  "new": "Vegliate, state fermi nella fede, portatevi virilmente, fortificatevi."
+ },
+ {
+  "id": "q_faith_033",
+  "file": "faith.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Ebrei 11:17",
+  "correct": "figlio",
+  "wrong": [
+   "bambino",
+   "erede",
+   "amato"
+  ],
+  "hint": "Abraamo era disposto a sacrificare questa persona",
+  "old": "Per fede Abraamo, quando fu messo alla prova, offrì Isacco; egli, che aveva ricevuto le promesse, offrì il suo unigenito figlio.",
+  "new": "Per fede Abramo, quando fu provato, offerse Isacco; ed egli, che avea ricevuto le promesse, offerse il suo unigenito: egli, a cui era stato detto:"
+ },
+ {
+  "id": "q_faith_035",
+  "file": "faith.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Ebrei 11:29",
+  "correct": "inghiottiti",
+  "wrong": [
+   "distrutti",
+   "uccisi",
+   "persi"
+  ],
+  "hint": "Gli Egiziani perirono nell'acqua",
+  "old": "Per fede passarono il Mar Rosso come fosse terra asciutta; mentre gli Egiziani, tentando di fare lo stesso, furono inghiottiti.",
+  "new": "Per fede passarono il Mar Rosso come per l’asciutto; il che tentando fare gli Egizi, furono inabissati."
+ },
+ {
+  "id": "q_faith_039",
+  "file": "faith.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Matteo 8:10",
+  "correct": "grande",
+  "wrong": [
+   "forte",
+   "vera",
+   "profonda"
+  ],
+  "hint": "Gesù fu impressionato da questa qualità",
+  "old": "Udito questo, Gesù ne restò meravigliato, e disse a quelli che lo seguivano: \"Io vi dico in verità che in nessuno, in Israele, ho trovato una fede così grande.\"",
+  "new": "E Gesù, udito questo, ne restò maravigliato, e disse a quelli che lo seguivano: Io vi dico in verità che in nessuno, in Israele, ho trovato cotanta fede."
+ },
+ {
+  "id": "q_faith_041",
+  "file": "faith.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Matteo 15:28",
+  "correct": "desideri",
+  "wrong": [
+   "chiedi",
+   "vuoi",
+   "speri"
+  ],
+  "hint": "Gesù le diede ciò che chiedeva",
+  "old": "Allora Gesù le disse: \"Donna, grande è la tua fede; ti sia fatto come desideri.\" E da quel momento sua figlia fu guarita.",
+  "new": "Allora Gesù le disse: O donna, grande è la tua fede; ti sia fatto come vuoi. E da quell’ora la sua figliuola fu guarita."
+ },
+ {
+  "id": "q_faith_050",
+  "file": "faith.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "1 Pietro 1:9",
+  "correct": "vostre",
+  "wrong": [
+   "nostre",
+   "loro",
+   "tutte"
+  ],
+  "hint": "La fede risulta nella salvezza di questa parte di noi",
+  "old": "Voi ottenete il fine della fede: la salvezza delle anime vostre.",
+  "new": "ottenendo il fine della fede: la salvezza della anime."
+ },
+ {
+  "id": "q_forgiveness_005",
+  "file": "forgiveness.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Marco 11:25",
+  "correct": "perdonatelo",
+  "wrong": [
+   "rilasciatelo",
+   "benedicetelo",
+   "amatelo"
+  ],
+  "hint": "Cosa dobbiamo fare prima della preghiera",
+  "old": "Quando vi mettete a pregare, se avete qualcosa contro qualcuno, perdonatelo, affinché il Padre vostro che è nei cieli vi perdoni le vostre colpe.",
+  "new": "E quando vi mettete a pregare, se avete qualcosa contro a qualcuno, perdonate; affinché il Padre vostro che è nei cieli, vi perdoni i vostri falli."
+ },
+ {
+  "id": "q_forgiveness_006",
+  "file": "forgiveness.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Atti 3:19",
+  "correct": "ristoro",
+  "wrong": [
+   "benedizione",
+   "guarigione",
+   "pace"
+  ],
+  "hint": "Il perdono porta rinnovamento spirituale",
+  "old": "Ravvedetevi dunque e convertitevi, perché i vostri peccati siano cancellati e affinché vengano dalla presenza del Signore dei tempi di ristoro.",
+  "new": "Ravvedetevi dunque e convertitevi, onde i vostri peccati siano cancellati,"
+ },
+ {
+  "id": "q_forgiveness_012",
+  "file": "forgiveness.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Luca 17:3-4",
+  "correct": "ravvede",
+  "wrong": [
+   "scusa",
+   "ritorna",
+   "cambia"
+  ],
+  "hint": "Un allontanarsi dal peccato",
+  "old": "State attenti a voi stessi! Se tuo fratello pecca, riprendilo; e se si ravvede, perdonalo. Se pecca contro di te sette volte al giorno, e sette volte viene da te e ti dice: \"Mi pento\", perdonalo.",
+  "new": "Badate a voi stessi! Se il tuo fratello pecca, riprendilo; e se si pente, perdonagli. E se ha peccato contro te sette volte al giorno, e sette volte torna a te e ti dice: Mi pento, perdonagli."
+ },
+ {
+  "id": "q_forgiveness_016",
+  "file": "forgiveness.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Atti 13:38",
+  "correct": "annunciato",
+  "wrong": [
+   "dato",
+   "offerto",
+   "promesso"
+  ],
+  "hint": "Il messaggio viene proclamato",
+  "old": "Vi sia dunque noto, fratelli, che per mezzo di lui vi è annunciato il perdono dei peccati.",
+  "new": "Siavi dunque noto, fratelli, che per mezzo di lui v’è annunziata la remissione dei peccati;"
+ },
+ {
+  "id": "q_forgiveness_021",
+  "file": "forgiveness.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Giacomo 5:15",
+  "correct": "perdonati",
+  "wrong": [
+   "guariti",
+   "rimossi",
+   "dimenticati"
+  ],
+  "hint": "Il peccato viene affrontato insieme alla malattia",
+  "old": "La preghiera della fede salverà il malato e il Signore lo ristabilirà; se egli ha commesso dei peccati, gli saranno perdonati.",
+  "new": "e la preghiera della fede salverà il malato, e il Signore lo ristabilirà; e s’egli ha commesso dei peccati, gli saranno rimessi."
+ },
+ {
+  "id": "q_forgiveness_023",
+  "file": "forgiveness.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Salmo 32:5",
+  "correct": "colpa",
+  "wrong": [
+   "peso",
+   "fardello",
+   "macchia"
+  ],
+  "hint": "La responsabilità morale per il peccato",
+  "old": "Davanti a te ho riconosciuto il mio peccato, non ho coperto la mia iniquità. Ho detto: \"Confesserò le mie trasgressioni al SIGNORE\", e tu hai perdonato la colpa del mio peccato.",
+  "new": "Io t’ho dichiarato il mio peccato, non ho coperta la mia iniquità. Io ho detto: Confesserò le mie trasgressioni all’Eterno; e tu hai perdonato l’iniquità del mio peccato. Sela."
+ },
+ {
+  "id": "q_forgiveness_024",
+  "file": "forgiveness.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Salmo 51:1",
+  "correct": "compassione",
+  "wrong": [
+   "misericordia",
+   "grazia",
+   "gentilezza"
+  ],
+  "hint": "Il tenero sentimento di Dio verso di noi",
+  "old": "Abbi pietà di me, o Dio, per la tua bontà; nella tua grande compassione cancella i miei misfatti.",
+  "new": "Salmo di Davide, quando il profeta Natan venne a lui, dopo che Davide era stato da Batseba. Abbi pietà di me, o Dio, secondo la tua benignità; secondo la moltitudine delle tue compassioni, cancella i miei misfatti."
+ },
+ {
+  "id": "q_forgiveness_025",
+  "file": "forgiveness.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Salmo 86:5",
+  "correct": "abbondanza",
+  "wrong": [
+   "grazia",
+   "amore",
+   "gentilezza"
+  ],
+  "hint": "Dio è ricco in questa qualità",
+  "old": "Poiché tu, Signore, sei buono, pronto a perdonare e misericordioso in abbondanza verso quelli che t'invocano.",
+  "new": "Poiché tu, o Signore, sei buono, pronto a perdonare, e di gran benignità verso tutti quelli che t’invocano."
+ },
+ {
+  "id": "q_forgiveness_028",
+  "file": "forgiveness.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Proverbi 17:9",
+  "correct": "intimi",
+  "wrong": [
+   "cari",
+   "fedeli",
+   "veri"
+  ],
+  "hint": "Le relazioni sono influenzate",
+  "old": "Chi copre le colpe si procura amore, ma chi rievoca sempre le cose separa gli amici intimi.",
+  "new": "Chi copre i falli si procura amore, ma chi sempre vi torna su, disunisce gli amici migliori."
+ },
+ {
+  "id": "q_forgiveness_033",
+  "file": "forgiveness.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Matteo 6:15",
+  "correct": "peccati",
+  "wrong": [
+   "debiti",
+   "torti",
+   "errori"
+  ],
+  "hint": "Ciò che abbiamo bisogno di essere perdonati",
+  "old": "Ma se voi non perdonate agli uomini, neppure il Padre vostro perdonerà i vostri peccati.",
+  "new": "ma se voi non perdonate agli uomini, neppure il Padre vostro perdonerà i vostri falli."
+ },
+ {
+  "id": "q_forgiveness_034",
+  "file": "forgiveness.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Matteo 9:2",
+  "correct": "perdonati",
+  "wrong": [
+   "rimossi",
+   "purificati",
+   "cancellati"
+  ],
+  "hint": "Gesù dichiarò questo riguardo ai peccati dell'uomo",
+  "old": "Gesù, veduta la loro fede, disse al paralitico: \"Figliolo, i tuoi peccati ti sono perdonati.\"",
+  "new": "Ed ecco gli portarono un paralitico steso sopra un letto. E Gesù, veduta la fede loro, disse al paralitico: Figliuolo, sta’ di buon animo, i tuoi peccati ti sono rimessi."
+ },
+ {
+  "id": "q_forgiveness_037",
+  "file": "forgiveness.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Marco 2:5",
+  "correct": "perdonati",
+  "wrong": [
+   "rimossi",
+   "purificati",
+   "cancellati"
+  ],
+  "hint": "Gesù dichiarò questo prima di guarire",
+  "old": "Gesù, veduta la loro fede, disse al paralitico: \"Figliolo, i tuoi peccati ti sono perdonati.\"",
+  "new": "E Gesù, veduta la loro fede, disse al paralitico: Figliuolo, i tuoi peccati ti sono rimessi."
+ },
+ {
+  "id": "q_forgiveness_038",
+  "file": "forgiveness.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Luca 5:20",
+  "correct": "perdonati",
+  "wrong": [
+   "rimossi",
+   "purificati",
+   "cancellati"
+  ],
+  "hint": "Gesù affrontò il bisogno spirituale dell'uomo",
+  "old": "Veduta la loro fede, Gesù disse: \"Amico, i tuoi peccati ti sono perdonati.\"",
+  "new": "Ed egli, veduta la loro fede, disse: O uomo, i tuoi peccati ti sono rimessi."
+ },
+ {
+  "id": "q_forgiveness_040",
+  "file": "forgiveness.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Luca 7:48",
+  "correct": "perdonati",
+  "wrong": [
+   "rimossi",
+   "purificati",
+   "cancellati"
+  ],
+  "hint": "Gesù dichiarò questo alla donna",
+  "old": "Poi disse alla donna: \"I tuoi peccati sono perdonati.\"",
+  "new": "Poi disse alla donna: I tuoi peccati ti sono rimessi."
+ },
+ {
+  "id": "q_forgiveness_046",
+  "file": "forgiveness.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Colossesi 2:13",
+  "correct": "peccati",
+  "wrong": [
+   "debiti",
+   "torti",
+   "errori"
+  ],
+  "hint": "Tutto ciò che abbiamo fatto di sbagliato",
+  "old": "Voi, che eravate morti nei peccati e nella incirconcisione della vostra carne, voi, dico, Dio ha vivificati con lui, perdonandoci tutti i nostri peccati.",
+  "new": "E voi, che eravate morti ne’ falli e nella incirconcisione della vostra carne, voi, dico, Egli ha vivificati con lui, avendoci perdonato tutti i falli,"
+ },
+ {
+  "id": "q_hope_005",
+  "file": "hope.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "1 Pietro 1:3",
+  "correct": "viva",
+  "wrong": [
+   "eterna",
+   "nuova",
+   "vera"
+  ],
+  "hint": "Questa speranza è vivente",
+  "old": "Benedetto sia il Dio e Padre del nostro Signore Gesù Cristo, che nella sua grande misericordia ci ha fatti rinascere a una speranza viva mediante la risurrezione di Gesù Cristo dai morti.",
+  "new": "Benedetto sia l’Iddio e Padre del Signor nostro Gesù Cristo, il quale nella sua gran misericordia ci ha fatti rinascere, mediante la risurrezione di Gesù Cristo dai morti,"
+ },
+ {
+  "id": "q_hope_006",
+  "file": "hope.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Salmo 42:11",
+  "correct": "salvatore",
+  "wrong": [
+   "Signore",
+   "rifugio",
+   "Dio"
+  ],
+  "hint": "Colui che salva",
+  "old": "Perché ti abbatti, anima mia? Perché ti agiti in me? Spera in Dio, perché lo celebrerò ancora; egli è il mio salvatore e il mio Dio.",
+  "new": "Perché t’abbatti anima mia? perché ti commuovi in me? Spera in Dio, perché lo celebrerò ancora; egli è la mia salvezza e il mio Dio."
+ },
+ {
+  "id": "q_hope_009",
+  "file": "hope.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Salmo 31:24",
+  "correct": "SIGNORE",
+  "wrong": [
+   "Dio",
+   "Salvatore",
+   "Re"
+  ],
+  "hint": "Il nome pattizio di Dio",
+  "old": "Siate forti, il vostro cuore si rinfranchi, voi tutti che sperate nel SIGNORE.",
+  "new": "Siate saldi, e il vostro cuore si fortifichi, o voi tutti che sperate nell’Eterno!"
+ },
+ {
+  "id": "q_hope_016",
+  "file": "hope.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Salmo 71:5",
+  "correct": "giovinezza",
+  "wrong": [
+   "nascita",
+   "infanzia",
+   "origine"
+  ],
+  "hint": "I primi anni di vita",
+  "old": "Tu sei la mia speranza, o Signore, DIO; in te ho confidato fin dalla mia giovinezza.",
+  "new": "Poiché tu sei la mia speranza, o Signore, o Eterno, la mia fiducia fin dalla mia fanciullezza."
+ },
+ {
+  "id": "q_hope_027",
+  "file": "hope.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "1 Corinzi 13:13",
+  "correct": "amore",
+  "wrong": [
+   "fede",
+   "speranza",
+   "grazia"
+  ],
+  "hint": "La virtù suprema",
+  "old": "Ora dunque queste tre cose rimangono: fede, speranza e amore; ma la più grande di esse è l'amore.",
+  "new": "Or dunque queste tre cose durano: fede, speranza, carità; ma la più grande di esse è la carità."
+ },
+ {
+  "id": "q_hope_028",
+  "file": "hope.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Galati 5:5",
+  "correct": "speriamo",
+  "wrong": [
+   "attendiamo",
+   "preghiamo",
+   "desideriamo"
+  ],
+  "hint": "La nostra aspettativa",
+  "old": "Quanto a noi, per lo Spirito, aspettiamo per fede la giustizia che speriamo.",
+  "new": "Poiché, quanto a noi, è in ispirito, per fede, che aspettiamo la speranza della giustizia."
+ },
+ {
+  "id": "q_hope_029",
+  "file": "hope.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Efesini 1:18",
+  "correct": "vocazione",
+  "wrong": [
+   "salvezza",
+   "promessa",
+   "grazia"
+  ],
+  "hint": "L'invito di Dio",
+  "old": "Prego che egli illumini gli occhi del vostro cuore, affinché sappiate qual è la speranza della sua vocazione e quali sono le ricchezze della gloria della sua eredità nei santi.",
+  "new": "ed illumini gli occhi del vostro cuore, affinché sappiate a quale speranza Egli v’abbia chiamati, qual sia la ricchezza della gloria della sua eredità nei santi,"
+ },
+ {
+  "id": "q_hope_038",
+  "file": "hope.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Tito 1:2",
+  "correct": "mente",
+  "wrong": [
+   "cambia",
+   "dimentica",
+   "fallisce"
+  ],
+  "hint": "Dio dice sempre la verità",
+  "old": "Nella speranza della vita eterna, promessa prima di tutti i secoli da Dio, che non mente.",
+  "new": "nella speranza della vita eterna la quale Iddio, che non può mentire, promise avanti i secoli,"
+ },
+ {
+  "id": "q_hope_040",
+  "file": "hope.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Ebrei 3:6",
+  "correct": "vantiamo",
+  "wrong": [
+   "fidiamo",
+   "rallegriamo",
+   "nutriamo"
+  ],
+  "hint": "Ci gloriamo in questa speranza",
+  "old": "Ma Cristo lo è come Figlio, sopra la sua casa; e la sua casa siamo noi se manteniamo ferma sino alla fine la nostra franchezza e la speranza di cui ci vantiamo.",
+  "new": "ma Cristo lo è come Figlio, sopra la sua casa; e la sua casa siamo noi se riteniam ferma sino alla fine la nostra franchezza e il vanto della nostra speranza."
+ },
+ {
+  "id": "q_hope_041",
+  "file": "hope.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Ebrei 6:18",
+  "correct": "àncora",
+  "wrong": [
+   "scudo",
+   "rifugio",
+   "fortezza"
+  ],
+  "hint": "Qualcosa che tiene ferma una nave",
+  "old": "Noi, che siamo fuggiti, abbiamo trovato il nostro incoraggiamento nell'afferrarci alla speranza che ci era posta davanti. Questa speranza la teniamo come un'àncora dell'anima, sicura e ferma.",
+  "new": "affinché, mediante due cose immutabili, nelle quali è impossibile che Dio abbia mentito, troviamo una potente consolazione noi, che abbiam cercato il nostro rifugio nell’afferrar saldamente la speranza che ci era posta dinanzi,"
+ },
+ {
+  "id": "q_hope_049",
+  "file": "hope.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Lamentazioni 3:21-22",
+  "correct": "consumati",
+  "wrong": [
+   "distrutti",
+   "abbandonati",
+   "dimenticati"
+  ],
+  "hint": "Non completamente distrutti",
+  "old": "Questo io richiamo alla mente, e perciò ho speranza: È una grazia del SIGNORE che non siamo stati consumati, perché le sue compassioni non sono esaurite.",
+  "new": "Questo voglio richiamarmi alla mente, per questo voglio sperare: E’ una grazia dell’Eterno che non siamo stati interamente distrutti; poiché le sue compassioni non sono esaurite;"
+ },
+ {
+  "id": "q_jesus_020",
+  "file": "jesus.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Luca 19:10",
+  "correct": "perduto",
+  "wrong": [
+   "mondo",
+   "peccatori",
+   "rotto"
+  ],
+  "hint": "Coloro che si sono smarriti",
+  "old": "Perché il Figlio dell'uomo è venuto per cercare e salvare ciò che era perduto.",
+  "new": "poiché il Figliuol dell’uomo è venuto per cercare e salvare ciò che era perito."
+ },
+ {
+  "id": "q_jesus_036",
+  "file": "jesus.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Galati 4:4-5",
+  "correct": "figli",
+  "wrong": [
+   "gloria",
+   "cielo",
+   "grazia"
+  ],
+  "hint": "Diventare figli di Dio",
+  "old": "Ma quando giunse la pienezza del tempo, Dio mandò suo Figlio, nato da donna, nato sotto la legge, per riscattare quelli che erano sotto la legge, affinché noi ricevessimo l'adozione a figli.",
+  "new": "ma quando giunse la pienezza de’ tempi, Iddio mandò il suo Figliuolo, nato di donna, nato sotto la legge, per riscattare quelli che erano sotto la legge, affinché noi ricevessimo l’adozione di figliuoli."
+ },
+ {
+  "id": "q_jesus_040",
+  "file": "jesus.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "1 Pietro 2:24",
+  "correct": "guariti",
+  "wrong": [
+   "salvati",
+   "perdonati",
+   "liberati"
+  ],
+  "hint": "Resi sani attraverso la sua sofferenza",
+  "old": "Egli ha portato i nostri peccati nel suo corpo, sul legno della croce, affinché, morti al peccato, vivessimo per la giustizia, e dalle sue lividure siete stati guariti.",
+  "new": "egli, che ha portato egli stesso i nostri peccati nel suo corpo, sul legno, affinché, morti al peccato, vivessimo per la giustizia, e mediante le cui lividure siete stati sanati."
+ },
+ {
+  "id": "q_jesus_050",
+  "file": "jesus.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Apocalisse 3:20",
+  "correct": "me",
+  "wrong": [
+   "noi",
+   "loro",
+   "Dio"
+  ],
+  "hint": "Gesù offre comunione",
+  "old": "Ecco, io sto alla porta e busso: se qualcuno ascolta la mia voce e apre la porta, io entrerò da lui e cenerò con lui ed egli con me.",
+  "new": "Ecco, io sto alla porta e picchio: se uno ode la mia voce ed apre la porta, io entrerò da lui e cenerò con lui ed egli meco."
+ },
+ {
+  "id": "q_love_002",
+  "file": "love.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "1 Corinzi 13:4",
+  "correct": "benevolo",
+  "wrong": [
+   "forte",
+   "saggio",
+   "puro"
+  ],
+  "hint": "Questa qualità implica gentilezza e considerazione",
+  "old": "L'amore è paziente, è benevolo; l'amore non invidia; l'amore non si vanta, non si gonfia.",
+  "new": "La carità è paziente, è benigna; la carità non invidia; la carità non si vanta, non si gonfia,"
+ },
+ {
+  "id": "q_love_004",
+  "file": "love.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "1 Corinzi 13:13",
+  "correct": "amore",
+  "wrong": [
+   "fede",
+   "speranza",
+   "pace"
+  ],
+  "hint": "Paolo dichiara questa come la suprema tra le tre",
+  "old": "Ora dunque queste tre cose rimangono: fede, speranza e amore; ma la più grande di esse è l'amore.",
+  "new": "Or dunque queste tre cose durano: fede, speranza, carità; ma la più grande di esse è la carità."
+ },
+ {
+  "id": "q_love_017",
+  "file": "love.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "1 Giovanni 3:1",
+  "correct": "figli",
+  "wrong": [
+   "servi",
+   "amici",
+   "eredi"
+  ],
+  "hint": "Questo descrive la nostra relazione con Dio",
+  "old": "Vedete quale amore ci ha manifestato il Padre, dandoci di essere chiamati figli di Dio!",
+  "new": "Vedete di quale amore ci è stato largo il Padre, dandoci d’esser chiamati figliuoli di Dio! E tali siamo. Per questo non ci conosce il mondo: perché non ha conosciuto lui."
+ },
+ {
+  "id": "q_love_020",
+  "file": "love.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "1 Corinzi 16:14",
+  "correct": "amore",
+  "wrong": [
+   "fede",
+   "pace",
+   "gioia"
+  ],
+  "hint": "Questo dovrebbe motivare tutte le nostre azioni",
+  "old": "Tutto quello che fate, fatelo con amore.",
+  "new": "Tutte le cose vostre sian fatte con carità."
+ },
+ {
+  "id": "q_love_026",
+  "file": "love.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Giovanni 15:12",
+  "correct": "amati",
+  "wrong": [
+   "insegnato",
+   "benedetti",
+   "scelti"
+  ],
+  "hint": "Gesù ha dato l'esempio da seguire",
+  "old": "Questo è il mio comandamento: che vi amiate gli uni gli altri, come io vi ho amati.",
+  "new": "Questo è il mio comandamento: che vi amiate gli uni gli altri, come io ho amato voi."
+ },
+ {
+  "id": "q_love_032",
+  "file": "love.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Romani 12:10",
+  "correct": "reciprocamente",
+  "wrong": [
+   "vicendevolmente",
+   "sempre",
+   "costantemente"
+  ],
+  "hint": "Metti gli altri al primo posto",
+  "old": "Quanto all'amore fraterno, siate pieni di affetto gli uni per gli altri. Quanto all'onore, fate a gara nel rendervelo reciprocamente.",
+  "new": "Quanto all’amor fraterno, siate pieni d’affezione gli uni per gli altri; quanto all’onore, prevenitevi gli uni gli altri;"
+ },
+ {
+  "id": "q_love_034",
+  "file": "love.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "1 Corinzi 13:3",
+  "correct": "vantaggio",
+  "wrong": [
+   "profitto",
+   "beneficio",
+   "guadagno"
+  ],
+  "hint": "Senza amore, anche il sacrificio è inutile",
+  "old": "Se distribuissi tutti i miei beni per nutrire i poveri, e se dessi il mio corpo a essere arso, ma non avessi amore, non ne avrei alcun vantaggio.",
+  "new": "E quando distribuissi tutte le mie facoltà per nutrire i poveri, e quando dessi il mio corpo ad essere arso, se non ho carità, ciò niente mi giova."
+ },
+ {
+  "id": "q_love_040",
+  "file": "love.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "1 Corinzi 13:5",
+  "correct": "irrita",
+  "wrong": [
+   "offende",
+   "ferisce",
+   "provoca"
+  ],
+  "hint": "L'amore mantiene la calma",
+  "old": "L'amore non si comporta in modo sconveniente, non cerca il proprio interesse, non si irrita facilmente, non tiene conto del male ricevuto.",
+  "new": "non si comporta in modo sconveniente, non cerca il proprio interesse, non s’inasprisce, non sospetta il male,"
+ },
+ {
+  "id": "q_love_042",
+  "file": "love.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Proverbi 10:12",
+  "correct": "colpa",
+  "wrong": [
+   "peccato",
+   "difetto",
+   "errore"
+  ],
+  "hint": "L'amore trascura le offese",
+  "old": "L'odio provoca contese, ma l'amore copre ogni colpa.",
+  "new": "L’odio provoca liti, ma l’amore cuopre ogni fallo."
+ },
+ {
+  "id": "q_love_044",
+  "file": "love.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "1 Giovanni 4:9",
+  "correct": "Figlio",
+  "wrong": [
+   "Spirito",
+   "Parola",
+   "Dono"
+  ],
+  "hint": "Dio ha mandato Gesù per dimostrare il suo amore",
+  "old": "In questo si è manifestato per noi l'amore di Dio: che Dio ha mandato il suo unigenito Figlio nel mondo, affinché, per mezzo di lui, vivessimo.",
+  "new": "In questo s’è manifestato per noi l’amor di Dio: che Dio ha mandato il suo unigenito Figliuolo nel mondo, affinché, per mezzo di lui, vivessimo."
+ },
+ {
+  "id": "q_love_046",
+  "file": "love.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "1 Corinzi 13:5",
+  "correct": "ricevuto",
+  "wrong": [
+   "fatto",
+   "commesso",
+   "subito"
+  ],
+  "hint": "L'amore non serba rancore",
+  "old": "L'amore non si comporta in modo sconveniente, non cerca il proprio interesse, non si irrita facilmente, non tiene conto del male ricevuto.",
+  "new": "non si comporta in modo sconveniente, non cerca il proprio interesse, non s’inasprisce, non sospetta il male,"
+ },
+ {
+  "id": "q_love_048",
+  "file": "love.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "1 Corinzi 13:11",
+  "correct": "bambino",
+  "wrong": [
+   "giovane",
+   "immaturo",
+   "fanciullo"
+  ],
+  "hint": "Crescere significa lasciare questa fase",
+  "old": "Quand'ero bambino, parlavo da bambino, pensavo da bambino, ragionavo da bambino; ma quando sono diventato uomo, ho smesso le cose da bambino.",
+  "new": "Quand’ero fanciullo, parlavo da fanciullo, pensavo da fanciullo, ragionavo da fanciullo; ma quando son diventato uomo, ho smesso le cose da fanciullo."
+ },
+ {
+  "id": "q_prayer_006",
+  "file": "prayer.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Giovanni 14:13",
+  "correct": "Figlio",
+  "wrong": [
+   "preghiera",
+   "risposta",
+   "credente"
+  ],
+  "hint": "Gesù si riferisce a se stesso",
+  "old": "Qualunque cosa chiederete nel mio nome, la farò, affinché il Padre sia glorificato nel Figlio.",
+  "new": "e quel che chiederete nel mio nome, lo farò; affinché il Padre sia glorificato nel Figliuolo."
+ },
+ {
+  "id": "q_prayer_021",
+  "file": "prayer.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "1 Timoteo 2:8",
+  "correct": "disputa",
+  "wrong": [
+   "litigio",
+   "conflitto",
+   "dubbio"
+  ],
+  "hint": "Disaccordo o contesa",
+  "old": "Voglio dunque che gli uomini preghino in ogni luogo, alzando mani pure, senza ira e senza disputa.",
+  "new": "Io voglio dunque che gli uomini faccian orazione in ogni luogo, alzando mani pure, senz’ira e senza dispute."
+ },
+ {
+  "id": "q_prayer_027",
+  "file": "prayer.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Salmo 5:3",
+  "correct": "aspetto",
+  "wrong": [
+   "attendo",
+   "spero",
+   "confido"
+  ],
+  "hint": "Con anticipazione",
+  "old": "O SIGNORE, al mattino tu ascolti la mia voce; al mattino ti offro la mia preghiera e aspetto.",
+  "new": "O Eterno, al mattino tu ascolterai la mia voce; al mattino ti offrirò la mia preghiera e aspetterò;"
+ },
+ {
+  "id": "q_prayer_029",
+  "file": "prayer.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Salmo 55:17",
+  "correct": "ode",
+  "wrong": [
+   "risponde",
+   "conosce",
+   "riceve"
+  ],
+  "hint": "Dio presta attenzione",
+  "old": "La sera, la mattina e a mezzogiorno mi lamento e gemo, ed egli ode la mia voce.",
+  "new": "La sera, la mattina e sul mezzodì mi lamenterò e gemerò, ed egli udrà la mia voce."
+ },
+ {
+  "id": "q_prayer_031",
+  "file": "prayer.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Salmo 86:6",
+  "correct": "suppliche",
+  "wrong": [
+   "richieste",
+   "grida",
+   "parole"
+  ],
+  "hint": "Chiedere la compassione di Dio",
+  "old": "Porgi orecchio, SIGNORE, alla mia preghiera; sii attento alla voce delle mie suppliche.",
+  "new": "Porgi l’orecchio, o Eterno, alla mia preghiera, e sii attento alla voce delle mie supplicazioni."
+ },
+ {
+  "id": "q_prayer_037",
+  "file": "prayer.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Daniele 9:18",
+  "correct": "misericordia",
+  "wrong": [
+   "amore",
+   "grazia",
+   "compassione"
+  ],
+  "hint": "La gentilezza di Dio",
+  "old": "O mio Dio, inclina il tuo orecchio e ascolta; apri gli occhi e guarda le nostre desolazioni. Noi infatti non ti supplichiamo fondandoci sulla nostra giustizia, ma sulla tua grande misericordia.",
+  "new": "O mio Dio, inclina il tuo orecchio, ed ascolta; apri gli occhi e guarda le nostre desolazioni, e la città sulla quale è invocato il tuo nome; perché noi umilmente presentiamo le nostre supplicazioni nel tuo cospetto, fondati non sulle nostre opere giuste, ma sulle tue grandi compassioni."
+ },
+ {
+  "id": "q_prayer_047",
+  "file": "prayer.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Ebrei 5:7",
+  "correct": "pietà",
+  "wrong": [
+   "fede",
+   "preghiera",
+   "obbedienza"
+  ],
+  "hint": "Umile sottomissione a Dio",
+  "old": "Nei giorni della sua carne, egli offrì preghiere e suppliche con forti grida e con lacrime a colui che poteva salvarlo dalla morte ed è stato esaudito per la sua pietà.",
+  "new": "Il quale, ne’ giorni della sua carne, avendo con gran grida e con lagrime offerto preghiere e supplicazioni a Colui che lo potea salvar dalla morte, ed avendo ottenuto d’esser liberato dal timore,"
+ },
+ {
+  "id": "q_prayer_048",
+  "file": "prayer.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Giacomo 5:15",
+  "correct": "perdonati",
+  "wrong": [
+   "guariti",
+   "restaurati",
+   "salvati"
+  ],
+  "hint": "I peccati sono condonati",
+  "old": "La preghiera della fede salverà il malato e il Signore lo ristabilirà; se egli ha commesso dei peccati, gli saranno perdonati.",
+  "new": "e la preghiera della fede salverà il malato, e il Signore lo ristabilirà; e s’egli ha commesso dei peccati, gli saranno rimessi."
+ },
+ {
+  "id": "q_prayer_049",
+  "file": "prayer.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "1 Giovanni 3:22",
+  "correct": "gradito",
+  "wrong": [
+   "onorevole",
+   "glorioso",
+   "servito"
+  ],
+  "hint": "Ciò che rende Dio felice",
+  "old": "E qualunque cosa chiediamo la riceviamo da lui, perché osserviamo i suoi comandamenti e facciamo ciò che gli è gradito.",
+  "new": "e qualunque cosa chiediamo la riceviamo da Lui, perché osserviamo i suoi comandamenti e facciam le cose che gli son grate."
+ },
+ {
+  "id": "q_proverbs_003",
+  "file": "proverbs.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Proverbi 22:6",
+  "correct": "ragazzo",
+  "wrong": [
+   "giovane",
+   "discepolo",
+   "credente"
+  ],
+  "hint": "Questo si riferisce ai giovani che vengono educati",
+  "old": "Istruisci il ragazzo sulla via da seguire; e quando sarà vecchio, non se ne allontanerà.",
+  "new": "Inculca al fanciullo la condotta che deve tenere; anche quando sarà vecchio non se e dipartirà."
+ },
+ {
+  "id": "q_proverbs_004",
+  "file": "proverbs.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Proverbi 16:3",
+  "correct": "progetti",
+  "wrong": [
+   "vie",
+   "passi",
+   "opere"
+  ],
+  "hint": "Questa parola si riferisce alle tue intenzioni per il futuro",
+  "old": "Affida al SIGNORE le tue opere, e i tuoi progetti avranno successo.",
+  "new": "Rimetti le cose tue nell’Eterno, e i tuoi disegni avran buona riuscita."
+ },
+ {
+  "id": "q_proverbs_010",
+  "file": "proverbs.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Proverbi 11:25",
+  "correct": "benedetto",
+  "wrong": [
+   "prosperato",
+   "arricchito",
+   "felice"
+  ],
+  "hint": "Questo significa avere successo o stare bene",
+  "old": "Chi è generoso sarà benedetto; chi annaffia sarà egli pure annaffiato.",
+  "new": "L’anima benefica sarà nell’abbondanza, e chi annaffia sarà egli pure annaffiato."
+ },
+ {
+  "id": "q_proverbs_012",
+  "file": "proverbs.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Proverbi 10:12",
+  "correct": "colpa",
+  "wrong": [
+   "peccato",
+   "difetto",
+   "offesa"
+  ],
+  "hint": "Questo si riferisce a errori o offese",
+  "old": "L'odio provoca contese, ma l'amore copre ogni colpa.",
+  "new": "L’odio provoca liti, ma l’amore cuopre ogni fallo."
+ },
+ {
+  "id": "q_proverbs_019",
+  "file": "proverbs.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Proverbi 17:17",
+  "correct": "avversità",
+  "wrong": [
+   "difficoltà",
+   "necessità",
+   "tribolazioni"
+  ],
+  "hint": "Questa parola significa circostanze difficili",
+  "old": "L'amico ama in ogni tempo; è nato per essere un fratello nelle avversità.",
+  "new": "L’amico ama in ogni tempo; è nato per essere un fratello nella distretta."
+ },
+ {
+  "id": "q_proverbs_022",
+  "file": "proverbs.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Proverbi 20:7",
+  "correct": "figli",
+  "wrong": [
+   "famiglie",
+   "discendenti",
+   "eredi"
+  ],
+  "hint": "Questi sono i figli e le figlie",
+  "old": "Il giusto cammina nella sua integrità; beati i suoi figli dopo di lui!",
+  "new": "I figliuoli del giusto, che cammina nella sua integrità, saranno beati dopo di lui."
+ },
+ {
+  "id": "q_proverbs_031",
+  "file": "proverbs.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Proverbi 29:25",
+  "correct": "trappola",
+  "wrong": [
+   "laccio",
+   "peso",
+   "maledizione"
+  ],
+  "hint": "Questo è qualcosa che cattura e intrappola",
+  "old": "La paura degli uomini è una trappola; ma chi confida nel SIGNORE è al sicuro.",
+  "new": "La paura degli uomini costituisce un laccio, ma chi confida nell’Eterno è al sicuro."
+ },
+ {
+  "id": "q_proverbs_032",
+  "file": "proverbs.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Proverbi 30:5",
+  "correct": "pura",
+  "wrong": [
+   "vera",
+   "perfetta",
+   "santa"
+  ],
+  "hint": "Questo significa senza difetti",
+  "old": "Ogni parola di Dio è pura; egli è uno scudo per chi confida in lui.",
+  "new": "Ogni parola di Dio è affinata col fuoco. Egli è uno scudo per chi confida in lui."
+ },
+ {
+  "id": "q_proverbs_035",
+  "file": "proverbs.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Proverbi 4:7",
+  "correct": "saggezza",
+  "wrong": [
+   "conoscenza",
+   "intuizione",
+   "comprensione"
+  ],
+  "hint": "Questo è ciò che il versetto dice di ottenere",
+  "old": "Il principio della saggezza è: acquista la saggezza; e a costo di quanto possiedi, acquista intelligenza.",
+  "new": "Il principio della sapienza è: Acquista la sapienza. Sì, a costo di quanto possiedi, acquista l’intelligenza."
+ },
+ {
+  "id": "q_proverbs_038",
+  "file": "proverbs.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Proverbi 10:22",
+  "correct": "affanno",
+  "wrong": [
+   "lavoro",
+   "fatica",
+   "sforzo"
+  ],
+  "hint": "Questo è un lavoro duro e estenuante",
+  "old": "La benedizione del SIGNORE è quella che arricchisce e non vi si aggiunge nessun affanno.",
+  "new": "Quel che fa ricchi è la benedizione dell’Eterno e il tormento che uno si dà non le aggiunge nulla."
+ },
+ {
+  "id": "q_proverbs_040",
+  "file": "proverbs.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Proverbi 12:15",
+  "correct": "saggio",
+  "wrong": [
+   "prudente",
+   "intelligente",
+   "benedetto"
+  ],
+  "hint": "Questa è guida o raccomandazioni dagli altri",
+  "old": "La via dello stolto è diritta ai suoi occhi, ma chi ascolta i consigli è saggio.",
+  "new": "La via dello stolto è diritta agli occhi suoi, ma chi ascolta i consigli è savio."
+ },
+ {
+  "id": "q_proverbs_042",
+  "file": "proverbs.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Proverbi 15:22",
+  "correct": "consiglio",
+  "wrong": [
+   "guida",
+   "saggezza",
+   "piano"
+  ],
+  "hint": "Questo è un parere o una guida",
+  "old": "I progetti falliscono dove manca il consiglio; ma riescono quando i consiglieri sono molti.",
+  "new": "I disegni falliscono, dove mancano i consigli; ma riescono, dove son molti i consiglieri."
+ },
+ {
+  "id": "q_proverbs_044",
+  "file": "proverbs.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Proverbi 17:22",
+  "correct": "medicina",
+  "wrong": [
+   "guarigione",
+   "terapia",
+   "rimedio"
+  ],
+  "hint": "Questo è qualcosa che guarisce",
+  "old": "Un cuore allegro è una buona medicina; ma uno spirito abbattuto secca le ossa.",
+  "new": "Un cuore allegro è un buon rimedio, ma uno spirito abbattuto secca l’ossa."
+ },
+ {
+  "id": "q_proverbs_045",
+  "file": "proverbs.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Proverbi 19:17",
+  "correct": "SIGNORE",
+  "wrong": [
+   "Dio",
+   "Altissimo",
+   "Onnipotente"
+  ],
+  "hint": "Questo è il nome del patto di Dio",
+  "old": "Chi ha pietà del povero presta al SIGNORE, ed egli lo contraccambierà per la sua buona azione.",
+  "new": "Chi ha pietà del povero presta all’Eterno, che gli contraccambierà l’opera buona."
+ },
+ {
+  "id": "q_proverbs_047",
+  "file": "proverbs.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Proverbi 21:3",
+  "correct": "sacrifici",
+  "wrong": [
+   "offerte",
+   "adorazione",
+   "preghiere"
+  ],
+  "hint": "Questa è un'offerta religiosa",
+  "old": "Praticare la giustizia e l'equità è cosa che il SIGNORE preferisce ai sacrifici.",
+  "new": "Praticare la giustizia e l’equità è cosa che l’Eterno preferisce ai sacrifizi."
+ },
+ {
+  "id": "q_psalms_003",
+  "file": "psalms.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Salmo 46:1",
+  "correct": "difficoltà",
+  "wrong": [
+   "pericoli",
+   "necessità",
+   "angustie"
+  ],
+  "hint": "Questa parola significa problemi o avversità",
+  "old": "Dio è per noi un rifugio e una forza, un aiuto sempre pronto nelle difficoltà.",
+  "new": "Dio è per noi un rifugio ed una forza, un aiuto sempre pronto nelle distrette."
+ },
+ {
+  "id": "q_psalms_008",
+  "file": "psalms.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Salmo 118:24",
+  "correct": "giubiliamo",
+  "wrong": [
+   "gioiamo",
+   "festeggiamo",
+   "ringraziamo"
+  ],
+  "hint": "Questo significa essere felici",
+  "old": "Questo è il giorno che il SIGNORE ha fatto; rallegriamoci e giubiliamo in esso.",
+  "new": "Questo è il giorno che l’Eterno ha fatto; festeggiamo e rallegriamoci in esso."
+ },
+ {
+  "id": "q_psalms_021",
+  "file": "psalms.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Salmo 42:1",
+  "correct": "anela",
+  "wrong": [
+   "brama",
+   "cerca",
+   "desidera"
+  ],
+  "hint": "Questo è ciò che fa un cervo assetato",
+  "old": "Come la cerva desidera i corsi d'acqua, così l'anima mia anela a te, o Dio.",
+  "new": "Come la cerva agogna i rivi dell’acque, così l’anima mia agogna te, o Dio."
+ },
+ {
+  "id": "q_psalms_023",
+  "file": "psalms.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Salmo 84:11",
+  "correct": "rettamente",
+  "wrong": [
+   "giustamente",
+   "fedelmente",
+   "santamente"
+  ],
+  "hint": "Questo significa senza colpa",
+  "old": "Perché Dio, il SIGNORE, è sole e scudo; il SIGNORE concede grazia e gloria. Egli non rifiuta nulla di buono a quelli che camminano rettamente.",
+  "new": "Perché l’Eterno Iddio è sole e scudo; l’Eterno darà grazia e gloria. Egli non ricuserà alcun bene a quelli che camminano nella integrità."
+ },
+ {
+  "id": "q_psalms_026",
+  "file": "psalms.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Salmo 8:3-4",
+  "correct": "ricordi",
+  "wrong": [
+   "conosca",
+   "pensi",
+   "consideri"
+  ],
+  "hint": "Questo significa essere consapevoli o pensare a qualcosa",
+  "old": "Quand'io considero i tuoi cieli, opera delle tue dita, la luna e le stelle che tu hai disposte, che cos'è l'uomo perché tu lo ricordi? E il figlio dell'uomo perché te ne prenda cura?",
+  "new": "Quand’io considero i tuoi cieli, opra delle tue dita, la luna e le stelle che tu hai disposte, che cos’è l’uomo che tu n’abbia memoria? e il figliuol dell’uomo che tu ne prenda cura?"
+ },
+ {
+  "id": "q_psalms_032",
+  "file": "psalms.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Salmo 40:1-2",
+  "correct": "fango",
+  "wrong": [
+   "argilla",
+   "terra",
+   "polvere"
+  ],
+  "hint": "Questo è fango profondo e bagnato",
+  "old": "Ho pazientemente aspettato il SIGNORE, ed egli si è chinato su di me e ha ascoltato il mio grido. Mi ha tratto fuori da una fossa di perdizione, dal fango melmoso; ha fatto posare i miei piedi sulla roccia e ha reso sicuri i miei passi.",
+  "new": "Io ho pazientemente aspettato l’Eterno, ed egli s’è inclinato a me ed ha ascoltato il mio grido. Egli m’ha tratto fuori da una fossa di perdizione, dal pantano fangoso; ha fatto posare i miei piedi sulla roccia, ed ha stabilito i miei passi."
+ },
+ {
+  "id": "q_psalms_033",
+  "file": "psalms.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Salmo 51:17",
+  "correct": "umiliato",
+  "wrong": [
+   "pentito",
+   "addolorato",
+   "contrito"
+  ],
+  "hint": "Questo significa sentirsi dispiaciuti per il male commesso",
+  "old": "Sacrificio gradito a Dio è uno spirito afflitto; tu, Dio, non disprezzi un cuore afflitto e umiliato.",
+  "new": "I sacrifizi di Dio sono lo spirito rotto; o Dio, tu non sprezzi il cuor rotto e contrito."
+ },
+ {
+  "id": "q_psalms_034",
+  "file": "psalms.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Salmo 56:3",
+  "correct": "preso dalla paura",
+  "wrong": [
+   "debole",
+   "turbato",
+   "ansioso"
+  ],
+  "hint": "Questa è un'emozione provata di fronte al pericolo",
+  "old": "Quando sono preso dalla paura, io confido in te.",
+  "new": "Nel giorno in cui temerò, io confiderò in te."
+ },
+ {
+  "id": "q_psalms_038",
+  "file": "psalms.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Salmo 90:12",
+  "correct": "saggio",
+  "wrong": [
+   "comprensivo",
+   "conoscente",
+   "perspicace"
+  ],
+  "hint": "Questa è la qualità dell'essere saggi",
+  "old": "Insegnaci dunque a contare i nostri giorni, per acquistare un cuore saggio.",
+  "new": "Insegnaci dunque a così contare nostri giorni, che acquistiamo un cuor savio."
+ },
+ {
+  "id": "q_psalms_044",
+  "file": "psalms.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Salmo 133:1",
+  "correct": "uniti",
+  "wrong": [
+   "in pace",
+   "in armonia",
+   "in amore"
+  ],
+  "hint": "Questo significa stare insieme o essere uno",
+  "old": "Ecco, quant'è buono e quant'è piacevole che i fratelli vivano insieme uniti!",
+  "new": "Ecco, quant’è buono e quant’è piacevole che fratelli dimorino assieme!"
+ },
+ {
+  "id": "q_psalms_047",
+  "file": "psalms.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Salmo 147:3",
+  "correct": "ferite",
+  "wrong": [
+   "cuori",
+   "dolori",
+   "tristezze"
+  ],
+  "hint": "Queste sono lesioni che necessitano di guarigione",
+  "old": "Egli guarisce chi ha il cuore spezzato e fascia le loro ferite.",
+  "new": "egli guarisce chi ha il cuor rotto, e fascia le loro piaghe."
+ },
+ {
+  "id": "q_psalms_050",
+  "file": "psalms.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Salmo 100:5",
+  "correct": "generazione",
+  "wrong": [
+   "età",
+   "tempo",
+   "eternità"
+  ],
+  "hint": "Questo si riferisce a gruppi successivi di persone nel tempo",
+  "old": "Poiché il SIGNORE è buono; la sua benignità dura in eterno, e la sua fedeltà per ogni generazione.",
+  "new": "Poiché l’Eterno è buono; la sua benignità dura in perpetuo, e la sua fedeltà per ogni età."
+ },
+ {
+  "id": "q_salvation_007",
+  "file": "salvation.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Atti 16:31",
+  "correct": "famiglia",
+  "wrong": [
+   "casa",
+   "discendenza",
+   "gente"
+  ],
+  "hint": "Questo si riferisce alle persone che vivono con te",
+  "old": "Ed essi risposero: \"Credi nel Signore Gesù, e sarai salvato tu e la tua famiglia.\"",
+  "new": "Ed essi risposero: Credi nel Signor Gesù, e sarai salvato tu e la casa tua."
+ },
+ {
+  "id": "q_salvation_009",
+  "file": "salvation.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Giovanni 1:12",
+  "correct": "figli",
+  "wrong": [
+   "servi",
+   "seguaci",
+   "discepoli"
+  ],
+  "hint": "Questo descrive una relazione familiare",
+  "old": "Ma a tutti quelli che l'hanno ricevuto egli ha dato il diritto di diventare figli di Dio, a quelli cioè che credono nel suo nome.",
+  "new": "ma a tutti quelli che l’hanno ricevuto egli ha dato il diritto di diventar figliuoli di Dio; a quelli, cioè, che credono nel suo nome;"
+ },
+ {
+  "id": "q_salvation_014",
+  "file": "salvation.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Giovanni 10:9",
+  "correct": "pascolo",
+  "wrong": [
+   "riposo",
+   "pace",
+   "vita"
+  ],
+  "hint": "Questo è dove pascolano le pecore",
+  "old": "Io sono la porta; se uno entra per me, sarà salvato, entrerà e uscirà, e troverà pascolo.",
+  "new": "Io son la porta; se uno entra per me, sarà salvato, ed entrerà ed uscirà, e troverà pastura."
+ },
+ {
+  "id": "q_salvation_017",
+  "file": "salvation.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Romani 1:16",
+  "correct": "crede",
+  "wrong": [
+   "obbedisce",
+   "si pente",
+   "segue"
+  ],
+  "hint": "Questo significa avere fede",
+  "old": "Infatti non mi vergogno del vangelo, perché è la potenza di Dio per la salvezza di chiunque crede: prima del Giudeo, poi del Greco.",
+  "new": "Poiché io non mi vergogno dell’Evangelo; perché esso è potenza di Dio per la salvezza d’ogni credente; del Giudeo prima e poi del Greco;"
+ },
+ {
+  "id": "q_salvation_029",
+  "file": "salvation.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Ebrei 5:9",
+  "correct": "obbediscono",
+  "wrong": [
+   "seguono",
+   "credono",
+   "si affidano"
+  ],
+  "hint": "Questo significa seguire i comandamenti",
+  "old": "E, reso perfetto, divenne autore di salvezza eterna per tutti quelli che gli obbediscono.",
+  "new": "ed essendo stato reso perfetto, divenne per tutti quelli che gli ubbidiscono,"
+ },
+ {
+  "id": "q_salvation_032",
+  "file": "salvation.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "1 Pietro 1:3-4",
+  "correct": "svanire",
+  "wrong": [
+   "finire",
+   "decadere",
+   "diminuire"
+  ],
+  "hint": "Questo significa perdere colore o scomparire",
+  "old": "Benedetto sia il Dio e Padre del nostro Signore Gesù Cristo, che nella sua grande misericordia ci ha fatti rinascere a una speranza viva mediante la risurrezione di Gesù Cristo dai morti, per un'eredità che non può perire, né guastarsi, né svanire.",
+  "new": "Benedetto sia l’Iddio e Padre del Signor nostro Gesù Cristo, il quale nella sua gran misericordia ci ha fatti rinascere, mediante la risurrezione di Gesù Cristo dai morti, ad una speranza viva in vista di una eredità incorruttibile, immacolata ed immarcescibile, conservata ne’ cieli per voi,"
+ },
+ {
+  "id": "q_salvation_036",
+  "file": "salvation.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "2 Pietro 3:9",
+  "correct": "perisca",
+  "wrong": [
+   "muoia",
+   "soffra",
+   "cada"
+  ],
+  "hint": "Questo significa essere distrutti",
+  "old": "Il Signore non ritarda l'adempimento della sua promessa, come alcuni credono che egli faccia. Invece usa pazienza verso di voi, non volendo che qualcuno perisca, ma che tutti giungano al ravvedimento.",
+  "new": "Il Signore non ritarda l’adempimento della sua promessa, come alcuni reputano che faccia; ma egli è paziente verso voi, non volendo che alcuni periscano, ma che tutti giungano a ravvedersi."
+ },
+ {
+  "id": "q_salvation_039",
+  "file": "salvation.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "1 Giovanni 5:11-12",
+  "correct": "Figlio",
+  "wrong": [
+   "parola",
+   "grazia",
+   "spirito"
+  ],
+  "hint": "Questo si riferisce a Gesù",
+  "old": "E la testimonianza è questa: Dio ci ha dato la vita eterna, e questa vita è nel suo Figlio. Chi ha il Figlio ha la vita; chi non ha il Figlio di Dio non ha la vita.",
+  "new": "E la testimonianza è questa: Iddio ci ha data la vita eterna, e questa vita è nel suo Figliuolo. Chi ha il Figliuolo ha la vita; chi non ha il Figliuolo di Dio, non ha la vita."
+ },
+ {
+  "id": "q_salvation_040",
+  "file": "salvation.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Apocalisse 3:20",
+  "correct": "me",
+  "wrong": [
+   "Dio",
+   "lui",
+   "loro"
+  ],
+  "hint": "Gesù si sta riferendo a se stesso",
+  "old": "Ecco, io sto alla porta e busso; se qualcuno ode la mia voce e apre la porta, io entrerò da lui e cenerò con lui ed egli con me.",
+  "new": "Ecco, io sto alla porta e picchio: se uno ode la mia voce ed apre la porta, io entrerò da lui e cenerò con lui ed egli meco."
+ },
+ {
+  "id": "q_salvation_044",
+  "file": "salvation.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Salmo 27:1",
+  "correct": "rifugio",
+  "wrong": [
+   "forza",
+   "scudo",
+   "sostegno"
+  ],
+  "hint": "Questo è un luogo fortificato di protezione",
+  "old": "Il SIGNORE è la mia luce e la mia salvezza; di chi temerò? Il SIGNORE è il rifugio della mia vita; di chi avrò paura?",
+  "new": "L’Eterno è la mia luce e la mia salvezza; di chi temerò? L’Eterno è il baluardo della mia vita; di chi avrò paura?"
+ },
+ {
+  "id": "q_salvation_045",
+  "file": "salvation.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Salmo 62:1",
+  "correct": "riposo",
+  "wrong": [
+   "pace",
+   "speranza",
+   "gioia"
+  ],
+  "hint": "Questo è uno stato di rilassamento o quiete",
+  "old": "Sì, l'anima mia trova riposo in Dio; da lui viene la mia salvezza.",
+  "new": "L’anima mia s’acqueta in Dio solo; da lui viene la mia salvezza."
+ },
+ {
+  "id": "q_salvation_048",
+  "file": "salvation.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Luca 19:10",
+  "correct": "perduto",
+  "wrong": [
+   "mondo",
+   "peccatori",
+   "deboli"
+  ],
+  "hint": "Questo descrive persone spiritualmente smarrite",
+  "old": "Perché il Figlio dell'uomo è venuto per cercare e salvare ciò che era perduto.",
+  "new": "poiché il Figliuol dell’uomo è venuto per cercare e salvare ciò che era perito."
+ },
+ {
+  "id": "q_strength_003",
+  "file": "strength.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Salmo 46:1",
+  "correct": "difficoltà",
+  "wrong": [
+   "necessità",
+   "pericoli",
+   "angosce"
+  ],
+  "hint": "Questa parola indica momenti di prova",
+  "old": "Dio è per noi un rifugio e una forza, un aiuto sempre pronto nelle difficoltà.",
+  "new": "Dio è per noi un rifugio ed una forza, un aiuto sempre pronto nelle distrette."
+ },
+ {
+  "id": "q_strength_006",
+  "file": "strength.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Salmo 28:7",
+  "correct": "canto",
+  "wrong": [
+   "voce",
+   "anima",
+   "parole"
+  ],
+  "hint": "Questa è un'espressione musicale di lode",
+  "old": "Il SIGNORE è la mia forza e il mio scudo; in lui si è confidato il mio cuore e sono stato soccorso; il mio cuore esulta e io lo celebrerò con il mio canto.",
+  "new": "L’Eterno è la mia forza ed il mio scudo; in lui s’è confidato il mio cuore, e sono stato soccorso; perciò il mio cuore festeggia, ed io lo celebrerò col mio cantico."
+ },
+ {
+  "id": "q_strength_008",
+  "file": "strength.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Efesini 6:10",
+  "correct": "potenza",
+  "wrong": [
+   "grazia",
+   "gloria",
+   "amore"
+  ],
+  "hint": "Questa è la capacità di Dio di agire",
+  "old": "Del resto, fortificatevi nel Signore e nella forza della sua potenza.",
+  "new": "Del rimanente, fortificatevi nel Signore e nella forza della sua possanza."
+ },
+ {
+  "id": "q_strength_009",
+  "file": "strength.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Salmo 18:32",
+  "correct": "sicura",
+  "wrong": [
+   "dritta",
+   "chiara",
+   "pura"
+  ],
+  "hint": "Questo significa protetta o stabile",
+  "old": "Dio è colui che mi riveste di forza e rende sicura la mia via.",
+  "new": "l’Iddio che mi cinge di forza e rende la mia via perfetta?"
+ },
+ {
+  "id": "q_strength_012",
+  "file": "strength.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Giosuè 1:9",
+  "correct": "coraggioso",
+  "wrong": [
+   "valoroso",
+   "fedele",
+   "audace"
+  ],
+  "hint": "Questo significa avere coraggio",
+  "old": "Non ti ho io comandato: \"Sii forte e coraggioso\"? Non temere e non ti sgomentare, perché il SIGNORE, il tuo Dio, sarà con te dovunque andrai.",
+  "new": "Non te l’ho io comandato? Sii forte e fatti animo; non ti spaventare e non ti sgomentare, perché l’Eterno, il tuo Dio, sarà teco dovunque andrai”."
+ },
+ {
+  "id": "q_strength_013",
+  "file": "strength.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "1 Cronache 16:11",
+  "correct": "volto",
+  "wrong": [
+   "presenza",
+   "gloria",
+   "aiuto"
+  ],
+  "hint": "Questo rappresenta la presenza di Dio",
+  "old": "Cercate il SIGNORE e la sua forza, cercate sempre il suo volto.",
+  "new": "Cercate l’Eterno e la sua forza, cercate del continuo la sua faccia!"
+ },
+ {
+  "id": "q_strength_018",
+  "file": "strength.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Salmo 37:39",
+  "correct": "angoscia",
+  "wrong": [
+   "bisogno",
+   "pericolo",
+   "prova"
+  ],
+  "hint": "Questo si riferisce a tempi difficili",
+  "old": "La salvezza dei giusti viene dal SIGNORE; egli è la loro fortezza nel tempo dell'angoscia.",
+  "new": "Ma la salvezza dei giusti procede dall’Eterno; egli è la loro fortezza nel tempo della distretta."
+ },
+ {
+  "id": "q_strength_019",
+  "file": "strength.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Salmo 59:16",
+  "correct": "angoscia",
+  "wrong": [
+   "prova",
+   "difficoltà",
+   "tristezza"
+  ],
+  "hint": "Questo è un momento di grande afflizione",
+  "old": "Ma io canterò la tua potenza e al mattino loderò ad alta voce la tua bontà, perché tu sei stato per me una fortezza, un rifugio nel giorno della mia angoscia.",
+  "new": "Ma io canterò la tua potenza, e al mattino loderò ad alta voce la tua benignità, perché tu sei stato per me un alto ricetto, un rifugio nel giorno della mia distretta."
+ },
+ {
+  "id": "q_strength_021",
+  "file": "strength.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Salmo 84:5",
+  "correct": "Signore",
+  "wrong": [
+   "cielo",
+   "culto",
+   "tempio"
+  ],
+  "hint": "Questo si riferisce alle vie di Dio",
+  "old": "Beati quelli che trovano in te la loro forza e che hanno a cuore le vie del Signore.",
+  "new": "Beati quelli che hanno in te la loro forza, che hanno il cuore alle vie del Santuario!"
+ },
+ {
+  "id": "q_strength_023",
+  "file": "strength.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Salmo 138:3",
+  "correct": "forte",
+  "wrong": [
+   "sicuro",
+   "saldo",
+   "fermo"
+  ],
+  "hint": "Questo significa avere forza",
+  "old": "Nel giorno che t'invocai, tu mi rispondesti; mi rendesti forte e coraggio.",
+  "new": "Nel giorno che ho gridato a te, tu m’hai risposto, m’hai riempito di coraggio, dando forza all’anima mia."
+ },
+ {
+  "id": "q_strength_028",
+  "file": "strength.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Abacuc 3:19",
+  "correct": "alture",
+  "wrong": [
+   "montagne",
+   "colline",
+   "rocce"
+  ],
+  "hint": "Questo si riferisce a luoghi elevati",
+  "old": "Il Signore, DIO, è la mia forza; egli renderà i miei piedi come quelli delle cerve e mi farà camminare sulle mie alture.",
+  "new": "l’Eterno, il Signore, è la mia forza; egli renderà i miei piedi come quelli delle cerve, e mi farà camminare sui miei alti luoghi. Al Capo de Musici. Per strumenti a corda."
+ },
+ {
+  "id": "q_strength_033",
+  "file": "strength.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "1 Corinzi 16:13",
+  "correct": "forti",
+  "wrong": [
+   "coraggiosi",
+   "audaci",
+   "valorosi"
+  ],
+  "hint": "Questa è la capacità di superare le sfide",
+  "old": "Vegliate, state fermi nella fede, comportatevi virilmente, siate forti.",
+  "new": "Vegliate, state fermi nella fede, portatevi virilmente, fortificatevi."
+ },
+ {
+  "id": "q_strength_037",
+  "file": "strength.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "2 Timoteo 1:7",
+  "correct": "autocontrollo",
+  "wrong": [
+   "saggezza",
+   "coraggio",
+   "fede"
+  ],
+  "hint": "Questa è la padronanza di sé",
+  "old": "Dio infatti non ci ha dato uno spirito di timidezza, ma di forza, d'amore e di autocontrollo.",
+  "new": "Poiché Iddio ci ha dato uno spirito non di timidità, ma di forza e d’amore e di correzione."
+ },
+ {
+  "id": "q_strength_039",
+  "file": "strength.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "2 Timoteo 4:17",
+  "correct": "pagani",
+  "wrong": [
+   "popoli",
+   "nazioni",
+   "mondo"
+  ],
+  "hint": "Questo si riferisce ai non ebrei",
+  "old": "Ma il Signore mi ha assistito e mi ha fortificato, affinché per mezzo mio il messaggio fosse proclamato e tutti i pagani lo udissero.",
+  "new": "Ma il Signore è stato meco e m’ha fortificato, affinché il Vangelo fosse per mezzo mio pienamente proclamato e tutti i Gentili l’udissero; e sono stato liberato dalla gola del leone."
+ },
+ {
+  "id": "q_strength_041",
+  "file": "strength.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "1 Pietro 5:10",
+  "correct": "fondamenta",
+  "wrong": [
+   "basi",
+   "rocce",
+   "pietre"
+  ],
+  "hint": "Queste sono le basi su cui si costruisce",
+  "old": "Ora il Dio di ogni grazia, che vi ha chiamati alla sua gloria eterna in Cristo, dopo che avrete sofferto per breve tempo, vi perfezionerà egli stesso, vi renderà fermi, vi fortificherà e vi stabilirà su solide fondamenta.",
+  "new": "Or l’Iddio d’ogni grazia, il quale vi ha chiamati alla sua eterna gloria in Cristo, dopo che avrete sofferto per breve tempo, vi perfezionerà Egli stesso, vi renderà saldi, vi fortificherà."
+ },
+ {
+  "id": "q_strength_044",
+  "file": "strength.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "2 Samuele 22:33",
+  "correct": "sicuro",
+  "wrong": [
+   "diritto",
+   "chiaro",
+   "puro"
+  ],
+  "hint": "Questo significa protetto o stabile",
+  "old": "Dio è colui che mi cinge di forza e rende sicuro il mio cammino.",
+  "new": "Iddio è la mia potente fortezza, e rende la mia via perfetta."
+ },
+ {
+  "id": "q_strength_048",
+  "file": "strength.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Salmo 105:4",
+  "correct": "sempre",
+  "wrong": [
+   "continuamente",
+   "ogni giorno",
+   "per sempre"
+  ],
+  "hint": "Questo significa in ogni momento",
+  "old": "Cercate il SIGNORE e la sua forza, cercate il suo volto sempre.",
+  "new": "Cercate l’Eterno e la sua forza, cercate del continuo la sua faccia!"
+ },
+ {
+  "id": "q_wisdom_005",
+  "file": "wisdom.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Colossesi 3:16",
+  "correct": "gratitudine",
+  "wrong": [
+   "gioia",
+   "lode",
+   "amore"
+  ],
+  "hint": "Questa è la riconoscenza",
+  "old": "La parola di Cristo abiti in voi abbondantemente; istruitevi e ammonitevi gli uni gli altri con ogni saggezza, mediante salmi, inni e cantici spirituali, cantando a Dio con gratitudine nei vostri cuori.",
+  "new": "La parola di Cristo abiti in voi doviziosamente; ammaestrandovi ed ammonendovi gli uni gli altri con ogni sapienza, cantando di cuore a Dio, sotto l’impulso della grazia, salmi, inni, e cantici spirituali."
+ },
+ {
+  "id": "q_wisdom_007",
+  "file": "wisdom.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Proverbi 4:7",
+  "correct": "saggezza",
+  "wrong": [
+   "conoscenza",
+   "discernimento",
+   "comprensione"
+  ],
+  "hint": "Questo è ciò che il versetto dice di ottenere",
+  "old": "Il principio della saggezza è: acquista la saggezza. Sì, a costo di quanto possiedi, acquista l'intelligenza.",
+  "new": "Il principio della sapienza è: Acquista la sapienza. Sì, a costo di quanto possiedi, acquista l’intelligenza."
+ },
+ {
+  "id": "q_wisdom_009",
+  "file": "wisdom.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Salmo 111:10",
+  "correct": "comandamenti",
+  "wrong": [
+   "insegnamenti",
+   "precetti",
+   "statuti"
+  ],
+  "hint": "Queste sono le regole di Dio",
+  "old": "Il timore del SIGNORE è il principio della saggezza; hanno un buon discernimento tutti quelli che mettono in pratica i suoi comandamenti. La sua lode dura in eterno.",
+  "new": "Il timor dell’Eterno è il principio della sapienza; buon senno hanno tutti quelli che mettono in pratica la sua legge. La sua lode dimora in perpetuo."
+ },
+ {
+  "id": "q_wisdom_010",
+  "file": "wisdom.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Giacomo 3:17",
+  "correct": "sincera",
+  "wrong": [
+   "onesta",
+   "veritiera",
+   "genuina"
+  ],
+  "hint": "Questo significa senza ipocrisia",
+  "old": "Ma la saggezza che viene dall'alto è prima di tutto pura; poi pacifica, mite, conciliante, piena di misericordia e di buoni frutti, imparziale e sincera.",
+  "new": "Ma la sapienza che è da alto, prima è pura; poi pacifica, mite, arrendevole, piena di misericordia e di buoni frutti, senza parzialità senza ipocrisia."
+ },
+ {
+  "id": "q_wisdom_013",
+  "file": "wisdom.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Proverbi 4:5",
+  "correct": "allontanare",
+  "wrong": [
+   "scostare",
+   "separare",
+   "distaccare"
+  ],
+  "hint": "Questo significa non abbandonare",
+  "old": "Acquista saggezza, acquista intelligenza; non dimenticare le parole della mia bocca e non te ne allontanare.",
+  "new": "Acquista sapienza, acquista intelligenza; non dimenticare le parole della mia bocca, e non te ne sviare;"
+ },
+ {
+  "id": "q_wisdom_014",
+  "file": "wisdom.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Proverbi 8:11",
+  "correct": "eguagliano",
+  "wrong": [
+   "valgono",
+   "raggiungono",
+   "superano"
+  ],
+  "hint": "Questo significa essere pari a qualcosa",
+  "old": "Poiché la saggezza vale più delle perle, e tutti gli oggetti preziosi non la eguagliano.",
+  "new": "poiché la sapienza val più delle perle, e tutti gli oggetti preziosi non la equivalgono."
+ },
+ {
+  "id": "q_wisdom_015",
+  "file": "wisdom.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Proverbi 10:23",
+  "correct": "saggezza",
+  "wrong": [
+   "conoscenza",
+   "verità",
+   "giustizia"
+  ],
+  "hint": "Questo è ciò in cui l'uomo saggio trova gioia",
+  "old": "Per lo stolto è un divertimento fare il male, ma per l'uomo intelligente lo è coltivare la saggezza.",
+  "new": "Commettere un delitto, per lo stolto, è come uno spasso; tale è la sapienza per l’uomo accorto."
+ },
+ {
+  "id": "q_wisdom_017",
+  "file": "wisdom.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Proverbi 12:15",
+  "correct": "saggio",
+  "wrong": [
+   "prudente",
+   "intelligente",
+   "avveduto"
+  ],
+  "hint": "Questo è chi ha saggezza",
+  "old": "La via dello stolto è diritta ai suoi occhi, ma chi ascolta i consigli è saggio.",
+  "new": "La via dello stolto è diritta agli occhi suoi, ma chi ascolta i consigli è savio."
+ },
+ {
+  "id": "q_wisdom_018",
+  "file": "wisdom.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Proverbi 13:10",
+  "correct": "consiglio",
+  "wrong": [
+   "decisioni",
+   "precauzioni",
+   "tempo"
+  ],
+  "hint": "Questa è la guida o le raccomandazioni",
+  "old": "Dall'orgoglio non viene che contesa, ma la saggezza è con chi prende consiglio.",
+  "new": "Dall’orgoglio non vien che contesa, ma la sapienza è con chi dà retta ai consigli."
+ },
+ {
+  "id": "q_wisdom_027",
+  "file": "wisdom.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Ecclesiaste 7:19",
+  "correct": "potenti",
+  "wrong": [
+   "governanti",
+   "re",
+   "anziani"
+  ],
+  "hint": "Queste sono persone con autorità",
+  "old": "La saggezza rende il saggio più forte di dieci potenti che siano in una città.",
+  "new": "La sapienza dà al savio più forza che non facciano dieci capi in una città."
+ },
+ {
+  "id": "q_wisdom_028",
+  "file": "wisdom.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Ecclesiaste 8:1",
+  "correct": "trasformata",
+  "wrong": [
+   "cambiata",
+   "mutata",
+   "modificata"
+  ],
+  "hint": "Questo significa essere cambiata",
+  "old": "Chi è come il saggio? Chi conosce la spiegazione delle cose? La saggezza di un uomo gli rischiara il volto, e la durezza del suo viso ne è trasformata.",
+  "new": "Chi è come il savio? e chi conosce la spiegazione delle cose? La sapienza d’un uomo gli fa risplendere la faccia, e la durezza del suo volto n’è mutata."
+ },
+ {
+  "id": "q_wisdom_031",
+  "file": "wisdom.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Giobbe 12:12",
+  "correct": "vita",
+  "wrong": [
+   "esperienza",
+   "età",
+   "esistenza"
+  ],
+  "hint": "Questo è il tempo vissuto",
+  "old": "Non è forse la saggezza appannaggio degli anziani, e il discernimento proprio di una lunga vita?",
+  "new": "Nei vecchi si trova la sapienza e lunghezza di giorni da intelligenza."
+ },
+ {
+  "id": "q_wisdom_034",
+  "file": "wisdom.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Salmo 37:30",
+  "correct": "rettitudine",
+  "wrong": [
+   "verità",
+   "giustizia",
+   "bontà"
+  ],
+  "hint": "Questo significa equità e giustizia",
+  "old": "La bocca del giusto esprime saggezza e la sua lingua parla con rettitudine.",
+  "new": "La bocca del giusto proferisce sapienza e la sua lingua pronunzia giustizia."
+ },
+ {
+  "id": "q_wisdom_035",
+  "file": "wisdom.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Salmo 90:12",
+  "correct": "saggio",
+  "wrong": [
+   "prudente",
+   "intelligente",
+   "puro"
+  ],
+  "hint": "Questo è ciò che otteniamo comprendendo la brevità della vita",
+  "old": "Insegnaci dunque a contare i nostri giorni, per acquistare un cuore saggio.",
+  "new": "Insegnaci dunque a così contare nostri giorni, che acquistiamo un cuor savio."
+ },
+ {
+  "id": "q_wisdom_036",
+  "file": "wisdom.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Salmo 119:98",
+  "correct": "me",
+  "wrong": [
+   "loro",
+   "noi",
+   "te"
+  ],
+  "hint": "Questo pronome si riferisce a chi parla",
+  "old": "I tuoi comandamenti mi rendono più saggio dei miei nemici, perché sono sempre con me.",
+  "new": "I tuoi comandamenti mi rendon più savio dei miei nemici; perché sono sempre meco."
+ },
+ {
+  "id": "q_wisdom_037",
+  "file": "wisdom.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Isaia 11:2",
+  "correct": "SIGNORE",
+  "wrong": [
+   "Dio",
+   "Altissimo",
+   "Onnipotente"
+  ],
+  "hint": "Questo è il nome del patto di Dio",
+  "old": "Lo Spirito del SIGNORE riposerà su di lui: Spirito di saggezza e d'intelligenza, Spirito di consiglio e di forza, Spirito di conoscenza e di timore del SIGNORE.",
+  "new": "Lo spirito dell’Eterno riposerà su lui: spirito di sapienza e di intelligenza, spirito di consiglio e di forza, spirito di conoscenza e di timor dell’Eterno."
+ },
+ {
+  "id": "q_wisdom_038",
+  "file": "wisdom.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Daniele 2:21",
+  "correct": "intelligenza",
+  "wrong": [
+   "umiltà",
+   "fede",
+   "giustizia"
+  ],
+  "hint": "Queste sono persone con buon giudizio",
+  "old": "Egli muta i tempi e le stagioni; depone i re e li innalza, dà la saggezza ai saggi e la scienza a quelli che hanno intelligenza.",
+  "new": "Egli muta i tempi e le stagioni; depone i re e li stabilisce, dà la sapienza ai savi, e la scienza a quelli che hanno intelletto."
+ },
+ {
+  "id": "q_wisdom_043",
+  "file": "wisdom.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "1 Corinzi 2:6",
+  "correct": "dominatori",
+  "wrong": [
+   "potenti",
+   "capi",
+   "saggi"
+  ],
+  "hint": "Queste sono persone con autorità",
+  "old": "Tuttavia, a quelli che sono maturi esponiamo una saggezza, però non una saggezza di questo mondo né dei dominatori di questo mondo che stanno per essere annientati.",
+  "new": "Nondimeno fra quelli che son maturi noi esponiamo una sapienza, una sapienza però non di questo secolo né de’ principi di questo secolo che stan per essere annientati,"
+ },
+ {
+  "id": "q_wisdom_046",
+  "file": "wisdom.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Efesini 5:15",
+  "correct": "saggi",
+  "wrong": [
+   "prudenti",
+   "accorti",
+   "intelligenti"
+  ],
+  "hint": "Questo è l'opposto di stolti",
+  "old": "Guardate dunque con cura a come vi comportate; non da stolti, ma da saggi.",
+  "new": "Guardate dunque con diligenza come vi conducete; non da stolti, ma da savi;"
+ },
+ {
+  "id": "q_wisdom_048",
+  "file": "wisdom.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Colossesi 2:3",
+  "correct": "scienza",
+  "wrong": [
+   "intelligenza",
+   "verità",
+   "conoscenza"
+  ],
+  "hint": "Questa è l'informazione e la comprensione",
+  "old": "In lui tutti i tesori della saggezza e della scienza sono nascosti.",
+  "new": "cioè di Cristo, nel quale tutti i tesori della sapienza e della conoscenza sono nascosti."
+ },
+ {
+  "id": "q_wisdom_049",
+  "file": "wisdom.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "Giacomo 3:13",
+  "correct": "saggezza",
+  "wrong": [
+   "fede",
+   "grazia",
+   "umiltà"
+  ],
+  "hint": "Questo è ciò che produce mitezza",
+  "old": "Chi fra voi è saggio e intelligente? Mostri con la buona condotta le sue opere, compiute con la mitezza della saggezza.",
+  "new": "Chi è savio e intelligente fra voi? Mostri con la buona condotta le sue opere in mansuetudine di sapienza."
+ },
+ {
+  "id": "q_wisdom_050",
+  "file": "wisdom.json",
+  "why": "정답 낱말이 새 본문에 없음",
+  "ref": "2 Pietro 3:15",
+  "correct": "saggezza",
+  "wrong": [
+   "conoscenza",
+   "intelligenza",
+   "grazia"
+  ],
+  "hint": "Questo è ciò che Dio ha dato a Paolo per scrivere",
+  "old": "E considerate che la pazienza del nostro Signore è per la vostra salvezza, come anche il nostro caro fratello Paolo vi ha scritto, secondo la saggezza che gli è stata data.",
+  "new": "e ritenete che la pazienza del Signor nostro è per la vostra salvezza, come anche il nostro caro fratello Paolo ve l’ha scritto, secondo la sapienza che gli è stata data;"
+ }
+]

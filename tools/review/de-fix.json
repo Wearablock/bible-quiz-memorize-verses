@@ -1,548 +1,639 @@
 {
-"q_comfort_018": [
-"Schmerzen",
-"Sünden",
-"Wege",
-"Tränen"
-],
-"q_comfort_023": [
-"Elenden",
-"Reichen",
-"Weisen",
-"Starken"
-],
-"q_comfort_027": [
-"Heiland",
-"König",
-"Richter",
-"Hirte"
-],
-"q_comfort_030": [
-"Tröster",
-"Lehrer",
-"Hirten",
-"Freund"
-],
-"q_comfort_035": [
-"reichlich",
-"selten",
-"langsam",
-"kaum"
-],
-"q_comfort_039": [
-"verlassen",
-"vergessen",
-"verstoßen",
-"verdammen"
-],
-"q_comfort_041": [
-"Tränen",
-"Sünden",
-"Sorgen",
-"Schmerzen"
-],
-"q_faith_002": [
-"Predigt",
-"Schrift",
-"Stille",
-"Lehre"
-],
-"q_faith_006": [
-"Senfkorn",
-"Weizenkorn",
-"Sandkorn",
-"Samenkorn"
-],
-"q_faith_013": [
-"Glaubens",
-"Gesetzes",
-"Werkes",
-"Opfers"
-],
-"q_faith_018": [
-"Glaubens",
-"Gesetzes",
-"Werkes",
-"Opfers"
-],
-"q_faith_026": [
-"Glauben",
-"Opfer",
-"Werk",
-"Recht"
-],
-"q_faith_031": [
-"Land",
-"Haus",
-"Volk",
-"Reich"
-],
-"q_faith_033": [
-"Isaak",
-"Ismael",
-"Jakob",
-"Esau"
-],
-"q_faith_034": [
-"Tochter",
-"Schwester",
-"Magd",
-"Frau"
-],
-"q_faith_035": [
-"Rote",
-"Tote",
-"Große",
-"Weite"
-],
-"q_faith_046": [
-"selig",
-"reich",
-"weise",
-"frei"
-],
-"q_forgiveness_002": [
-"freundlich",
-"geduldig",
-"demütig",
-"treu"
-],
-"q_forgiveness_003": [
-"Christus",
-"Gott",
-"Vater",
-"Geist"
-],
-"q_forgiveness_005": [
-"Fehler",
-"Schulden",
-"Wege",
-"Gedanken"
-],
-"q_forgiveness_006": [
-"Buße",
-"Gutes",
-"Frieden",
-"Recht"
-],
-"q_forgiveness_009": [
-"Erbteils",
-"Volkes",
-"Landes",
-"Hauses"
-],
-"q_forgiveness_012": [
-"reut",
-"schmerzt",
-"freut",
-"kränkt"
-],
-"q_forgiveness_023": [
-"Missetat",
-"Schande",
-"Klage",
-"Bürde"
-],
-"q_forgiveness_029": [
-"Übertretungen",
-"Gedanken",
-"Wege",
-"Worte"
-],
-"q_forgiveness_033": [
-"Fehler",
-"Schulden",
-"Wege",
-"Gaben"
-],
-"q_forgiveness_039": [
-"geliebt",
-"gegeben",
-"gebetet",
-"geweint"
-],
-"q_forgiveness_048": [
-"Namen",
-"Blut",
-"Wort",
-"Geist"
-],
-"q_hope_002": [
-"Friedens",
-"Glückes",
-"Segens",
-"Lebens"
-],
-"q_hope_010": [
-"Herz",
-"Haus",
-"Leben",
-"Wort"
-],
-"q_hope_012": [
-"Hoffnung",
-"Freude",
-"Gnade",
-"Ruhe"
-],
-"q_hope_022": [
-"hören",
-"segnen",
-"führen",
-"trösten"
-],
-"q_hope_023": [
-"Zwiefältiges",
-"Gutes",
-"Neues",
-"Großes"
-],
-"q_hope_029": [
-"Berufung",
-"Gnade",
-"Liebe",
-"Wahrheit"
-],
-"q_hope_040": [
-"behalten",
-"bewahren",
-"tragen",
-"halten"
-],
-"q_hope_041": [
-"Trost",
-"Schutz",
-"Lohn",
-"Halt"
-],
-"q_jesus_012": [
-"Ebenbild",
-"Wort",
-"Licht",
-"Kind"
-],
-"q_jesus_028": [
-"Kreuz",
-"Joch",
-"Leid",
-"Los"
-],
-"q_jesus_038": [
-"Kniee",
-"Herzen",
-"Häupter",
-"Hände"
-],
-"q_jesus_042": [
-"Held",
-"Hirte",
-"König",
-"Richter"
-],
-"q_love_012": [
-"schuldig",
-"feind",
-"fremd",
-"gleich"
-],
-"q_love_026": [
-"Gebot",
-"Wort",
-"Werk",
-"Lied"
-],
-"q_love_033": [
-"völlig",
-"groß",
-"stark",
-"rein"
-],
-"q_love_038": [
-"Jünger",
-"Freunde",
-"Brüder",
-"Knechte"
-],
-"q_love_046": [
-"Böse",
-"Gute",
-"Alte",
-"Kleine"
-],
-"q_prayer_002": [
-"Unterlaß",
-"Furcht",
-"Zweifel",
-"Zorn"
-],
-"q_prayer_007": [
-"Willen",
-"Wort",
-"Namen",
-"Weg"
-],
-"q_prayer_016": [
-"allezeit",
-"morgens",
-"selten",
-"heimlich"
-],
-"q_prayer_031": [
-"Flehens",
-"Herzens",
-"Mundes",
-"Volkes"
-],
-"q_prayer_033": [
-"Räuchopfer",
-"Brandopfer",
-"Dankopfer",
-"Morgenopfer"
-],
-"q_proverbs_007": [
-"Schloß",
-"Turm",
-"Berg",
-"Haus"
-],
-"q_proverbs_013": [
-"Schmach",
-"Freude",
-"Ehre",
-"Ruhe"
-],
-"q_proverbs_014": [
-"erfreut",
-"stärkt",
-"heilt",
-"tröstet"
-],
-"q_proverbs_025": [
-"Zucht",
-"Ruhe",
-"Arbeit",
-"Freude"
-],
-"q_proverbs_035": [
-"Klugheit",
-"Ehre",
-"Reichtum",
-"Macht"
-],
-"q_proverbs_036": [
-"Greuel",
-"Freude",
-"Rätsel",
-"Segen"
-],
-"q_psalms_010": [
-"freundlich",
-"mächtig",
-"heilig",
-"gerecht"
-],
-"q_psalms_027": [
-"Freude",
-"Ruhe",
-"Ehre",
-"Gnade"
-],
-"q_psalms_029": [
-"Erde",
-"Welt",
-"Himmel",
-"Stadt"
-],
-"q_psalms_032": [
-"Schlamm",
-"Staub",
-"Sand",
-"Kot"
-],
-"q_psalms_047": [
-"Schmerzen",
-"Sünden",
-"Wege",
-"Tränen"
-],
-"q_salvation_020": [
-"Verdammliches",
-"Böses",
-"Fremdes",
-"Schweres"
-],
-"q_strength_009": [
-"Kraft",
-"Macht",
-"Gnade",
-"Weisheit"
-],
-"q_strength_012": [
-"getrost",
-"stille",
-"fromm",
-"weise"
-],
-"q_strength_013": [
-"Angesicht",
-"Wort",
-"Recht",
-"Reich"
-],
-"q_strength_027": [
-"Zuflucht",
-"Freude",
-"Hoffnung",
-"Burg"
-],
-"q_strength_036": [
-"Geduld",
-"Weisheit",
-"Hoffnung",
-"Treue"
-],
-"q_strength_037": [
-"Zucht",
-"Weisheit",
-"Hoffnung",
-"Ehre"
-],
-"q_strength_048": [
-"Antlitz",
-"Wort",
-"Recht",
-"Reich"
-],
-"q_strength_049": [
-"Hort",
-"Hirte",
-"König",
-"Retter"
-],
-"q_strength_050": [
-"stark",
-"reich",
-"alt",
-"fromm"
-],
-"q_wisdom_001": [
-"einfältig",
-"reichlich",
-"heimlich",
-"selten"
-],
-"q_wisdom_002": [
-"Ruchlosen",
-"Weisen",
-"Frommen",
-"Alten"
-],
-"q_wisdom_005": [
-"Herzen",
-"Hause",
-"Leben",
-"Munde"
-],
-"q_wisdom_009": [
-"Klugheit",
-"Freude",
-"Ehre",
-"Gabe"
-],
-"q_wisdom_012": [
-"klug",
-"reich",
-"stark",
-"alt"
-],
-"q_wisdom_014": [
-"Perlen",
-"Gold",
-"Silber",
-"Kronen"
-],
-"q_wisdom_015": [
-"Narr",
-"Weiser",
-"Fürst",
-"Knecht"
-],
-"q_wisdom_018": [
-"Hader",
-"Freude",
-"Friede",
-"Ruhe"
-],
-"q_wisdom_019": [
-"Weiber",
-"Männer",
-"Kinder",
-"Knechte"
-],
-"q_wisdom_020": [
-"Ehren",
-"Freude",
-"Reichtum",
-"Macht"
-],
-"q_wisdom_022": [
-"weise",
-"reich",
-"stark",
-"fromm"
-],
-"q_wisdom_023": [
-"Herz",
-"Ohr",
-"Auge",
-"Wort"
-],
-"q_wisdom_028": [
-"Angesicht",
-"Herz",
-"Wort",
-"Haus"
-],
-"q_wisdom_030": [
-"Fleiß",
-"Glück",
-"Zufall",
-"Reichtum"
-],
-"q_wisdom_033": [
-"weise",
-"reich",
-"froh",
-"stark"
-],
-"q_wisdom_039": [
-"Felsen",
-"Sand",
-"Berg",
-"Hügel"
-],
-"q_wisdom_043": [
-"Vollkommenen",
-"Weisen",
-"Frommen",
-"Alten"
-],
-"q_wisdom_044": [
-"Torheit",
-"Gnade",
-"Ehre",
-"Kraft"
-],
-"q_wisdom_046": [
-"vorsichtig",
-"fröhlich",
-"schnell",
-"heimlich"
-],
-"q_wisdom_047": [
-"Erkenntnis",
-"Freude",
-"Hoffnung",
-"Gnade"
-]
+ "q_comfort_018": [
+  "Schmerzen",
+  "Sünden",
+  "Wege",
+  "Tränen",
+  "Das Leid, das Gott verbindet"
+ ],
+ "q_comfort_023": [
+  "Elenden",
+  "Reichen",
+  "Weisen",
+  "Starken",
+  "Gute Nachricht kommt zu den Bedürftigen"
+ ],
+ "q_comfort_027": [
+  "Heiland",
+  "König",
+  "Richter",
+  "Hirte",
+  "Gott als starker Retter"
+ ],
+ "q_comfort_030": [
+  "Tröster",
+  "Lehrer",
+  "Hirten",
+  "Freund",
+  "Der Helfer, den der Vater sendet"
+ ],
+ "q_comfort_035": [
+  "reichlich",
+  "selten",
+  "langsam",
+  "kaum",
+  "In großem Maß getröstet"
+ ],
+ "q_comfort_039": [
+  "verlassen",
+  "vergessen",
+  "verstoßen",
+  "verdammen",
+  "Gott lässt uns nie im Stich"
+ ],
+ "q_comfort_041": [
+  "Tränen",
+  "Sünden",
+  "Sorgen",
+  "Schmerzen",
+  "Was Gott von den Augen abwischt"
+ ],
+ "q_faith_002": [
+  "Predigt",
+  "Schrift",
+  "Stille",
+  "Lehre",
+  "Die verkündigte Botschaft"
+ ],
+ "q_faith_006": [
+  "Senfkorn",
+  "Weizenkorn",
+  "Sandkorn",
+  "Samenkorn",
+  "Dies ist das kleinste der Samenkörner"
+ ],
+ "q_faith_013": [
+  "Glaubens",
+  "Gesetzes",
+  "Werkes",
+  "Opfers",
+  "Davon lebt der Gerechte"
+ ],
+ "q_faith_018": [
+  "Glaubens",
+  "Gesetzes",
+  "Werkes",
+  "Opfers",
+  "Davon lebt der Gerechte"
+ ],
+ "q_faith_026": [
+  "Glauben",
+  "Opfer",
+  "Werk",
+  "Recht",
+  "Vertrauen auf Christus"
+ ],
+ "q_faith_031": [
+  "Land",
+  "Haus",
+  "Volk",
+  "Reich",
+  "Das Erbe, wohin Abraham zog"
+ ],
+ "q_faith_033": [
+  "Isaak",
+  "Ismael",
+  "Jakob",
+  "Esau",
+  "Abraham war bereit, diese Person zu opfern"
+ ],
+ "q_faith_034": [
+  "Tochter",
+  "Schwester",
+  "Magd",
+  "Frau",
+  "Pharaos weibliches Kind"
+ ],
+ "q_faith_035": [
+  "Rote",
+  "Tote",
+  "Große",
+  "Weite",
+  "Farbe des Meeres, das sie durchquerten"
+ ],
+ "q_faith_046": [
+  "selig",
+  "reich",
+  "weise",
+  "frei",
+  "Ewig gerettet sein"
+ ],
+ "q_forgiveness_002": [
+  "freundlich",
+  "geduldig",
+  "demütig",
+  "treu",
+  "Gütig zueinander sein"
+ ],
+ "q_forgiveness_003": [
+  "Christus",
+  "Gott",
+  "Vater",
+  "Geist",
+  "Unsere Vergebung sollte seine widerspiegeln"
+ ],
+ "q_forgiveness_005": [
+  "Fehler",
+  "Schulden",
+  "Wege",
+  "Gedanken",
+  "Unsere Verfehlungen gegen Gott"
+ ],
+ "q_forgiveness_006": [
+  "Buße",
+  "Gutes",
+  "Frieden",
+  "Recht",
+  "Umkehr von der Sünde"
+ ],
+ "q_forgiveness_009": [
+  "Erbteils",
+  "Volkes",
+  "Landes",
+  "Hauses",
+  "Der treue Teil von Gottes Volk"
+ ],
+ "q_forgiveness_012": [
+  "reut",
+  "schmerzt",
+  "freut",
+  "kränkt",
+  "Eine Abkehr von der Sünde"
+ ],
+ "q_forgiveness_023": [
+  "Missetat",
+  "Schande",
+  "Klage",
+  "Bürde",
+  "Ein anderes Wort für Schuld"
+ ],
+ "q_forgiveness_029": [
+  "Übertretungen",
+  "Gedanken",
+  "Wege",
+  "Worte",
+  "Was Gott um seinetwillen tilgt"
+ ],
+ "q_forgiveness_033": [
+  "Fehler",
+  "Schulden",
+  "Wege",
+  "Gaben",
+  "Was wir vergeben brauchen"
+ ],
+ "q_forgiveness_039": [
+  "geliebt",
+  "gegeben",
+  "gebetet",
+  "geweint",
+  "Was sie viel getan hat"
+ ],
+ "q_forgiveness_048": [
+  "Namen",
+  "Blut",
+  "Wort",
+  "Geist",
+  "Vergebung kommt dadurch"
+ ],
+ "q_hope_002": [
+  "Friedens",
+  "Glückes",
+  "Segens",
+  "Lebens",
+  "Gottes Gedanken bringen diese Ruhe"
+ ],
+ "q_hope_010": [
+  "Herz",
+  "Haus",
+  "Leben",
+  "Wort",
+  "Das Zentrum unseres Wesens"
+ ],
+ "q_hope_012": [
+  "Hoffnung",
+  "Freude",
+  "Gnade",
+  "Ruhe",
+  "Die selige Erwartung"
+ ],
+ "q_hope_022": [
+  "hören",
+  "segnen",
+  "führen",
+  "trösten",
+  "Gott antwortet auf Gebet"
+ ],
+ "q_hope_023": [
+  "Zwiefältiges",
+  "Gutes",
+  "Neues",
+  "Großes",
+  "Doppelt"
+ ],
+ "q_hope_029": [
+  "Berufung",
+  "Gnade",
+  "Liebe",
+  "Wahrheit",
+  "Gottes Einladung"
+ ],
+ "q_hope_040": [
+  "behalten",
+  "bewahren",
+  "tragen",
+  "halten",
+  "Nicht loslassen"
+ ],
+ "q_hope_041": [
+  "Trost",
+  "Schutz",
+  "Lohn",
+  "Halt",
+  "Starke Ermutigung für Flüchtende"
+ ],
+ "q_jesus_012": [
+  "Ebenbild",
+  "Wort",
+  "Licht",
+  "Kind",
+  "Das sichtbare Abbild Gottes"
+ ],
+ "q_jesus_028": [
+  "Kreuz",
+  "Joch",
+  "Leid",
+  "Los",
+  "Was Jesus erduldete"
+ ],
+ "q_jesus_038": [
+  "Kniee",
+  "Herzen",
+  "Häupter",
+  "Hände",
+  "Körperteil, das sich in Anbetung beugt"
+ ],
+ "q_jesus_042": [
+  "Held",
+  "Hirte",
+  "König",
+  "Richter",
+  "Ein starker Kämpfer"
+ ],
+ "q_love_012": [
+  "schuldig",
+  "feind",
+  "fremd",
+  "gleich",
+  "Diese Schuld kann nie vollständig bezahlt werden"
+ ],
+ "q_love_026": [
+  "Gebot",
+  "Wort",
+  "Werk",
+  "Lied",
+  "Jesu Anweisung an uns"
+ ],
+ "q_love_033": [
+  "völlig",
+  "groß",
+  "stark",
+  "rein",
+  "Ganz und vollkommen"
+ ],
+ "q_love_038": [
+  "Jünger",
+  "Freunde",
+  "Brüder",
+  "Knechte",
+  "Christi Nachfolger"
+ ],
+ "q_love_046": [
+  "Böse",
+  "Gute",
+  "Alte",
+  "Kleine",
+  "Die Liebe trägt nichts nach"
+ ],
+ "q_prayer_002": [
+  "Unterlaß",
+  "Furcht",
+  "Zweifel",
+  "Zorn",
+  "Kontinuierliches Gebet"
+ ],
+ "q_prayer_007": [
+  "Willen",
+  "Wort",
+  "Namen",
+  "Weg",
+  "Was Gott möchte"
+ ],
+ "q_prayer_016": [
+  "allezeit",
+  "morgens",
+  "selten",
+  "heimlich",
+  "Zu jeder Zeit"
+ ],
+ "q_prayer_031": [
+  "Flehens",
+  "Herzens",
+  "Mundes",
+  "Volkes",
+  "Um Gottes Erbarmen bitten"
+ ],
+ "q_prayer_033": [
+  "Räuchopfer",
+  "Brandopfer",
+  "Dankopfer",
+  "Morgenopfer",
+  "Duftender Rauch vor Gott"
+ ],
+ "q_proverbs_007": [
+  "Schloß",
+  "Turm",
+  "Berg",
+  "Haus",
+  "Dies ist ein befestigtes Bauwerk zur Verteidigung"
+ ],
+ "q_proverbs_013": [
+  "Schmach",
+  "Freude",
+  "Ehre",
+  "Ruhe",
+  "Das ist das Gegenteil von Ehre"
+ ],
+ "q_proverbs_014": [
+  "erfreut",
+  "stärkt",
+  "heilt",
+  "tröstet",
+  "Ein gutes Wort macht froh"
+ ],
+ "q_proverbs_025": [
+  "Zucht",
+  "Ruhe",
+  "Arbeit",
+  "Freude",
+  "Strenge Unterweisung und Erziehung"
+ ],
+ "q_proverbs_035": [
+  "Klugheit",
+  "Ehre",
+  "Reichtum",
+  "Macht",
+  "Vernunft und Einsicht"
+ ],
+ "q_proverbs_036": [
+  "Greuel",
+  "Freude",
+  "Rätsel",
+  "Segen",
+  "Was Gott verabscheut"
+ ],
+ "q_psalms_010": [
+  "freundlich",
+  "mächtig",
+  "heilig",
+  "gerecht",
+  "Wie gütig der HERR ist"
+ ],
+ "q_psalms_027": [
+  "Freude",
+  "Ruhe",
+  "Ehre",
+  "Gnade",
+  "Große Fröhlichkeit vor Gott"
+ ],
+ "q_psalms_029": [
+  "Erde",
+  "Welt",
+  "Himmel",
+  "Stadt",
+  "Unser Planet"
+ ],
+ "q_psalms_032": [
+  "Schlamm",
+  "Staub",
+  "Sand",
+  "Kot",
+  "Tiefer, nasser Morast"
+ ],
+ "q_psalms_047": [
+  "Schmerzen",
+  "Sünden",
+  "Wege",
+  "Tränen",
+  "Das Leid, das Gott verbindet"
+ ],
+ "q_salvation_020": [
+  "Verdammliches",
+  "Böses",
+  "Fremdes",
+  "Schweres",
+  "Nichts, was verurteilt"
+ ],
+ "q_strength_009": [
+  "Kraft",
+  "Macht",
+  "Gnade",
+  "Weisheit",
+  "Womit Gott mich rüstet"
+ ],
+ "q_strength_012": [
+  "getrost",
+  "stille",
+  "fromm",
+  "weise",
+  "Mutig und zuversichtlich"
+ ],
+ "q_strength_013": [
+  "Angesicht",
+  "Wort",
+  "Recht",
+  "Reich",
+  "Dies repräsentiert Gottes Gegenwart"
+ ],
+ "q_strength_027": [
+  "Zuflucht",
+  "Freude",
+  "Hoffnung",
+  "Burg",
+  "Ein sicherer Ort in Not"
+ ],
+ "q_strength_036": [
+  "Geduld",
+  "Weisheit",
+  "Hoffnung",
+  "Treue",
+  "Dies ist die Fähigkeit, ruhig zu warten"
+ ],
+ "q_strength_037": [
+  "Zucht",
+  "Weisheit",
+  "Hoffnung",
+  "Ehre",
+  "Dies ist Selbstbeherrschung"
+ ],
+ "q_strength_048": [
+  "Antlitz",
+  "Wort",
+  "Recht",
+  "Reich",
+  "Gottes Gegenwart suchen"
+ ],
+ "q_strength_049": [
+  "Hort",
+  "Hirte",
+  "König",
+  "Retter",
+  "Ein fester Schutzfels"
+ ],
+ "q_strength_050": [
+  "stark",
+  "reich",
+  "alt",
+  "fromm",
+  "Voller Kraft"
+ ],
+ "q_wisdom_001": [
+  "einfältig",
+  "reichlich",
+  "heimlich",
+  "selten",
+  "Ohne Hintergedanken, schlicht"
+ ],
+ "q_wisdom_002": [
+  "Ruchlosen",
+  "Weisen",
+  "Frommen",
+  "Alten",
+  "Gottlose Menschen"
+ ],
+ "q_wisdom_005": [
+  "Herzen",
+  "Hause",
+  "Leben",
+  "Munde",
+  "Im Inneren singen"
+ ],
+ "q_wisdom_009": [
+  "Klugheit",
+  "Freude",
+  "Ehre",
+  "Gabe",
+  "Verstand und Einsicht"
+ ],
+ "q_wisdom_012": [
+  "klug",
+  "reich",
+  "stark",
+  "alt",
+  "Verständig und einsichtig"
+ ],
+ "q_wisdom_014": [
+  "Perlen",
+  "Gold",
+  "Silber",
+  "Kronen",
+  "Kostbare Schätze aus dem Meer"
+ ],
+ "q_wisdom_015": [
+  "Narr",
+  "Weiser",
+  "Fürst",
+  "Knecht",
+  "Ein törichter Mensch"
+ ],
+ "q_wisdom_018": [
+  "Hader",
+  "Freude",
+  "Friede",
+  "Ruhe",
+  "Streit unter den Stolzen"
+ ],
+ "q_wisdom_019": [
+  "Weiber",
+  "Männer",
+  "Kinder",
+  "Knechte",
+  "Frauen, die das Haus bauen"
+ ],
+ "q_wisdom_020": [
+  "Ehren",
+  "Freude",
+  "Reichtum",
+  "Macht",
+  "Ansehen und Würde"
+ ],
+ "q_wisdom_022": [
+  "weise",
+  "reich",
+  "stark",
+  "fromm",
+  "Für klug gehalten"
+ ],
+ "q_wisdom_023": [
+  "Herz",
+  "Ohr",
+  "Auge",
+  "Wort",
+  "Das verständige Innere"
+ ],
+ "q_wisdom_028": [
+  "Angesicht",
+  "Herz",
+  "Wort",
+  "Haus",
+  "Was die Weisheit erleuchtet"
+ ],
+ "q_wisdom_030": [
+  "Fleiß",
+  "Glück",
+  "Zufall",
+  "Reichtum",
+  "Eifrige, harte Arbeit"
+ ],
+ "q_wisdom_033": [
+  "weise",
+  "reich",
+  "froh",
+  "stark",
+  "Gottes Gesetz macht Unverständige so"
+ ],
+ "q_wisdom_039": [
+  "Felsen",
+  "Sand",
+  "Berg",
+  "Hügel",
+  "Dies ist ein festes Fundament"
+ ],
+ "q_wisdom_043": [
+  "Vollkommenen",
+  "Weisen",
+  "Frommen",
+  "Alten",
+  "Die geistlich Reifen"
+ ],
+ "q_wisdom_044": [
+  "Torheit",
+  "Gnade",
+  "Ehre",
+  "Kraft",
+  "Dummheit in Gottes Augen"
+ ],
+ "q_wisdom_046": [
+  "vorsichtig",
+  "fröhlich",
+  "schnell",
+  "heimlich",
+  "Achtsam und umsichtig wandeln"
+ ],
+ "q_wisdom_047": [
+  "Erkenntnis",
+  "Freude",
+  "Hoffnung",
+  "Gnade",
+  "Wissen um Gottes Willen"
+ ]
 }

@@ -1,452 +1,702 @@
 {
   "q_faith_001": {
-    "question": "Điền vào chỗ trống: 'Đức tin là sự xác quyết về những điều chúng ta hy vọng và bằng chứng về những điều chúng ta không _____.'",
+    "question": "Điền vào chỗ trống: 'Vả, đức tin là sự biết chắc vững vàng của những điều mình đang trông mong là bằng cớ của những điều mình chẳng xem _____.'",
     "correct": "thấy",
-    "wrong": ["biết", "có", "hiểu"],
+    "wrong": [
+      "biết",
+      "có",
+      "hiểu"
+    ],
     "hint": "Đức tin liên quan đến điều vô hình",
     "explanation": "Tác giả Hê-bơ-rơ định nghĩa đức tin là sự chắc chắn về những điều chúng ta không thể nhìn thấy bằng mắt thường.",
-    "full_verse": "Đức tin là sự xác quyết về những điều chúng ta hy vọng và bằng chứng về những điều chúng ta không thấy.",
-    "verse_ref": "Hê-bơ-rơ 11:1"
+    "full_verse": "Vả, đức tin là sự biết chắc vững vàng của những điều mình đang trông mong là bằng cớ của những điều mình chẳng xem thấy.",
+    "verse_ref": "Hê-bơ-rơ 11:1",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_faith_002": {
-    "question": "Điền vào chỗ trống: 'Như vậy, đức tin đến từ việc nghe, và nghe bởi lời của _____.'",
+    "question": "Điền vào chỗ trống: 'Như vậy, đức tin đến bởi sự người ta nghe, mà người ta nghe, là khi lời của _____ được rao giảng.'",
     "correct": "Đấng Christ",
-    "wrong": ["Đức Chúa Trời", "sự cứu rỗi", "chân lý"],
+    "wrong": [
+      "Đức Chúa Trời",
+      "sự cứu rỗi",
+      "chân lý"
+    ],
     "hint": "Đức tin đến từ việc nghe về người này",
     "explanation": "Phao-lô dạy rằng đức tin được tạo ra bởi việc nghe sứ điệp về Đấng Christ.",
-    "full_verse": "Như vậy, đức tin đến từ việc nghe, và nghe bởi lời của Đấng Christ.",
-    "verse_ref": "Rô-ma 10:17"
+    "full_verse": "Như vậy, đức tin đến bởi sự người ta nghe, mà người ta nghe, là khi lời của Đấng Christ được rao giảng.",
+    "verse_ref": "Rô-ma 10:17",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_faith_003": {
-    "question": "Điền vào chỗ trống: 'Vì nhờ ân điển, bởi đức tin mà anh chị em được cứu—điều này không phải từ anh chị em, đó là _____ của Đức Chúa Trời.'",
-    "correct": "món quà",
-    "wrong": ["công việc", "kế hoạch", "ý muốn"],
-    "hint": "Sự cứu rỗi được ban cho cách nhưng không",
+    "question": "Điền vào chỗ trống: 'Vả, ấy là nhờ ân điển, bởi đức tin, mà anh em được cứu, điều đó không phải đến từ anh em, bèn là sự _____ của Đức Chúa Trời.'",
+    "correct": "ban cho",
+    "wrong": [
+      "phán xét",
+      "tạo dựng",
+      "sắp đặt"
+    ],
+    "hint": "Sự cứu rỗi là món quà nhưng không",
     "explanation": "Phao-lô nhấn mạnh rằng sự cứu rỗi qua đức tin là món quà từ Đức Chúa Trời, không phải điều chúng ta kiếm được.",
-    "full_verse": "Vì nhờ ân điển, bởi đức tin mà anh chị em được cứu—điều này không phải từ anh chị em, đó là món quà của Đức Chúa Trời.",
-    "verse_ref": "Ê-phê-sô 2:8"
+    "full_verse": "Vả, ấy là nhờ ân điển, bởi đức tin, mà anh em được cứu, điều đó không phải đến từ anh em, bèn là sự ban cho của Đức Chúa Trời.",
+    "verse_ref": "Ê-phê-sô 2:8",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_faith_004": {
-    "question": "Điền vào chỗ trống: 'Cũng vậy, đức tin không có hành động thì tự nó đã _____.'",
+    "question": "Điền vào chỗ trống: 'Về đức tin, cũng một lẽ ấy; nếu đức tin không sanh ra việc làm, thì tự mình nó _____.'",
     "correct": "chết",
-    "wrong": ["yếu", "trống rỗng", "vô dụng"],
+    "wrong": [
+      "yếu",
+      "trống rỗng",
+      "vô dụng"
+    ],
     "hint": "Đức tin không có việc làm thì không có sự sống",
     "explanation": "Gia-cơ dạy rằng đức tin thật sẽ tự nhiên sinh ra việc lành như bằng chứng.",
-    "full_verse": "Cũng vậy, đức tin không có hành động thì tự nó đã chết.",
-    "verse_ref": "Gia-cơ 2:17"
+    "full_verse": "Về đức tin, cũng một lẽ ấy; nếu đức tin không sanh ra việc làm, thì tự mình nó chết.",
+    "verse_ref": "Gia-cơ 2:17",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_faith_005": {
-    "question": "Điền vào chỗ trống: 'Hãy có đức tin nơi _____,' Đức Chúa Giê-xu đáp.",
+    "question": "Điền vào chỗ trống: 'Hãy có đức tin đến _____.'",
     "correct": "Đức Chúa Trời",
-    "wrong": ["Ta", "chính mình", "sự cầu nguyện"],
+    "wrong": [
+      "Ta",
+      "chính mình",
+      "sự cầu nguyện"
+    ],
     "hint": "Chúa Giê-xu hướng đức tin đến Cha",
     "explanation": "Chúa Giê-xu hướng dẫn các môn đồ đặt niềm tin hoàn toàn vào Đức Chúa Trời.",
-    "full_verse": "Hãy có đức tin nơi Đức Chúa Trời, Đức Chúa Giê-xu đáp.",
-    "verse_ref": "Mác 11:22"
+    "full_verse": "Đức Chúa Jêsus cất tiếng phán rằng: Hãy có đức tin đến Đức Chúa Trời.",
+    "verse_ref": "Mác 11:22",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_faith_006": {
-    "question": "Điền vào chỗ trống: 'Thật, Ta nói với các ngươi, nếu các ngươi có đức tin nhỏ như hạt _____, các ngươi có thể bảo núi này: \"Hãy dời từ đây qua đó,\" và nó sẽ dời.'",
+    "question": "Điền vào chỗ trống: 'vì ta nói thật cùng các ngươi, nếu các ngươi có đức tin bằng một hột _____, sẽ khiến núi nầy rằng:'",
     "correct": "cải",
-    "wrong": ["lúa", "cây", "gạo"],
+    "wrong": [
+      "lúa",
+      "cây",
+      "gạo"
+    ],
     "hint": "Đây là loại hạt nhỏ nhất",
     "explanation": "Chúa Giê-xu dạy rằng ngay cả một lượng nhỏ đức tin thật cũng có thể thành tựu những điều vĩ đại.",
-    "full_verse": "Thật, Ta nói với các ngươi, nếu các ngươi có đức tin nhỏ như hạt cải, các ngươi có thể bảo núi này: 'Hãy dời từ đây qua đó,' và nó sẽ dời. Không có gì là không thể đối với các ngươi.",
-    "verse_ref": "Ma-thi-ơ 17:20"
+    "full_verse": "Ngài đáp rằng: Ấy là tại các ngươi ít đức tin: vì ta nói thật cùng các ngươi, nếu các ngươi có đức tin bằng một hột cải, sẽ khiến núi nầy rằng: Hãy dời đây qua đó, thì nó liền dời qua, và không có sự gì mà các ngươi chẳng làm được.",
+    "verse_ref": "Ma-thi-ơ 17:20",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_faith_007": {
-    "question": "Điền vào chỗ trống: 'Vì chúng ta sống bởi đức tin, không phải bởi _____.'",
+    "question": "Điền vào chỗ trống: 'vì chúng ta bước đi bởi đức tin, chớ chẳng phải bởi _____.'",
     "correct": "mắt thấy",
-    "wrong": ["việc làm", "luật pháp", "cảm xúc"],
+    "wrong": [
+      "việc làm",
+      "luật pháp",
+      "cảm xúc"
+    ],
     "hint": "Điều ngược lại với việc nhìn thấy",
     "explanation": "Phao-lô đối chiếu đức tin với việc nhìn thấy bằng mắt, nhấn mạnh rằng tín hữu tin vào điều vô hình.",
-    "full_verse": "Vì chúng ta sống bởi đức tin, không phải bởi mắt thấy.",
-    "verse_ref": "2 Cô-rinh-tô 5:7"
+    "full_verse": "vì chúng ta bước đi bởi đức tin, chớ chẳng phải bởi mắt thấy.",
+    "verse_ref": "2 Cô-rinh-tô 5:7",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_faith_008": {
-    "question": "Điền vào chỗ trống: 'Tôi đã bị đóng đinh với Đấng Christ, và tôi không còn sống nữa, nhưng Đấng Christ sống trong _____.'",
+    "question": "Điền vào chỗ trống: 'nay tôi còn sống trong xác thịt, ấy là tôi sống trong đức tin của Con Đức Chúa Trời, là Đấng đã yêu tôi, và đã phó chính mình Ngài vì _____.'",
     "correct": "tôi",
-    "wrong": ["chúng tôi", "họ", "mọi người"],
+    "wrong": [
+      "chúng tôi",
+      "họ",
+      "mọi người"
+    ],
     "hint": "Phao-lô nói về kinh nghiệm cá nhân của mình",
     "explanation": "Phao-lô mô tả sự biến đổi của việc sống bởi đức tin trong Đấng Christ, Đấng hiện đang sống trong ông.",
-    "full_verse": "Tôi đã bị đóng đinh với Đấng Christ, và tôi không còn sống nữa, nhưng Đấng Christ sống trong tôi. Đời sống tôi bây giờ sống trong thân xác, tôi sống bởi đức tin nơi Con Đức Chúa Trời, Đấng đã yêu tôi và phó chính mình vì tôi.",
-    "verse_ref": "Ga-la-ti 2:20"
+    "full_verse": "Tôi đã bị đóng đinh vào thập tự giá với Đấng Christ, mà tôi sống, không phải là tôi sống nữa, nhưng Đấng Christ sống trong tôi; nay tôi còn sống trong xác thịt, ấy là tôi sống trong đức tin của Con Đức Chúa Trời, là Đấng đã yêu tôi, và đã phó chính mình Ngài vì tôi.",
+    "verse_ref": "Ga-la-ti 2:20",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_faith_009": {
-    "question": "Điền vào chỗ trống: 'Không có đức tin thì không thể _____ Đức Chúa Trời.'",
-    "correct": "đẹp lòng",
-    "wrong": ["biết", "yêu", "phục vụ"],
-    "hint": "Đức tin là yêu cầu để làm hài lòng Đức Chúa Trời",
+    "question": "Điền vào chỗ trống: 'Vả, không có đức tin, thì chẳng hề có thế nào ở cho _____ Ngài;'",
+    "correct": "đẹp ý",
+    "wrong": [
+      "biết",
+      "thấy",
+      "gặp"
+    ],
+    "hint": "Đức tin cần để làm hài lòng Ngài",
     "explanation": "Tác giả Hê-bơ-rơ tuyên bố rằng đức tin hoàn toàn cần thiết để làm đẹp lòng Đức Chúa Trời.",
-    "full_verse": "Không có đức tin thì không thể đẹp lòng Đức Chúa Trời, vì ai đến gần Ngài phải tin rằng Ngài hiện hữu và Ngài thưởng cho những ai hết lòng tìm kiếm Ngài.",
-    "verse_ref": "Hê-bơ-rơ 11:6"
+    "full_verse": "Vả, không có đức tin, thì chẳng hề có thế nào ở cho đẹp ý Ngài; vì kẻ đến gần Đức Chúa Trời phải tin rằng có Đức Chúa Trời, và Ngài là Đấng hay thưởng cho kẻ tìm kiếm Ngài.",
+    "verse_ref": "Hê-bơ-rơ 11:6",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_faith_010": {
-    "question": "Điền vào chỗ trống: 'Vì trong Tin Lành, sự công chính của Đức Chúa Trời được bày tỏ—sự công chính bởi đức tin từ đầu đến cuối, như có chép: \"Người công chính sẽ sống bởi _____.\"'",
+    "question": "Điền vào chỗ trống: 'vì trong Tin Lành nầy có bày tỏ sự công bình của Đức Chúa Trời, bởi đức tin mà được, lại dẫn đến đức tin nữa, như có chép rằng: Người công bình sẽ sống bởi _____.'",
     "correct": "đức tin",
-    "wrong": ["ân điển", "tình yêu", "luật pháp"],
+    "wrong": [
+      "ân điển",
+      "tình yêu",
+      "luật pháp"
+    ],
     "hint": "Người công chính sống bởi điều này",
     "explanation": "Phao-lô trích Ha-ba-cúc để cho thấy sự công chính luôn luôn qua đức tin.",
-    "full_verse": "Vì trong Tin Lành, sự công chính của Đức Chúa Trời được bày tỏ—sự công chính bởi đức tin từ đầu đến cuối, như có chép: 'Người công chính sẽ sống bởi đức tin.'",
-    "verse_ref": "Rô-ma 1:17"
+    "full_verse": "vì trong Tin Lành nầy có bày tỏ sự công bình của Đức Chúa Trời, bởi đức tin mà được, lại dẫn đến đức tin nữa, như có chép rằng: Người công bình sẽ sống bởi đức tin.",
+    "verse_ref": "Rô-ma 1:17",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_faith_011": {
-    "question": "Điền vào chỗ trống: 'Nhưng khi cầu xin, phải tin và không _____, vì người nghi ngờ giống như sóng biển.'",
+    "question": "Điền vào chỗ trống: 'Nhưng phải lấy đức tin mà cầu xin, chớ _____; vì kẻ hay nghi ngờ giống như sóng biển, bị gió động và đưa đi đây đi đó.'",
     "correct": "nghi ngờ",
-    "wrong": ["sợ", "lo lắng", "do dự"],
+    "wrong": [
+      "sợ",
+      "lo lắng",
+      "do dự"
+    ],
     "hint": "Điều ngược lại với việc tin",
     "explanation": "Gia-cơ dạy rằng lời cầu nguyện phải được dâng lên trong đức tin mà không dao động.",
-    "full_verse": "Nhưng khi cầu xin, phải tin và không nghi ngờ, vì người nghi ngờ giống như sóng biển, bị gió đưa đẩy.",
-    "verse_ref": "Gia-cơ 1:6"
+    "full_verse": "Nhưng phải lấy đức tin mà cầu xin, chớ nghi ngờ; vì kẻ hay nghi ngờ giống như sóng biển, bị gió động và đưa đi đây đi đó.",
+    "verse_ref": "Gia-cơ 1:6",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_faith_012": {
-    "question": "Điền vào chỗ trống: 'Những điều này xảy ra để đức tin của anh chị em—quý hơn _____, dù bị lửa thử nghiệm và hư nát—có thể đem lại sự ca ngợi.'",
+    "question": "Điền vào chỗ trống: 'hầu cho sự thử thách đức tin anh em quí hơn _____ hay hư nát, dầu đã bị thử lửa, sanh ra ngợi khen, tôn trọng, vinh hiển cho anh em khi Đức Chúa Jêsus Christ hiện ra.'",
     "correct": "vàng",
-    "wrong": ["bạc", "châu báu", "của cải"],
+    "wrong": [
+      "bạc",
+      "châu báu",
+      "của cải"
+    ],
     "hint": "Một kim loại quý",
     "explanation": "Phi-e-rơ so sánh đức tin được thử nghiệm với vàng được luyện, cho thấy giá trị vượt trội của đức tin.",
-    "full_verse": "Những điều này xảy ra để đức tin của anh chị em—quý hơn vàng, dù bị lửa thử nghiệm và hư nát—có thể đem lại sự ca ngợi, vinh hiển và tôn trọng khi Đức Chúa Giê-xu Christ được tỏ ra.",
-    "verse_ref": "1 Phi-e-rơ 1:7"
+    "full_verse": "hầu cho sự thử thách đức tin anh em quí hơn vàng hay hư nát, dầu đã bị thử lửa, sanh ra ngợi khen, tôn trọng, vinh hiển cho anh em khi Đức Chúa Jêsus Christ hiện ra.",
+    "verse_ref": "1 Phi-e-rơ 1:7",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_faith_013": {
-    "question": "Điền vào chỗ trống: 'Và \"Nhưng người công chính của Ta sẽ sống bởi đức tin. Và nếu người ấy thối _____, Ta không vui lòng về người.\"'",
+    "question": "Điền vào chỗ trống: 'Người công bình của ta sẽ cậy đức tin mà sống, Nhưng nếu _____ đi thì linh hồn ta chẳng lấy làm đẹp chút nào.'",
     "correct": "lui",
-    "wrong": ["đi", "xuống", "qua"],
+    "wrong": [
+      "đi",
+      "xuống",
+      "qua"
+    ],
     "hint": "Rút lui hoặc rút lại",
     "explanation": "Tác giả trích Ha-ba-cúc, cảnh báo chống lại việc quay lưng khỏi đức tin.",
-    "full_verse": "Và 'Nhưng người công chính của Ta sẽ sống bởi đức tin. Và nếu người ấy thối lui, Ta không vui lòng về người.'",
-    "verse_ref": "Hê-bơ-rơ 10:38"
+    "full_verse": "Người công bình của ta sẽ cậy đức tin mà sống, Nhưng nếu lui đi thì linh hồn ta chẳng lấy làm đẹp chút nào.",
+    "verse_ref": "Hê-bơ-rơ 10:38",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_faith_014": {
-    "question": "Điền vào chỗ trống: 'Ông không dao động vì vô tín đối với lời hứa của Đức Chúa Trời, nhưng được mạnh mẽ trong đức tin và dâng _____ cho Đức Chúa Trời.'",
-    "correct": "vinh hiển",
-    "wrong": ["cảm tạ", "ca ngợi", "tôn vinh"],
-    "hint": "Đức tin của Áp-ra-ham tôn vinh Đức Chúa Trời",
+    "question": "Điền vào chỗ trống: 'Người chẳng có lưỡng lự hoặc hồ nghi về lời hứa Đức Chúa Trời, nhưng càng mạnh mẽ trong đức tin, và _____ Đức Chúa Trời,'",
+    "correct": "ngợi khen",
+    "wrong": [
+      "cảm tạ",
+      "tôn vinh",
+      "thờ phượng"
+    ],
+    "hint": "Áp-ra-ham càng mạnh đức tin càng làm điều này",
     "explanation": "Phao-lô mô tả đức tin không dao động của Áp-ra-ham vào lời hứa của Đức Chúa Trời dù hoàn cảnh không thể.",
-    "full_verse": "Ông không dao động vì vô tín đối với lời hứa của Đức Chúa Trời, nhưng được mạnh mẽ trong đức tin và dâng vinh hiển cho Đức Chúa Trời.",
-    "verse_ref": "Rô-ma 4:20"
+    "full_verse": "Người chẳng có lưỡng lự hoặc hồ nghi về lời hứa Đức Chúa Trời, nhưng càng mạnh mẽ trong đức tin, và ngợi khen Đức Chúa Trời,",
+    "verse_ref": "Rô-ma 4:20",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_faith_015": {
-    "question": "Điền vào chỗ trống: '\"Nếu ngươi có thể?\" Đức Chúa Giê-xu nói. \"Mọi sự đều _____ cho người tin.\"'",
-    "correct": "có thể",
-    "wrong": ["được ban", "được làm", "đạt được"],
-    "hint": "Không có gì nằm ngoài tầm với của đức tin",
+    "question": "Điền vào chỗ trống: 'Đức Chúa Jêsus đáp rằng: Sao ngươi nói: Nếu thầy làm được? Kẻ nào _____ thì mọi việc đều được cả.'",
+    "correct": "tin",
+    "wrong": [
+      "xin",
+      "thấy",
+      "chờ"
+    ],
+    "hint": "Điều kiện để mọi việc đều được",
     "explanation": "Chúa Giê-xu thách thức sự nghi ngờ của người cha bằng cách tuyên bố mọi sự đều có thể qua đức tin.",
-    "full_verse": "'Nếu ngươi có thể?' Đức Chúa Giê-xu nói. 'Mọi sự đều có thể cho người tin.'",
-    "verse_ref": "Mác 9:23"
+    "full_verse": "Đức Chúa Jêsus đáp rằng: Sao ngươi nói: Nếu thầy làm được? Kẻ nào tin thì mọi việc đều được cả.",
+    "verse_ref": "Mác 9:23",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_faith_016": {
-    "question": "Điền vào chỗ trống: 'Đức Chúa Giê-xu đáp: \"Thật, Ta nói với các ngươi, nếu các ngươi có đức tin và không nghi ngờ, không những các ngươi có thể làm điều đã làm cho cây vả này, mà còn có thể bảo núi này: 'Hãy nhổ lên và lao xuống _____,' và việc ấy sẽ xảy ra.\"'",
+    "question": "Điền vào chỗ trống: 'Đức Chúa Jêsus đáp rằng: Quả thật, ta nói cùng các ngươi, nếu các ngươi có đức tin, và không nghi ngờ chi hết, thì chẳng những các ngươi làm được điều đã làm cho cây vả mà thôi, song dầu các ngươi biểu hòn núi nầy rằng: Hãy cất mình lên và quăng xuống _____, điều đó cũng sẽ làm được.'",
     "correct": "biển",
-    "wrong": ["thung lũng", "lửa", "vực sâu"],
+    "wrong": [
+      "thung lũng",
+      "lửa",
+      "vực sâu"
+    ],
     "hint": "Một vùng nước lớn",
     "explanation": "Chúa Giê-xu sử dụng phép cường điệu để minh họa sức mạnh đáng kinh ngạc của đức tin không dao động.",
-    "full_verse": "Đức Chúa Giê-xu đáp: 'Thật, Ta nói với các ngươi, nếu các ngươi có đức tin và không nghi ngờ, không những các ngươi có thể làm điều đã làm cho cây vả này, mà còn có thể bảo núi này: \"Hãy nhổ lên và lao xuống biển,\" và việc ấy sẽ xảy ra.'",
-    "verse_ref": "Ma-thi-ơ 21:21"
+    "full_verse": "Đức Chúa Jêsus đáp rằng: Quả thật, ta nói cùng các ngươi, nếu các ngươi có đức tin, và không nghi ngờ chi hết, thì chẳng những các ngươi làm được điều đã làm cho cây vả mà thôi, song dầu các ngươi biểu hòn núi nầy rằng: Hãy cất mình lên và quăng xuống biển, điều đó cũng sẽ làm được.",
+    "verse_ref": "Ma-thi-ơ 21:21",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_faith_017": {
-    "question": "Điền vào chỗ trống: 'Vì ai sinh bởi Đức Chúa Trời đều thắng thế gian. Đây là chiến thắng đã thắng thế gian, đó là _____ chúng ta.'",
+    "question": "Điền vào chỗ trống: 'vì hễ sự gì sanh bởi Đức Chúa Trời, thì thắng hơn thế gian; và sự thắng hơn thế gian, ấy là _____ của chúng ta.'",
     "correct": "đức tin",
-    "wrong": ["tình yêu", "hy vọng", "Đức Chúa Trời"],
+    "wrong": [
+      "tình yêu",
+      "hy vọng",
+      "Đức Chúa Trời"
+    ],
     "hint": "Điều này chiến thắng thế gian",
     "explanation": "Giăng tuyên bố rằng đức tin nơi Đấng Christ cho phép các tín hữu thắng thế gian.",
-    "full_verse": "Vì ai sinh bởi Đức Chúa Trời đều thắng thế gian. Đây là chiến thắng đã thắng thế gian, đó là đức tin chúng ta.",
-    "verse_ref": "1 Giăng 5:4"
+    "full_verse": "vì hễ sự gì sanh bởi Đức Chúa Trời, thì thắng hơn thế gian; và sự thắng hơn thế gian, ấy là đức tin của chúng ta.",
+    "verse_ref": "1 Giăng 5:4",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_faith_018": {
-    "question": "Điền vào chỗ trống: 'Rõ ràng không ai cậy luật pháp mà được xưng công chính trước mặt Đức Chúa Trời, vì \"người công chính sẽ sống bởi _____.\"'",
+    "question": "Điền vào chỗ trống: 'Vả lại chẳng hề có ai cậy luật pháp mà được xưng công bình trước mặt Đức Chúa Trời, điều đó là rõ ràng lắm, vì người công bình sẽ sống bởi _____.'",
     "correct": "đức tin",
-    "wrong": ["ân điển", "việc làm", "tình yêu"],
+    "wrong": [
+      "ân điển",
+      "việc làm",
+      "tình yêu"
+    ],
     "hint": "Sự công chính đến qua điều này",
     "explanation": "Phao-lô lập luận rằng sự xưng công chính đến qua đức tin, không phải qua việc giữ luật pháp.",
-    "full_verse": "Rõ ràng không ai cậy luật pháp mà được xưng công chính trước mặt Đức Chúa Trời, vì 'người công chính sẽ sống bởi đức tin.'",
-    "verse_ref": "Ga-la-ti 3:11"
+    "full_verse": "Vả lại chẳng hề có ai cậy luật pháp mà được xưng công bình trước mặt Đức Chúa Trời, điều đó là rõ ràng lắm, vì người công bình sẽ sống bởi đức tin.",
+    "verse_ref": "Ga-la-ti 3:11",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_faith_019": {
-    "question": "Điền vào chỗ trống: 'Bởi đức tin, chúng ta hiểu rằng vũ trụ được tạo dựng bởi lời phán của Đức Chúa Trời, nên những gì nhìn thấy được không phải làm từ những gì _____.'",
+    "question": "Điền vào chỗ trống: 'Bởi đức tin, chúng ta biết rằng thế gian đã làm nên bởi lời của Đức Chúa Trời, đến nỗi những vật bày ra đó đều chẳng phải từ vật _____ mà đến.'",
     "correct": "thấy được",
-    "wrong": ["tồn tại", "biết được", "tạo ra"],
+    "wrong": [
+      "tồn tại",
+      "biết được",
+      "tạo ra"
+    ],
     "hint": "Điều ngược lại với vô hình",
     "explanation": "Đức tin giúp chúng ta hiểu rằng Đức Chúa Trời tạo ra mọi thứ từ hư không.",
-    "full_verse": "Bởi đức tin, chúng ta hiểu rằng vũ trụ được tạo dựng bởi lời phán của Đức Chúa Trời, nên những gì nhìn thấy được không phải làm từ những gì thấy được.",
-    "verse_ref": "Hê-bơ-rơ 11:3"
+    "full_verse": "Bởi đức tin, chúng ta biết rằng thế gian đã làm nên bởi lời của Đức Chúa Trời, đến nỗi những vật bày ra đó đều chẳng phải từ vật thấy được mà đến.",
+    "verse_ref": "Hê-bơ-rơ 11:3",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_faith_020": {
-    "question": "Điền vào chỗ trống: 'Vậy, đã được xưng công chính bởi đức tin, chúng ta được _____ với Đức Chúa Trời qua Chúa Giê-xu Christ chúng ta.'",
+    "question": "Điền vào chỗ trống: 'Vậy chúng ta đã được xưng công bình bởi đức tin, thì được _____ với Đức Chúa Trời, bởi Đức Chúa Jêsus Christ chúng ta,'",
     "correct": "hòa thuận",
-    "wrong": ["sự sống", "hy vọng", "vui mừng"],
+    "wrong": [
+      "sự sống",
+      "hy vọng",
+      "vui mừng"
+    ],
     "hint": "Đức tin mang lại sự hòa giải với Đức Chúa Trời",
     "explanation": "Phao-lô tuyên bố rằng sự xưng công chính bởi đức tin dẫn đến sự hòa thuận với Đức Chúa Trời.",
-    "full_verse": "Vậy, đã được xưng công chính bởi đức tin, chúng ta được hòa thuận với Đức Chúa Trời qua Chúa Giê-xu Christ chúng ta.",
-    "verse_ref": "Rô-ma 5:1"
+    "full_verse": "Vậy chúng ta đã được xưng công bình bởi đức tin, thì được hòa thuận với Đức Chúa Trời, bởi Đức Chúa Jêsus Christ chúng ta,",
+    "verse_ref": "Rô-ma 5:1",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_faith_021": {
-    "question": "Điền vào chỗ trống: 'Như thân thể không có hồn thì chết, đức tin không có hành động cũng _____.'",
+    "question": "Điền vào chỗ trống: 'Vả, xác chẳng có hồn thì chết, đức tin không có việc làm cũng _____ như vậy.'",
     "correct": "chết",
-    "wrong": ["yếu", "trống rỗng", "sai"],
+    "wrong": [
+      "yếu",
+      "trống rỗng",
+      "sai"
+    ],
     "hint": "Đức tin không có việc làm thì không có sự sống",
     "explanation": "Gia-cơ so sánh đức tin không có việc làm với thân thể không có hồn—không có sự sống.",
-    "full_verse": "Như thân thể không có hồn thì chết, đức tin không có hành động cũng chết.",
-    "verse_ref": "Gia-cơ 2:26"
+    "full_verse": "Vả, xác chẳng có hồn thì chết, đức tin không có việc làm cũng chết như vậy.",
+    "verse_ref": "Gia-cơ 2:26",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_faith_022": {
-    "question": "Điền vào chỗ trống: 'Hãy nhìn xem Đức Chúa Giê-xu, Đấng khởi đầu và hoàn tất _____.'",
+    "question": "Điền vào chỗ trống: 'nhìn xem Đức Chúa Jêsus, là cội rễ và cuối cùng của _____, tức là Đấng vì sự vui mừng đã đặt trước mặt mình, chịu lấy thập tự giá, khinh điều sỉ nhục, và hiện nay ngồi bên hữu ngai Đức Chúa Trời.'",
     "correct": "đức tin",
-    "wrong": ["tình yêu", "hy vọng", "sự cứu rỗi"],
+    "wrong": [
+      "tình yêu",
+      "hy vọng",
+      "sự cứu rỗi"
+    ],
     "hint": "Chúa Giê-xu hoàn thành điều này trong chúng ta",
     "explanation": "Chúa Giê-xu vừa là Đấng khởi đầu vừa là Đấng đem đức tin đến sự hoàn thành.",
-    "full_verse": "Hãy nhìn xem Đức Chúa Giê-xu, Đấng khởi đầu và hoàn tất đức tin. Vì niềm vui đặt trước mặt Ngài, Ngài chịu đựng thập tự giá, khinh thường sự sỉ nhục, và ngồi bên hữu ngai Đức Chúa Trời.",
-    "verse_ref": "Hê-bơ-rơ 12:2"
+    "full_verse": "nhìn xem Đức Chúa Jêsus, là cội rễ và cuối cùng của đức tin, tức là Đấng vì sự vui mừng đã đặt trước mặt mình, chịu lấy thập tự giá, khinh điều sỉ nhục, và hiện nay ngồi bên hữu ngai Đức Chúa Trời.",
+    "verse_ref": "Hê-bơ-rơ 12:2",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_faith_023": {
-    "question": "Điền vào chỗ trống: 'Hãy đánh trận tốt lành của đức tin. Hãy nắm lấy sự _____ đời đời mà con đã được gọi.'",
+    "question": "Điền vào chỗ trống: 'Hãy vì đức tin mà đánh trận tốt lành, bắt lấy sự _____ đời đời, là sự mà con đã được gọi đến, và vì đó mà con đã làm chứng tốt lành trước mặt nhiều người chứng kiến.'",
     "correct": "sống",
-    "wrong": ["hy vọng", "lời hứa", "chân lý"],
+    "wrong": [
+      "hy vọng",
+      "lời hứa",
+      "chân lý"
+    ],
     "hint": "Điều này tồn tại mãi mãi",
     "explanation": "Phao-lô khuyến khích Ti-mô-thê chiến đấu vì đức tin và nắm lấy sự sống đời đời.",
-    "full_verse": "Hãy đánh trận tốt lành của đức tin. Hãy nắm lấy sự sống đời đời mà con đã được gọi khi con tuyên xưng tốt lành trước nhiều nhân chứng.",
-    "verse_ref": "1 Ti-mô-thê 6:12"
+    "full_verse": "Hãy vì đức tin mà đánh trận tốt lành, bắt lấy sự sống đời đời, là sự mà con đã được gọi đến, và vì đó mà con đã làm chứng tốt lành trước mặt nhiều người chứng kiến.",
+    "verse_ref": "1 Ti-mô-thê 6:12",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_faith_024": {
-    "question": "Điền vào chỗ trống: 'Vậy, như anh chị em đã tiếp nhận Đức Chúa Giê-xu Christ làm Chúa, hãy tiếp tục sống trong Ngài, đâm rễ và được xây dựng trong Ngài, được vững vàng trong đức tin như anh chị em đã học, và tràn đầy sự _____.'",
-    "correct": "biết ơn",
-    "wrong": ["vui mừng", "yêu thương", "hy vọng"],
-    "hint": "Lòng biết ơn nên tràn đầy",
+    "question": "Điền vào chỗ trống: 'Anh em đã nhận Đức Chúa Jêsus Christ thể nào, thì hãy bước đi trong Ngài thể ấy; hãy châm rễ và lập nền trong Ngài, lấy đức tin làm cho bền vững, tùy theo anh em đã được dạy dỗ, và hãy dư dật trong sự _____.'",
+    "correct": "cảm tạ",
+    "wrong": [
+      "vui mừng",
+      "yêu thương",
+      "trông cậy"
+    ],
+    "hint": "Lòng biết ơn nên dư dật",
     "explanation": "Phao-lô kêu gọi các tín hữu tiếp tục đâm rễ trong Đấng Christ, tăng trưởng trong đức tin với lòng biết ơn.",
-    "full_verse": "Vậy, như anh chị em đã tiếp nhận Đức Chúa Giê-xu Christ làm Chúa, hãy tiếp tục sống trong Ngài, đâm rễ và được xây dựng trong Ngài, được vững vàng trong đức tin như anh chị em đã học, và tràn đầy sự biết ơn.",
-    "verse_ref": "Cô-lô-se 2:6-7"
+    "full_verse": "Anh em đã nhận Đức Chúa Jêsus Christ thể nào, thì hãy bước đi trong Ngài thể ấy; hãy châm rễ và lập nền trong Ngài, lấy đức tin làm cho bền vững, tùy theo anh em đã được dạy dỗ, và hãy dư dật trong sự cảm tạ.",
+    "verse_ref": "Cô-lô-se 2:6-7",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_faith_025": {
-    "question": "Điền vào chỗ trống: 'Hãy tỉnh thức; hãy đứng vững trong đức tin; hãy can đảm; hãy _____.'",
+    "question": "Điền vào chỗ trống: 'Anh em hãy tỉnh thức, hãy vững vàng trong đức tin, hãy dốc chí trượng phu và _____.'",
     "correct": "mạnh mẽ",
-    "wrong": ["bạo dạn", "dũng cảm", "trung tín"],
+    "wrong": [
+      "bạo dạn",
+      "dũng cảm",
+      "trung tín"
+    ],
     "hint": "Điều ngược lại với yếu đuối",
     "explanation": "Phao-lô đưa ra bốn mệnh lệnh cho sự tỉnh thức và mạnh mẽ thuộc linh.",
-    "full_verse": "Hãy tỉnh thức; hãy đứng vững trong đức tin; hãy can đảm; hãy mạnh mẽ.",
-    "verse_ref": "1 Cô-rinh-tô 16:13"
+    "full_verse": "Anh em hãy tỉnh thức, hãy vững vàng trong đức tin, hãy dốc chí trượng phu và mạnh mẽ.",
+    "verse_ref": "1 Cô-rinh-tô 16:13",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_faith_026": {
-    "question": "Điền vào chỗ trống: 'Và được tìm thấy trong Ngài, không có sự công chính riêng của tôi đến từ luật pháp, nhưng là sự công chính qua đức tin nơi _____.'",
+    "question": "Điền vào chỗ trống: 'và được ở trong Ngài, được sự công bình, không phải công bình của tôi bởi luật pháp mà đến, bèn là bởi tin đến _____ mà được, tức là công bình đến bởi Đức Chúa Trời và đã lập lên trên đức tin;'",
     "correct": "Đấng Christ",
-    "wrong": ["Đức Chúa Trời", "Giê-xu", "Chúa"],
+    "wrong": [
+      "Đức Chúa Trời",
+      "Giê-xu",
+      "Chúa"
+    ],
     "hint": "Đức tin của Phao-lô đặt nơi người này",
     "explanation": "Phao-lô ao ước sự công chính đến qua đức tin nơi Đấng Christ, không phải qua luật pháp.",
-    "full_verse": "Và được tìm thấy trong Ngài, không có sự công chính riêng của tôi đến từ luật pháp, nhưng là sự công chính qua đức tin nơi Đấng Christ—sự công chính đến từ Đức Chúa Trời dựa trên đức tin.",
-    "verse_ref": "Phi-líp 3:9"
+    "full_verse": "và được ở trong Ngài, được sự công bình, không phải công bình của tôi bởi luật pháp mà đến, bèn là bởi tin đến Đấng Christ mà được, tức là công bình đến bởi Đức Chúa Trời và đã lập lên trên đức tin;",
+    "verse_ref": "Phi-líp 3:9",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_faith_027": {
-    "question": "Điền vào chỗ trống: 'Vì chúng tôi cho rằng một người được xưng công chính bởi đức tin, không cần các việc của _____.'",
+    "question": "Điền vào chỗ trống: 'vì chúng ta kể rằng người ta được xưng công bình bởi đức tin, chớ không bởi việc làm theo _____.'",
     "correct": "luật pháp",
-    "wrong": ["xác thịt", "thế gian", "bản thân"],
+    "wrong": [
+      "xác thịt",
+      "thế gian",
+      "bản thân"
+    ],
     "hint": "Đức tin xưng công chính mà không cần điều này",
     "explanation": "Phao-lô lập luận rằng sự xưng công chính đến qua đức tin, không phải qua việc giữ luật pháp.",
-    "full_verse": "Vì chúng tôi cho rằng một người được xưng công chính bởi đức tin, không cần các việc của luật pháp.",
-    "verse_ref": "Rô-ma 3:28"
+    "full_verse": "vì chúng ta kể rằng người ta được xưng công bình bởi đức tin, chớ không bởi việc làm theo luật pháp.",
+    "verse_ref": "Rô-ma 3:28",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_faith_028": {
-    "question": "Điền vào chỗ trống: 'Vì trong Đấng Christ Giê-xu, cắt bì hay không cắt bì đều không có giá trị gì. Điều duy nhất có giá trị là đức tin bày tỏ qua _____.'",
-    "correct": "tình yêu thương",
-    "wrong": ["việc làm", "hành động", "công việc"],
-    "hint": "Đức tin hoạt động qua cảm xúc này",
+    "question": "Điền vào chỗ trống: 'Vì trong Đức Chúa Jêsus Christ, cái điều có giá trị, không phải tại chịu phép cắt bì hoặc không chịu phép cắt bì, nhưng tại đức tin hay làm ra bởi sự _____ vậy.'",
+    "correct": "yêu thương",
+    "wrong": [
+      "việc làm",
+      "luật pháp",
+      "vâng lời"
+    ],
+    "hint": "Đức tin hành động qua điều này",
     "explanation": "Phao-lô dạy rằng đức tin thật bày tỏ qua tình yêu thương, không phải nghi lễ bên ngoài.",
-    "full_verse": "Vì trong Đấng Christ Giê-xu, cắt bì hay không cắt bì đều không có giá trị gì. Điều duy nhất có giá trị là đức tin bày tỏ qua tình yêu thương.",
-    "verse_ref": "Ga-la-ti 5:6"
+    "full_verse": "Vì trong Đức Chúa Jêsus Christ, cái điều có giá trị, không phải tại chịu phép cắt bì hoặc không chịu phép cắt bì, nhưng tại đức tin hay làm ra bởi sự yêu thương vậy.",
+    "verse_ref": "Ga-la-ti 5:6",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_faith_029": {
-    "question": "Điền vào chỗ trống: 'Nhưng ai nghi ngờ mà ăn thì bị kết án, vì không ăn bởi đức tin; và mọi điều không bởi đức tin đều là _____.'",
+    "question": "Điền vào chỗ trống: 'Nhưng ai có lòng nghi ngại về thức ăn nào, thì bị định tội rồi, vì chẳng bởi đức tin mà làm; vả, phàm làm điều chi không bởi đức tin thì điều đó là _____ lỗi.'",
     "correct": "tội",
-    "wrong": ["sai", "ác", "xấu"],
+    "wrong": [
+      "sai",
+      "ác",
+      "xấu"
+    ],
     "hint": "Hành động không có đức tin là điều này",
     "explanation": "Phao-lô dạy rằng bất cứ điều gì làm mà không có sự xác quyết của đức tin đều là tội.",
-    "full_verse": "Nhưng ai nghi ngờ mà ăn thì bị kết án, vì không ăn bởi đức tin; và mọi điều không bởi đức tin đều là tội.",
-    "verse_ref": "Rô-ma 14:23"
+    "full_verse": "Nhưng ai có lòng nghi ngại về thức ăn nào, thì bị định tội rồi, vì chẳng bởi đức tin mà làm; vả, phàm làm điều chi không bởi đức tin thì điều đó là tội lỗi.",
+    "verse_ref": "Rô-ma 14:23",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_faith_030": {
-    "question": "Điền vào chỗ trống: 'Bởi đức tin, Nô-ê được cảnh báo về những điều chưa thấy, trong sự kính sợ thánh đã đóng một chiếc _____ để cứu gia đình mình.'",
+    "question": "Điền vào chỗ trống: 'Bởi đức tin, Nô-ê được Chúa mách bảo cho về những việc chưa thấy, và người thành tâm kính sợ, đóng một chiếc _____ để cứu nhà mình;'",
     "correct": "tàu",
-    "wrong": ["bàn thờ", "nhà", "thuyền"],
+    "wrong": [
+      "bàn thờ",
+      "nhà",
+      "thuyền"
+    ],
     "hint": "Nô-ê đóng phương tiện này",
     "explanation": "Đức tin của Nô-ê dẫn ông đóng tàu dù chưa bao giờ thấy lụt.",
-    "full_verse": "Bởi đức tin, Nô-ê được cảnh báo về những điều chưa thấy, trong sự kính sợ thánh đã đóng một chiếc tàu để cứu gia đình mình. Bởi đức tin, ông kết án thế gian và trở nên người thừa kế sự công chính theo đức tin.",
-    "verse_ref": "Hê-bơ-rơ 11:7"
+    "full_verse": "Bởi đức tin, Nô-ê được Chúa mách bảo cho về những việc chưa thấy, và người thành tâm kính sợ, đóng một chiếc tàu để cứu nhà mình; bởi đó người định tội thế gian, và trở nên kẻ kế tự của sự công bình đến từ đức tin vậy.",
+    "verse_ref": "Hê-bơ-rơ 11:7",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_faith_031": {
-    "question": "Điền vào chỗ trống: 'Bởi đức tin, Áp-ra-ham khi được gọi đến một nơi sẽ nhận làm sản nghiệp, đã _____ và đi, dù không biết mình đi đâu.'",
+    "question": "Điền vào chỗ trống: 'Bởi đức tin, Áp-ra-ham _____ Chúa gọi, đi đến xứ mình sẽ nhận làm cơ nghiệp: người đi mà không biết mình đi đâu.'",
     "correct": "vâng lời",
-    "wrong": ["tin", "nhận", "theo"],
+    "wrong": [
+      "tin",
+      "nhận",
+      "theo"
+    ],
     "hint": "Phản ứng của Áp-ra-ham với lời kêu gọi của Đức Chúa Trời",
     "explanation": "Đức tin của Áp-ra-ham được thể hiện qua sự vâng lời, ra đi mà không biết nơi đến.",
-    "full_verse": "Bởi đức tin, Áp-ra-ham khi được gọi đến một nơi sẽ nhận làm sản nghiệp, đã vâng lời và đi, dù không biết mình đi đâu.",
-    "verse_ref": "Hê-bơ-rơ 11:8"
+    "full_verse": "Bởi đức tin, Áp-ra-ham vâng lời Chúa gọi, đi đến xứ mình sẽ nhận làm cơ nghiệp: người đi mà không biết mình đi đâu.",
+    "verse_ref": "Hê-bơ-rơ 11:8",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_faith_032": {
-    "question": "Điền vào chỗ trống: 'Cũng bởi đức tin, Sa-ra dù đã quá tuổi sinh nở, vẫn có thể sinh con vì bà tin rằng Đấng đã hứa là _____.'",
+    "question": "Điền vào chỗ trống: 'Cũng bởi đức tin mà Sa-ra dẫu có tuổi còn có sức sanh con cái được, vì người tin rằng Đấng hứa cho mình điều đó là _____.'",
     "correct": "thành tín",
-    "wrong": ["chân thật", "quyền năng", "toàn năng"],
+    "wrong": [
+      "chân thật",
+      "quyền năng",
+      "toàn năng"
+    ],
     "hint": "Sa-ra tin vào tính cách của Đức Chúa Trời",
     "explanation": "Đức tin của Sa-ra dựa trên việc tin cậy rằng Đức Chúa Trời sẽ giữ lời hứa của Ngài.",
-    "full_verse": "Cũng bởi đức tin, Sa-ra dù đã quá tuổi sinh nở, vẫn có thể sinh con vì bà tin rằng Đấng đã hứa là thành tín.",
-    "verse_ref": "Hê-bơ-rơ 11:11"
+    "full_verse": "Cũng bởi đức tin mà Sa-ra dẫu có tuổi còn có sức sanh con cái được, vì người tin rằng Đấng hứa cho mình điều đó là thành tín.",
+    "verse_ref": "Hê-bơ-rơ 11:11",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_faith_033": {
-    "question": "Điền vào chỗ trống: 'Bởi đức tin, Áp-ra-ham khi bị thử thách đã dâng Y-sác làm sinh tế. Người đã tiếp nhận các lời hứa sắp dâng con _____ của mình.'",
+    "question": "Điền vào chỗ trống: 'Bởi đức tin, Áp-ra-ham dâng Y-sác trong khi bị thử thách: người là kẻ đã nhận lãnh lời hứa, dâng con _____ mình,'",
     "correct": "một",
-    "wrong": ["yêu", "thừa kế", "quý"],
+    "wrong": [
+      "yêu",
+      "thừa kế",
+      "quý"
+    ],
     "hint": "Áp-ra-ham sẵn sàng dâng người này",
     "explanation": "Đức tin của Áp-ra-ham được thử nghiệm khi Đức Chúa Trời yêu cầu ông dâng Y-sác.",
-    "full_verse": "Bởi đức tin, Áp-ra-ham khi bị thử thách đã dâng Y-sác làm sinh tế. Người đã tiếp nhận các lời hứa sắp dâng con một của mình.",
-    "verse_ref": "Hê-bơ-rơ 11:17"
+    "full_verse": "Bởi đức tin, Áp-ra-ham dâng Y-sác trong khi bị thử thách: người là kẻ đã nhận lãnh lời hứa, dâng con một mình,",
+    "verse_ref": "Hê-bơ-rơ 11:17",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_faith_034": {
-    "question": "Điền vào chỗ trống: 'Bởi đức tin, Môi-se khi đã trưởng thành, từ chối được gọi là con trai của công chúa _____.'",
+    "question": "Điền vào chỗ trống: 'Bởi đức tin, Môi-se lúc đã khôn lớn, bỏ danh hiệu mình là con trai của công chúa _____, đành cùng dân Đức Chúa Trời chịu hà hiếp hơn là tạm hưởng sự vui sướng của tội lỗi:'",
     "correct": "Pha-ra-ôn",
-    "wrong": ["Ai Cập", "vua", "Ra-mê-se"],
+    "wrong": [
+      "Ai Cập",
+      "vua",
+      "Ra-mê-se"
+    ],
     "hint": "Người cai trị Ai Cập",
     "explanation": "Môi-se chọn đồng hóa với dân của Đức Chúa Trời thay vì hoàng gia Ai Cập.",
-    "full_verse": "Bởi đức tin, Môi-se khi đã trưởng thành, từ chối được gọi là con trai của công chúa Pha-ra-ôn. Ông chọn bị ngược đãi cùng với dân của Đức Chúa Trời hơn là tận hưởng những thú vui chóng qua của tội lỗi.",
-    "verse_ref": "Hê-bơ-rơ 11:24-25"
+    "full_verse": "Bởi đức tin, Môi-se lúc đã khôn lớn, bỏ danh hiệu mình là con trai của công chúa Pha-ra-ôn, đành cùng dân Đức Chúa Trời chịu hà hiếp hơn là tạm hưởng sự vui sướng của tội lỗi:",
+    "verse_ref": "Hê-bơ-rơ 11:24-25",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_faith_035": {
-    "question": "Điền vào chỗ trống: 'Bởi đức tin, dân chúng đi qua Biển Đỏ như trên đất khô; nhưng khi người Ai Cập thử làm vậy, họ đã bị _____.'",
-    "correct": "chết đuối",
-    "wrong": ["tiêu diệt", "giết chết", "mất"],
-    "hint": "Người Ai Cập chết trong nước",
+    "question": "Điền vào chỗ trống: 'Bởi đức tin, dân Y-sơ-ra-ên vượt qua Biển đỏ như đi trên đất khô, còn người Ê-díp-tô thử đi qua, bị _____ tại đó.'",
+    "correct": "nuốt mất",
+    "wrong": [
+      "tiêu diệt",
+      "giết chết",
+      "bắt giữ"
+    ],
+    "hint": "Người Ê-díp-tô bị nước làm điều này",
     "explanation": "Đức tin của Y-sơ-ra-ên cho phép họ đi qua Biển Đỏ trong khi người Ai Cập đuổi theo bị chết đuối.",
-    "full_verse": "Bởi đức tin, dân chúng đi qua Biển Đỏ như trên đất khô; nhưng khi người Ai Cập thử làm vậy, họ đã bị chết đuối.",
-    "verse_ref": "Hê-bơ-rơ 11:29"
+    "full_verse": "Bởi đức tin, dân Y-sơ-ra-ên vượt qua Biển đỏ như đi trên đất khô, còn người Ê-díp-tô thử đi qua, bị nuốt mất tại đó.",
+    "verse_ref": "Hê-bơ-rơ 11:29",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_faith_036": {
-    "question": "Điền vào chỗ trống: 'Bởi đức tin, các bức tường thành Giê-ri-cô đổ xuống sau khi quân đội đi vòng quanh _____ ngày.'",
+    "question": "Điền vào chỗ trống: 'Bởi đức tin, các tường thành Giê-ri-cô đổ xuống, sau khi người ta đi vòng quanh _____ ngày.'",
     "correct": "bảy",
-    "wrong": ["sáu", "ba", "bốn mươi"],
+    "wrong": [
+      "sáu",
+      "ba",
+      "bốn mươi"
+    ],
     "hint": "Một con số quan trọng trong Kinh Thánh",
     "explanation": "Đức tin và sự vâng lời của Y-sơ-ra-ên trong việc đi vòng quanh Giê-ri-cô dẫn đến các bức tường đổ xuống.",
-    "full_verse": "Bởi đức tin, các bức tường thành Giê-ri-cô đổ xuống sau khi quân đội đi vòng quanh bảy ngày.",
-    "verse_ref": "Hê-bơ-rơ 11:30"
+    "full_verse": "Bởi đức tin, các tường thành Giê-ri-cô đổ xuống, sau khi người ta đi vòng quanh bảy ngày.",
+    "verse_ref": "Hê-bơ-rơ 11:30",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_faith_037": {
-    "question": "Điền vào chỗ trống: 'Bởi đức tin, kỹ nữ Ra-háp vì đã tiếp đón các thám tử, nên không bị giết chung với những kẻ _____.'",
-    "correct": "không vâng lời",
-    "wrong": ["không trung tín", "không tin", "gian ác"],
-    "hint": "Những người không vâng phục",
+    "question": "Điền vào chỗ trống: 'Bởi đức tin, kỵ nữ Ra-háp không chết với kẻ _____, vì nàng đã lấy ý tốt tiếp rước các kẻ do thám.'",
+    "correct": "chẳng tin",
+    "wrong": [
+      "gian ác",
+      "bội nghịch",
+      "ngoại bang"
+    ],
+    "hint": "Những người cứng lòng không theo Chúa",
     "explanation": "Đức tin của Ra-háp cứu bà khi Giê-ri-cô bị hủy diệt.",
-    "full_verse": "Bởi đức tin, kỹ nữ Ra-háp vì đã tiếp đón các thám tử, nên không bị giết chung với những kẻ không vâng lời.",
-    "verse_ref": "Hê-bơ-rơ 11:31"
+    "full_verse": "Bởi đức tin, kỵ nữ Ra-háp không chết với kẻ chẳng tin, vì nàng đã lấy ý tốt tiếp rước các kẻ do thám.",
+    "verse_ref": "Hê-bơ-rơ 11:31",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_faith_038": {
-    "question": "Điền vào chỗ trống: 'Các sứ đồ thưa với Chúa: \"Xin thêm _____ cho chúng con!\"'",
+    "question": "Điền vào chỗ trống: 'Xin thêm _____ cho chúng tôi! Chúa đáp rằng:'",
     "correct": "đức tin",
-    "wrong": ["tình yêu", "hy vọng", "sức mạnh"],
+    "wrong": [
+      "tình yêu",
+      "hy vọng",
+      "sức mạnh"
+    ],
     "hint": "Các môn đồ xin thêm điều này",
     "explanation": "Các sứ đồ nhận ra nhu cầu có đức tin lớn hơn và xin Chúa Giê-xu ban thêm.",
-    "full_verse": "Các sứ đồ thưa với Chúa: 'Xin thêm đức tin cho chúng con!' Ngài đáp: 'Nếu các ngươi có đức tin như hạt cải, các ngươi có thể bảo cây dâu này: \"Hãy nhổ rễ và trồng dưới biển,\" và nó sẽ vâng lời các ngươi.'",
-    "verse_ref": "Lu-ca 17:5-6"
+    "full_verse": "Các sứ đồ thưa Chúa rằng: Xin thêm đức tin cho chúng tôi! Chúa đáp rằng: Nếu các ngươi có đức tin trộng bằng hột cải, các ngươi khiến cây dâu nầy rằng: Hãy nhổ đi mà trồng dưới biển, thì nó sẽ vâng lời.",
+    "verse_ref": "Lu-ca 17:5-6",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_faith_039": {
-    "question": "Điền vào chỗ trống: 'Khi Đức Chúa Giê-xu nghe điều này, Ngài ngạc nhiên và nói với những người theo Ngài: \"Thật, Ta nói với các ngươi, Ta chưa tìm thấy ai trong Y-sơ-ra-ên có _____ lớn như vậy.\"'",
+    "question": "Điền vào chỗ trống: 'Đức Chúa Jêsus nghe lời đó rồi, lấy làm lạ, mà phán cùng những kẻ đi theo rằng: Quả thật, ta nói cùng các ngươi, ta chưa hề thấy ai trong dân Y-sơ-ra-ên có _____ lớn dường ấy.'",
     "correct": "đức tin",
-    "wrong": ["tình yêu", "lòng tin", "niềm tin"],
+    "wrong": [
+      "tình yêu",
+      "lòng tin",
+      "niềm tin"
+    ],
     "hint": "Chúa Giê-xu ấn tượng với phẩm chất này",
     "explanation": "Chúa Giê-xu ngạc nhiên với đức tin phi thường của viên đội trưởng vào quyền năng của Ngài.",
-    "full_verse": "Khi Đức Chúa Giê-xu nghe điều này, Ngài ngạc nhiên và nói với những người theo Ngài: 'Thật, Ta nói với các ngươi, Ta chưa tìm thấy ai trong Y-sơ-ra-ên có đức tin lớn như vậy.'",
-    "verse_ref": "Ma-thi-ơ 8:10"
+    "full_verse": "Đức Chúa Jêsus nghe lời đó rồi, lấy làm lạ, mà phán cùng những kẻ đi theo rằng: Quả thật, ta nói cùng các ngươi, ta chưa hề thấy ai trong dân Y-sơ-ra-ên có đức tin lớn dường ấy.",
+    "verse_ref": "Ma-thi-ơ 8:10",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_faith_040": {
-    "question": "Điền vào chỗ trống: 'Đức Chúa Giê-xu quay lại nhìn bà và nói: \"Hỡi con gái, hãy vững lòng, đức tin con đã _____ con.\"'",
-    "correct": "chữa lành",
-    "wrong": ["cứu", "giúp", "ban phước"],
-    "hint": "Người phụ nữ được khỏe mạnh",
+    "question": "Điền vào chỗ trống: 'hỡi con, hãy vững lòng, đức tin con đã làm cho con được lành. Liền trong giờ đó, người đàn bà _____.'",
+    "correct": "lành bịnh",
+    "wrong": [
+      "vui mừng",
+      "sấp mình",
+      "thờ lạy"
+    ],
+    "hint": "Người đàn bà được khỏi bệnh",
     "explanation": "Chúa Giê-xu quy sự chữa lành của người phụ nữ cho đức tin của bà.",
-    "full_verse": "Đức Chúa Giê-xu quay lại nhìn bà và nói: 'Hỡi con gái, hãy vững lòng, đức tin con đã chữa lành con.' Và ngay lúc ấy người phụ nữ được chữa lành.",
-    "verse_ref": "Ma-thi-ơ 9:22"
+    "full_verse": "Đức Chúa Jêsus xây mặt lại, thấy người đàn bà, thì phán rằng: hỡi con, hãy vững lòng, đức tin con đã làm cho con được lành. Liền trong giờ đó, người đàn bà lành bịnh.",
+    "verse_ref": "Ma-thi-ơ 9:22",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_faith_041": {
-    "question": "Điền vào chỗ trống: 'Bấy giờ Đức Chúa Giê-xu nói với bà: \"Hỡi người đàn bà, đức tin của ngươi thật lớn! Điều ngươi cầu xin được _____.\"'",
-    "correct": "ban cho",
-    "wrong": ["nghe", "đáp", "thực hiện"],
-    "hint": "Chúa Giê-xu ban điều bà xin",
+    "question": "Điền vào chỗ trống: 'Hỡi đàn bà kia, ngươi có đức tin lớn; việc phải xảy ra theo ý ngươi muốn! Cũng một giờ đó, con gái người liền _____.'",
+    "correct": "được lành",
+    "wrong": [
+      "được tha",
+      "được sống",
+      "được tự do"
+    ],
+    "hint": "Con gái bà được khỏi bệnh",
     "explanation": "Chúa Giê-xu khen ngợi đức tin lớn của người phụ nữ Ca-na-an và ban cho điều bà xin.",
-    "full_verse": "Bấy giờ Đức Chúa Giê-xu nói với bà: 'Hỡi người đàn bà, đức tin của ngươi thật lớn! Điều ngươi cầu xin được ban cho.' Và ngay lúc ấy con gái bà được chữa lành.",
-    "verse_ref": "Ma-thi-ơ 15:28"
+    "full_verse": "Ngài bèn phán rằng: Hỡi đàn bà kia, ngươi có đức tin lớn; việc phải xảy ra theo ý ngươi muốn! Cũng một giờ đó, con gái người liền được lành.",
+    "verse_ref": "Ma-thi-ơ 15:28",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_faith_042": {
-    "question": "Điền vào chỗ trống: 'Đức Chúa Giê-xu nói với người phụ nữ: \"Đức tin của ngươi đã cứu ngươi; hãy đi trong _____.\"'",
+    "question": "Điền vào chỗ trống: 'Nhưng Ngài phán cùng người đàn bà rằng: Đức tin của ngươi đã cứu ngươi; hãy đi cho _____.'",
     "correct": "bình an",
-    "wrong": ["vui mừng", "hy vọng", "tình yêu"],
+    "wrong": [
+      "vui mừng",
+      "hy vọng",
+      "tình yêu"
+    ],
     "hint": "Chúa Giê-xu tiễn bà đi với phước lành này",
     "explanation": "Chúa Giê-xu đảm bảo với người phụ nữ tội lỗi rằng đức tin của bà đã mang lại sự cứu rỗi và bình an.",
-    "full_verse": "Đức Chúa Giê-xu nói với người phụ nữ: 'Đức tin của ngươi đã cứu ngươi; hãy đi trong bình an.'",
-    "verse_ref": "Lu-ca 7:50"
+    "full_verse": "Nhưng Ngài phán cùng người đàn bà rằng: Đức tin của ngươi đã cứu ngươi; hãy đi cho bình an.",
+    "verse_ref": "Lu-ca 7:50",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_faith_043": {
-    "question": "Điền vào chỗ trống: 'Rồi Ngài nói với bà: \"Hỡi con gái, đức tin của ngươi đã chữa lành ngươi. Hãy đi trong _____.\"'",
+    "question": "Điền vào chỗ trống: 'Nhưng Đức Chúa Jêsus phán rằng: Hỡi con gái ta, đức tin ngươi đã chữa lành ngươi; hãy đi cho _____.'",
     "correct": "bình an",
-    "wrong": ["vui mừng", "hy vọng", "tình yêu"],
+    "wrong": [
+      "vui mừng",
+      "hy vọng",
+      "tình yêu"
+    ],
     "hint": "Chúa Giê-xu ban phước cho sự ra đi của bà",
     "explanation": "Chúa Giê-xu tuyên bố rằng đức tin của người phụ nữ đã chữa lành bà và ban phước bình an cho bà.",
-    "full_verse": "Rồi Ngài nói với bà: 'Hỡi con gái, đức tin của ngươi đã chữa lành ngươi. Hãy đi trong bình an.'",
-    "verse_ref": "Lu-ca 8:48"
+    "full_verse": "Nhưng Đức Chúa Jêsus phán rằng: Hỡi con gái ta, đức tin ngươi đã chữa lành ngươi; hãy đi cho bình an.",
+    "verse_ref": "Lu-ca 8:48",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_faith_044": {
-    "question": "Điền vào chỗ trống: 'Bởi đức tin trong danh Đức Chúa Giê-xu, người này mà các ngươi thấy và biết đã được mạnh mẽ. Chính danh Đức Chúa Giê-xu và đức tin đến từ Ngài đã hoàn toàn _____ người.'",
-    "correct": "chữa lành",
-    "wrong": ["cứu", "phục hồi", "chữa"],
-    "hint": "Người què được làm cho lành mạnh",
+    "question": "Điền vào chỗ trống: 'Ấy là bởi đức tin trong danh Ngài, nên danh Ngài làm cho vững người nầy là người các ngươi thấy và biết; nghĩa là đức tin bởi Ngài mà ra, đã ban cho người nầy sự _____ trọn vẹn, tại trước mặt hết thảy các ngươi.'",
+    "correct": "mạnh khỏe",
+    "wrong": [
+      "bình an",
+      "vui mừng",
+      "giàu có"
+    ],
+    "hint": "Người què được ban sự lành mạnh trọn vẹn",
     "explanation": "Phi-e-rơ giải thích rằng đức tin trong danh Đức Chúa Giê-xu đã chữa lành người què tại cửa đền thờ.",
-    "full_verse": "Bởi đức tin trong danh Đức Chúa Giê-xu, người này mà các ngươi thấy và biết đã được mạnh mẽ. Chính danh Đức Chúa Giê-xu và đức tin đến từ Ngài đã hoàn toàn chữa lành người, như tất cả các ngươi thấy.",
-    "verse_ref": "Công Vụ 3:16"
+    "full_verse": "Ấy là bởi đức tin trong danh Ngài, nên danh Ngài làm cho vững người nầy là người các ngươi thấy và biết; nghĩa là đức tin bởi Ngài mà ra, đã ban cho người nầy sự mạnh khỏe trọn vẹn, tại trước mặt hết thảy các ngươi.",
+    "verse_ref": "Công Vụ 3:16",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_faith_045": {
-    "question": "Điền vào chỗ trống: 'Kinh Thánh nói gì? \"Áp-ra-ham tin Đức Chúa Trời, và điều đó được kể là _____ cho ông.\"'",
-    "correct": "công chính",
-    "wrong": ["đức tin", "thánh khiết", "công bằng"],
-    "hint": "Niềm tin của Áp-ra-ham được kể là điều này",
+    "question": "Điền vào chỗ trống: 'Vì Kinh Thánh có dạy chi? Áp-ra-ham tin Đức Chúa Trời, và điều đó kể là _____ cho người.'",
+    "correct": "công bình",
+    "wrong": [
+      "đức tin",
+      "thánh khiết",
+      "phước hạnh"
+    ],
+    "hint": "Niềm tin Áp-ra-ham được kể là điều này",
     "explanation": "Phao-lô trích Sáng Thế Ký để cho thấy Áp-ra-ham được xưng công chính qua đức tin, không phải việc làm.",
-    "full_verse": "Kinh Thánh nói gì? 'Áp-ra-ham tin Đức Chúa Trời, và điều đó được kể là công chính cho ông.'",
-    "verse_ref": "Rô-ma 4:3"
+    "full_verse": "Vì Kinh Thánh có dạy chi? Áp-ra-ham tin Đức Chúa Trời, và điều đó kể là công bình cho người.",
+    "verse_ref": "Rô-ma 4:3",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_faith_046": {
-    "question": "Điền vào chỗ trống: 'Nếu miệng ngươi xưng Đức Chúa Giê-xu là Chúa và lòng ngươi tin rằng Đức Chúa Trời đã khiến Ngài từ cõi chết sống lại, ngươi sẽ được _____.'",
+    "question": "Điền vào chỗ trống: 'Vậy nếu miệng ngươi xưng Đức Chúa Jêsus ra và lòng ngươi tin rằng Đức Chúa Trời đã khiến Ngài từ kẻ chết sống lại, thì ngươi sẽ được _____;'",
     "correct": "cứu",
-    "wrong": ["ban phước", "tha thứ", "chữa lành"],
+    "wrong": [
+      "ban phước",
+      "tha thứ",
+      "chữa lành"
+    ],
     "hint": "Xưng nhận và tin dẫn đến điều này",
     "explanation": "Phao-lô đưa ra yêu cầu đơn giản cho sự cứu rỗi: xưng Đức Chúa Giê-xu là Chúa và tin vào sự phục sinh của Ngài.",
-    "full_verse": "Nếu miệng ngươi xưng Đức Chúa Giê-xu là Chúa và lòng ngươi tin rằng Đức Chúa Trời đã khiến Ngài từ cõi chết sống lại, ngươi sẽ được cứu.",
-    "verse_ref": "Rô-ma 10:9"
+    "full_verse": "Vậy nếu miệng ngươi xưng Đức Chúa Jêsus ra và lòng ngươi tin rằng Đức Chúa Trời đã khiến Ngài từ kẻ chết sống lại, thì ngươi sẽ được cứu;",
+    "verse_ref": "Rô-ma 10:9",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_faith_047": {
-    "question": "Điền vào chỗ trống: 'Ngoài ra, hãy cầm lấy thuẫn của đức tin, nhờ đó anh chị em có thể dập tắt tất cả các _____ lửa của kẻ ác.'",
+    "question": "Điền vào chỗ trống: 'Lại phải lấy thêm đức tin làm thuẫn, nhờ đó anh em có thể dập tắt được các _____ lửa của kẻ dữ.'",
     "correct": "tên",
-    "wrong": ["phi tiêu", "tấn công", "vũ khí"],
+    "wrong": [
+      "phi tiêu",
+      "tấn công",
+      "vũ khí"
+    ],
     "hint": "Vũ khí của Sa-tan giống như những loại phóng này",
     "explanation": "Phao-lô mô tả đức tin như một cái thuẫn bảo vệ chống lại các cuộc tấn công của Sa-tan.",
-    "full_verse": "Ngoài ra, hãy cầm lấy thuẫn của đức tin, nhờ đó anh chị em có thể dập tắt tất cả các tên lửa của kẻ ác.",
-    "verse_ref": "Ê-phê-sô 6:16"
+    "full_verse": "Lại phải lấy thêm đức tin làm thuẫn, nhờ đó anh em có thể dập tắt được các tên lửa của kẻ dữ.",
+    "verse_ref": "Ê-phê-sô 6:16",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_faith_048": {
-    "question": "Điền vào chỗ trống: 'Nhưng vì chúng ta thuộc về ban ngày, hãy tỉnh thức, mặc đức tin và tình yêu thương làm áo giáp, và hy vọng về sự cứu rỗi làm _____.'",
-    "correct": "mũ trụ",
-    "wrong": ["thuẫn", "mão miện", "áo giáp"],
-    "hint": "Áo giáp bảo vệ đầu",
+    "question": "Điền vào chỗ trống: 'Nhưng chúng ta thuộc về ban ngày, nên hãy dè giữ, mặc áo giáp bằng đức tin và lòng yêu thương, lấy sự trông cậy về sự cứu rỗi làm _____.'",
+    "correct": "mão trụ",
+    "wrong": [
+      "khiên",
+      "gươm",
+      "dây lưng"
+    ],
+    "hint": "Thứ đội trên đầu để bảo vệ",
     "explanation": "Phao-lô sử dụng hình ảnh áo giáp để mô tả sự bảo vệ thuộc linh của đức tin, tình yêu và hy vọng.",
-    "full_verse": "Nhưng vì chúng ta thuộc về ban ngày, hãy tỉnh thức, mặc đức tin và tình yêu thương làm áo giáp, và hy vọng về sự cứu rỗi làm mũ trụ.",
-    "verse_ref": "1 Tê-sa-lô-ni-ca 5:8"
+    "full_verse": "Nhưng chúng ta thuộc về ban ngày, nên hãy dè giữ, mặc áo giáp bằng đức tin và lòng yêu thương, lấy sự trông cậy về sự cứu rỗi làm mão trụ.",
+    "verse_ref": "1 Tê-sa-lô-ni-ca 5:8",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_faith_049": {
-    "question": "Điền vào chỗ trống: 'Ta đã đánh trận tốt lành, đã chạy xong cuộc đua, đã giữ _____.'",
+    "question": "Điền vào chỗ trống: 'Ta đã đánh trận tốt lành, đã xong sự chạy, đã giữ được _____.'",
     "correct": "đức tin",
-    "wrong": ["hy vọng", "cuộc đua", "lời"],
+    "wrong": [
+      "hy vọng",
+      "cuộc đua",
+      "lời"
+    ],
     "hint": "Phao-lô giữ gìn điều này suốt đời",
     "explanation": "Phao-lô suy ngẫm về cuộc đời mình, tuyên bố rằng ông đã trung tín đến cuối cùng.",
-    "full_verse": "Ta đã đánh trận tốt lành, đã chạy xong cuộc đua, đã giữ đức tin.",
-    "verse_ref": "2 Ti-mô-thê 4:7"
+    "full_verse": "Ta đã đánh trận tốt lành, đã xong sự chạy, đã giữ được đức tin.",
+    "verse_ref": "2 Ti-mô-thê 4:7",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_faith_050": {
-    "question": "Điền vào chỗ trống: 'Vì anh chị em đang nhận kết quả cuối cùng của đức tin mình, đó là sự cứu rỗi _____ mình.'",
+    "question": "Điền vào chỗ trống: 'nhận được phần thưởng về đức tin anh em, là sự cứu rỗi _____ mình.'",
     "correct": "linh hồn",
-    "wrong": ["cuộc sống", "tấm lòng", "tâm linh"],
+    "wrong": [
+      "cuộc sống",
+      "tấm lòng",
+      "tâm linh"
+    ],
     "hint": "Đức tin dẫn đến sự cứu rỗi phần này của chúng ta",
     "explanation": "Phi-e-rơ khích lệ các tín hữu rằng mục tiêu cuối cùng của đức tin là sự cứu rỗi linh hồn họ.",
-    "full_verse": "Vì anh chị em đang nhận kết quả cuối cùng của đức tin mình, đó là sự cứu rỗi linh hồn mình.",
-    "verse_ref": "1 Phi-e-rơ 1:9"
+    "full_verse": "nhận được phần thưởng về đức tin anh em, là sự cứu rỗi linh hồn mình.",
+    "verse_ref": "1 Phi-e-rơ 1:9",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   }
 }

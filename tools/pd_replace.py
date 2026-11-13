@@ -13,10 +13,28 @@ import glob, json, os, re, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 Q = os.path.join(ROOT, "assets/data/questions")
-SRC = {"en": "engwebp", "de": "deu1912", "zh": "cmn-cu89s", "zh-Hant": "cmn-cu89t", "ja": "jpnm", "ko": "krv"}
+SRC = {"en": "engwebp", "de": "deu1912", "zh": "cmn-cu89s", "zh-Hant": "cmn-cu89t", "ja": "jpnm", "ko": "krv",
+       "es": "spaRV1909", "fr": "fraLSG", "it": "ita1927", "pt": "porbr2018", "ru": "russyn", "ar": "arb-vd", "vi": "vie1934"}
 LABEL = {"en": "World English Bible (WEB) · public domain", "de": "Lutherbibel 1912 · gemeinfrei",
          "zh": "和合本 (1919) · 公有领域", "zh-Hant": "和合本 (1919) · 公有領域",
-         "ja": "Japanese Freedom Bible · パブリックドメイン", "ko": "개역한글판 (1961) · 저작권 만료(공유 저작물)"}
+         "ja": "Japanese Freedom Bible · パブリックドメイン", "ko": "개역한글판 (1961) · 저작권 만료(공유 저작물)",
+         "es": "Reina-Valera 1909 · dominio público", "fr": "Louis Segond 1910 · domaine public",
+         "it": "Riveduta 1927 · pubblico dominio", "ru": "Синодальный перевод · общественное достояние",
+         "ar": "ترجمة فان دايك · ملك عام", "vi": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng",
+         "pt": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"}
+# 11-13 ③ — 이 언어들은 책 이름표를 손으로 안 만든다: 같은 문항 id 의 영어 verse_ref 책 이름 → 코드(다수결)
+AUTO = ("es", "fr", "it", "pt", "ru", "ar", "vi")
+# 다수결이 틀린 것도 여기서 덮어쓴다(11-13 확인: es 2 Pedro → 야고보 · ar 다섯 권 → 시편 · 사도행전 · 로마서 · 고전)
+AUTO_EXTRA = {"es": {"Oseas": "HOS", "2 Pedro": "2PE"}, "ru": {"Михей": "MIC"},
+              "ar": {"يشوع": "JOS", "حزقيال": "EZE", "لاويين": "LEV", "تثنية": "DEU", "2 أخبار": "2CH",
+                     "صفنيا": "ZEP", "نشيد الأنشاد": "SOL", "هوشع": "HOS"}}
+PSA_TITLE = {
+    "es": r"Salmo|Al Músico principal|Masquil|Michtam|Mictam|Oración|Cántico|Canción|Para recordar|De David|de los hijos",
+    "fr": r"De David|Cantique|Psaume|Au chef des chantres|Prière|Hymne|Maskil|Hymne de David|Pour",
+    "it": r"Di Davide|Salmo|Per il Capo de’ musici|Al Capo de’ musici|Cantico|Canto|Preghiera|Maschil|Inno|Per |Dei figliuoli",
+    "pt": r"Salmo|Para o regente|Ao regente|Ao mestre|Masquil|Mictã|Oração|Cântico|Canção|De Davi|dos filhos",
+    "ru": r"Псалом|Начальнику хора|Песнь|Молитва|Учение|Хвалебная песнь|Соломона|Давида",
+}
 
 # 책 코드 → 언어별 이름(앱 문항에 쓰인 것)
 BOOKS = {
@@ -125,6 +143,28 @@ def norm(s):
     return re.sub(r"[\W_]+", " ", s.lower()).strip()
 
 
+_AUTO = {}
+
+
+def auto_names(lang):
+    """언어 책 이름 → 코드 · 영어 문항(같은 파일 · 같은 id)의 책 이름에서 다수결로 뽑는다"""
+    if lang in _AUTO:
+        return _AUTO[lang]
+    import collections
+    votes = collections.defaultdict(collections.Counter)
+    for f in glob.glob(os.path.join(Q, lang, "*.json")):
+        en = json.load(open(os.path.join(Q, "en", os.path.basename(f)), encoding="utf-8"))
+        for k, q in json.load(open(f, encoding="utf-8")).items():
+            a, b = REF.match(q["verse_ref"].strip()), REF.match(en.get(k, {}).get("verse_ref", "").strip())
+            if a and b:
+                code = next((c for c, n in BOOKS.items() if n[0] == b.group(1).strip()), None)
+                if code:
+                    votes[a.group(1).strip()][code] += 1
+    _AUTO[lang] = {name: c.most_common(1)[0][0] for name, c in votes.items()}
+    _AUTO[lang].update(AUTO_EXTRA.get(lang, {}))  # 영어 id 와 짝이 안 맞아 못 뽑은 책
+    return _AUTO[lang]
+
+
 def verse(text, lang, ref, old=None, word=None):
     m = REF.match(ref.strip())
     if not m:
@@ -134,6 +174,8 @@ def verse(text, lang, ref, old=None, word=None):
         code = KO.get(name)
     elif lang == "ja":
         code = JA.get(name)
+    elif lang in AUTO:
+        code = auto_names(lang).get(name)
     else:
         code = next((c for c, n in BOOKS.items() if n[COL[lang]] == name), None)
     if not code:
@@ -141,6 +183,22 @@ def verse(text, lang, ref, old=None, word=None):
     def get(off):
         parts = [text.get((code, ch, v + off)) for v in range(v1, v2 + 1)]
         return clean(" ".join(parts), lang) if all(parts) else None
+    if lang in AUTO:
+        t = get(0)
+        if t:
+            t = re.sub(r"\[([^\]]*)\]\s?", r"\1 ", t).replace(" ,", ",").replace(" :", ":").strip()  # [sea] 같은 보충 표시
+        if t and code == "PSA" and v1 == 1 and PSA_TITLE.get(lang):  # 언어별 표제 낱말로 먼저 뗀다
+            t = re.sub(r"^(?:(?:" + PSA_TITLE[lang] + r")[^.:;!?]{0,80}[.:;]\s*)+", "", t, flags=re.I)
+        if t and code == "PSA" and v1 == 1 and lang == "ar":  # 반 다이크 표제는 끝 부호가 없다 → 낱말로 뗀다
+            t = re.sub(r"^(?:لِدَاوُدَ|مَزْمُورٌ لِدَاوُدَ|مَزْمُورُ حَمْدٍ|تَرْنِيمَةٌ|تَسْبِيحَةٌ لِدَاوُدَ)\s+", "", t)
+        if t and code == "PSA" and v1 == 1 and lang == "ar" and old:  # 그래도 남은 표제 — 옛 본문과 가장 닮게 자르는 자리(«Salmo de David.» …) — 옛 본문과 가장 닮게 자르는 자리
+            import difflib
+            sim = lambda c: difflib.SequenceMatcher(None, norm(old), norm(c)).ratio()
+            cuts = sorted(set([m.end() for m in re.finditer(r"[.:;»]\s+", t)][:4] + [m.end() for m in re.finditer(r"\s+", t)][:16]))
+            best = max(((sim(t[c:]), c) for c in cuts), default=(0, 0))
+            if best[0] > sim(t) + 0.08:
+                t = t[best[1]:]
+        return t
     if code == "PSA" and lang == "ja":  # 시편 표제(指揮者のために。…の詩。)
         t = get(0)
         return re.sub(r"^(?:[^。、]{0,25}(?:のために|の詩|の歌|詩|歌)。)+", "", t) if t else t
@@ -172,7 +230,45 @@ def verse(text, lang, ref, old=None, word=None):
     return base
 
 
+AR_MARKS = re.compile(r"[\u064B-\u065F\u0670\u06D6-\u06ED\u0640]")
+
+
+def fold(s, lang):
+    """비교용으로 접은 글자열 + 원래 자리표 — ё/е · 아랍어 모음 부호 · ٱ/أ/إ/آ → ا 를 같게 본다"""
+    out, idx = [], []
+    for i, ch in enumerate(s):
+        if lang == "ar" and AR_MARKS.match(ch):
+            continue
+        if lang == "ru":
+            ch = {"ё": "е", "Ё": "Е"}.get(ch, ch)
+        if lang == "ar":
+            ch = {"ٱ": "ا", "أ": "ا", "إ": "ا", "آ": "ا", "ى": "ي", "ة": "ه"}.get(ch, ch)
+        ch = {"’": "'", "‘": "'"}.get(ch, ch)
+        out.append(ch); idx.append(i)
+    idx.append(len(s))
+    return "".join(out), idx
+
+
 def find(word, txt, lang, oldq=""):
+    if lang in AUTO:  # 11-13 ③ 언어들 — 접은 글자열에서 찾고 원래 자리로 되돌린다
+        ft, idx = fold(txt, lang)
+        fw, _ = fold(word, lang)
+        def tail(e):  # 마지막 글자 뒤 모음 부호까지 정답에 넣는다(아랍어 · 11-13 버그)
+            while e < len(txt) and AR_MARKS.match(txt[e]):
+                e += 1
+            return e
+        spans = [(idx[m.start()], tail(idx[m.end() - 1] + 1)) for m in re.finditer(r"(?<!\w)" + re.escape(fw.strip()) + r"(?!\w)", ft, flags=re.I)] if fw.strip() else []
+        if len(spans) <= 1 or "_____" not in oldq:
+            return spans[0] if spans else None
+        import difflib
+        b = oldq.find("_____"); n = 25
+        pre, post = norm(oldq[max(0, b - n):b]), norm(oldq[b + 5:b + 5 + n])
+        sc = lambda sp: difflib.SequenceMatcher(None, pre, norm(txt[max(0, sp[0] - n):sp[0]])).ratio() + difflib.SequenceMatcher(None, post, norm(txt[sp[1]:sp[1] + n])).ratio()
+        return max(spans, key=sc)
+    return find_old(word, txt, lang, oldq)
+
+
+def find_old(word, txt, lang, oldq=""):
     """정답 낱말이 새 본문 어디에 있나 → (시작, 끝) · 없으면 None
     여러 번 나오면 옛 질문의 빈칸 앞뒤 글자와 가장 닮은 자리를 고른다"""
     import difflib
@@ -204,7 +300,7 @@ def rebuild(q, new, span):
     b = old.find("_____")
     if b < 0:
         b = len(old)  # 옛 질문에 빈칸이 없던 것(원래 데이터 버그 · en q_strength_023)
-    pairs = {"'": "'", '"': '"', "“": "”", "‘": "’", "「": "」", "『": "』"}
+    pairs = {"'": "'", '"': '"', "“": "”", "‘": "’", "「": "」", "『": "』", "«": "»"}
     opens = [i for i in (old.find(c) for c in pairs) if 0 <= i < b]
     if not opens:
         return None

@@ -1,452 +1,702 @@
 {
   "q_jesus_001": {
-    "question": "Complete o espaço em branco: 'Porque Deus amou o mundo de tal maneira que deu o seu Filho unigênito, para que todo aquele que nele crê não pereça, mas tenha a vida _____.'",
+    "question": "Complete o espaço em branco: 'Porque Deus amou ao mundo de tal maneira, que deu o seu Filho unigênito; para que todo aquele que nele crê não pereça, mas tenha a vida _____.'",
     "correct": "eterna",
-    "wrong": ["abundante", "plena", "celestial"],
+    "wrong": [
+      "abundante",
+      "plena",
+      "celestial"
+    ],
     "hint": "O dom de crer em Jesus",
     "explanation": "Este famoso versículo resume o evangelho—o amor de Deus O levou a dar Seu Filho para a vida eterna.",
-    "full_verse": "Porque Deus amou o mundo de tal maneira que deu o seu Filho unigênito, para que todo aquele que nele crê não pereça, mas tenha a vida eterna.",
-    "verse_ref": "João 3:16"
+    "full_verse": "Porque Deus amou ao mundo de tal maneira, que deu o seu Filho unigênito; para que todo aquele que nele crê não pereça, mas tenha a vida eterna.",
+    "verse_ref": "João 3:16",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_jesus_002": {
-    "question": "Complete o espaço em branco: 'Disse-lhe Jesus: \"Eu sou o caminho, e a verdade e a vida; ninguém vem ao Pai, senão por _____.\"'",
+    "question": "Complete o espaço em branco: 'Jesus lhe disse: Eu sou o caminho, e a verdade, e a vida. Ninguém vem ao Pai, a não ser por _____.'",
     "correct": "mim",
-    "wrong": ["fé", "graça", "oração"],
+    "wrong": [
+      "fé",
+      "graça",
+      "oração"
+    ],
     "hint": "Jesus é o único caminho",
     "explanation": "Jesus declara-Se como o caminho exclusivo para Deus Pai.",
-    "full_verse": "Disse-lhe Jesus: 'Eu sou o caminho, e a verdade e a vida; ninguém vem ao Pai, senão por mim.'",
-    "verse_ref": "João 14:6"
+    "full_verse": "Jesus lhe disse: Eu sou o caminho, e a verdade, e a vida. Ninguém vem ao Pai, a não ser por mim.",
+    "verse_ref": "João 14:6",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_jesus_003": {
-    "question": "Complete o espaço em branco: 'Disse-lhe Jesus: \"Eu sou a ressurreição e a vida; quem crê em mim, ainda que esteja morto, _____.\"'",
+    "question": "Complete o espaço em branco: 'Disse-lhe Jesus: Eu sou a ressurreição, e a vida; quem crê em mim, ainda que esteja morto, _____.'",
     "correct": "viverá",
-    "wrong": ["ressuscitará", "será salvo", "terá paz"],
+    "wrong": [
+      "ressuscitará",
+      "será salvo",
+      "terá paz"
+    ],
     "hint": "A morte física não pode parar os crentes",
     "explanation": "Jesus declara que Ele é a fonte da vida de ressurreição para todos os que creem.",
-    "full_verse": "Disse-lhe Jesus: 'Eu sou a ressurreição e a vida; quem crê em mim, ainda que esteja morto, viverá.'",
-    "verse_ref": "João 11:25"
+    "full_verse": "Disse-lhe Jesus: Eu sou a ressurreição, e a vida; quem crê em mim, ainda que esteja morto, viverá.",
+    "verse_ref": "João 11:25",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_jesus_004": {
-    "question": "Complete o espaço em branco: 'Vinde a mim, todos os que estais cansados e oprimidos, e eu vos _____.'",
-    "correct": "aliviarei",
-    "wrong": ["ajudarei", "abençoarei", "fortalecerei"],
+    "question": "Complete o espaço em branco: 'Vinde a mim todos vós que estais cansados e sobrecarregados, e eu vos farei _____.'",
+    "correct": "descansar",
+    "wrong": [
+      "trabalhar",
+      "esperar",
+      "lutar"
+    ],
     "hint": "Alívio do cansaço",
     "explanation": "Jesus convida todos os que estão cansados e sobrecarregados a encontrar descanso Nele.",
-    "full_verse": "Vinde a mim, todos os que estais cansados e oprimidos, e eu vos aliviarei.",
-    "verse_ref": "Mateus 11:28"
+    "full_verse": "Vinde a mim todos vós que estais cansados e sobrecarregados, e eu vos farei descansar.",
+    "verse_ref": "Mateus 11:28",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_jesus_005": {
-    "question": "Complete o espaço em branco: 'Falou-lhes pois Jesus outra vez, dizendo: \"Eu sou a luz do mundo; quem me segue não andará em _____.\"'",
+    "question": "Complete o espaço em branco: 'quem me seguir não andará em _____, mas terá luz de vida.'",
     "correct": "trevas",
-    "wrong": ["medo", "pecado", "vergonha"],
+    "wrong": [
+      "medo",
+      "pecado",
+      "vergonha"
+    ],
     "hint": "O oposto de luz",
     "explanation": "Jesus declara-Se como a luz que guia os crentes para fora das trevas espirituais.",
-    "full_verse": "Falou-lhes pois Jesus outra vez, dizendo: 'Eu sou a luz do mundo; quem me segue não andará em trevas, mas terá a luz da vida.'",
-    "verse_ref": "João 8:12"
+    "full_verse": "Falou-lhes pois Jesus outra vez, dizendo: Eu sou a luz do mundo; quem me seguir não andará em trevas, mas terá luz de vida.",
+    "verse_ref": "João 8:12",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_jesus_006": {
-    "question": "Complete o espaço em branco: 'Eu sou o bom pastor; o bom pastor dá a sua _____ pelas ovelhas.'",
+    "question": "Complete o espaço em branco: 'Eu sou o bom Pastor; o bom Pastor dá sua _____ pelas ovelhas.'",
     "correct": "vida",
-    "wrong": ["proteção", "força", "benção"],
+    "wrong": [
+      "proteção",
+      "força",
+      "benção"
+    ],
     "hint": "O sacrifício supremo",
     "explanation": "Jesus descreve-Se como o pastor que sacrifica Sua vida por Suas ovelhas.",
-    "full_verse": "Eu sou o bom pastor; o bom pastor dá a sua vida pelas ovelhas.",
-    "verse_ref": "João 10:11"
+    "full_verse": "Eu sou o bom Pastor; o bom Pastor dá sua vida pelas ovelhas.",
+    "verse_ref": "João 10:11",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_jesus_007": {
-    "question": "Complete o espaço em branco: 'Eu sou a videira, vós as varas; quem está em mim, e eu nele, esse dá muito _____.'",
+    "question": "Complete o espaço em branco: 'quem está em mim, e eu nele, esse dá muito _____; porque sem mim nada podeis fazer.'",
     "correct": "fruto",
-    "wrong": ["amor", "alegria", "esperança"],
+    "wrong": [
+      "amor",
+      "alegria",
+      "esperança"
+    ],
     "hint": "O que cresce nos ramos",
     "explanation": "Jesus usa a metáfora da videira para ensinar sobre permanecer Nele para a frutificação espiritual.",
-    "full_verse": "Eu sou a videira, vós as varas; quem está em mim, e eu nele, esse dá muito fruto; porque sem mim nada podeis fazer.",
-    "verse_ref": "João 15:5"
+    "full_verse": "Eu sou a videira, vós sois os ramos; quem está em mim, e eu nele, esse dá muito fruto; porque sem mim nada podeis fazer.",
+    "verse_ref": "João 15:5",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_jesus_008": {
-    "question": "Complete o espaço em branco: 'Ensinando-as a guardar todas as coisas que eu vos tenho mandado; e eis que eu estou convosco todos os dias, até a consumação dos _____.'",
-    "correct": "séculos",
-    "wrong": ["tempos", "dias", "anos"],
+    "question": "Complete o espaço em branco: 'ensinando-lhes a guardar todas as coisas que eu vos tenho mandado. E eis que eu estou convosco todos os dias, até o fim dos _____. Amém.'",
+    "correct": "tempos",
+    "wrong": [
+      "anos",
+      "povos",
+      "mares"
+    ],
     "hint": "Até o fim desta era",
     "explanation": "Jesus promete Sua presença contínua com Seus discípulos até o fim dos séculos.",
-    "full_verse": "Ensinando-as a guardar todas as coisas que eu vos tenho mandado; e eis que eu estou convosco todos os dias, até a consumação dos séculos.",
-    "verse_ref": "Mateus 28:20"
+    "full_verse": "ensinando-lhes a guardar todas as coisas que eu vos tenho mandado. E eis que eu estou convosco todos os dias, até o fim dos tempos. Amém.",
+    "verse_ref": "Mateus 28:20",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_jesus_009": {
-    "question": "Complete o espaço em branco: 'E o Verbo se fez carne, e habitou entre nós, e vimos a sua glória, como a glória do unigênito do _____.'",
+    "question": "Complete o espaço em branco: '(e vimos sua glória, como glória do unigênito do _____) cheio de graça e de verdade.'",
     "correct": "Pai",
-    "wrong": ["céu", "Deus", "alto"],
+    "wrong": [
+      "céu",
+      "Deus",
+      "alto"
+    ],
     "hint": "Jesus veio Dele",
     "explanation": "João declara que Jesus, o Verbo, tornou-Se humano e revelou a glória do Pai.",
-    "full_verse": "E o Verbo se fez carne, e habitou entre nós, e vimos a sua glória, como a glória do unigênito do Pai, cheio de graça e de verdade.",
-    "verse_ref": "João 1:14"
+    "full_verse": "E aquela Palavra se fez carne, e habitou entre nós; (e vimos sua glória, como glória do unigênito do Pai) cheio de graça e de verdade.",
+    "verse_ref": "João 1:14",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_jesus_010": {
     "question": "Complete o espaço em branco: 'Eu e o Pai somos _____.'",
     "correct": "um",
-    "wrong": ["unidos", "iguais", "juntos"],
+    "wrong": [
+      "unidos",
+      "iguais",
+      "juntos"
+    ],
     "hint": "A unidade de Jesus e do Pai",
     "explanation": "Jesus declara Sua unidade com Deus Pai, afirmando Sua divindade.",
     "full_verse": "Eu e o Pai somos um.",
-    "verse_ref": "João 10:30"
+    "verse_ref": "João 10:30",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_jesus_011": {
-    "question": "Complete o espaço em branco: 'E Simão Pedro, respondendo, disse: \"Tu és o Cristo, o Filho do Deus _____.\"'",
+    "question": "Complete o espaço em branco: 'E Simão Pedro respondeu: Tu és o Cristo, o Filho do Deus _____!'",
     "correct": "vivo",
-    "wrong": ["eterno", "verdadeiro", "santo"],
+    "wrong": [
+      "eterno",
+      "verdadeiro",
+      "santo"
+    ],
     "hint": "Pedro confessa a identidade divina de Jesus",
     "explanation": "A confissão de Pedro reconhece Jesus como Messias e Filho de Deus.",
-    "full_verse": "E Simão Pedro, respondendo, disse: 'Tu és o Cristo, o Filho do Deus vivo.'",
-    "verse_ref": "Mateus 16:16"
+    "full_verse": "E Simão Pedro respondeu: Tu és o Cristo, o Filho do Deus vivo!",
+    "verse_ref": "Mateus 16:16",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_jesus_012": {
-    "question": "Complete o espaço em branco: 'O qual é imagem do Deus invisível, o primogênito de toda a _____.'",
+    "question": "Complete o espaço em branco: 'Ele é a imagem do Deus invisível, o primogênito de toda a _____;'",
     "correct": "criação",
-    "wrong": ["humanidade", "eternidade", "glória"],
+    "wrong": [
+      "humanidade",
+      "eternidade",
+      "glória"
+    ],
     "hint": "Tudo o que foi feito",
     "explanation": "Paulo declara que Jesus é a representação visível do Deus invisível.",
-    "full_verse": "O qual é imagem do Deus invisível, o primogênito de toda a criação.",
-    "verse_ref": "Colossenses 1:15"
+    "full_verse": "Ele é a imagem do Deus invisível, o primogênito de toda a criação;",
+    "verse_ref": "Colossenses 1:15",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_jesus_013": {
-    "question": "Complete o espaço em branco: 'Que, sendo em forma de Deus, não teve por usurpação ser igual a Deus, mas esvaziou-se a si mesmo, tomando a forma de _____.'",
+    "question": "Complete o espaço em branco: 'Pelo contrário, ele esvaziou a si mesmo, tomando a forma de _____, e se tornou semelhante aos homens;'",
     "correct": "servo",
-    "wrong": ["homem", "humano", "criatura"],
+    "wrong": [
+      "homem",
+      "humano",
+      "criatura"
+    ],
     "hint": "Jesus humilhou-Se a este papel",
     "explanation": "Paulo descreve a humildade de Jesus ao deixar a glória divina para se tornar servo.",
-    "full_verse": "Que, sendo em forma de Deus, não teve por usurpação ser igual a Deus, mas esvaziou-se a si mesmo, tomando a forma de servo, fazendo-se semelhante aos homens.",
-    "verse_ref": "Filipenses 2:6-7"
+    "full_verse": "mesmo ele sendo em forma de Deus, não considerou a igualdade a Deus como algo para se apegar; Pelo contrário, ele esvaziou a si mesmo, tomando a forma de servo, e se tornou semelhante aos homens;",
+    "verse_ref": "Filipenses 2:6-7",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_jesus_014": {
-    "question": "Complete o espaço em branco: 'O qual, sendo o resplendor da sua glória, e a expressa imagem da sua pessoa, e sustentando todas as coisas pela palavra do seu _____.'",
+    "question": "Complete o espaço em branco: 'O Filho é o resplendor da sua glória, a expressa imagem da sua pessoa, e sustenta todas as coisas pela sua palavra de _____. E, depois de fazer por si mesmo a purificação dos nossos pecados, sentou-se à direita da Majestade nas alturas;'",
     "correct": "poder",
-    "wrong": ["amor", "mão", "vontade"],
+    "wrong": [
+      "amor",
+      "mão",
+      "vontade"
+    ],
     "hint": "Como Jesus sustenta todas as coisas",
     "explanation": "O escritor de Hebreus descreve Jesus como a revelação perfeita de Deus.",
-    "full_verse": "O qual, sendo o resplendor da sua glória, e a expressa imagem da sua pessoa, e sustentando todas as coisas pela palavra do seu poder.",
-    "verse_ref": "Hebreus 1:3"
+    "full_verse": "O Filho é o resplendor da sua glória, a expressa imagem da sua pessoa, e sustenta todas as coisas pela sua palavra de poder. E, depois de fazer por si mesmo a purificação dos nossos pecados, sentou-se à direita da Majestade nas alturas;",
+    "verse_ref": "Hebreus 1:3",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_jesus_015": {
-    "question": "Complete o espaço em branco: 'Porque nele habita corporalmente toda a plenitude da _____.'",
+    "question": "Complete o espaço em branco: 'Pois nele habita corporalmente toda a plenitude da _____.'",
     "correct": "divindade",
-    "wrong": ["glória", "graça", "santidade"],
+    "wrong": [
+      "glória",
+      "graça",
+      "santidade"
+    ],
     "hint": "A natureza divina completa",
     "explanation": "Paulo declara que a natureza completa de Deus habita no corpo físico de Cristo.",
-    "full_verse": "Porque nele habita corporalmente toda a plenitude da divindade.",
-    "verse_ref": "Colossenses 2:9"
+    "full_verse": "Pois nele habita corporalmente toda a plenitude da divindade.",
+    "verse_ref": "Colossenses 2:9",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_jesus_016": {
-    "question": "Complete o espaço em branco: 'No princípio era o Verbo, e o Verbo estava com Deus, e o Verbo era _____.'",
+    "question": "Complete o espaço em branco: 'No princípio era a Palavra, e a Palavra estava junto de Deus, e a Palavra era _____.'",
     "correct": "Deus",
-    "wrong": ["divino", "santo", "eterno"],
+    "wrong": [
+      "divino",
+      "santo",
+      "eterno"
+    ],
     "hint": "A identidade do Verbo",
     "explanation": "João declara que Jesus, o Verbo, estava com Deus e era Deus desde o princípio.",
-    "full_verse": "No princípio era o Verbo, e o Verbo estava com Deus, e o Verbo era Deus.",
-    "verse_ref": "João 1:1"
+    "full_verse": "No princípio era a Palavra, e a Palavra estava junto de Deus, e a Palavra era Deus.",
+    "verse_ref": "João 1:1",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_jesus_017": {
-    "question": "Complete o espaço em branco: 'E Jesus lhes disse: \"Eu sou o pão da vida; aquele que vem a mim não terá fome, e quem crê em mim nunca terá _____.\"'",
+    "question": "Complete o espaço em branco: 'E Jesus lhes disse: Eu sou o pão da vida; quem vem a mim de maneira nenhuma terá fome, e quem crê em mim nunca terá _____.'",
     "correct": "sede",
-    "wrong": ["falta", "necessidade", "carência"],
+    "wrong": [
+      "falta",
+      "necessidade",
+      "carência"
+    ],
     "hint": "O oposto de fome",
     "explanation": "Jesus declara-Se como o pão espiritual que satisfaz toda fome e sede.",
-    "full_verse": "E Jesus lhes disse: 'Eu sou o pão da vida; aquele que vem a mim não terá fome, e quem crê em mim nunca terá sede.'",
-    "verse_ref": "João 6:35"
+    "full_verse": "E Jesus lhes disse: Eu sou o pão da vida; quem vem a mim de maneira nenhuma terá fome, e quem crê em mim nunca terá sede.",
+    "verse_ref": "João 6:35",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_jesus_018": {
-    "question": "Complete o espaço em branco: 'Eu sou a porta; se alguém entrar por mim, salvar-se-á, e entrará, e sairá, e achará _____.'",
-    "correct": "pastagens",
-    "wrong": ["descanso", "paz", "vida"],
+    "question": "Complete o espaço em branco: 'Eu sou a porta; se alguém entrar por mim, será salvo; e entrará, e sairá, e achará _____.'",
+    "correct": "pasto",
+    "wrong": [
+      "descanso",
+      "abrigo",
+      "ouro"
+    ],
     "hint": "O que as ovelhas encontram no campo",
     "explanation": "Jesus descreve-Se como a porta através da qual as pessoas encontram salvação e provisão.",
-    "full_verse": "Eu sou a porta; se alguém entrar por mim, salvar-se-á, e entrará, e sairá, e achará pastagens.",
-    "verse_ref": "João 10:9"
+    "full_verse": "Eu sou a porta; se alguém entrar por mim, será salvo; e entrará, e sairá, e achará pasto.",
+    "verse_ref": "João 10:9",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_jesus_019": {
-    "question": "Complete o espaço em branco: 'Disse-lhe Jesus: \"Estou há tanto tempo convosco, e não me tendes conhecido, Filipe? Quem me vê a mim vê o _____.\"'",
+    "question": "Complete o espaço em branco: 'Quem a mim tem visto, já tem visto ao Pai; e como dizes tu: Mostra-nos ao _____?'",
     "correct": "Pai",
-    "wrong": ["Deus", "verdade", "luz"],
+    "wrong": [
+      "Deus",
+      "verdade",
+      "luz"
+    ],
     "hint": "Jesus revela esta pessoa",
     "explanation": "Jesus diz a Filipe que vê-Lo é equivalente a ver Deus Pai.",
-    "full_verse": "Disse-lhe Jesus: 'Estou há tanto tempo convosco, e não me tendes conhecido, Filipe? Quem me vê a mim vê o Pai; e como dizes tu: Mostra-nos o Pai?'",
-    "verse_ref": "João 14:9"
+    "full_verse": "Jesus lhe disse: Tanto tempo há que estou convosco, e ainda não me tens conhecido, Filipe? Quem a mim tem visto, já tem visto ao Pai; e como dizes tu: Mostra-nos ao Pai?",
+    "verse_ref": "João 14:9",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_jesus_020": {
-    "question": "Complete o espaço em branco: 'Porque o Filho do homem veio buscar e salvar o que se havia _____.'",
+    "question": "Complete o espaço em branco: 'Porque o Filho do homem veio para buscar, e para salvar o que tinha se _____.'",
     "correct": "perdido",
-    "wrong": ["afastado", "desviado", "extraviado"],
+    "wrong": [
+      "afastado",
+      "desviado",
+      "extraviado"
+    ],
     "hint": "Aqueles que se desviaram",
     "explanation": "Jesus resume Sua missão como buscar e salvar os que estão perdidos.",
-    "full_verse": "Porque o Filho do homem veio buscar e salvar o que se havia perdido.",
-    "verse_ref": "Lucas 19:10"
+    "full_verse": "Porque o Filho do homem veio para buscar, e para salvar o que tinha se perdido.",
+    "verse_ref": "Lucas 19:10",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_jesus_021": {
-    "question": "Complete o espaço em branco: 'E ela dará à luz um filho, e lhe porás o nome de Jesus, porque ele salvará o seu povo dos seus _____.'",
+    "question": "Complete o espaço em branco: 'E ela dará à luz um filho, e tu chamarás seu nome Jesus; porque ele salvará seu povo de seus _____.'",
     "correct": "pecados",
-    "wrong": ["inimigos", "problemas", "medos"],
+    "wrong": [
+      "inimigos",
+      "problemas",
+      "medos"
+    ],
     "hint": "Do que Jesus nos salva",
     "explanation": "O anjo explica que o nome de Jesus reflete Sua missão de salvar dos pecados.",
-    "full_verse": "E ela dará à luz um filho, e lhe porás o nome de Jesus, porque ele salvará o seu povo dos seus pecados.",
-    "verse_ref": "Mateus 1:21"
+    "full_verse": "E ela dará à luz um filho, e tu chamarás seu nome Jesus; porque ele salvará seu povo de seus pecados.",
+    "verse_ref": "Mateus 1:21",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_jesus_022": {
-    "question": "Complete o espaço em branco: 'Pois, na cidade de Davi, vos nasceu hoje o Salvador, que é Cristo, o _____.'",
+    "question": "Complete o espaço em branco: 'que hoje na cidade de Davi vos nasceu o Salvador, que é Cristo, o _____.'",
     "correct": "Senhor",
-    "wrong": ["Rei", "Messias", "Filho"],
+    "wrong": [
+      "Rei",
+      "Messias",
+      "Filho"
+    ],
     "hint": "Um título de autoridade",
     "explanation": "O anjo anuncia o nascimento de Jesus com três títulos: Salvador, Cristo e Senhor.",
-    "full_verse": "Pois, na cidade de Davi, vos nasceu hoje o Salvador, que é Cristo, o Senhor.",
-    "verse_ref": "Lucas 2:11"
+    "full_verse": "que hoje na cidade de Davi vos nasceu o Salvador, que é Cristo, o Senhor.",
+    "verse_ref": "Lucas 2:11",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_jesus_023": {
-    "question": "Complete o espaço em branco: 'Estes, porém, foram escritos para que creiais que Jesus é o Cristo, o Filho de Deus, e para que, crendo, tenhais _____ em seu nome.'",
+    "question": "Complete o espaço em branco: 'Porém estes estão escritos, para que creiais que Jesus é o Cristo, o Filho de Deus; e para que crendo, tenhais _____ em seu nome.'",
     "correct": "vida",
-    "wrong": ["esperança", "fé", "alegria"],
+    "wrong": [
+      "esperança",
+      "fé",
+      "alegria"
+    ],
     "hint": "O propósito do Evangelho de João",
     "explanation": "João declara seu propósito: que os leitores creiam em Jesus e tenham vida.",
-    "full_verse": "Estes, porém, foram escritos para que creiais que Jesus é o Cristo, o Filho de Deus, e para que, crendo, tenhais vida em seu nome.",
-    "verse_ref": "João 20:31"
+    "full_verse": "Porém estes estão escritos, para que creiais que Jesus é o Cristo, o Filho de Deus; e para que crendo, tenhais vida em seu nome.",
+    "verse_ref": "João 20:31",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_jesus_024": {
-    "question": "Complete o espaço em branco: 'E em nenhum outro há salvação, porque também debaixo do céu nenhum outro nome há, dado entre os homens, pelo qual devamos ser _____.'",
+    "question": "Complete o espaço em branco: 'E em nenhum outro há salvação; porque nenhum outro nome há abaixo do céu, dado entre os seres humanos, em quem devemos ser _____.'",
     "correct": "salvos",
-    "wrong": ["curados", "abençoados", "perdoados"],
+    "wrong": [
+      "curados",
+      "abençoados",
+      "perdoados"
+    ],
     "hint": "O que o nome de Jesus proporciona",
     "explanation": "Pedro declara que a salvação é exclusivamente através do nome de Jesus.",
-    "full_verse": "E em nenhum outro há salvação, porque também debaixo do céu nenhum outro nome há, dado entre os homens, pelo qual devamos ser salvos.",
-    "verse_ref": "Atos 4:12"
+    "full_verse": "E em nenhum outro há salvação; porque nenhum outro nome há abaixo do céu, dado entre os seres humanos, em quem devemos ser salvos.",
+    "verse_ref": "Atos 4:12",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_jesus_025": {
-    "question": "Complete o espaço em branco: 'Mas Deus prova o seu amor para conosco em que Cristo morreu por nós, sendo nós ainda _____.'",
+    "question": "Complete o espaço em branco: 'Mas Deus prova o seu amor por nós através de Cristo haver morrido por nós, quando ainda éramos _____.'",
     "correct": "pecadores",
-    "wrong": ["fracos", "perdidos", "indignos"],
+    "wrong": [
+      "fracos",
+      "perdidos",
+      "indignos"
+    ],
     "hint": "O sacrifício supremo de Cristo",
     "explanation": "Paulo enfatiza que Cristo morreu por nós enquanto ainda estávamos em nossos pecados.",
-    "full_verse": "Mas Deus prova o seu amor para conosco em que Cristo morreu por nós, sendo nós ainda pecadores.",
-    "verse_ref": "Romanos 5:8"
+    "full_verse": "Mas Deus prova o seu amor por nós através de Cristo haver morrido por nós, quando ainda éramos pecadores.",
+    "verse_ref": "Romanos 5:8",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_jesus_026": {
-    "question": "Complete o espaço em branco: 'Porque há um só Deus, e um só mediador entre Deus e os homens, o homem Cristo _____.'",
+    "question": "Complete o espaço em branco: 'Pois há um só Deus, e um só Mediador entre Deus e os seres humanos: o humano Cristo _____.'",
     "correct": "Jesus",
-    "wrong": ["Senhor", "Salvador", "Messias"],
+    "wrong": [
+      "Senhor",
+      "Salvador",
+      "Messias"
+    ],
     "hint": "O nome do mediador",
     "explanation": "Paulo declara que Jesus é o único mediador entre Deus e a humanidade.",
-    "full_verse": "Porque há um só Deus, e um só mediador entre Deus e os homens, o homem Cristo Jesus.",
-    "verse_ref": "1 Timóteo 2:5"
+    "full_verse": "Pois há um só Deus, e um só Mediador entre Deus e os seres humanos: o humano Cristo Jesus.",
+    "verse_ref": "1 Timóteo 2:5",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_jesus_027": {
-    "question": "Complete o espaço em branco: 'Porque não temos um sumo sacerdote que não possa compadecer-se das nossas fraquezas; porém um que, como nós, em tudo foi tentado, mas sem _____.'",
+    "question": "Complete o espaço em branco: 'Pois não temos um Sumo Sacerdote que não possa se compadecer das nossas fraquezas; mas, sim, um que foi provado em tudo, conforme a nossa semelhança, porém sem _____.'",
     "correct": "pecado",
-    "wrong": ["falha", "erro", "culpa"],
+    "wrong": [
+      "falha",
+      "erro",
+      "culpa"
+    ],
     "hint": "Jesus permaneceu sem isso",
     "explanation": "O escritor de Hebreus explica que Jesus foi tentado, mas permaneceu sem pecado.",
-    "full_verse": "Porque não temos um sumo sacerdote que não possa compadecer-se das nossas fraquezas; porém um que, como nós, em tudo foi tentado, mas sem pecado.",
-    "verse_ref": "Hebreus 4:15"
+    "full_verse": "Pois não temos um Sumo Sacerdote que não possa se compadecer das nossas fraquezas; mas, sim, um que foi provado em tudo, conforme a nossa semelhança, porém sem pecado.",
+    "verse_ref": "Hebreus 4:15",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_jesus_028": {
-    "question": "Complete o espaço em branco: 'Olhando para Jesus, autor e consumador da fé, o qual, pelo gozo que lhe estava proposto, suportou a cruz, desprezando a afronta, e assentou-se à destra do _____ de Deus.'",
+    "question": "Complete o espaço em branco: 'olhando para Jesus, Autor e aperfeiçoador da fé. Ele, pela alegria que lhe estava proposta, suportou a cruz, desprezando a humilhação, e assentou-se à direita do _____ de Deus.'",
     "correct": "trono",
-    "wrong": ["glória", "presença", "majestade"],
+    "wrong": [
+      "glória",
+      "presença",
+      "majestade"
+    ],
     "hint": "Onde Jesus agora está sentado",
     "explanation": "Jesus suportou a cruz e agora está sentado à destra de Deus em glória.",
-    "full_verse": "Olhando para Jesus, autor e consumador da fé, o qual, pelo gozo que lhe estava proposto, suportou a cruz, desprezando a afronta, e assentou-se à destra do trono de Deus.",
-    "verse_ref": "Hebreus 12:2"
+    "full_verse": "olhando para Jesus, Autor e aperfeiçoador da fé. Ele, pela alegria que lhe estava proposta, suportou a cruz, desprezando a humilhação, e assentou-se à direita do trono de Deus.",
+    "verse_ref": "Hebreus 12:2",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_jesus_029": {
-    "question": "Complete o espaço em branco: '\"Eu sou o Alfa e o Ômega,\" diz o Senhor Deus, \"aquele que é, e que era, e que há de vir, o _____.\"'",
+    "question": "Complete o espaço em branco: '“Eu sou o Alfa e o Ômega, o princípio e o fim”,diz o Senhor, que é, e que era, e que virá, o _____.'",
     "correct": "Todo-Poderoso",
-    "wrong": ["Eterno", "Santo", "Infinito"],
+    "wrong": [
+      "Eterno",
+      "Santo",
+      "Infinito"
+    ],
     "hint": "Um título enfatizando o poder de Deus",
     "explanation": "Deus declara-Se como o princípio e o fim, o Todo-Poderoso.",
-    "full_verse": "'Eu sou o Alfa e o Ômega,' diz o Senhor Deus, 'aquele que é, e que era, e que há de vir, o Todo-Poderoso.'",
-    "verse_ref": "Apocalipse 1:8"
+    "full_verse": "“Eu sou o Alfa e o Ômega, o princípio e o fim”,diz o Senhor, que é, e que era, e que virá, o Todo-Poderoso.",
+    "verse_ref": "Apocalipse 1:8",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_jesus_030": {
-    "question": "Complete o espaço em branco: 'Eu sou o Alfa e o Ômega, o primeiro e o último, o princípio e o _____.'",
+    "question": "Complete o espaço em branco: 'Eu sou o Alfa e o Ômega, o principio e o _____, o primeiro e o último.”'",
     "correct": "fim",
-    "wrong": ["final", "término", "conclusão"],
+    "wrong": [
+      "final",
+      "término",
+      "conclusão"
+    ],
     "hint": "O oposto de princípio",
     "explanation": "Jesus usa três frases paralelas para declarar Sua natureza eterna.",
-    "full_verse": "Eu sou o Alfa e o Ômega, o primeiro e o último, o princípio e o fim.",
-    "verse_ref": "Apocalipse 22:13"
+    "full_verse": "Eu sou o Alfa e o Ômega, o principio e o fim, o primeiro e o último.”",
+    "verse_ref": "Apocalipse 22:13",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_jesus_031": {
-    "question": "Complete o espaço em branco: 'Disse-lhes Jesus: \"Em verdade, em verdade vos digo que antes que Abraão existisse, eu _____.\"'",
+    "question": "Complete o espaço em branco: 'Jesus lhes disse: Em verdade, em verdade vos digo, que antes que Abraão fosse, eu _____.'",
     "correct": "sou",
-    "wrong": ["era", "existo", "vivi"],
+    "wrong": [
+      "era",
+      "existo",
+      "vivi"
+    ],
     "hint": "Jesus usa o nome de Deus da aliança",
     "explanation": "Jesus declara Sua existência eterna usando o nome divino 'EU SOU.'",
-    "full_verse": "Disse-lhes Jesus: 'Em verdade, em verdade vos digo que antes que Abraão existisse, eu sou.'",
-    "verse_ref": "João 8:58"
+    "full_verse": "Jesus lhes disse: Em verdade, em verdade vos digo, que antes que Abraão fosse, eu sou.",
+    "verse_ref": "João 8:58",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_jesus_032": {
-    "question": "Complete o espaço em branco: 'E, chegando-se Jesus, falou-lhes, dizendo: \"É-me dado todo o poder no céu e na terra. Portanto ide, fazei discípulos de todas as _____.\"'",
+    "question": "Complete o espaço em branco: 'Jesus se aproximou deles, e lhes falou: Todo o poder me é dado no céu e na terra. Portanto ide, fazei discípulos a todas as _____, batizando-os em nome do Pai, do Filho, e do Espírito Santo,'",
     "correct": "nações",
-    "wrong": ["pessoas", "povos", "terras"],
+    "wrong": [
+      "pessoas",
+      "povos",
+      "terras"
+    ],
     "hint": "Jesus fala de Si mesmo",
     "explanation": "O Jesus ressurreto declara que recebeu toda a autoridade no céu e na terra.",
-    "full_verse": "E, chegando-se Jesus, falou-lhes, dizendo: 'É-me dado todo o poder no céu e na terra. Portanto ide, fazei discípulos de todas as nações.'",
-    "verse_ref": "Mateus 28:18-19"
+    "full_verse": "Jesus se aproximou deles, e lhes falou: Todo o poder me é dado no céu e na terra. Portanto ide, fazei discípulos a todas as nações, batizando-os em nome do Pai, do Filho, e do Espírito Santo,",
+    "verse_ref": "Mateus 28:18-19",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_jesus_033": {
-    "question": "Complete o espaço em branco: 'E a vida eterna é esta: que te conheçam, a ti só, por único Deus verdadeiro, e a Jesus Cristo, a quem tu _____.'",
-    "correct": "enviaste",
-    "wrong": ["deste", "revelaste", "prometeste"],
+    "question": "Complete o espaço em branco: 'E esta é a vida eterna: que conheçam a ti, o único Deus verdadeiro, e a Jesus Cristo, a quem tens _____.'",
+    "correct": "enviado",
+    "wrong": [
+      "dado",
+      "revelado",
+      "prometido"
+    ],
     "hint": "A ação do Pai para com Jesus",
     "explanation": "Jesus define a vida eterna como conhecer a Deus e Aquele que Ele enviou—Jesus Cristo.",
-    "full_verse": "E a vida eterna é esta: que te conheçam, a ti só, por único Deus verdadeiro, e a Jesus Cristo, a quem tu enviaste.",
-    "verse_ref": "João 17:3"
+    "full_verse": "E esta é a vida eterna: que conheçam a ti, o único Deus verdadeiro, e a Jesus Cristo, a quem tens enviado.",
+    "verse_ref": "João 17:3",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_jesus_034": {
-    "question": "Complete o espaço em branco: 'Porque primeiramente vos entreguei o que também recebi: que Cristo morreu por nossos pecados, segundo as Escrituras; e que foi sepultado, e que ressuscitou ao _____ dia.'",
+    "question": "Complete o espaço em branco: 'Porque primeiramente vos entreguei o que também recebi, que Cristo morreu por nossos pecados, segundo as Escrituras; E que foi sepultado, e que ressuscitou ao _____ dia, segundo as Escrituras;'",
     "correct": "terceiro",
-    "wrong": ["primeiro", "segundo", "próximo"],
+    "wrong": [
+      "primeiro",
+      "segundo",
+      "próximo"
+    ],
     "hint": "O dia da ressurreição",
     "explanation": "Paulo resume o evangelho: Cristo morreu, foi sepultado e ressuscitou ao terceiro dia.",
-    "full_verse": "Porque primeiramente vos entreguei o que também recebi: que Cristo morreu por nossos pecados, segundo as Escrituras; e que foi sepultado, e que ressuscitou ao terceiro dia, segundo as Escrituras.",
-    "verse_ref": "1 Coríntios 15:3-4"
+    "full_verse": "Porque primeiramente vos entreguei o que também recebi, que Cristo morreu por nossos pecados, segundo as Escrituras; E que foi sepultado, e que ressuscitou ao terceiro dia, segundo as Escrituras;",
+    "verse_ref": "1 Coríntios 15:3-4",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_jesus_035": {
-    "question": "Complete o espaço em branco: 'Àquele que não conheceu pecado, o fez pecado por nós; para que nele fôssemos feitos justiça de _____.'",
+    "question": "Complete o espaço em branco: 'Pois ele fez com que aquele que não conheceu pecado se tornasse pecado por nós; para que nós nele fôssemos feitos justiça de _____.'",
     "correct": "Deus",
-    "wrong": ["Cristo", "céu", "Dele"],
+    "wrong": [
+      "Cristo",
+      "céu",
+      "Dele"
+    ],
     "hint": "De quem recebemos a justiça",
     "explanation": "Paulo explica a grande troca: Cristo levou nosso pecado para que pudéssemos receber a justiça de Deus.",
-    "full_verse": "Àquele que não conheceu pecado, o fez pecado por nós; para que nele fôssemos feitos justiça de Deus.",
-    "verse_ref": "2 Coríntios 5:21"
+    "full_verse": "Pois ele fez com que aquele que não conheceu pecado se tornasse pecado por nós; para que nós nele fôssemos feitos justiça de Deus.",
+    "verse_ref": "2 Coríntios 5:21",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_jesus_036": {
-    "question": "Complete o espaço em branco: 'Mas, vindo a plenitude dos tempos, Deus enviou seu Filho, nascido de mulher, nascido sob a lei, para remir os que estavam debaixo da lei, a fim de recebermos a adoção de _____.'",
+    "question": "Complete o espaço em branco: 'Mas quando o tempo se completou, Deus enviou o seu Filho, nascido de mulher, nascido sob a Lei, para redimir os que estavam sob a Lei, a fim de que nós recebêssemos a adoção como _____.'",
     "correct": "filhos",
-    "wrong": ["glória", "céu", "graça"],
+    "wrong": [
+      "glória",
+      "céu",
+      "graça"
+    ],
     "hint": "Tornando-se filhos de Deus",
     "explanation": "Paulo explica que Jesus veio para nos redimir e nos conceder a adoção como filhos de Deus.",
-    "full_verse": "Mas, vindo a plenitude dos tempos, Deus enviou seu Filho, nascido de mulher, nascido sob a lei, para remir os que estavam debaixo da lei, a fim de recebermos a adoção de filhos.",
-    "verse_ref": "Gálatas 4:4-5"
+    "full_verse": "Mas quando o tempo se completou, Deus enviou o seu Filho, nascido de mulher, nascido sob a Lei, para redimir os que estavam sob a Lei, a fim de que nós recebêssemos a adoção como filhos.",
+    "verse_ref": "Gálatas 4:4-5",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_jesus_037": {
-    "question": "Complete o espaço em branco: 'A qual manifestou em Cristo, ressuscitando-o dos mortos, e pondo-o à sua direita nos céus, acima de todo o principado, e poder, e potestade, e _____.'",
+    "question": "Complete o espaço em branco: 'e o colocou à direita dele nos céus, acima de todo governo, autoridade, poder, _____, e de todo nome que se nomeia, não só nesta era, mas também na futura.'",
     "correct": "domínio",
-    "wrong": ["glória", "força", "trono"],
+    "wrong": [
+      "glória",
+      "força",
+      "trono"
+    ],
     "hint": "Um tipo de autoridade",
     "explanation": "Paulo descreve a exaltação de Cristo acima de todos os poderes e autoridades.",
-    "full_verse": "A qual manifestou em Cristo, ressuscitando-o dos mortos, e pondo-o à sua direita nos céus, acima de todo o principado, e poder, e potestade, e domínio, e de todo o nome que se nomeia.",
-    "verse_ref": "Efésios 1:20-21"
+    "full_verse": "a qual ele operou em Cristo, ressuscitando-o dos mortos; e o colocou à direita dele nos céus, acima de todo governo, autoridade, poder, domínio, e de todo nome que se nomeia, não só nesta era, mas também na futura.",
+    "verse_ref": "Efésios 1:20-21",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_jesus_038": {
-    "question": "Complete o espaço em branco: 'Por isso também Deus o exaltou soberanamente, e lhe deu um nome que é sobre todo o nome; para que ao nome de Jesus se dobre todo o _____.'",
+    "question": "Complete o espaço em branco: 'a fim de que no nome de Jesus se dobre todo _____ dos que estão nos céus, na terra, e debaixo da terra, e toda língua confesse que Jesus Cristo é o Senhor, para a glória de Deus Pai.'",
     "correct": "joelho",
-    "wrong": ["cabeça", "coração", "alma"],
+    "wrong": [
+      "cabeça",
+      "coração",
+      "alma"
+    ],
     "hint": "Parte do corpo que se curva em adoração",
     "explanation": "Paulo declara que Deus exaltou Jesus e Lhe deu o nome supremo.",
-    "full_verse": "Por isso também Deus o exaltou soberanamente, e lhe deu um nome que é sobre todo o nome; para que ao nome de Jesus se dobre todo o joelho dos que estão nos céus, e na terra, e debaixo da terra.",
-    "verse_ref": "Filipenses 2:9-11"
+    "full_verse": "Por isso Deus também o exaltou supremamente, e lhe deu um nome que é acima de todo nome; a fim de que no nome de Jesus se dobre todo joelho dos que estão nos céus, na terra, e debaixo da terra, e toda língua confesse que Jesus Cristo é o Senhor, para a glória de Deus Pai.",
+    "verse_ref": "Filipenses 2:9-11",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_jesus_039": {
-    "question": "Complete o espaço em branco: 'Porque nele foram criadas todas as coisas que há nos céus e na terra, visíveis e invisíveis, sejam tronos, sejam dominações, sejam principados, sejam potestades; tudo foi criado por ele e para _____.'",
+    "question": "Complete o espaço em branco: 'porque nele foram criadas todas as coisas que há nos céus e na terra, visíveis e invisíveis, sejam tronos, sejam domínios, sejam governos, sejam autoridades; todas as coisas foram criadas por ele e para _____. Ele existe antes de todas as coisas, e nele todas as coisas se mantêm.'",
     "correct": "ele",
-    "wrong": ["Deus", "nós", "glória"],
+    "wrong": [
+      "Deus",
+      "nós",
+      "glória"
+    ],
     "hint": "Toda a criação é para Cristo",
     "explanation": "Paulo declara que todas as coisas foram criadas por Cristo e para Cristo.",
-    "full_verse": "Porque nele foram criadas todas as coisas que há nos céus e na terra, visíveis e invisíveis, sejam tronos, sejam dominações, sejam principados, sejam potestades; tudo foi criado por ele e para ele.",
-    "verse_ref": "Colossenses 1:16-17"
+    "full_verse": "porque nele foram criadas todas as coisas que há nos céus e na terra, visíveis e invisíveis, sejam tronos, sejam domínios, sejam governos, sejam autoridades; todas as coisas foram criadas por ele e para ele. Ele existe antes de todas as coisas, e nele todas as coisas se mantêm.",
+    "verse_ref": "Colossenses 1:16-17",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_jesus_040": {
-    "question": "Complete o espaço em branco: 'Levando ele mesmo em seu corpo os nossos pecados sobre o madeiro, para que, mortos para os pecados, pudéssemos viver para a justiça; e pelas suas feridas fostes _____.'",
+    "question": "Complete o espaço em branco: 'Ele levou nossos pecados em seu próprio corpo sobre o madeiro; para que nós, estando mortos para os pecados, vivamos para a justiça. Pela ferida dele fostes _____.'",
     "correct": "sarados",
-    "wrong": ["salvos", "perdoados", "libertos"],
+    "wrong": [
+      "salvos",
+      "perdoados",
+      "libertos"
+    ],
     "hint": "Tornados saudáveis através de Seu sofrimento",
     "explanation": "Pedro descreve como o sacrifício de Cristo na cruz nos traz cura.",
-    "full_verse": "Levando ele mesmo em seu corpo os nossos pecados sobre o madeiro, para que, mortos para os pecados, pudéssemos viver para a justiça; e pelas suas feridas fostes sarados.",
-    "verse_ref": "1 Pedro 2:24"
+    "full_verse": "Ele levou nossos pecados em seu próprio corpo sobre o madeiro; para que nós, estando mortos para os pecados, vivamos para a justiça. Pela ferida dele fostes sarados.",
+    "verse_ref": "1 Pedro 2:24",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_jesus_041": {
-    "question": "Complete o espaço em branco: 'Meus filhinhos, estas coisas vos escrevo para que não pequeis; e, se alguém pecar, temos um Advogado para com o Pai, Jesus Cristo, o _____.'",
+    "question": "Complete o espaço em branco: 'Meus filhinhos, vos escrevo estas coisas para que não pequeis; mas se alguém pecar, temos um advogado com o Pai: Jesus Cristo, o _____.'",
     "correct": "justo",
-    "wrong": ["santo", "fiel", "vivo"],
+    "wrong": [
+      "santo",
+      "fiel",
+      "vivo"
+    ],
     "hint": "O caráter moral de Jesus",
     "explanation": "João assegura aos crentes que Jesus advoga por nós quando pecamos.",
-    "full_verse": "Meus filhinhos, estas coisas vos escrevo para que não pequeis; e, se alguém pecar, temos um Advogado para com o Pai, Jesus Cristo, o justo.",
-    "verse_ref": "1 João 2:1"
+    "full_verse": "Meus filhinhos, vos escrevo estas coisas para que não pequeis; mas se alguém pecar, temos um advogado com o Pai: Jesus Cristo, o justo.",
+    "verse_ref": "1 João 2:1",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_jesus_042": {
-    "question": "Complete o espaço em branco: 'Porque um menino nos nasceu, um filho se nos deu, e o principado está sobre os seus ombros, e o seu nome será: Maravilhoso, Conselheiro, Deus Forte, Pai da Eternidade, Príncipe da _____.'",
+    "question": "Complete o espaço em branco: 'Porque um menino nos nasceu, um filho nos foi dado; e o governo está sobre seus ombros; e seu nome se chama Maravilhoso, Conselheiro, Deus Forte, Pai da Eternidade, Príncipe da _____.'",
     "correct": "Paz",
-    "wrong": ["Glória", "Vida", "Reis"],
+    "wrong": [
+      "Glória",
+      "Vida",
+      "Reis"
+    ],
     "hint": "O oposto de guerra",
     "explanation": "Isaías profetiza sobre o Messias com quatro títulos gloriosos.",
-    "full_verse": "Porque um menino nos nasceu, um filho se nos deu, e o principado está sobre os seus ombros, e o seu nome será: Maravilhoso, Conselheiro, Deus Forte, Pai da Eternidade, Príncipe da Paz.",
-    "verse_ref": "Isaías 9:6"
+    "full_verse": "Porque um menino nos nasceu, um filho nos foi dado; e o governo está sobre seus ombros; e seu nome se chama Maravilhoso, Conselheiro, Deus Forte, Pai da Eternidade, Príncipe da Paz.",
+    "verse_ref": "Isaías 9:6",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_jesus_043": {
-    "question": "Complete o espaço em branco: 'Mas ele foi ferido pelas nossas transgressões, e moído pelas nossas iniquidades; o castigo que nos traz a paz estava sobre ele, e pelas suas _____ fomos sarados.'",
-    "correct": "pisaduras",
-    "wrong": ["sangue", "morte", "feridas"],
+    "question": "Complete o espaço em branco: 'Porém ele foi ferido por nossas transgressões, e esmagado por nossas perversidades; o castigo que nos traz a paz estava sobre ele, e por suas _____ fomos curados.'",
+    "correct": "feridas",
+    "wrong": [
+      "lágrimas",
+      "obras",
+      "palavras"
+    ],
     "hint": "Lesões físicas",
     "explanation": "Isaías profetiza sobre o servo sofredor que traz cura através de Suas pisaduras.",
-    "full_verse": "Mas ele foi ferido pelas nossas transgressões, e moído pelas nossas iniquidades; o castigo que nos traz a paz estava sobre ele, e pelas suas pisaduras fomos sarados.",
-    "verse_ref": "Isaías 53:5"
+    "full_verse": "Porém ele foi ferido por nossas transgressões, e esmagado por nossas perversidades; o castigo que nos traz a paz estava sobre ele, e por suas feridas fomos curados.",
+    "verse_ref": "Isaías 53:5",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_jesus_044": {
-    "question": "Complete o espaço em branco: 'E tu, Belém Efrata, posto que pequena entre os milhares de Judá, de ti me sairá o que governará em Israel, e cujas saídas são desde os tempos antigos, desde os dias da _____.'",
-    "correct": "eternidade",
-    "wrong": ["antiguidade", "criação", "origem"],
+    "question": "Complete o espaço em branco: 'Porém tu, Belém Efrata, ainda que sejas pequena entre as famílias de Judá, de ti me sairá o que será governador em Israel; e suas saídas são desde o _____, desde os dias antigos.'",
+    "correct": "princípio",
+    "wrong": [
+      "exílio",
+      "cativeiro",
+      "deserto"
+    ],
     "hint": "Desde muito tempo atrás",
     "explanation": "Miqueias profetiza que o Messias viria de Belém com origens eternas.",
-    "full_verse": "E tu, Belém Efrata, posto que pequena entre os milhares de Judá, de ti me sairá o que governará em Israel, e cujas saídas são desde os tempos antigos, desde os dias da eternidade.",
-    "verse_ref": "Miqueias 5:2"
+    "full_verse": "Porém tu, Belém Efrata, ainda que sejas pequena entre as famílias de Judá, de ti me sairá o que será governador em Israel; e suas saídas são desde o princípio, desde os dias antigos.",
+    "verse_ref": "Miqueias 5:2",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_jesus_045": {
-    "question": "Complete o espaço em branco: 'Desde então começou Jesus a pregar, e a dizer: \"Arrependei-vos, porque é chegado o reino dos _____.\"'",
+    "question": "Complete o espaço em branco: 'Desde então Jesus começou a pregar e a dizer: Arrependei-vos, porque perto está o Reino dos _____.'",
     "correct": "céus",
-    "wrong": ["Deus", "glória", "paz"],
+    "wrong": [
+      "Deus",
+      "glória",
+      "paz"
+    ],
     "hint": "Onde Deus habita",
     "explanation": "Jesus começa Seu ministério chamando as pessoas ao arrependimento à medida que o reino de Deus se aproxima.",
-    "full_verse": "Desde então começou Jesus a pregar, e a dizer: 'Arrependei-vos, porque é chegado o reino dos céus.'",
-    "verse_ref": "Mateus 4:17"
+    "full_verse": "Desde então Jesus começou a pregar e a dizer: Arrependei-vos, porque perto está o Reino dos céus.",
+    "verse_ref": "Mateus 4:17",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_jesus_046": {
-    "question": "Complete o espaço em branco: 'Porque o Filho do homem também não veio para ser servido, mas para servir e dar a sua vida em resgate de _____.'",
+    "question": "Complete o espaço em branco: 'Porque também não veio o Filho do homem para ser servido, mas para servir, e dar sua vida em resgate por _____.'",
     "correct": "muitos",
-    "wrong": ["todos", "nós", "pecadores"],
+    "wrong": [
+      "todos",
+      "nós",
+      "pecadores"
+    ],
     "hint": "Um grande número de pessoas",
     "explanation": "Jesus descreve Sua missão como servir e dar Sua vida como resgate.",
-    "full_verse": "Porque o Filho do homem também não veio para ser servido, mas para servir e dar a sua vida em resgate de muitos.",
-    "verse_ref": "Marcos 10:45"
+    "full_verse": "Porque também não veio o Filho do homem para ser servido, mas para servir, e dar sua vida em resgate por muitos.",
+    "verse_ref": "Marcos 10:45",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_jesus_047": {
-    "question": "Complete o espaço em branco: 'E disse-lhes: \"Assim está escrito, e assim convinha que o Cristo padecesse, e ao terceiro dia ressuscitasse dos mortos, e em seu nome se pregasse o arrependimento e a remissão dos pecados, em todas as _____.\"'",
+    "question": "Complete o espaço em branco: 'E disse-lhes: Assim está escrito, e assim era necessário que o Cristo sofresse, e que ao terceiro dia ressuscitasse dos mortos; E que em seu nome fosse pregado arrependimento e perdão de pecados em todas as _____, começando de Jerusalém.'",
     "correct": "nações",
-    "wrong": ["pessoas", "povos", "terras"],
+    "wrong": [
+      "pessoas",
+      "povos",
+      "terras"
+    ],
     "hint": "Todos os grupos étnicos",
     "explanation": "O Jesus ressurreto explica que o evangelho seria pregado a todas as nações.",
-    "full_verse": "E disse-lhes: 'Assim está escrito, e assim convinha que o Cristo padecesse, e ao terceiro dia ressuscitasse dos mortos, e em seu nome se pregasse o arrependimento e a remissão dos pecados, em todas as nações, começando por Jerusalém.'",
-    "verse_ref": "Lucas 24:46-47"
+    "full_verse": "E disse-lhes: Assim está escrito, e assim era necessário que o Cristo sofresse, e que ao terceiro dia ressuscitasse dos mortos; E que em seu nome fosse pregado arrependimento e perdão de pecados em todas as nações, começando de Jerusalém.",
+    "verse_ref": "Lucas 24:46-47",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_jesus_048": {
-    "question": "Complete o espaço em branco: 'Na verdade, na verdade vos digo que quem ouve a minha palavra, e crê naquele que me enviou, tem a vida eterna, e não entrará em condenação, mas passou da morte para a _____.'",
+    "question": "Complete o espaço em branco: 'Em verdade, em verdade vos digo, que quem ouve minha palavra, e crê ao que me enviou, tem vida eterna, e não virá em condenação, mas passou da morte para a _____.'",
     "correct": "vida",
-    "wrong": ["glória", "céu", "paz"],
+    "wrong": [
+      "glória",
+      "céu",
+      "paz"
+    ],
     "hint": "O oposto de morte",
     "explanation": "Jesus promete vida eterna para aqueles que creem, passando da morte para a vida.",
-    "full_verse": "Na verdade, na verdade vos digo que quem ouve a minha palavra, e crê naquele que me enviou, tem a vida eterna, e não entrará em condenação, mas passou da morte para a vida.",
-    "verse_ref": "João 5:24"
+    "full_verse": "Em verdade, em verdade vos digo, que quem ouve minha palavra, e crê ao que me enviou, tem vida eterna, e não virá em condenação, mas passou da morte para a vida.",
+    "verse_ref": "João 5:24",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_jesus_049": {
-    "question": "Complete o espaço em branco: 'Não se turbe o vosso coração; credes em Deus, crede também em mim. Na casa de meu Pai há muitas moradas; se não fosse assim, eu vo-lo teria dito. Vou preparar-vos _____.'",
+    "question": "Complete o espaço em branco: 'Não se perturbe vosso coração; credes em Deus, crede também em mim. Na casa de meu Pai há muitas moradas; senão, eu vos diria; vou para vos preparar _____. E quando eu for, e vos preparar lugar, outra vez virei, e vos tomarei comigo, para que vós também estejais onde eu estiver.'",
     "correct": "lugar",
-    "wrong": ["morada", "lar", "mansão"],
+    "wrong": [
+      "morada",
+      "lar",
+      "mansão"
+    ],
     "hint": "Um local preparado para nós",
     "explanation": "Jesus conforta Seus discípulos com a promessa de preparar um lugar para eles.",
-    "full_verse": "Não se turbe o vosso coração; credes em Deus, crede também em mim. Na casa de meu Pai há muitas moradas; se não fosse assim, eu vo-lo teria dito. Vou preparar-vos lugar.",
-    "verse_ref": "João 14:1-3"
+    "full_verse": "Não se perturbe vosso coração; credes em Deus, crede também em mim. Na casa de meu Pai há muitas moradas; senão, eu vos diria; vou para vos preparar lugar. E quando eu for, e vos preparar lugar, outra vez virei, e vos tomarei comigo, para que vós também estejais onde eu estiver.",
+    "verse_ref": "João 14:1-3",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   },
   "q_jesus_050": {
-    "question": "Complete o espaço em branco: 'Eis que estou à porta, e bato; se alguém ouvir a minha voz, e abrir a porta, entrarei em sua casa, e com ele cearei, e ele _____.'",
+    "question": "Complete o espaço em branco: 'Eis que eu estou à porta, e bato; se alguém ouvir a minha voz, e abrir a porta, entrarei até ele, e cearei com ele, e ele _____.'",
     "correct": "comigo",
-    "wrong": ["conosco", "com eles", "com Deus"],
+    "wrong": [
+      "conosco",
+      "com eles",
+      "com Deus"
+    ],
     "hint": "Jesus oferece comunhão",
     "explanation": "Jesus oferece comunhão íntima a qualquer pessoa que abrir a porta para Ele.",
-    "full_verse": "Eis que estou à porta, e bato; se alguém ouvir a minha voz, e abrir a porta, entrarei em sua casa, e com ele cearei, e ele comigo.",
-    "verse_ref": "Apocalipse 3:20"
+    "full_verse": "Eis que eu estou à porta, e bato; se alguém ouvir a minha voz, e abrir a porta, entrarei até ele, e cearei com ele, e ele comigo.",
+    "verse_ref": "Apocalipse 3:20",
+    "text_source": "Bíblia Livre (BLIVRE) © Diego Santos, Mario Sérgio e Marco Teles · CC BY 4.0 BR"
   }
 }

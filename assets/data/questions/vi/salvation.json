@@ -1,6 +1,6 @@
 {
   "q_salvation_001": {
-    "question": "Điền vào chỗ trống: 'Vì Đức Chúa Trời yêu thương thế gian đến nỗi đã ban Con một của Ngài, hầu cho hễ ai tin Con ấy không bị hư mất mà được sự sống đời _____.'",
+    "question": "Điền vào chỗ trống: 'Vì Đức Chúa Trời yêu thương thế gian, đến nỗi đã ban Con một của Ngài, hầu cho hễ ai tin Con ấy không bị hư mất mà được sự sống đời _____.'",
     "correct": "đời",
     "wrong": [
       "bình an",
@@ -9,11 +9,12 @@
     ],
     "hint": "Đây là điều tồn tại mãi mãi",
     "explanation": "Tình yêu của Đức Chúa Trời ban cho chúng ta món quà sự sống đời đời qua đức tin nơi Chúa Giê-xu.",
-    "full_verse": "Vì Đức Chúa Trời yêu thương thế gian đến nỗi đã ban Con một của Ngài, hầu cho hễ ai tin Con ấy không bị hư mất mà được sự sống đời đời.",
-    "verse_ref": "Giăng 3:16"
+    "full_verse": "Vì Đức Chúa Trời yêu thương thế gian, đến nỗi đã ban Con một của Ngài, hầu cho hễ ai tin Con ấy không bị hư mất mà được sự sống đời đời.",
+    "verse_ref": "Giăng 3:16",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_salvation_002": {
-    "question": "Điền vào chỗ trống: 'Vậy nếu miệng ngươi xưng Đức Chúa Giê-xu là Chúa, và lòng ngươi tin rằng Đức Chúa Trời đã khiến Ngài từ cõi chết sống lại, thì ngươi sẽ được _____.'",
+    "question": "Điền vào chỗ trống: 'Vậy nếu miệng ngươi xưng Đức Chúa Jêsus ra và lòng ngươi tin rằng Đức Chúa Trời đã khiến Ngài từ kẻ chết sống lại, thì ngươi sẽ được _____;'",
     "correct": "cứu",
     "wrong": [
       "phước",
@@ -22,11 +23,12 @@
     ],
     "hint": "Điều này có nghĩa là được giải cứu khỏi tội lỗi",
     "explanation": "Sự cứu rỗi đến qua việc xưng nhận Chúa Giê-xu là Chúa và tin vào sự phục sinh của Ngài.",
-    "full_verse": "Vậy nếu miệng ngươi xưng Đức Chúa Giê-xu là Chúa, và lòng ngươi tin rằng Đức Chúa Trời đã khiến Ngài từ cõi chết sống lại, thì ngươi sẽ được cứu.",
-    "verse_ref": "Rô-ma 10:9"
+    "full_verse": "Vậy nếu miệng ngươi xưng Đức Chúa Jêsus ra và lòng ngươi tin rằng Đức Chúa Trời đã khiến Ngài từ kẻ chết sống lại, thì ngươi sẽ được cứu;",
+    "verse_ref": "Rô-ma 10:9",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_salvation_003": {
-    "question": "Điền vào chỗ trống: 'Vả, ấy là nhờ ân điển, bởi đức tin mà anh em được cứu, điều đó không phải đến từ anh em, bèn là sự ban cho của Đức Chúa Trời, cũng không phải bởi _____, hầu cho không ai khoe mình.'",
+    "question": "Điền vào chỗ trống: 'Vả, ấy là nhờ ân điển, bởi đức tin, mà anh em được cứu, điều đó không phải đến từ anh em, bèn là sự ban cho của Đức Chúa Trời. Ấy chẳng phải bởi _____ đâu, hầu cho không ai khoe mình;'",
     "correct": "việc làm",
     "wrong": [
       "nỗ lực",
@@ -35,11 +37,12 @@
     ],
     "hint": "Đây là những hành động hoặc công việc chúng ta làm",
     "explanation": "Sự cứu rỗi là món quà miễn phí của Đức Chúa Trời, không do nỗ lực của chính chúng ta.",
-    "full_verse": "Vả, ấy là nhờ ân điển, bởi đức tin mà anh em được cứu, điều đó không phải đến từ anh em, bèn là sự ban cho của Đức Chúa Trời, cũng không phải bởi việc làm, hầu cho không ai khoe mình.",
-    "verse_ref": "Ê-phê-sô 2:8-9"
+    "full_verse": "Vả, ấy là nhờ ân điển, bởi đức tin, mà anh em được cứu, điều đó không phải đến từ anh em, bèn là sự ban cho của Đức Chúa Trời. Ấy chẳng phải bởi việc làm đâu, hầu cho không ai khoe mình;",
+    "verse_ref": "Ê-phê-sô 2:8-9",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_salvation_004": {
-    "question": "Điền vào chỗ trống: 'Chẳng có sự cứu rỗi trong đấng nào khác; vì ở dưới trời chẳng có _____ nào khác ban cho loài người, để chúng ta phải nhờ đó mà được cứu.'",
+    "question": "Điền vào chỗ trống: 'Chẳng có sự cứu rỗi trong đấng nào khác; vì ở dưới trời, chẳng có _____ nào khác ban cho loài người, để chúng ta phải nhờ đó mà được cứu.'",
     "correct": "danh",
     "wrong": [
       "đường",
@@ -48,11 +51,12 @@
     ],
     "hint": "Điều này đại diện cho danh tính của một người",
     "explanation": "Chúa Giê-xu Christ là nguồn cứu rỗi duy nhất cho nhân loại.",
-    "full_verse": "Chẳng có sự cứu rỗi trong đấng nào khác; vì ở dưới trời chẳng có danh nào khác ban cho loài người, để chúng ta phải nhờ đó mà được cứu.",
-    "verse_ref": "Công vụ 4:12"
+    "full_verse": "Chẳng có sự cứu rỗi trong đấng nào khác; vì ở dưới trời, chẳng có danh nào khác ban cho loài người, để chúng ta phải nhờ đó mà được cứu.",
+    "verse_ref": "Công vụ 4:12",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_salvation_005": {
-    "question": "Điền vào chỗ trống: 'Vậy Đức Chúa Giê-xu đáp rằng: Ta là đường đi, lẽ thật, và sự sống; chẳng bởi ta thì không ai được đến cùng _____.'",
+    "question": "Điền vào chỗ trống: 'Vậy Đức Chúa Jêsus đáp rằng: Ta là đường đi, lẽ thật, và sự sống; chẳng bởi ta thì không ai được đến cùng _____.'",
     "correct": "Cha",
     "wrong": [
       "đức tin",
@@ -61,11 +65,12 @@
     ],
     "hint": "Chúa Giê-xu đang nói về Đức Chúa Trời Cha",
     "explanation": "Chúa Giê-xu là con đường duy nhất đến với Đức Chúa Trời là Cha.",
-    "full_verse": "Vậy Đức Chúa Giê-xu đáp rằng: Ta là đường đi, lẽ thật, và sự sống; chẳng bởi ta thì không ai được đến cùng Cha.",
-    "verse_ref": "Giăng 14:6"
+    "full_verse": "Vậy Đức Chúa Jêsus đáp rằng: Ta là đường đi, lẽ thật, và sự sống; chẳng bởi ta thì không ai được đến cùng Cha.",
+    "verse_ref": "Giăng 14:6",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_salvation_006": {
-    "question": "Điền vào chỗ trống: 'Vì tiền công của tội lỗi là sự chết, nhưng sự ban cho của Đức Chúa Trời là sự sống đời đời trong Đức Chúa Giê-xu Christ, _____ chúng ta.'",
+    "question": "Điền vào chỗ trống: 'Vì tiền công của tội lỗi là sự chết; nhưng sự ban cho của Đức Chúa Trời là sự sống đời đời trong Đức Chúa Jêsus Christ, _____ chúng ta.'",
     "correct": "Chúa",
     "wrong": [
       "Đấng Cứu Thế",
@@ -74,11 +79,12 @@
     ],
     "hint": "Danh hiệu này thể hiện quyền năng của Chúa Giê-xu",
     "explanation": "Tội lỗi dẫn đến sự chết, nhưng Đức Chúa Trời ban sự sống đời đời qua Chúa Giê-xu.",
-    "full_verse": "Vì tiền công của tội lỗi là sự chết, nhưng sự ban cho của Đức Chúa Trời là sự sống đời đời trong Đức Chúa Giê-xu Christ, Chúa chúng ta.",
-    "verse_ref": "Rô-ma 6:23"
+    "full_verse": "Vì tiền công của tội lỗi là sự chết; nhưng sự ban cho của Đức Chúa Trời là sự sống đời đời trong Đức Chúa Jêsus Christ, Chúa chúng ta.",
+    "verse_ref": "Rô-ma 6:23",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_salvation_007": {
-    "question": "Điền vào chỗ trống: 'Hai người trả lời rằng: Hãy tin Đức Chúa Giê-xu, thì ngươi và _____ ngươi sẽ được cứu rỗi.'",
+    "question": "Điền vào chỗ trống: 'Hai người trả lời rằng: Hãy tin Đức Chúa Jêsus, thì ngươi và _____ đều sẽ được cứu rỗi.'",
     "correct": "cả nhà",
     "wrong": [
       "gia đình",
@@ -87,11 +93,12 @@
     ],
     "hint": "Điều này đề cập đến tất cả những người sống trong nhà bạn",
     "explanation": "Đức tin nơi Chúa Giê-xu mang lại sự cứu rỗi có thể ảnh hưởng đến toàn bộ gia đình.",
-    "full_verse": "Hai người trả lời rằng: Hãy tin Đức Chúa Giê-xu, thì ngươi và cả nhà ngươi sẽ được cứu rỗi.",
-    "verse_ref": "Công vụ 16:31"
+    "full_verse": "Hai người trả lời rằng: Hãy tin Đức Chúa Jêsus, thì ngươi và cả nhà đều sẽ được cứu rỗi.",
+    "verse_ref": "Công vụ 16:31",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_salvation_008": {
-    "question": "Điền vào chỗ trống: 'Ngài cứu chúng ta không phải vì việc công bình chúng ta đã làm, nhưng cứ theo _____ Ngài mà thôi, bởi sự rửa về sự lại sanh và sự đổi mới của Đức Thánh Linh.'",
+    "question": "Điền vào chỗ trống: 'không phải cứu vì việc công bình chúng ta đã làm, nhưng cứ theo _____ Ngài, bởi sự rửa về sự lại sanh và sự đổi mới của Đức Thánh Linh'",
     "correct": "lòng thương xót",
     "wrong": [
       "ân điển",
@@ -100,11 +107,12 @@
     ],
     "hint": "Đây là lòng thương cảm dành cho những người không xứng đáng",
     "explanation": "Sự cứu rỗi của chúng ta dựa trên lòng thương xót của Đức Chúa Trời, không phải sự công bình của chính chúng ta.",
-    "full_verse": "Ngài cứu chúng ta không phải vì việc công bình chúng ta đã làm, nhưng cứ theo lòng thương xót Ngài mà thôi, bởi sự rửa về sự lại sanh và sự đổi mới của Đức Thánh Linh.",
-    "verse_ref": "Tít 3:5"
+    "full_verse": "không phải cứu vì việc công bình chúng ta đã làm, nhưng cứ theo lòng thương xót Ngài, bởi sự rửa về sự lại sanh và sự đổi mới của Đức Thánh Linh",
+    "verse_ref": "Tít 3:5",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_salvation_009": {
-    "question": "Điền vào chỗ trống: 'Nhưng hễ ai đã nhận Ngài, thì Ngài ban cho quyền phép trở nên _____ Đức Chúa Trời, là ban cho những kẻ tin danh Ngài.'",
+    "question": "Điền vào chỗ trống: 'Nhưng hễ ai đã nhận Ngài, thì Ngài ban cho quyền phép trở nên _____ Đức Chúa Trời, là ban cho những kẻ tin danh Ngài,'",
     "correct": "con cái",
     "wrong": [
       "tôi tớ",
@@ -113,8 +121,9 @@
     ],
     "hint": "Điều này mô tả mối quan hệ gia đình",
     "explanation": "Tin Chúa Giê-xu cho chúng ta quyền trở thành thành viên trong gia đình Đức Chúa Trời.",
-    "full_verse": "Nhưng hễ ai đã nhận Ngài, thì Ngài ban cho quyền phép trở nên con cái Đức Chúa Trời, là ban cho những kẻ tin danh Ngài.",
-    "verse_ref": "Giăng 1:12"
+    "full_verse": "Nhưng hễ ai đã nhận Ngài, thì Ngài ban cho quyền phép trở nên con cái Đức Chúa Trời, là ban cho những kẻ tin danh Ngài,",
+    "verse_ref": "Giăng 1:12",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_salvation_010": {
     "question": "Điền vào chỗ trống: 'Nhưng Đức Chúa Trời tỏ lòng yêu thương Ngài đối với chúng ta, khi chúng ta còn là người có _____, thì Đấng Christ vì chúng ta chịu chết.'",
@@ -127,10 +136,11 @@
     "hint": "Điều này mô tả những người đã làm điều sai trái",
     "explanation": "Tình yêu của Đức Chúa Trời được thể hiện qua việc Đấng Christ chịu chết vì chúng ta dù chúng ta còn là tội nhân.",
     "full_verse": "Nhưng Đức Chúa Trời tỏ lòng yêu thương Ngài đối với chúng ta, khi chúng ta còn là người có tội, thì Đấng Christ vì chúng ta chịu chết.",
-    "verse_ref": "Rô-ma 5:8"
+    "verse_ref": "Rô-ma 5:8",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_salvation_011": {
-    "question": "Điền vào chỗ trống: 'Vì Đức Chúa Trời đã sai Con Ngài xuống thế gian, chẳng phải để đoán xét thế gian đâu, nhưng hầu cho thế gian nhờ Con ấy mà được _____.'",
+    "question": "Điền vào chỗ trống: 'Vả, Đức Chúa Trời đã sai Con Ngài xuống thế gian, chẳng phải để đoán xét thế gian đâu, nhưng hầu cho thế gian nhờ Con ấy mà được _____.'",
     "correct": "cứu",
     "wrong": [
       "phán xét",
@@ -139,8 +149,9 @@
     ],
     "hint": "Đây là mục đích Chúa Giê-xu đến",
     "explanation": "Chúa Giê-xu đến không phải để lên án mà để cứu thế gian.",
-    "full_verse": "Vì Đức Chúa Trời đã sai Con Ngài xuống thế gian, chẳng phải để đoán xét thế gian đâu, nhưng hầu cho thế gian nhờ Con ấy mà được cứu.",
-    "verse_ref": "Giăng 3:17"
+    "full_verse": "Vả, Đức Chúa Trời đã sai Con Ngài xuống thế gian, chẳng phải để đoán xét thế gian đâu, nhưng hầu cho thế gian nhờ Con ấy mà được cứu.",
+    "verse_ref": "Giăng 3:17",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_salvation_012": {
     "question": "Điền vào chỗ trống: 'Quả thật, quả thật, ta nói cùng các ngươi, ai nghe lời ta mà tin Đấng đã sai ta, thì được sự sống đời đời, và không đến sự phán xét, song vượt khỏi sự chết mà đến sự _____.'",
@@ -153,7 +164,8 @@
     "hint": "Đây là điều trái ngược với sự chết",
     "explanation": "Tin Chúa Giê-xu có nghĩa là vượt qua từ sự chết thuộc linh đến sự sống đời đời.",
     "full_verse": "Quả thật, quả thật, ta nói cùng các ngươi, ai nghe lời ta mà tin Đấng đã sai ta, thì được sự sống đời đời, và không đến sự phán xét, song vượt khỏi sự chết mà đến sự sống.",
-    "verse_ref": "Giăng 5:24"
+    "verse_ref": "Giăng 5:24",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_salvation_013": {
     "question": "Điền vào chỗ trống: 'Quả thật, quả thật, ta nói cùng các ngươi, hễ ai _____ thì được sự sống đời đời.'",
@@ -166,7 +178,8 @@
     "hint": "Điều này có nghĩa là có đức tin",
     "explanation": "Sự sống đời đời đến qua việc tin Chúa Giê-xu.",
     "full_verse": "Quả thật, quả thật, ta nói cùng các ngươi, hễ ai tin thì được sự sống đời đời.",
-    "verse_ref": "Giăng 6:47"
+    "verse_ref": "Giăng 6:47",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_salvation_014": {
     "question": "Điền vào chỗ trống: 'Ta là cái cửa: nếu ai bởi ta mà vào, thì sẽ được cứu rỗi; họ sẽ vào ra và gặp _____.'",
@@ -179,7 +192,8 @@
     "hint": "Đây là nơi chiên ăn cỏ",
     "explanation": "Chúa Giê-xu là cửa vào sự cứu rỗi và sự nuôi dưỡng thuộc linh.",
     "full_verse": "Ta là cái cửa: nếu ai bởi ta mà vào, thì sẽ được cứu rỗi; họ sẽ vào ra và gặp đồng cỏ.",
-    "verse_ref": "Giăng 10:9"
+    "verse_ref": "Giăng 10:9",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_salvation_015": {
     "question": "Điền vào chỗ trống: 'Ta ban cho nó sự sống đời đời; nó chẳng chết mất bao giờ, và chẳng ai cướp nó khỏi _____ ta.'",
@@ -192,7 +206,8 @@
     "hint": "Bộ phận cơ thể dùng để nắm giữ",
     "explanation": "Chúa Giê-xu đảm bảo sự an ninh đời đời cho những người theo Ngài.",
     "full_verse": "Ta ban cho nó sự sống đời đời; nó chẳng chết mất bao giờ, và chẳng ai cướp nó khỏi tay ta.",
-    "verse_ref": "Giăng 10:28"
+    "verse_ref": "Giăng 10:28",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_salvation_016": {
     "question": "Điền vào chỗ trống: 'Và lại ai cầu khẩn danh Chúa thì sẽ được _____.'",
@@ -205,10 +220,11 @@
     "hint": "Điều này có nghĩa là được giải cứu khỏi tội lỗi",
     "explanation": "Sự cứu rỗi dành cho tất cả những ai kêu cầu Chúa.",
     "full_verse": "Và lại ai cầu khẩn danh Chúa thì sẽ được cứu.",
-    "verse_ref": "Công vụ 2:21"
+    "verse_ref": "Công vụ 2:21",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_salvation_017": {
-    "question": "Điền vào chỗ trống: 'Thật vậy, tôi không hổ thẹn về Tin Lành đâu, vì là quyền phép của Đức Chúa Trời để cứu mọi kẻ _____: trước là người Giu-đa, sau là người Gờ-réc.'",
+    "question": "Điền vào chỗ trống: 'Thật vậy, tôi không hổ thẹn về Tin Lành đâu, vì là quyền phép của Đức Chúa Trời để cứu mọi kẻ _____, trước là người Giu-đa, sau là người Gờ-réc;'",
     "correct": "tin",
     "wrong": [
       "vâng lời",
@@ -217,11 +233,12 @@
     ],
     "hint": "Điều này có nghĩa là có đức tin",
     "explanation": "Tin Lành là thông điệp quyền năng của Đức Chúa Trời về sự cứu rỗi qua đức tin.",
-    "full_verse": "Thật vậy, tôi không hổ thẹn về Tin Lành đâu, vì là quyền phép của Đức Chúa Trời để cứu mọi kẻ tin: trước là người Giu-đa, sau là người Gờ-réc.",
-    "verse_ref": "Rô-ma 1:16"
+    "full_verse": "Thật vậy, tôi không hổ thẹn về Tin Lành đâu, vì là quyền phép của Đức Chúa Trời để cứu mọi kẻ tin, trước là người Giu-đa, sau là người Gờ-réc;",
+    "verse_ref": "Rô-ma 1:16",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_salvation_018": {
-    "question": "Điền vào chỗ trống: 'Vì mọi người đều đã phạm tội, thiếu mất sự vinh hiển của Đức Chúa Trời, và họ nhờ _____ Ngài mà được xưng công bình nhưng không, bởi sự chuộc tội đã làm trọn trong Đức Chúa Giê-xu Christ.'",
+    "question": "Điền vào chỗ trống: 'vì mọi người đều đã phạm tội, thiếu mất sự vinh hiển của Đức Chúa Trời, và họ nhờ _____ Ngài mà được xưng công bình nhưng không, bởi sự chuộc tội đã làm trọn trong Đức Chúa Jêsus Christ,'",
     "correct": "ân điển",
     "wrong": [
       "lòng thương xót",
@@ -230,8 +247,9 @@
     ],
     "hint": "Đây là ân huệ không đáng được",
     "explanation": "Mọi người đều đã phạm tội, nhưng sự xưng công bình được ban cho nhưng không qua ân điển của Đức Chúa Trời.",
-    "full_verse": "Vì mọi người đều đã phạm tội, thiếu mất sự vinh hiển của Đức Chúa Trời, và họ nhờ ân điển Ngài mà được xưng công bình nhưng không, bởi sự chuộc tội đã làm trọn trong Đức Chúa Giê-xu Christ.",
-    "verse_ref": "Rô-ma 3:23-24"
+    "full_verse": "vì mọi người đều đã phạm tội, thiếu mất sự vinh hiển của Đức Chúa Trời, và họ nhờ ân điển Ngài mà được xưng công bình nhưng không, bởi sự chuộc tội đã làm trọn trong Đức Chúa Jêsus Christ,",
+    "verse_ref": "Rô-ma 3:23-24",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_salvation_019": {
     "question": "Điền vào chỗ trống: 'Huống chi nay chúng ta đã nhờ huyết Ngài được xưng công bình, thì sẽ nhờ Ngài được cứu khỏi cơn _____ là dường nào!'",
@@ -244,10 +262,11 @@
     "hint": "Đây là sự giận dữ công bình của Đức Chúa Trời đối với tội lỗi",
     "explanation": "Huyết của Đấng Christ cứu chúng ta khỏi cơn thạnh nộ mà chúng ta đáng phải chịu.",
     "full_verse": "Huống chi nay chúng ta đã nhờ huyết Ngài được xưng công bình, thì sẽ nhờ Ngài được cứu khỏi cơn thạnh nộ là dường nào!",
-    "verse_ref": "Rô-ma 5:9"
+    "verse_ref": "Rô-ma 5:9",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_salvation_020": {
-    "question": "Điền vào chỗ trống: 'Cho nên hiện nay chẳng còn có sự _____ gì cho những kẻ ở trong Đức Chúa Giê-xu Christ.'",
+    "question": "Điền vào chỗ trống: 'Cho nên hiện nay chẳng còn có sự _____ nào cho những kẻ ở trong Đức Chúa Jêsus Christ;'",
     "correct": "đoán phạt",
     "wrong": [
       "phán xét",
@@ -256,8 +275,9 @@
     ],
     "hint": "Điều này có nghĩa là sự tuyên án có tội",
     "explanation": "Những ai ở trong Đấng Christ được giải thoát khỏi án phạt của tội lỗi.",
-    "full_verse": "Cho nên hiện nay chẳng còn có sự đoán phạt gì cho những kẻ ở trong Đức Chúa Giê-xu Christ.",
-    "verse_ref": "Rô-ma 8:1"
+    "full_verse": "Cho nên hiện nay chẳng còn có sự đoán phạt nào cho những kẻ ở trong Đức Chúa Jêsus Christ;",
+    "verse_ref": "Rô-ma 8:1",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_salvation_021": {
     "question": "Điền vào chỗ trống: 'Vì ai kêu cầu _____ Chúa thì sẽ được cứu.'",
@@ -270,10 +290,11 @@
     "hint": "Điều này đại diện cho danh tính của Đức Chúa Trời",
     "explanation": "Kêu cầu danh Chúa mang lại sự cứu rỗi.",
     "full_verse": "Vì ai kêu cầu danh Chúa thì sẽ được cứu.",
-    "verse_ref": "Rô-ma 10:13"
+    "verse_ref": "Rô-ma 10:13",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_salvation_022": {
-    "question": "Điền vào chỗ trống: 'Vậy, nếu ai ở trong Đấng Christ, thì nấy là người dựng nên mới; những sự cũ đã qua đi, này mọi sự đều trở nên _____.'",
+    "question": "Điền vào chỗ trống: 'Vậy, nếu ai ở trong Đấng Christ, thì nấy là người dựng nên mới; những sự cũ đã qua đi, nầy mọi sự đều trở nên _____.'",
     "correct": "mới",
     "wrong": [
       "sống",
@@ -282,11 +303,12 @@
     ],
     "hint": "Đây là điều trái ngược với cũ",
     "explanation": "Trong Đấng Christ, chúng ta trở thành tạo vật hoàn toàn mới.",
-    "full_verse": "Vậy, nếu ai ở trong Đấng Christ, thì nấy là người dựng nên mới; những sự cũ đã qua đi, này mọi sự đều trở nên mới.",
-    "verse_ref": "2 Cô-rinh-tô 5:17"
+    "full_verse": "Vậy, nếu ai ở trong Đấng Christ, thì nấy là người dựng nên mới; những sự cũ đã qua đi, nầy mọi sự đều trở nên mới.",
+    "verse_ref": "2 Cô-rinh-tô 5:17",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_salvation_023": {
-    "question": "Điền vào chỗ trống: 'Dầu vậy, đã biết rằng người ta được xưng công bình chẳng phải bởi các việc luật pháp đâu, bèn là cậy _____ trong Đức Chúa Giê-xu Christ, nên chính chúng tôi đã tin Đức Chúa Giê-xu Christ.'",
+    "question": "Điền vào chỗ trống: 'Dầu vậy, đã biết rằng người ta được xưng công bình, chẳng phải bởi các việc luật pháp đâu, bèn là cậy _____ trong Đức Chúa Jêsus Christ, nên chính chúng tôi đã tin Đức Chúa Jêsus Christ, để được xưng công bình bởi đức tin trong Đấng Christ, chớ chẳng bởi các việc luật pháp; vì chẳng có ai được xưng công bình bởi các việc luật pháp.'",
     "correct": "đức tin",
     "wrong": [
       "sự trông cậy",
@@ -295,11 +317,12 @@
     ],
     "hint": "Đây là niềm tin chắc chắn",
     "explanation": "Sự xưng công bình đến qua đức tin nơi Đấng Christ, không phải bởi tuân theo luật pháp.",
-    "full_verse": "Dầu vậy, đã biết rằng người ta được xưng công bình chẳng phải bởi các việc luật pháp đâu, bèn là cậy đức tin trong Đức Chúa Giê-xu Christ, nên chính chúng tôi đã tin Đức Chúa Giê-xu Christ.",
-    "verse_ref": "Ga-la-ti 2:16"
+    "full_verse": "Dầu vậy, đã biết rằng người ta được xưng công bình, chẳng phải bởi các việc luật pháp đâu, bèn là cậy đức tin trong Đức Chúa Jêsus Christ, nên chính chúng tôi đã tin Đức Chúa Jêsus Christ, để được xưng công bình bởi đức tin trong Đấng Christ, chớ chẳng bởi các việc luật pháp; vì chẳng có ai được xưng công bình bởi các việc luật pháp.",
+    "verse_ref": "Ga-la-ti 2:16",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_salvation_024": {
-    "question": "Điền vào chỗ trống: 'Trong Ngài, chúng ta được cứu chuộc bởi huyết Ngài, được tha tội, theo sự dư dật của _____ Ngài.'",
+    "question": "Điền vào chỗ trống: 'Ấy là trong Đấng Christ, chúng ta được cứu chuộc bởi huyết Ngài, được tha tội, theo sự dư dật của _____ Ngài,'",
     "correct": "ân điển",
     "wrong": [
       "lòng thương xót",
@@ -308,11 +331,12 @@
     ],
     "hint": "Đây là ân huệ không đáng được từ Đức Chúa Trời",
     "explanation": "Sự cứu chuộc và tha thứ đến qua huyết của Đấng Christ và ân điển dư dật của Đức Chúa Trời.",
-    "full_verse": "Trong Ngài, chúng ta được cứu chuộc bởi huyết Ngài, được tha tội, theo sự dư dật của ân điển Ngài.",
-    "verse_ref": "Ê-phê-sô 1:7"
+    "full_verse": "Ấy là trong Đấng Christ, chúng ta được cứu chuộc bởi huyết Ngài, được tha tội, theo sự dư dật của ân điển Ngài,",
+    "verse_ref": "Ê-phê-sô 1:7",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_salvation_025": {
-    "question": "Điền vào chỗ trống: 'Ngài đã giải cứu chúng ta khỏi quyền của sự _____, làm cho chúng ta dời qua nước của Con yêu dấu Ngài, trong Ngài chúng ta có sự cứu chuộc, là sự tha tội.'",
+    "question": "Điền vào chỗ trống: 'Ngài đã giải thoát chúng ta khỏi quyền của sự _____, làm cho chúng ta dời qua nước của Con rất yêu dấu Ngài, trong Con đó chúng ta có sự cứu chuộc, là sự tha tội.'",
     "correct": "tối tăm",
     "wrong": [
       "tội lỗi",
@@ -321,11 +345,12 @@
     ],
     "hint": "Đây là điều trái ngược với sự sáng",
     "explanation": "Đức Chúa Trời giải cứu chúng ta khỏi quyền lực của sự tối tăm và đem chúng ta vào nước của Đấng Christ.",
-    "full_verse": "Ngài đã giải cứu chúng ta khỏi quyền của sự tối tăm, làm cho chúng ta dời qua nước của Con yêu dấu Ngài, trong Ngài chúng ta có sự cứu chuộc, là sự tha tội.",
-    "verse_ref": "Cô-lô-se 1:13-14"
+    "full_verse": "Ngài đã giải thoát chúng ta khỏi quyền của sự tối tăm, làm cho chúng ta dời qua nước của Con rất yêu dấu Ngài, trong Con đó chúng ta có sự cứu chuộc, là sự tha tội.",
+    "verse_ref": "Cô-lô-se 1:13-14",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_salvation_026": {
-    "question": "Điền vào chỗ trống: 'Đức Chúa Giê-xu Christ đã đến trong thế gian để cứu vớt kẻ có _____, ấy là lời chắc chắn, đáng đem lòng tin trọn vẹn mà nhận lấy.'",
+    "question": "Điền vào chỗ trống: 'Đức Chúa Jêsus Christ đã đến trong thế gian để cứu vớt kẻ có _____, ấy là lời chắc chắn, đáng đem lòng tin trọn vẹn mà nhận lấy; trong những kẻ có tội đó ta là đầu.'",
     "correct": "tội",
     "wrong": [
       "linh hồn",
@@ -334,8 +359,9 @@
     ],
     "hint": "Đây là những người đã làm điều sai trái",
     "explanation": "Chúa Giê-xu đến đặc biệt để cứu những người đã phạm tội.",
-    "full_verse": "Đức Chúa Giê-xu Christ đã đến trong thế gian để cứu vớt kẻ có tội, ấy là lời chắc chắn, đáng đem lòng tin trọn vẹn mà nhận lấy.",
-    "verse_ref": "1 Ti-mô-thê 1:15"
+    "full_verse": "Đức Chúa Jêsus Christ đã đến trong thế gian để cứu vớt kẻ có tội, ấy là lời chắc chắn, đáng đem lòng tin trọn vẹn mà nhận lấy; trong những kẻ có tội đó ta là đầu.",
+    "verse_ref": "1 Ti-mô-thê 1:15",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_salvation_027": {
     "question": "Điền vào chỗ trống: 'Ngài muốn cho mọi người được cứu rỗi và hiểu biết _____.'",
@@ -348,10 +374,11 @@
     "hint": "Đây là điều thật và đúng đắn",
     "explanation": "Đức Chúa Trời mong muốn mọi người được cứu và biết lẽ thật.",
     "full_verse": "Ngài muốn cho mọi người được cứu rỗi và hiểu biết lẽ thật.",
-    "verse_ref": "1 Ti-mô-thê 2:4"
+    "verse_ref": "1 Ti-mô-thê 2:4",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_salvation_028": {
-    "question": "Điền vào chỗ trống: 'Ngài đã cứu chúng ta, gọi chúng ta bởi sự kêu gọi thánh, chẳng phải theo việc làm chúng ta, bèn là theo ý riêng Ngài đã định, theo _____ đã ban cho chúng ta trong Đức Chúa Giê-xu Christ.'",
+    "question": "Điền vào chỗ trống: 'Ấy chính Chúa đã cứu chúng ta, đã gọi chúng ta bởi sự kêu gọi thánh, chẳng phải theo việc làm chúng ta, bèn là theo ý riêng Ngài chỉ định, theo _____ đã ban cho chúng ta trong Đức Chúa Jêsus Christ từ trước muôn đời vô cùng,'",
     "correct": "ân điển",
     "wrong": [
       "ý muốn",
@@ -360,11 +387,12 @@
     ],
     "hint": "Đây là ân huệ không đáng được",
     "explanation": "Sự cứu rỗi dựa trên ân điển và mục đích của Đức Chúa Trời, không phải việc làm của chúng ta.",
-    "full_verse": "Ngài đã cứu chúng ta, gọi chúng ta bởi sự kêu gọi thánh, chẳng phải theo việc làm chúng ta, bèn là theo ý riêng Ngài đã định, theo ân điển đã ban cho chúng ta trong Đức Chúa Giê-xu Christ.",
-    "verse_ref": "2 Ti-mô-thê 1:9"
+    "full_verse": "Ấy chính Chúa đã cứu chúng ta, đã gọi chúng ta bởi sự kêu gọi thánh, chẳng phải theo việc làm chúng ta, bèn là theo ý riêng Ngài chỉ định, theo ân điển đã ban cho chúng ta trong Đức Chúa Jêsus Christ từ trước muôn đời vô cùng,",
+    "verse_ref": "2 Ti-mô-thê 1:9",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_salvation_029": {
-    "question": "Điền vào chỗ trống: 'Sau khi đã được làm nên trọn vẹn rồi, thì trở nên cội rễ của sự cứu rỗi đời đời cho kẻ nào _____ theo Ngài.'",
+    "question": "Điền vào chỗ trống: 'và sau khi đã được làm nên trọn vẹn rồi, thì trở nên cội rễ của sự cứu rỗi đời đời cho kẻ _____ Ngài,'",
     "correct": "vâng lời",
     "wrong": [
       "theo",
@@ -373,8 +401,9 @@
     ],
     "hint": "Điều này có nghĩa là tuân theo mệnh lệnh",
     "explanation": "Chúa Giê-xu là nguồn cứu rỗi cho những ai vâng lời Ngài.",
-    "full_verse": "Sau khi đã được làm nên trọn vẹn rồi, thì trở nên cội rễ của sự cứu rỗi đời đời cho kẻ nào vâng lời theo Ngài.",
-    "verse_ref": "Hê-bơ-rơ 5:9"
+    "full_verse": "và sau khi đã được làm nên trọn vẹn rồi, thì trở nên cội rễ của sự cứu rỗi đời đời cho kẻ vâng lời Ngài,",
+    "verse_ref": "Hê-bơ-rơ 5:9",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_salvation_030": {
     "question": "Điền vào chỗ trống: 'Bởi đó Ngài có thể cứu toàn vẹn những kẻ nhờ Ngài mà đến gần Đức Chúa Trời, vì Ngài hằng sống để _____ cho những kẻ ấy.'",
@@ -387,10 +416,11 @@
     "hint": "Điều này có nghĩa là cầu nguyện thay cho người khác",
     "explanation": "Chúa Giê-xu liên tục cầu thay cho các tín đồ trước mặt Đức Chúa Trời.",
     "full_verse": "Bởi đó Ngài có thể cứu toàn vẹn những kẻ nhờ Ngài mà đến gần Đức Chúa Trời, vì Ngài hằng sống để cầu thay cho những kẻ ấy.",
-    "verse_ref": "Hê-bơ-rơ 7:25"
+    "verse_ref": "Hê-bơ-rơ 7:25",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_salvation_031": {
-    "question": "Điền vào chỗ trống: 'Cũng vậy, Đấng Christ đã dâng mình một lần đặng cất tội lỗi của nhiều người; Ngài lại sẽ hiện ra lần thứ hai, không phải để cất tội đi nữa, nhưng để ban sự _____ cho kẻ chờ đợi Ngài.'",
+    "question": "Điền vào chỗ trống: 'cũng vậy, Đấng Christ đã dâng mình chỉ một lần đặng cất tội lỗi của nhiều người; Ngài lại sẽ hiện ra lần thứ hai, không phải để cất tội lỗi đi nữa, nhưng để ban sự _____ cho kẻ chờ đợi Ngài.'",
     "correct": "cứu rỗi",
     "wrong": [
       "bình an",
@@ -399,11 +429,12 @@
     ],
     "hint": "Đây là sự giải thoát khỏi tội lỗi",
     "explanation": "Sự tái lâm của Đấng Christ sẽ mang lại sự cứu rỗi cuối cùng cho dân Ngài.",
-    "full_verse": "Cũng vậy, Đấng Christ đã dâng mình một lần đặng cất tội lỗi của nhiều người; Ngài lại sẽ hiện ra lần thứ hai, không phải để cất tội đi nữa, nhưng để ban sự cứu rỗi cho kẻ chờ đợi Ngài.",
-    "verse_ref": "Hê-bơ-rơ 9:28"
+    "full_verse": "cũng vậy, Đấng Christ đã dâng mình chỉ một lần đặng cất tội lỗi của nhiều người; Ngài lại sẽ hiện ra lần thứ hai, không phải để cất tội lỗi đi nữa, nhưng để ban sự cứu rỗi cho kẻ chờ đợi Ngài.",
+    "verse_ref": "Hê-bơ-rơ 9:28",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_salvation_032": {
-    "question": "Điền vào chỗ trống: 'Ngợi khen Đức Chúa Trời, là Cha Đức Chúa Giê-xu Christ chúng ta, Ngài lấy lòng thương xót cả thể khiến chúng ta lại sanh, đặng chúng ta nhờ sự Đức Chúa Giê-xu Christ sống lại từ trong kẻ chết mà có sự trông cậy sống, là cơ nghiệp không hư đi, không ô uế, không suy _____ để dành cho anh em ở trên trời.'",
+    "question": "Điền vào chỗ trống: 'Ngợi khen Đức Chúa Trời, là Cha Đức Chúa Jêsus Christ chúng ta, Ngài lấy lòng thương xót cả thể khiến chúng ta lại sanh, đặng chúng ta nhờ sự Đức Chúa Jêsus Christ sống lại từ trong kẻ chết mà có sự trông cậy sống, là cơ nghiệp không hư đi, không ô uế, không suy _____, để dành trong các từng trời cho anh em,'",
     "correct": "tàn",
     "wrong": [
       "mất",
@@ -412,11 +443,12 @@
     ],
     "hint": "Điều này có nghĩa là mất màu hoặc biến mất",
     "explanation": "Cơ nghiệp thiên đàng của chúng ta là đời đời và không thay đổi.",
-    "full_verse": "Ngợi khen Đức Chúa Trời, là Cha Đức Chúa Giê-xu Christ chúng ta, Ngài lấy lòng thương xót cả thể khiến chúng ta lại sanh, đặng chúng ta nhờ sự Đức Chúa Giê-xu Christ sống lại từ trong kẻ chết mà có sự trông cậy sống, là cơ nghiệp không hư đi, không ô uế, không suy tàn để dành cho anh em ở trên trời.",
-    "verse_ref": "1 Phi-e-rơ 1:3-4"
+    "full_verse": "Ngợi khen Đức Chúa Trời, là Cha Đức Chúa Jêsus Christ chúng ta, Ngài lấy lòng thương xót cả thể khiến chúng ta lại sanh, đặng chúng ta nhờ sự Đức Chúa Jêsus Christ sống lại từ trong kẻ chết mà có sự trông cậy sống, là cơ nghiệp không hư đi, không ô uế, không suy tàn, để dành trong các từng trời cho anh em,",
+    "verse_ref": "1 Phi-e-rơ 1:3-4",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_salvation_033": {
-    "question": "Điền vào chỗ trống: 'Vì anh em đương nhận lấy kết quả của đức tin, là sự cứu rỗi _____ mình.'",
+    "question": "Điền vào chỗ trống: 'nhận được phần thưởng về đức tin anh em, là sự cứu rỗi _____ mình.'",
     "correct": "linh hồn",
     "wrong": [
       "đời sống",
@@ -425,11 +457,12 @@
     ],
     "hint": "Đây là phần thuộc linh của con người",
     "explanation": "Mục tiêu cuối cùng của đức tin là sự cứu rỗi linh hồn chúng ta.",
-    "full_verse": "Vì anh em đương nhận lấy kết quả của đức tin, là sự cứu rỗi linh hồn mình.",
-    "verse_ref": "1 Phi-e-rơ 1:9"
+    "full_verse": "nhận được phần thưởng về đức tin anh em, là sự cứu rỗi linh hồn mình.",
+    "verse_ref": "1 Phi-e-rơ 1:9",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_salvation_034": {
-    "question": "Điền vào chỗ trống: 'Ngài gánh tội lỗi chúng ta trong thân thể Ngài trên cây gỗ, hầu cho chúng ta là kẻ đã chết về tội lỗi, được sống cho sự công bình; lại nhờ những _____ đòn của Ngài mà anh em đã được lành bệnh.'",
+    "question": "Điền vào chỗ trống: 'Ngài gánh tội lỗi chúng ta trong thân thể Ngài trên cây gỗ, hầu cho chúng ta là kẻ đã chết về tội lỗi, được sống cho sự công bình; lại nhân những _____ đòn của Ngài mà anh em đã được lành bịnh.'",
     "correct": "lằn",
     "wrong": [
       "huyết",
@@ -438,11 +471,12 @@
     ],
     "hint": "Đây là những vết thương trên thân thể",
     "explanation": "Sự đau khổ của Đấng Christ trên thập tự giá mang lại sự chữa lành thuộc linh cho chúng ta.",
-    "full_verse": "Ngài gánh tội lỗi chúng ta trong thân thể Ngài trên cây gỗ, hầu cho chúng ta là kẻ đã chết về tội lỗi, được sống cho sự công bình; lại nhờ những lằn đòn của Ngài mà anh em đã được lành bệnh.",
-    "verse_ref": "1 Phi-e-rơ 2:24"
+    "full_verse": "Ngài gánh tội lỗi chúng ta trong thân thể Ngài trên cây gỗ, hầu cho chúng ta là kẻ đã chết về tội lỗi, được sống cho sự công bình; lại nhân những lằn đòn của Ngài mà anh em đã được lành bịnh.",
+    "verse_ref": "1 Phi-e-rơ 2:24",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_salvation_035": {
-    "question": "Điền vào chỗ trống: 'Vả, Đấng Christ cũng vì tội lỗi chịu chết một lần, là Đấng công bình thay cho kẻ không công bình, để đem anh em đến cùng Đức _____.'",
+    "question": "Điền vào chỗ trống: 'Vả, Đấng Christ cũng vì tội lỗi chịu chết một lần, là Đấng công bình thay cho kẻ không công bình, để dẫn chúng ta đến cùng Đức _____; về phần xác thịt thì Ngài đã chịu chết, nhưng về phần linh hồn thì được sống.'",
     "correct": "Chúa Trời",
     "wrong": [
       "thiên đàng",
@@ -451,8 +485,9 @@
     ],
     "hint": "Đây là Đấng mà Đấng Christ đem chúng ta đến",
     "explanation": "Sự chịu khổ của Đấng Christ là để hòa giải chúng ta với Đức Chúa Trời.",
-    "full_verse": "Vả, Đấng Christ cũng vì tội lỗi chịu chết một lần, là Đấng công bình thay cho kẻ không công bình, để đem anh em đến cùng Đức Chúa Trời.",
-    "verse_ref": "1 Phi-e-rơ 3:18"
+    "full_verse": "Vả, Đấng Christ cũng vì tội lỗi chịu chết một lần, là Đấng công bình thay cho kẻ không công bình, để dẫn chúng ta đến cùng Đức Chúa Trời; về phần xác thịt thì Ngài đã chịu chết, nhưng về phần linh hồn thì được sống.",
+    "verse_ref": "1 Phi-e-rơ 3:18",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_salvation_036": {
     "question": "Điền vào chỗ trống: 'Chúa không chậm trễ về lời hứa của Ngài như mấy người kia tưởng đâu, nhưng Ngài lấy lòng nhịn nhục đối với anh em, không muốn cho một người nào chết _____, song muốn cho mọi người đều ăn năn.'",
@@ -465,10 +500,11 @@
     "hint": "Điều này có nghĩa là bị hủy diệt",
     "explanation": "Đức Chúa Trời kiên nhẫn chờ đợi mọi người ăn năn và được cứu.",
     "full_verse": "Chúa không chậm trễ về lời hứa của Ngài như mấy người kia tưởng đâu, nhưng Ngài lấy lòng nhịn nhục đối với anh em, không muốn cho một người nào chết mất, song muốn cho mọi người đều ăn năn.",
-    "verse_ref": "2 Phi-e-rơ 3:9"
+    "verse_ref": "2 Phi-e-rơ 3:9",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_salvation_037": {
-    "question": "Điền vào chỗ trống: 'Nhưng nếu chúng ta đi trong sự sáng cũng như chính mình Ngài ở trong sự sáng, thì chúng ta giao thông cùng nhau; và huyết của Đức Chúa Giê-xu, Con Ngài, làm sạch mọi _____ chúng ta.'",
+    "question": "Điền vào chỗ trống: 'Nhưng, nếu chúng ta đi trong sự sáng cũng như chính mình Ngài ở trong sự sáng, thì chúng ta giao thông cùng nhau; và huyết của Đức Chúa Jêsus, Con Ngài, làm sạch mọi _____ chúng ta.'",
     "correct": "tội",
     "wrong": [
       "tội lỗi",
@@ -477,11 +513,12 @@
     ],
     "hint": "Đây là sự vi phạm chống lại Đức Chúa Trời",
     "explanation": "Huyết Chúa Giê-xu tẩy sạch các tín đồ khỏi mọi tội lỗi.",
-    "full_verse": "Nhưng nếu chúng ta đi trong sự sáng cũng như chính mình Ngài ở trong sự sáng, thì chúng ta giao thông cùng nhau; và huyết của Đức Chúa Giê-xu, Con Ngài, làm sạch mọi tội chúng ta.",
-    "verse_ref": "1 Giăng 1:7"
+    "full_verse": "Nhưng, nếu chúng ta đi trong sự sáng cũng như chính mình Ngài ở trong sự sáng, thì chúng ta giao thông cùng nhau; và huyết của Đức Chúa Jêsus, Con Ngài, làm sạch mọi tội chúng ta.",
+    "verse_ref": "1 Giăng 1:7",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_salvation_038": {
-    "question": "Điền vào chỗ trống: 'Chúng tôi đã ngắm xem, và làm chứng rằng Đức Chúa Cha đã sai Đức Chúa Con làm Cứu Chúa _____.'",
+    "question": "Điền vào chỗ trống: 'Chúng ta lại đã thấy và làm chứng rằng Đức Chúa Cha đã sai Đức Chúa Con đặng làm Cứu Chúa _____.'",
     "correct": "thế gian",
     "wrong": [
       "Hội Thánh",
@@ -490,11 +527,12 @@
     ],
     "hint": "Điều này bao gồm tất cả nhân loại",
     "explanation": "Chúa Giê-xu được sai đến để cứu toàn thế gian.",
-    "full_verse": "Chúng tôi đã ngắm xem, và làm chứng rằng Đức Chúa Cha đã sai Đức Chúa Con làm Cứu Chúa thế gian.",
-    "verse_ref": "1 Giăng 4:14"
+    "full_verse": "Chúng ta lại đã thấy và làm chứng rằng Đức Chúa Cha đã sai Đức Chúa Con đặng làm Cứu Chúa thế gian.",
+    "verse_ref": "1 Giăng 4:14",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_salvation_039": {
-    "question": "Điền vào chỗ trống: 'Chứng ấy tức là Đức Chúa Trời đã ban sự sống đời đời cho chúng ta, và sự sống ấy ở trong _____ Ngài. Ai có Đức Chúa Con thì có sự sống; ai không có Con Đức Chúa Trời thì không có sự sống.'",
+    "question": "Điền vào chỗ trống: 'Chừng ấy tức là Đức Chúa Trời đã ban sự sống đời đời cho chúng ta, và sự sống ấy ở trong _____ Ngài. Ai có Đức Chúa Con thì có sự sống; ai không có Con Đức Chúa Trời thì không có sự sống.'",
     "correct": "Con",
     "wrong": [
       "lời",
@@ -503,11 +541,12 @@
     ],
     "hint": "Điều này đề cập đến Chúa Giê-xu",
     "explanation": "Sự sống đời đời chỉ được tìm thấy trong Chúa Giê-xu Christ.",
-    "full_verse": "Chứng ấy tức là Đức Chúa Trời đã ban sự sống đời đời cho chúng ta, và sự sống ấy ở trong Con Ngài. Ai có Đức Chúa Con thì có sự sống; ai không có Con Đức Chúa Trời thì không có sự sống.",
-    "verse_ref": "1 Giăng 5:11-12"
+    "full_verse": "Chừng ấy tức là Đức Chúa Trời đã ban sự sống đời đời cho chúng ta, và sự sống ấy ở trong Con Ngài. Ai có Đức Chúa Con thì có sự sống; ai không có Con Đức Chúa Trời thì không có sự sống.",
+    "verse_ref": "1 Giăng 5:11-12",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_salvation_040": {
-    "question": "Điền vào chỗ trống: 'Này, ta đứng ngoài cửa mà gõ; nếu ai nghe tiếng ta mà mở cửa cho, thì ta sẽ vào cùng người ấy, ăn bữa tối với người, và người với _____.'",
+    "question": "Điền vào chỗ trống: 'Nầy, ta đứng ngoài cửa mà gõ; nếu ai nghe tiếng ta mà mở cửa cho, thì ta sẽ vào cùng người ấy, ăn bữa tối với người, và người với _____.'",
     "correct": "ta",
     "wrong": [
       "Đức Chúa Trời",
@@ -516,11 +555,12 @@
     ],
     "hint": "Chúa Giê-xu đang đề cập đến chính Ngài",
     "explanation": "Chúa Giê-xu mời gọi chúng ta mở lòng và có mối thông công với Ngài.",
-    "full_verse": "Này, ta đứng ngoài cửa mà gõ; nếu ai nghe tiếng ta mà mở cửa cho, thì ta sẽ vào cùng người ấy, ăn bữa tối với người, và người với ta.",
-    "verse_ref": "Khải Huyền 3:20"
+    "full_verse": "Nầy, ta đứng ngoài cửa mà gõ; nếu ai nghe tiếng ta mà mở cửa cho, thì ta sẽ vào cùng người ấy, ăn bữa tối với người, và người với ta.",
+    "verse_ref": "Khải Huyền 3:20",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_salvation_041": {
-    "question": "Điền vào chỗ trống: 'Nhưng người đã vì tội lỗi chúng ta mà bị vết, vì sự gian ác chúng ta mà bị thương. Bởi sự sửa phạt người chịu chúng ta được bình an, bởi _____ đòn người chúng ta được lành bệnh.'",
+    "question": "Điền vào chỗ trống: 'Nhưng người đã vì tội lỗi chúng ta mà bị vết, vì sự gian ác chúng ta mà bị thương. Bởi sự sửa phạt người chịu chúng ta được bình an, bởi _____ roi người chúng ta được lành bịnh.'",
     "correct": "lằn",
     "wrong": [
       "huyết",
@@ -529,11 +569,12 @@
     ],
     "hint": "Đây là những vết thương trên thân thể",
     "explanation": "Sự chịu khổ và vết thương của Đấng Christ mang lại sự chữa lành và bình an với Đức Chúa Trời cho chúng ta.",
-    "full_verse": "Nhưng người đã vì tội lỗi chúng ta mà bị vết, vì sự gian ác chúng ta mà bị thương. Bởi sự sửa phạt người chịu chúng ta được bình an, bởi lằn đòn người chúng ta được lành bệnh.",
-    "verse_ref": "Ê-sai 53:5"
+    "full_verse": "Nhưng người đã vì tội lỗi chúng ta mà bị vết, vì sự gian ác chúng ta mà bị thương. Bởi sự sửa phạt người chịu chúng ta được bình an, bởi lằn roi người chúng ta được lành bịnh.",
+    "verse_ref": "Ê-sai 53:5",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_salvation_042": {
-    "question": "Điền vào chỗ trống: 'Chúng ta thảy đều như chiên đi lạc, ai theo đường nấy: Đức Giê-hô-va đã làm cho tội lỗi của hết thảy chúng ta đều chất trên _____ ấy.'",
+    "question": "Điền vào chỗ trống: 'Chúng ta thảy đều như chiên đi lạc, ai theo đường nấy; Đức Giê-hô-va đã làm cho tội lỗi của hết thảy chúng ta đều chất trên _____.'",
     "correct": "người",
     "wrong": [
       "tội",
@@ -542,11 +583,12 @@
     ],
     "hint": "Điều này đề cập đến Đấng Christ",
     "explanation": "Đấng Christ gánh chịu tội lỗi của toàn thể nhân loại trên chính Ngài.",
-    "full_verse": "Chúng ta thảy đều như chiên đi lạc, ai theo đường nấy: Đức Giê-hô-va đã làm cho tội lỗi của hết thảy chúng ta đều chất trên người ấy.",
-    "verse_ref": "Ê-sai 53:6"
+    "full_verse": "Chúng ta thảy đều như chiên đi lạc, ai theo đường nấy; Đức Giê-hô-va đã làm cho tội lỗi của hết thảy chúng ta đều chất trên người.",
+    "verse_ref": "Ê-sai 53:6",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_salvation_043": {
-    "question": "Điền vào chỗ trống: 'Nầy, tay Đức Giê-hô-va chẳng trở nên ngắn mà không cứu được, _____ Ngài cũng chẳng nặng nề mà không nghe được đâu.'",
+    "question": "Điền vào chỗ trống: 'Nầy, tay Đức Giê-hô-va chẳng trở nên ngắn mà không cứu được; _____ Ngài cũng chẳng nặng nề mà không nghe được đâu.'",
     "correct": "tai",
     "wrong": [
       "mắt",
@@ -555,8 +597,9 @@
     ],
     "hint": "Bộ phận cơ thể dùng để nghe",
     "explanation": "Đức Chúa Trời hoàn toàn có khả năng cứu và nghe lời cầu nguyện của chúng ta.",
-    "full_verse": "Nầy, tay Đức Giê-hô-va chẳng trở nên ngắn mà không cứu được, tai Ngài cũng chẳng nặng nề mà không nghe được đâu.",
-    "verse_ref": "Ê-sai 59:1"
+    "full_verse": "Nầy, tay Đức Giê-hô-va chẳng trở nên ngắn mà không cứu được; tai Ngài cũng chẳng nặng nề mà không nghe được đâu.",
+    "verse_ref": "Ê-sai 59:1",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_salvation_044": {
     "question": "Điền vào chỗ trống: 'Đức Giê-hô-va là ánh sáng và là sự cứu rỗi tôi: Tôi sẽ sợ ai? Đức Giê-hô-va là _____ của mạng sống tôi: Tôi sẽ hãi hùng ai?'",
@@ -569,10 +612,11 @@
     "hint": "Đây là nơi kiên cố được bảo vệ",
     "explanation": "Đức Chúa Trời là ánh sáng, sự cứu rỗi và thành trì vững chắc của chúng ta.",
     "full_verse": "Đức Giê-hô-va là ánh sáng và là sự cứu rỗi tôi: Tôi sẽ sợ ai? Đức Giê-hô-va là đồn lũy của mạng sống tôi: Tôi sẽ hãi hùng ai?",
-    "verse_ref": "Thi Thiên 27:1"
+    "verse_ref": "Thi Thiên 27:1",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_salvation_045": {
-    "question": "Điền vào chỗ trống: 'Linh hồn ta chỉ _____ yên nơi Đức Chúa Trời; Sự cứu rỗi ta đến từ Ngài.'",
+    "question": "Điền vào chỗ trống: 'Linh hồn tôi _____ an nơi một mình Đức Chúa Trời; Sự cứu rỗi tôi từ Ngài mà đến.'",
     "correct": "nghỉ",
     "wrong": [
       "bình an",
@@ -581,11 +625,12 @@
     ],
     "hint": "Đây là trạng thái thư giãn hoặc yên tĩnh",
     "explanation": "Linh hồn chúng ta chỉ tìm được sự nghỉ ngơi thật sự nơi Đức Chúa Trời, nguồn cứu rỗi của chúng ta.",
-    "full_verse": "Linh hồn ta chỉ nghỉ yên nơi Đức Chúa Trời; Sự cứu rỗi ta đến từ Ngài.",
-    "verse_ref": "Thi Thiên 62:1"
+    "full_verse": "Linh hồn tôi nghỉ an nơi một mình Đức Chúa Trời; Sự cứu rỗi tôi từ Ngài mà đến.",
+    "verse_ref": "Thi Thiên 62:1",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_salvation_046": {
-    "question": "Điền vào chỗ trống: 'Đức Chúa Trời là Đức Chúa Trời của sự cứu rỗi chúng tôi; Các lối thoát khỏi sự _____ đều thuộc về Chúa Giê-hô-va.'",
+    "question": "Điền vào chỗ trống: 'Đức Chúa Trời là Đức Chúa Trời giải cứu chúng tôi; Ấy là nhờ Chúa Giê-hô-va mà loài người được tránh khỏi sự _____.'",
     "correct": "chết",
     "wrong": [
       "tội",
@@ -594,11 +639,12 @@
     ],
     "hint": "Đây là sự kết thúc của cuộc sống",
     "explanation": "Đức Chúa Trời có quyền năng trên sự chết và ban cho sự giải thoát khỏi nó.",
-    "full_verse": "Đức Chúa Trời là Đức Chúa Trời của sự cứu rỗi chúng tôi; Các lối thoát khỏi sự chết đều thuộc về Chúa Giê-hô-va.",
-    "verse_ref": "Thi Thiên 68:20"
+    "full_verse": "Đức Chúa Trời là Đức Chúa Trời giải cứu chúng tôi; Ấy là nhờ Chúa Giê-hô-va mà loài người được tránh khỏi sự chết.",
+    "verse_ref": "Thi Thiên 68:20",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_salvation_047": {
-    "question": "Điền vào chỗ trống: 'Đức Giê-hô-va là sức mạnh tôi và bài ca tôi; Ngài trở nên sự _____ tôi.'",
+    "question": "Điền vào chỗ trống: 'Đức Giê-hô-va là sức lực và là bài ca của ta; Ngài trở nên sự _____ ta.'",
     "correct": "cứu rỗi",
     "wrong": [
       "thuẫn",
@@ -607,24 +653,26 @@
     ],
     "hint": "Đây là sự giải thoát khỏi nguy hiểm hoặc tội lỗi",
     "explanation": "Chính Đức Chúa Trời là sự cứu rỗi và sự bảo vệ của chúng ta.",
-    "full_verse": "Đức Giê-hô-va là sức mạnh tôi và bài ca tôi; Ngài trở nên sự cứu rỗi tôi.",
-    "verse_ref": "Thi Thiên 118:14"
+    "full_verse": "Đức Giê-hô-va là sức lực và là bài ca của ta; Ngài trở nên sự cứu rỗi ta.",
+    "verse_ref": "Thi Thiên 118:14",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_salvation_048": {
-    "question": "Điền vào chỗ trống: 'Bởi vì Con người đã đến tìm và cứu kẻ bị _____.'",
-    "correct": "hư mất",
+    "question": "Điền vào chỗ trống: 'Bởi Con người đã đến tìm và cứu kẻ _____.'",
+    "correct": "bị mất",
     "wrong": [
-      "thế gian",
-      "tội nhân",
+      "nghèo khó",
+      "bịnh hoạn",
       "yếu đuối"
     ],
-    "hint": "Điều này mô tả những người đang lạc lối thuộc linh",
+    "hint": "Những người lạc lối thuộc linh",
     "explanation": "Sứ mệnh của Chúa Giê-xu là tìm và giải cứu những người đang lạc mất thuộc linh.",
-    "full_verse": "Bởi vì Con người đã đến tìm và cứu kẻ bị hư mất.",
-    "verse_ref": "Lu-ca 19:10"
+    "full_verse": "Bởi Con người đã đến tìm và cứu kẻ bị mất.",
+    "verse_ref": "Lu-ca 19:10",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_salvation_049": {
-    "question": "Điền vào chỗ trống: 'Người sẽ sanh một trai, ngươi khá đặt tên là Giê-xu, vì chính con trai ấy sẽ cứu dân mình ra khỏi _____.'",
+    "question": "Điền vào chỗ trống: 'Người sẽ sanh một trai, ngươi khá đặt tên là Jêsus, vì chính con trai ấy sẽ cứu dân mình ra khỏi _____.'",
     "correct": "tội",
     "wrong": [
       "con cái",
@@ -633,11 +681,12 @@
     ],
     "hint": "Điều này đề cập đến sự vi phạm",
     "explanation": "Tên Giê-xu có nghĩa là 'Chúa cứu' vì Ngài cứu dân Ngài khỏi tội lỗi.",
-    "full_verse": "Người sẽ sanh một trai, ngươi khá đặt tên là Giê-xu, vì chính con trai ấy sẽ cứu dân mình ra khỏi tội.",
-    "verse_ref": "Ma-thi-ơ 1:21"
+    "full_verse": "Người sẽ sanh một trai, ngươi khá đặt tên là Jêsus, vì chính con trai ấy sẽ cứu dân mình ra khỏi tội.",
+    "verse_ref": "Ma-thi-ơ 1:21",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   },
   "q_salvation_050": {
-    "question": "Điền vào chỗ trống: 'Ai tin và chịu phép báp-têm, sẽ được rỗi; nhưng ai chẳng tin, sẽ bị _____.'",
+    "question": "Điền vào chỗ trống: 'Ai tin và chịu phép báp-tem, sẽ được rỗi; nhưng ai chẳng tin, sẽ bị _____.'",
     "correct": "đoán phạt",
     "wrong": [
       "hư mất",
@@ -646,7 +695,8 @@
     ],
     "hint": "Điều này có nghĩa là bị tuyên án có tội",
     "explanation": "Đức tin dẫn đến sự cứu rỗi, trong khi không tin dẫn đến sự đoán phạt.",
-    "full_verse": "Ai tin và chịu phép báp-têm, sẽ được rỗi; nhưng ai chẳng tin, sẽ bị đoán phạt.",
-    "verse_ref": "Mác 16:16"
+    "full_verse": "Ai tin và chịu phép báp-tem, sẽ được rỗi; nhưng ai chẳng tin, sẽ bị đoán phạt.",
+    "verse_ref": "Mác 16:16",
+    "text_source": "Kinh Thánh 1923 (Cadman) · phạm vi công cộng"
   }
 }
